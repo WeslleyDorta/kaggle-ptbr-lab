@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers import AutoModelForCausalLM, AutoModelForImageTextToText, AutoTokenizer
 
 # 1. Environment report -------------------------------------------------------
 print("=" * 60)
@@ -131,7 +131,11 @@ def run_model(model_id, load_kwargs, cases):
 
     try:
         tokenizer = AutoTokenizer.from_pretrained(model_path, local_files_only=local_files_only)
-        model = AutoModelForCausalLM.from_pretrained(model_path, **kwargs)
+        try:
+            model = AutoModelForCausalLM.from_pretrained(model_path, **kwargs)
+        except ValueError:
+            # Multimodal checkpoints (e.g. gemma-3-4b-it) need the image-text class.
+            model = AutoModelForImageTextToText.from_pretrained(model_path, **kwargs)
         for i, case in enumerate(cases, 1):
             messages = [
                 {"role": "system", "content": SYSTEM_PROMPT},
@@ -223,19 +227,30 @@ results = []
 for i, spec in enumerate(MODELS, 1):
     print(f"[{i}/3] Loading {spec['model']}...")
     load_kwargs = dict(spec.get("load_kwargs", {"params": spec["params"]}))
-    if "kagglehub_id" in spec:
-        import kagglehub
+    try:
+        if "kagglehub_id" in spec:
+            import kagglehub
 
-        load_kwargs["model_path"] = resolve_model_path(kagglehub.model_download(spec["kagglehub_id"]))
-        load_kwargs["params"] = spec["params"]
-    results.append(run_model(spec["model"], load_kwargs, TEST_CASES))
+            load_kwargs["model_path"] = resolve_model_path(kagglehub.model_download(spec["kagglehub_id"]))
+            load_kwargs["params"] = spec["params"]
+        results.append(run_model(spec["model"], load_kwargs, TEST_CASES))
+    except Exception as exc:  # keep partial results alive in the saved summary
+        print(f"FAILED: {spec['model']}: {exc}")
+        results.append({
+            "model": spec["model"],
+            "params": spec["params"],
+            "device": "N/A",
+            "status": f"ERROR: {str(exc)[:200]}",
+        })
+    # persist incrementally so an abort still leaves data on disk
+    with open("/kaggle/working/summary_v3.json", "w") as f:
+        json.dump({"results": results, "comparison_table_markdown": ""}, f, indent=2, ensure_ascii=False)
 
 table_header = "| model | params | json_valid_rate | field_score | exact_key | avg_latency_s | peak_vram_gb | status |"
 table_separator = "|---|---:|---:|---:|---:|---:|---:|---|"
+table_fields = ("model", "params", "json_valid_rate", "avg_field_score", "exact_key_match", "avg_latency_s", "peak_vram_gb", "status")
 table_rows = [
-    "| {model} | {params} | {json_valid_rate} | {avg_field_score} | {exact_key_match} | {avg_latency_s} | {peak_vram_gb} | {status} |".format(
-        **{key: ("N/A" if value is None else value) for key, value in result.items()}
-    )
+    "| {} |".format(" | ".join(str(result.get(key, "N/A") or "N/A") for key in table_fields))
     for result in results
 ]
 comparison_table_markdown = "\n".join([table_header, table_separator, *table_rows])
