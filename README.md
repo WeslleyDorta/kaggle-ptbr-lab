@@ -4,38 +4,39 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em **Português do Brasil (PT-BR)** para avaliação de LLMs (extração estruturada em JSON, correferência) e modelos de Embeddings para RAG executados em GPU no Kaggle.
+Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em português do Brasil (PT-BR). O objetivo aqui é testar até onde modelos pequenos em GPU gratuita no Kaggle conseguem substituir APIs pagas em extração de JSON, resolução de correferência e embeddings para RAG.
 
-> **English Summary:** Open benchmarks, reproducible Kaggle notebooks, and 100% synthetic Brazilian Portuguese (PT-BR) datasets (zero PII) evaluating small instruction-tuned LLMs for structured JSON extraction, multilingual embeddings for RAG, and coreference resolution.
-
----
-
-## Por que este laboratório existe? (Substituindo APIs pagas em Memória de Agentes)
-
-Sistemas de memória conversacional para agentes de IA (**Hindsight**, **Mem0**, **Zep**, **RAG local**) dependem de duas operações críticas a cada turno — que normalmente geram custo recorrente e latência quando enviadas para APIs pagas:
-
-1. **Consolidação / Extração Estruturada (P1 + P3):** transformar texto informal em PT-BR em fatos JSON tipados com resolução correta de correferências (ex.: ligar *"ele"*, *"a patroa"*, *"o mesmo fornecedor"* às entidades certas). Os benchmarks aqui mostram que modelos open-weights compactos de **2B (`Gemma 2 2B`, 3.86 GB VRAM)** já alcançam **100%** de fidelidade estrutural em extração e superam modelos de 1.5B em correferência.
-2. **Recuperação Semântica (P2):** localizar memórias relevantes com precisão mesmo diante de distratores difíceis em português — comparando modelos de alta precisão como `bge-m3` (`MRR@5 1.00`, `2.3 GB` VRAM) contra opções ultraleves para ambientes restritos, como `multilingual-e5-small` (`MRR@5 0.95`, `0.5 GB` VRAM).
+> English summary: Open benchmarks, reproducible Kaggle notebooks, and synthetic Brazilian Portuguese (PT-BR) datasets (zero PII) evaluating small instruction-tuned LLMs for structured JSON extraction, coreference resolution, and multilingual RAG embeddings.
 
 ---
 
-## Projetos Publicados no Kaggle
+## Por que testar modelos locais para memória de agentes
+
+Sistemas de memória conversacional como Hindsight, Mem0, Zep ou pipelines de RAG local executam duas tarefas a cada turno de conversa. Mandar isso para APIs pagas gera custo recorrente e latência de rede.
+
+Na extração estruturada (P1 e P3), o modelo precisa transformar texto informal em JSON tipado e resolver correferências sem perder o fio da meada, ligando expressões como "ele", "a patroa" ou "o mesmo fornecedor" às entidades certas. Nos testes iniciais em Tesla T4, o `Gemma 2 2B` (3.86 GB de VRAM) já atingiu 100% de fidelidade de schema e superou modelos de 1.5B nos casos com correferência.
+
+Na recuperação semântica (P2), o desafio é achar a memória certa no meio de distratores parecidos em português. O `bge-m3` gabaritou o benchmark (`MRR@5` de 1.00), mas consome 2.3 GB de VRAM e é mais lento. Para hardware mais apertado, o `multilingual-e5-small` entrega `MRR@5` de 0.95 ocupando só 0.5 GB de VRAM e indexando quase dez vezes mais rápido.
+
+---
+
+## Projetos publicados no Kaggle
 
 | Projeto | Escopo | Modelos / Artefatos | Status | Link Kaggle |
 | --- | --- | --- | --- | --- |
-| **P1** | Extração Estruturada JSON em PT-BR (10 casos, Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT`, `Gemma 3 4B IT` | Concluído | [ptbr-extracao-estruturada-v1](https://www.kaggle.com/code/wdservercentral/ptbr-extracao-estruturada-v1) |
-| **P2** | Benchmark de Embeddings PT-BR para RAG | `bge-m3`, `multilingual-e5-small`, `multilingual-e5-base`, `MiniLM-L12-v2` | Concluído | [ptbr-embeddings-rag-benchmark](https://www.kaggle.com/code/wdservercentral/ptbr-embeddings-rag-benchmark) |
-| **P3 (Dataset)** | 100 Casos Sintéticos de Correferência e Extração PT-BR | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-coref-structured-extraction-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-coref-structured-extraction-100) |
-| **P3 (Baseline)** | Baseline de Correferência e Extração no Dataset P3 | `Gemma 2 2B IT` | Em execução (`QUEUED`) | `wdservercentral/ptbr-coref-extraction-baseline` |
-| **C1** | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | — |
+| P1 | Extração estruturada JSON em PT-BR (10 casos, Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT`, `Gemma 3 4B IT` | Concluído | [ptbr-extracao-estruturada-v1](https://www.kaggle.com/code/wdservercentral/ptbr-extracao-estruturada-v1) |
+| P2 | Benchmark de embeddings PT-BR para RAG | `bge-m3`, `multilingual-e5-small`, `multilingual-e5-base`, `MiniLM-L12-v2` | Concluído | [ptbr-embeddings-rag-benchmark](https://www.kaggle.com/code/wdservercentral/ptbr-embeddings-rag-benchmark) |
+| P3 (Dataset) | 100 casos sintéticos de correferência e extração PT-BR | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-coref-structured-extraction-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-coref-structured-extraction-100) |
+| P3 (Baseline) | Baseline de correferência e extração no dataset P3 | `Gemma 2 2B IT` | Na fila (`QUEUED`) | `wdservercentral/ptbr-coref-extraction-baseline` |
+| C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
 
-## Resultados Principais
+## Resultados principais
 
-### P1 — Extração Estruturada PT-BR (`p1-ptbr-extraction/`)
+### P1: Extração estruturada em PT-BR (`p1-ptbr-extraction/`)
 
-Avaliação de fidelidade de schema JSON, preenchimento de campos, latência média e pico de VRAM em GPU Tesla T4:
+Fidelidade de schema JSON, preenchimento de campos, latência média e pico de VRAM em GPU Tesla T4:
 
 | Modelo | Params | JSON Válido | Field Score | Exact Key Match | Latência Média (s) | Pico VRAM (GB) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -48,9 +49,9 @@ Avaliação de fidelidade de schema JSON, preenchimento de campos, latência mé
   <img src="p1-ptbr-extraction/outputs/p1_tradeoff.png" alt="P1 Tradeoff" width="48%" />
 </p>
 
-### P2 — Benchmark de Embeddings PT-BR para RAG (`p2-ptbr-embeddings/`)
+### P2: Benchmark de embeddings PT-BR para RAG (`p2-ptbr-embeddings/`)
 
-Avaliação de recuperação semântica em múltiplos domínios PT-BR (`Recall@1`, `Recall@3`, `MRR@5`), latência por consulta e throughput de indexação:
+Recuperação semântica em múltiplos domínios PT-BR (`Recall@1`, `Recall@3`, `MRR@5`), latência por consulta e throughput de indexação:
 
 | Modelo | Dim | Recall@1 | Recall@3 | MRR@5 | Latência Query (ms) | Docs/s | Pico VRAM (GB) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -67,30 +68,30 @@ Avaliação de recuperação semântica em múltiplos domínios PT-BR (`Recall@1
 
 ---
 
-## Estrutura do Repositório
+## Estrutura do repositório
 
 ```text
 ├── c1-titanic-baseline/        # Warmup de submissão Kaggle
 ├── p1-ptbr-extraction/         # Benchmark P1 (scripts, notebook e outputs)
 ├── p2-ptbr-embeddings/         # Benchmark P2 (notebook e outputs)
 ├── p3-ptbr-coref-dataset/      # Dataset sintético P3 (100 casos + validador)
-├── p3-ptbr-coref-notebook/     # Notebook baseline P3 (em execução no Kaggle)
+├── p3-ptbr-coref-notebook/     # Notebook baseline P3 (na fila no Kaggle)
 ├── LICENSE
 └── README.md
 ```
 
-## Reprodução
+## Como reproduzir
 
 1. Instale a CLI oficial do Kaggle (`pip install kaggle`) e configure suas credenciais em `~/.kaggle/kaggle.json`.
-2. Para validar o dataset P3 localmente:
+2. Valide o dataset P3 localmente:
    ```bash
    python3 p3-ptbr-coref-dataset/build_and_validate.py
    ```
-3. Para enviar qualquer notebook ao Kaggle:
+3. Envie qualquer notebook para execução no Kaggle:
    ```bash
    kaggle kernels push -p p1-ptbr-extraction/
    ```
 
-## Dados e Privacidade
+## Dados e privacidade
 
-Todos os textos, nomes, valores e cenários presentes nos benchmarks P1, P2 e no dataset P3 são **100% sintéticos**, gerados exclusivamente para avaliação técnica em PT-BR, sem dados pessoais reais (**zero PII**) e sem credenciais.
+Todos os textos, nomes e cenários dos benchmarks P1, P2 e do dataset P3 são sintéticos. Não há dados pessoais reais (PII) nem credenciais no repositório.

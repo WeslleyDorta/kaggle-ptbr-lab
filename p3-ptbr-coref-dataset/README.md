@@ -1,6 +1,6 @@
 # PT-BR Coreference & Structured Extraction (100 Cases)
 
-Dataset sintético com 100 casos em Português do Brasil (PT-BR), sem dados pessoais (zero PII), para avaliação de extração estruturada em JSON com foco em correferência, inversão de papéis, negação, referências temporais e múltiplas entidades.
+Dataset sintético com 100 casos em português do Brasil (PT-BR), sem dados pessoais (zero PII). Foi montado para testar extração estruturada em JSON em situações onde modelos pequenos costumam errar: correferência, inversão de papéis, negação, referências temporais e múltiplas entidades.
 
 ## Arquivos
 
@@ -20,7 +20,7 @@ Dataset sintético com 100 casos em Português do Brasil (PT-BR), sem dados pess
 | `expected_json` | string | Objeto JSON esperado como saída |
 | `notes` | string | Explicação curta do fenômeno avaliado |
 
-## Exemplo de Uso (Python)
+## Exemplo de uso (Python)
 
 ```python
 import csv, json
@@ -35,4 +35,4 @@ print(json.loads(sample["expected_json"]))
 
 ## Licença
 
-CC0-1.0 (Domínio Público).
+CC0-1.0 (domínio público).
