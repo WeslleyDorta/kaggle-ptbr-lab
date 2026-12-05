@@ -114,6 +114,35 @@ def resolve_model_path(path: str) -> str:
     return str(configs[0].parent)
 
 
+def encode_messages(tokenizer, system_prompt: str, user_prompt: str):
+    """Apply chat template with fallbacks for models without system role or requiring typed content."""
+    variants = [
+        [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+        [
+            {"role": "user", "content": f"{system_prompt}\n\n{user_prompt}"},
+        ],
+        [
+            {"role": "system", "content": [{"type": "text", "text": system_prompt}]},
+            {"role": "user", "content": [{"type": "text", "text": user_prompt}]},
+        ],
+        [
+            {"role": "user", "content": [{"type": "text", "text": f"{system_prompt}\n\n{user_prompt}"}]},
+        ],
+    ]
+    last_exc = None
+    for msgs in variants:
+        try:
+            return tokenizer.apply_chat_template(
+                msgs, add_generation_prompt=True, return_tensors="pt", return_dict=True
+            )
+        except Exception as exc:
+            last_exc = exc
+    raise last_exc
+
+
 def run_model(model_id, load_kwargs, cases):
     """Load one model, run every case, and return aggregate and per-case metrics."""
     kwargs = dict(load_kwargs)
@@ -137,21 +166,13 @@ def run_model(model_id, load_kwargs, cases):
             # Multimodal checkpoints (e.g. gemma-3-4b-it) need the image-text class.
             model = AutoModelForImageTextToText.from_pretrained(model_path, **kwargs)
         for i, case in enumerate(cases, 1):
-            messages = [
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {
-                    "role": "user",
-                    "content": (
-                        f"Nota: {case['note']}\n\n"
-                        f"Use exatamente este schema JSON:\n"
-                        f"{json.dumps(case['expected'], ensure_ascii=False)}\n\n"
-                        "Responda somente o JSON preenchido:"
-                    ),
-                },
-            ]
-            enc = tokenizer.apply_chat_template(
-                messages, add_generation_prompt=True, return_tensors="pt", return_dict=True
-            ).to(model.device)
+            user_prompt = (
+                f"Nota: {case['note']}\n\n"
+                f"Use exatamente este schema JSON:\n"
+                f"{json.dumps(case['expected'], ensure_ascii=False)}\n\n"
+                "Responda somente o JSON preenchido:"
+            )
+            enc = encode_messages(tokenizer, SYSTEM_PROMPT, user_prompt).to(model.device)
             input_ids = enc.input_ids
             t0 = time.time()
             with torch.no_grad():

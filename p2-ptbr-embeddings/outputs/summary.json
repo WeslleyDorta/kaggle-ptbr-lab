@@ -1,0 +1,54 @@
+[
+  {
+    "model": "bge-m3",
+    "hf_id": "BAAI/bge-m3",
+    "status": "ok",
+    "dim": 1024,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "mrr_at_5": 1.0,
+    "query_latency_ms": 23.43,
+    "corpus_docs_per_s": 65.5,
+    "peak_vram_gb": 2.315,
+    "total_eval_s": 39.05
+  },
+  {
+    "model": "multilingual-e5-base",
+    "hf_id": "intfloat/multilingual-e5-base",
+    "status": "ok",
+    "dim": 768,
+    "recall_at_1": 0.8667,
+    "recall_at_3": 0.9667,
+    "mrr_at_5": 0.925,
+    "query_latency_ms": 11.3,
+    "corpus_docs_per_s": 264.1,
+    "peak_vram_gb": 1.148,
+    "total_eval_s": 14.97
+  },
+  {
+    "model": "multilingual-e5-small",
+    "hf_id": "intfloat/multilingual-e5-small",
+    "status": "ok",
+    "dim": 384,
+    "recall_at_1": 0.9,
+    "recall_at_3": 1.0,
+    "mrr_at_5": 0.95,
+    "query_latency_ms": 10.91,
+    "corpus_docs_per_s": 644.6,
+    "peak_vram_gb": 0.496,
+    "total_eval_s": 11.02
+  },
+  {
+    "model": "multilingual-MiniLM-L12-v2",
+    "hf_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "status": "ok",
+    "dim": 384,
+    "recall_at_1": 0.8667,
+    "recall_at_3": 1.0,
+    "mrr_at_5": 0.9278,
+    "query_latency_ms": 10.31,
+    "corpus_docs_per_s": 658.0,
+    "peak_vram_gb": 0.495,
+    "total_eval_s": 9.54
+  }
+]

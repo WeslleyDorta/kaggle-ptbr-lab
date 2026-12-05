@@ -1,0 +1,51 @@
+[{"stream_name":"stderr","time":9.748702183,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":9.748755797,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.143833176,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.143871518,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.143875675,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.14387958,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.897142737,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.897184073,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.897189929,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.897193998,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":68.431306264,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":68.431340467,"data":"AMBIENTE DE EXECUCAO\n"}
+,{"stream_name":"stdout","time":68.431360383,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":68.431366181,"data":"PyTorch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":68.431371492,"data":"Device:  cuda\n"}
+,{"stream_name":"stdout","time":68.431376908,"data":"GPU:     Tesla T4\n"}
+,{"stream_name":"stdout","time":68.431382047,"data":"VRAM:    15.64 GB\n"}
+,{"stream_name":"stdout","time":68.460516353,"data":"Dataset validado: 30 documentos, 30 queries em 5 dominios.\n"}
+,{"stream_name":"stdout","time":68.47820862,"data":"Metricas validadas com sucesso.\n"}
+,{"stream_name":"stdout","time":68.593354198,"data":"\n"}
+,{"stream_name":"stdout","time":68.593404106,"data":"\u003e\u003e\u003e Avaliando bge-m3 (BAAI/bge-m3)...\n"}
+,{"stream_name":"stderr","time":68.799106453,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":68.799168643,"data":"\n"}
+,{"stream_name":"stderr","time":68.799175069,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":108.15848205,"data":"    OK | MRR@5=1.000 | R@1=1.000 | R@3=1.000 | Lat=23.43 ms | VRAM=2.315 GB\n"}
+,{"stream_name":"stdout","time":108.357557504,"data":"\n"}
+,{"stream_name":"stdout","time":108.357586003,"data":"\u003e\u003e\u003e Avaliando multilingual-e5-base (intfloat/multilingual-e5-base)...\n"}
+,{"stream_name":"stdout","time":123.809894445,"data":"    OK | MRR@5=0.925 | R@1=0.867 | R@3=0.967 | Lat=11.3 ms | VRAM=1.148 GB\n"}
+,{"stream_name":"stdout","time":123.971415567,"data":"\n"}
+,{"stream_name":"stdout","time":123.971446214,"data":"\u003e\u003e\u003e Avaliando multilingual-e5-small (intfloat/multilingual-e5-small)...\n"}
+,{"stream_name":"stdout","time":135.509933264,"data":"    OK | MRR@5=0.950 | R@1=0.900 | R@3=1.000 | Lat=10.91 ms | VRAM=0.496 GB\n"}
+,{"stream_name":"stdout","time":135.6677722,"data":"\n"}
+,{"stream_name":"stdout","time":135.667816385,"data":"\u003e\u003e\u003e Avaliando multilingual-MiniLM-L12-v2 (sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2)...\n"}
+,{"stream_name":"stdout","time":145.641527626,"data":"    OK | MRR@5=0.928 | R@1=0.867 | R@3=1.000 | Lat=10.31 ms | VRAM=0.495 GB\n"}
+,{"stream_name":"stdout","time":145.707464488,"data":"\n"}
+,{"stream_name":"stdout","time":145.707495186,"data":"Resumo salvo em: /kaggle/working/summary.json\n"}
+,{"stream_name":"stdout","time":145.876461344,"data":"Melhor qualidade (MRR@5): bge-m3 (1.0000, Recall@1=1.0000)\n"}
+,{"stream_name":"stdout","time":145.876490595,"data":"Menor latencia/query:     multilingual-MiniLM-L12-v2 (10.31 ms/query)\n"}
+,{"stream_name":"stderr","time":153.096321914,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":153.096355799,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":153.281625176,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":153.281654507,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":154.137507366,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":154.301590786,"data":"[NbConvertApp] Writing 934778 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":157.016139051,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":157.734061128,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":157.734089603,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":157.734301568,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":157.73453271099999,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":157.734771829,"data":"[NbConvertApp] Writing 884431 bytes to __results__.html\n"}
+]

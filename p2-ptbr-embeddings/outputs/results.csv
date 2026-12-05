@@ -1,0 +1,5 @@
+model,hf_id,status,dim,recall_at_1,recall_at_3,mrr_at_5,query_latency_ms,corpus_docs_per_s,peak_vram_gb,total_eval_s
+bge-m3,BAAI/bge-m3,ok,1024,1.0,1.0,1.0,23.43,65.5,2.315,39.05
+multilingual-e5-small,intfloat/multilingual-e5-small,ok,384,0.9,1.0,0.95,10.91,644.6,0.496,11.02
+multilingual-MiniLM-L12-v2,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,ok,384,0.8667,1.0,0.9278,10.31,658.0,0.495,9.54
+multilingual-e5-base,intfloat/multilingual-e5-base,ok,768,0.8667,0.9667,0.925,11.3,264.1,1.148,14.97

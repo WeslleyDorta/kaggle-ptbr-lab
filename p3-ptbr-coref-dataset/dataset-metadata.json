@@ -1,0 +1,41 @@
+{
+  "id": "wdservercentral/ptbr-coref-structured-extraction-100",
+  "title": "PT-BR Coref & Structured Extraction (100 Cases)",
+  "subtitle": "100 synthetic PT-BR cases for coreference, role swaps, negation & JSON output",
+  "description": "Conjunto de dados sintético com 100 casos em Português do Brasil (PT-BR) projetado para avaliar modelos de linguagem (LLMs) e sistemas de NLP em extração estruturada (JSON) sob fenômenos linguísticos desafiadores: correferência pronominal e clítica, inversão de papéis (entity_swap), negação seletiva/composta, expressões temporais relativas e múltiplas entidades concorrentes.\n\nOs 100 registros são totalmente sintéticos (zero PII) e distribuídos igualmente em 5 domínios práticos (20 casos por domínio): agenda, financas_ficticias, compras, suporte_tecnico e logistica, com três níveis de dificuldade (easy, medium, hard).\n\n---\n\nEnglish Summary: A clean, synthetic 100-case Brazilian Portuguese (PT-BR) benchmark dataset for evaluating LLMs on structured JSON extraction under challenging linguistic phenomena: coreference resolution (including clitics and ambiguous possessives), entity/role swaps, selective and double negation, relative temporal expressions, and multi-entity positional references. Covers 5 domains (20 samples each) across 3 difficulty tiers with zero PII.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "nlp",
+    "portuguese",
+    "llm",
+    "structured-extraction",
+    "coreference",
+    "synthetic-data"
+  ],
+  "resources": [
+    {
+      "path": "ptbr_coref_extraction_100.csv",
+      "description": "100 synthetic PT-BR coreference and structured extraction test cases in CSV format.",
+      "schema": {
+        "fields": [
+          {"name": "id", "title": "ID", "type": "string", "description": "Unique case identifier (ptbr_001 to ptbr_100)."},
+          {"name": "domain", "title": "Domain", "type": "string", "description": "Domain: agenda, financas_ficticias, compras, suporte_tecnico, logistica."},
+          {"name": "difficulty", "title": "Difficulty", "type": "string", "description": "Difficulty tier: easy, medium, hard."},
+          {"name": "phenomenon", "title": "Phenomenon", "type": "string", "description": "Linguistic phenomenon: coreference, negation, entity_swap, temporal, multi_entity."},
+          {"name": "text_ptbr", "title": "Text (PT-BR)", "type": "string", "description": "Input sentence or short passage in Brazilian Portuguese."},
+          {"name": "expected_json", "title": "Expected JSON", "type": "string", "description": "Target structured JSON string representing the extracted entities/relations."},
+          {"name": "notes", "title": "Notes", "type": "string", "description": "Brief annotation explaining the linguistic challenge."}
+        ]
+      }
+    },
+    {
+      "path": "ptbr_coref_extraction_100.jsonl",
+      "description": "Same 100 synthetic PT-BR cases in JSON Lines format."
+    }
+  ]
+}
