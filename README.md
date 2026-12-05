@@ -1,12 +1,29 @@
 # Kaggle PT-BR Lab
 
-[![Kaggle Profile](https://img.shields.io/badge/Kaggle-wdservercentral-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/wdservercentral)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Kaggle Profile](https://img.shields.io/badge/Kaggle-Weslley_Dorta-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/wdservercentral)
+[![Kaggle Tier](https://img.shields.io/badge/Tier-Contributor-20BEFF?style=for-the-badge)](https://www.kaggle.com/wdservercentral)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-E85D04?style=for-the-badge)](LICENSE)
 
 Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em português do Brasil (PT-BR). O objetivo aqui é testar até onde modelos pequenos em GPU gratuita no Kaggle conseguem substituir APIs pagas em extração de JSON, resolução de correferência e embeddings para RAG.
 
 > English summary: Open benchmarks, reproducible Kaggle notebooks, and synthetic Brazilian Portuguese (PT-BR) datasets (zero PII) evaluating small instruction-tuned LLMs for structured JSON extraction, coreference resolution, and multilingual RAG embeddings.
+
+---
+
+## Perfil e selos no Kaggle
+
+Os experimentos deste repositório alimentam o perfil [`wdservercentral`](https://www.kaggle.com/wdservercentral) no Kaggle (nível Contributor), com 10 selos conquistados entre notebooks, datasets, uso da API e submissões.
+
+### Selos conquistados no Kaggle (10 badges)
+
+[![Kaggle 10 Badges](https://img.shields.io/badge/Kaggle-10_Badges-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/wdservercentral)
+![Python Coder](https://img.shields.io/badge/Python_Coder-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Notebook Author](https://img.shields.io/badge/Notebook_Author-6C47FF?style=for-the-badge&logo=jupyter&logoColor=white)
+![Dataset Creator](https://img.shields.io/badge/Dataset_Creator-E85D04?style=for-the-badge)
+![API User](https://img.shields.io/badge/API_User-E85D04?style=for-the-badge)
+![Competitor Submission](https://img.shields.io/badge/Competitor_Submission-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+![Night Owl](https://img.shields.io/badge/Night_Owl-F4A261?style=for-the-badge)
 
 ---
 
