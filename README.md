@@ -10,6 +10,15 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em **Portugu
 
 ---
 
+## Por que este laboratório existe? (Substituindo APIs pagas em Memória de Agentes)
+
+Sistemas de memória conversacional para agentes de IA (**Hindsight**, **Mem0**, **Zep**, **RAG local**) dependem de duas operações críticas a cada turno — que normalmente geram custo recorrente e latência quando enviadas para APIs pagas:
+
+1. **Consolidação / Extração Estruturada (P1 + P3):** transformar texto informal em PT-BR em fatos JSON tipados com resolução correta de correferências (ex.: ligar *"ele"*, *"a patroa"*, *"o mesmo fornecedor"* às entidades certas). Os benchmarks aqui mostram que modelos open-weights compactos de **2B (`Gemma 2 2B`, 3.86 GB VRAM)** já alcançam **100%** de fidelidade estrutural em extração e superam modelos de 1.5B em correferência.
+2. **Recuperação Semântica (P2):** localizar memórias relevantes com precisão mesmo diante de distratores difíceis em português — comparando modelos de alta precisão como `bge-m3` (`MRR@5 1.00`, `2.3 GB` VRAM) contra opções ultraleves para ambientes restritos, como `multilingual-e5-small` (`MRR@5 0.95`, `0.5 GB` VRAM).
+
+---
+
 ## Projetos Publicados no Kaggle
 
 | Projeto | Escopo | Modelos / Artefatos | Status | Link Kaggle |
