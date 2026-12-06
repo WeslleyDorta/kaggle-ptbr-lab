@@ -105,8 +105,9 @@ Quebra de `avg_field_score` por fenômeno linguístico:
 O `Gemma 2 2B` falhou em 1 JSON (`financas_ficticias` / `multi_entity`), mas venceu o `Qwen 2.5 1.5B` em quatro dos cinco fenômenos, especialmente em negação (+0.125) e referências temporais (+0.107).
 
 <p align="center">
-  <img src="p3-ptbr-coref-notebook/outputs/eda_distribution.png" alt="P3 Dataset Distribution" width="48%" />
-  <img src="p3-ptbr-coref-notebook/outputs/benchmark_phenomenon.png" alt="P3 Benchmark by Phenomenon" width="48%" />
+  <img src="p3-ptbr-coref-notebook/outputs/eda_distribution.png" alt="P3 Dataset Distribution" width="32%" />
+  <img src="p3-ptbr-coref-notebook/outputs/benchmark_phenomenon.png" alt="P3 Benchmark by Phenomenon" width="32%" />
+  <img src="p3-ptbr-coref-notebook/outputs/benchmark_overall_latency.png" alt="P3 Overall Metrics and Latency Tradeoff" width="32%" />
 </p>
 
 ---
