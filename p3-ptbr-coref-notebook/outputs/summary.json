@@ -1,0 +1,182 @@
+{
+  "models": [
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 100,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.5756,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.6,
+      "peak_vram_gb": 1.99,
+      "status": "OK"
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 100,
+      "json_valid_rate": 0.99,
+      "avg_field_score": 0.6467,
+      "exact_key_match": 0.99,
+      "avg_latency_s": 1.819,
+      "peak_vram_gb": 3.86,
+      "status": "OK"
+    }
+  ],
+  "by_phenomenon": [
+    {
+      "phenomenon": "coreference",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.7381,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8164
+    },
+    {
+      "phenomenon": "coreference",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7857,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.9014
+    },
+    {
+      "phenomenon": "entity_swap",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.4444,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5325
+    },
+    {
+      "phenomenon": "entity_swap",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.5222,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6731
+    },
+    {
+      "phenomenon": "multi_entity",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.7573,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5249
+    },
+    {
+      "phenomenon": "multi_entity",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7456,
+      "exact_key_match": 0.9474,
+      "json_valid_rate": 0.9474,
+      "avg_latency_s": 1.7491
+    },
+    {
+      "phenomenon": "negation",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.575,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4139
+    },
+    {
+      "phenomenon": "negation",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6594
+    },
+    {
+      "phenomenon": "temporal",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.38,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6658
+    },
+    {
+      "phenomenon": "temporal",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.4867,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 2.0191
+    }
+  ],
+  "by_domain": [
+    {
+      "domain": "agenda",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.5569,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "agenda",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.6542,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "compras",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.5333,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "compras",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.6417,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "financas_ficticias",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.65,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "financas_ficticias",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.6583,
+      "exact_key_match": 0.95,
+      "json_valid_rate": 0.95
+    },
+    {
+      "domain": "logistica",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.5792,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "logistica",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.6917,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "suporte_tecnico",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.5583,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "suporte_tecnico",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.5875,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    }
+  ]
+}

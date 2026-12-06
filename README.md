@@ -31,7 +31,7 @@ Os experimentos deste repositório alimentam o perfil [`wdservercentral`](https:
 
 Sistemas de memória conversacional como Hindsight, Mem0, Zep ou pipelines de RAG local executam duas tarefas a cada turno de conversa. Mandar isso para APIs pagas gera custo recorrente e latência de rede.
 
-Na extração estruturada (P1 e P3), o modelo precisa transformar texto informal em JSON tipado e resolver correferências sem perder o fio da meada, ligando expressões como "ele", "a patroa" ou "o mesmo fornecedor" às entidades certas. Nos testes iniciais em Tesla T4, o `Gemma 2 2B` (3.86 GB de VRAM) já atingiu 100% de fidelidade de schema e superou modelos de 1.5B nos casos com correferência.
+Na extração estruturada (P1 e P3), o modelo precisa transformar texto informal em JSON tipado e resolver correferências sem perder o fio da meada, ligando expressões como "ele", "a patroa" ou "o mesmo fornecedor" às entidades certas. Nos 10 casos de P1 em Tesla T4, o `Gemma 2 2B` (3.86 GB de VRAM) atingiu 100% de fidelidade de schema. No baseline P3 com 100 casos, ele manteve a dianteira sobre o `Qwen 2.5 1.5B` (`0.6467` contra `0.5756` de `avg_field_score`), mas expressões temporais e trocas de entidade derrubaram ambos os modelos para perto de `0.50`.
 
 Na recuperação semântica (P2), o desafio é achar a memória certa no meio de distratores parecidos em português. O `bge-m3` gabaritou o benchmark (`MRR@5` de 1.00), mas consome 2.3 GB de VRAM e é mais lento. Para hardware mais apertado, o `multilingual-e5-small` entrega `MRR@5` de 0.95 ocupando só 0.5 GB de VRAM e indexando quase dez vezes mais rápido.
 
@@ -44,7 +44,7 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P1 | Extração estruturada JSON em PT-BR (10 casos, Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT`, `Gemma 3 4B IT` | Concluído | [ptbr-extracao-estruturada-v1](https://www.kaggle.com/code/wdservercentral/ptbr-extracao-estruturada-v1) |
 | P2 | Benchmark de embeddings PT-BR para RAG | `bge-m3`, `multilingual-e5-small`, `multilingual-e5-base`, `MiniLM-L12-v2` | Concluído | [ptbr-embeddings-rag-benchmark](https://www.kaggle.com/code/wdservercentral/ptbr-embeddings-rag-benchmark) |
 | P3 (Dataset) | 100 casos sintéticos de correferência e extração PT-BR | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-coref-structured-extraction-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-coref-structured-extraction-100) |
-| P3 (Baseline) | Baseline de correferência e extração no dataset P3 | `Gemma 2 2B IT` | Na fila (`QUEUED`) | `wdservercentral/ptbr-coref-extraction-baseline` |
+| P3 (Baseline) | Baseline de correferência e extração no dataset P3 | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | `wdservercentral/ptbr-coref-extraction-baseline` |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -83,6 +83,32 @@ Recuperação semântica em múltiplos domínios PT-BR (`Recall@1`, `Recall@3`, 
   <img src="p2-ptbr-embeddings/outputs/benchmark_domains.png" alt="P2 Domains" width="32%" />
 </p>
 
+### P3: Correferência e extração estruturada em PT-BR (`p3-ptbr-coref-notebook/`)
+
+Avaliação de 100 casos sintéticos (5 domínios e 5 fenômenos linguísticos) em GPU Tesla T4 com `torch.float16` e `do_sample=False`:
+
+| Modelo | Params | Casos | JSON Válido | Field Score | Exact Key Match | Latência Média (s) | Pico VRAM (GB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `Qwen/Qwen2.5-1.5B-Instruct` | 1.5B | 100 | **100%** | 0.5756 | **1.00** | **1.600** | **1.99** |
+| `google/gemma-2-2b-it` | 2B | 100 | 99% | **0.6467** | 0.99 | 1.819 | 3.86 |
+
+Quebra de `avg_field_score` por fenômeno linguístico:
+
+| Fenômeno | Casos | `Qwen2.5-1.5B-Instruct` | `google/gemma-2-2b-it` |
+| --- | ---: | ---: | ---: |
+| `coreference` | 21 | 0.7381 | **0.7857** |
+| `multi_entity` | 19 | **0.7573** | 0.7456 |
+| `negation` | 20 | 0.5750 | **0.7000** |
+| `entity_swap` | 15 | 0.4444 | **0.5222** |
+| `temporal` | 25 | 0.3800 | **0.4867** |
+
+O `Gemma 2 2B` falhou em 1 JSON (`financas_ficticias` / `multi_entity`), mas venceu o `Qwen 2.5 1.5B` em quatro dos cinco fenômenos, especialmente em negação (+0.125) e referências temporais (+0.107).
+
+<p align="center">
+  <img src="p3-ptbr-coref-notebook/outputs/eda_distribution.png" alt="P3 Dataset Distribution" width="48%" />
+  <img src="p3-ptbr-coref-notebook/outputs/benchmark_phenomenon.png" alt="P3 Benchmark by Phenomenon" width="48%" />
+</p>
+
 ---
 
 ## Estrutura do repositório
@@ -92,7 +118,7 @@ Recuperação semântica em múltiplos domínios PT-BR (`Recall@1`, `Recall@3`, 
 ├── p1-ptbr-extraction/         # Benchmark P1 (scripts, notebook e outputs)
 ├── p2-ptbr-embeddings/         # Benchmark P2 (notebook e outputs)
 ├── p3-ptbr-coref-dataset/      # Dataset sintético P3 (100 casos + validador)
-├── p3-ptbr-coref-notebook/     # Notebook baseline P3 (na fila no Kaggle)
+├── p3-ptbr-coref-notebook/     # Notebook baseline P3 (concluído privado + outputs)
 ├── LICENSE
 └── README.md
 ```

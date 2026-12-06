@@ -1,0 +1,693 @@
+model,params,id,domain,difficulty,phenomenon,json_valid,field_score,exact_key_match,latency_s,raw_output
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_001,agenda,easy,coreference,True,0.5,True,3.408,"{
+  ""person"": ""Marina"",
+  ""time"": ""14h"",
+  ""item"": ""relatório"",
+  ""status"": ""pedida""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_002,agenda,medium,coreference,True,0.5,True,2.162,"{
+  ""absent_person"": ""Pedro"",
+  ""notified_person"": ""Lucas"",
+  ""location"": ""clínica"",
+  ""new_day"": ""sexta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_003,agenda,hard,entity_swap,True,0.3333,True,1.655,"{
+  ""presenter"": ""Bia"",
+  ""audience"": ""Rafael"",
+  ""location"": ""sala 3""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_004,agenda,medium,negation,True,1.0,True,1.798,"{
+  ""keep_event"": ""almoço de quinta"",
+  ""cancel_or_postpone"": ""cadastra o café da manhã de quarta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_005,agenda,hard,temporal,True,0.6667,True,2.202,"{
+  ""original_date_rel"": ""anteontem"",
+  ""new_date_rel"": ""daqui a três dias úteis a partir de hoje"",
+  ""event"": ""vistoria""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_006,agenda,easy,multi_entity,True,0.75,True,2.233,"{
+  ""participants"": [""Ana"", ""Bruno"", ""Carla""],
+  ""event"": ""workshop"",
+  ""day"": ""terça"",
+  ""time"": ""10h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_007,agenda,medium,coreference,True,0.5,True,2.287,"{
+  ""requester"": ""A diretora"",
+  ""assignee"": ""o estagiário"",
+  ""task"": ""enviar a ata"",
+  ""deadline"": ""antes do meio-dia""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_008,agenda,hard,negation,True,0.5,True,1.956,"{
+  ""action"": ""Jamais deixe de confirmar a reserva do auditório"",
+  ""exception"": ""exceto se nenhum palestrante responder até terça.""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_009,agenda,medium,entity_swap,True,1.0,True,1.593,"{
+  ""morning_assigned"": ""Sofia"",
+  ""night_assigned"": ""Tiago"",
+  ""day"": ""sábado""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_010,agenda,hard,temporal,True,0.3333,True,2.902,"{
+  ""past_planned"": ""O treinamento que seria na sexta retrasada acabou acontecendo ontem"",
+  ""actual_date_rel"": ""o próximo ficou para o último dia do mês"",
+  ""next_date_rel"": """"
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_011,agenda,easy,temporal,True,0.6667,True,1.684,"{
+  ""event"": ""Agende dentista"",
+  ""day"": ""segunda-feira"",
+  ""time"": ""09h30""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_012,agenda,medium,multi_entity,True,1.0,True,1.677,"{
+  ""slot_16h"": [""time de produto"", ""time de dados""],
+  ""slot_17h"": [""financeiro""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_013,agenda,hard,coreference,True,0.6667,True,1.586,"{
+  ""speaker"": ""Helena"",
+  ""listener"": ""Júlia"",
+  ""needs_revision"": ""sua apresentação""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_014,agenda,medium,negation,True,0.5,True,0.823,"{""cancelled"": ""assembleia"", ""kept"": ""reunião""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_015,agenda,hard,entity_swap,True,0.0,True,1.173,"{
+  ""interviewer"": ""mentor"",
+  ""interviewee"": ""candidato""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_016,agenda,easy,negation,True,0.5,True,1.22,"{
+  ""blocked_period"": ""domingo à tarde"",
+  ""action"": ""Não agende nada""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_017,agenda,medium,temporal,True,0.3333,True,1.658,"{
+  ""task"": ""pagar o condomínio"",
+  ""trigger_day"": ""2"",
+  ""due_day"": ""10""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_018,agenda,hard,multi_entity,True,0.3889,True,1.62,"{
+  ""invited"": [""Caio"", ""Eduarda""],
+  ""confirmed"": [""Félix""],
+  ""unconfirmed"": []
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_019,agenda,medium,coreference,True,1.0,True,1.438,"{
+  ""giver"": ""O professor"",
+  ""recipient"": ""o aluno"",
+  ""item"": ""o livro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_020,agenda,hard,temporal,True,0.0,True,2.963,"{
+  ""condition"": ""Se a manutenção não terminar até as 18h de hoje, reagende a entrega para amanhã no primeiro horário."",
+  ""fallback_time"": ""18h"",
+  ""event"": ""Manutenção""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_021,financas_ficticias,easy,coreference,True,1.0,True,1.472,"{
+  ""bill"": ""boleto da energia"",
+  ""action"": ""pagar"",
+  ""when"": ""hoje""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_022,financas_ficticias,medium,negation,True,1.0,True,1.84,"{
+  ""amount"": ""R$ 120"",
+  ""avoid_account"": ""conta corrente"",
+  ""target_account"": ""cartão virtual""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_023,financas_ficticias,hard,entity_swap,True,0.6667,True,1.558,"{
+  ""debtor"": ""Beta"",
+  ""creditor"": ""Alpha"",
+  ""amount"": ""R$ 2 mil""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_024,financas_ficticias,medium,temporal,True,0.5,True,1.681,"{
+  ""statement_closed_rel"": ""A fatura fechou há três dias"",
+  ""due_date_rel"": ""vence na próxima segunda""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_025,financas_ficticias,hard,multi_entity,True,0.6667,True,1.977,"{
+  ""positive"": [""Fundo A"", ""Fundo C""],
+  ""non_positive"": [""Fundo B""],
+  ""total_invested"": ""500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_026,financas_ficticias,easy,multi_entity,True,0.0,True,1.52,"{
+  ""allocations"": [""R$ 400 para mercado"", ""R$ 150 para farmácia""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_027,financas_ficticias,medium,coreference,True,1.0,True,1.437,"{
+  ""document"": ""nota fiscal"",
+  ""issue"": ""valor errado"",
+  ""sender"": ""fornecedor""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_028,financas_ficticias,hard,negation,True,1.0,True,1.719,"{
+  ""limit"": ""1000"",
+  ""requires_2fa"": ""true"",
+  ""exception"": ""para a conta reserva""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_029,financas_ficticias,medium,entity_swap,True,0.6667,True,2.814,"{
+  ""source"": ""Em vez de transferir da poupança para a conta de investimentos"",
+  ""destination"": ""resgate R$ 800 da segunda para a primeira"",
+  ""amount"": ""R$ 800""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_030,financas_ficticias,hard,temporal,True,0.3333,True,2.248,"{
+  ""request_rel"": ""O reembolso solicitado na semana passada"",
+  ""approval_rel"": ""a aprovação"",
+  ""payout_rel"": ""que ocorreu ontem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_031,financas_ficticias,easy,temporal,True,1.0,True,1.55,"{
+  ""bill"": ""Agende o pagamento do aluguel para todo dia 5."",
+  ""recurrence_day"": ""5""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_032,financas_ficticias,medium,multi_entity,True,0.5,True,1.681,"{
+  ""paid"": [""R$ 80 de internet"", ""R$ 60 de água""],
+  ""pending"": [""a luz""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_033,financas_ficticias,hard,coreference,True,0.5,True,2.589,"{
+  ""lender"": ""Diogo"",
+  ""borrower"": ""Marta"",
+  ""amount"": ""R$ 250"",
+  ""repayment_trigger"": ""receber o décimo terceiro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_034,financas_ficticias,medium,negation,True,0.3333,True,1.376,"{
+  ""fund"": ""saldo"",
+  ""action"": ""resgatar"",
+  ""period"": ""esta semana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_035,financas_ficticias,hard,entity_swap,True,0.3333,True,1.388,"{
+  ""charger"": ""X"",
+  ""charged"": ""Y"",
+  ""fee_type"": ""custódia""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_036,financas_ficticias,easy,negation,True,0.5,True,0.969,"{
+  ""exclude"": ""gorjeta"",
+  ""action"": ""nao""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_037,financas_ficticias,medium,temporal,True,1.0,True,1.244,"{
+  ""discount_pct"": ""10"",
+  ""valid_until"": ""fim deste mês""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_038,financas_ficticias,hard,multi_entity,True,1.0,True,1.51,"{
+  ""increased"": [""aluguel"", ""condomínio""],
+  ""decreased"": [""seguro""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_039,financas_ficticias,medium,coreference,True,1.0,True,2.267,"{
+  ""reviewer"": ""O contador"",
+  ""document"": ""O contador revisou o balanço e o aprovou sem ressalvas."",
+  ""status"": ""aprovado""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_040,financas_ficticias,hard,temporal,True,0.0,True,1.829,"{
+  ""advance"": ""Antecipe a parcela de dezembro para hoje"",
+  ""keep"": ""mantenha a de janeiro na data original""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_041,compras,easy,coreference,True,1.0,True,1.184,"{
+  ""item"": ""Teclado mecânico"",
+  ""arrival"": ""na sexta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_042,compras,medium,negation,True,0.6667,True,1.81,"{
+  ""rejected"": ""Não quero a versão com fio"",
+  ""selected"": ""mouse sem fio"",
+  ""color"": ""preto""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_043,compras,hard,entity_swap,True,1.0,True,1.367,"{
+  ""seller"": ""vendedor"",
+  ""buyer"": ""cliente"",
+  ""warranty_years"": 2
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_044,compras,medium,temporal,True,0.0,True,1.475,"{
+  ""coupon_status"": ""expirado"",
+  ""expired_at"": ""ontem às 23h59""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_045,compras,hard,multi_entity,True,0.0,True,0.821,"{
+  ""kept"": [],
+  ""removed"": [""canetas""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_046,compras,easy,multi_entity,True,1.0,True,1.026,"{
+  ""items"": [""arroz"", ""feijão"", ""azeite""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_047,compras,medium,coreference,True,1.0,True,1.483,"{
+  ""item"": ""jaqueta"",
+  ""action"": ""devolver"",
+  ""when"": ""amanhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_048,compras,hard,negation,True,0.0,True,1.257,"{
+  ""abort_if"": [""frete não for grátis"", ""prazo passar de cinco dias""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_049,compras,medium,entity_swap,True,0.3333,True,1.463,"{
+  ""from_size"": ""camisa P"",
+  ""to_size"": ""M"",
+  ""item"": ""troque""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_050,compras,hard,temporal,True,0.5,True,1.878,"{
+  ""presale_rel"": ""A pré-venda abre em duas semanas"",
+  ""shipping_rel"": ""o envio só ocorre no trimestre seguinte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_051,compras,easy,temporal,True,0.0,True,1.271,"{
+  ""action"": ""Entregar"",
+  ""deadline"": ""hoje até as 18h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_052,compras,medium,multi_entity,True,0.3333,True,1.624,"{
+  ""ordered"": [""fone"", ""carregador""],
+  ""delivered"": [""caixa""],
+  ""missing"": [""primeiro""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_053,compras,hard,coreference,True,0.6667,True,1.629,"{
+  ""staff"": ""A atendente"",
+  ""customer"": ""ela"",
+  ""defective_item"": ""o tênis""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_054,compras,medium,negation,True,0.5,True,1.818,"{
+  ""requirement"": ""Sem nota fiscal não aceito a troca do aparelho."",
+  ""action"": ""Não aceito a troca""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_055,compras,hard,entity_swap,True,0.5,True,1.477,"{
+  ""issuer"": ""A loja matriz"",
+  ""recipient"": ""A filial e/ou o consumidor final""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_056,compras,easy,negation,True,0.0,True,0.46,"{""gift_wrap"":""<false>""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_057,compras,medium,temporal,True,0.5,True,1.114,"{
+  ""extended_months"": ""12"",
+  ""starts_after"": ""término""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_058,compras,hard,multi_entity,True,1.0,True,1.62,"{
+  ""discounted"": [""notebook"", ""tablet""],
+  ""full_price"": [""monitor""],
+  ""discount_pct"": ""15""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_059,compras,medium,coreference,True,1.0,True,1.402,"{
+  ""reviewer"": ""O cliente"",
+  ""product"": ""cafeteira"",
+  ""recommended"": ""true""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_060,compras,hard,temporal,True,0.6667,True,1.772,"{
+  ""payment_method"": ""PIX"",
+  ""timeout_minutes"": ""30"",
+  ""on_timeout"": ""sistema cancela a reserva automaticamente""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_061,suporte_tecnico,easy,coreference,True,0.6667,True,1.559,"{
+  ""device"": ""roteador"",
+  ""action"": ""reiniciei"",
+  ""when"": ""agora mesmo""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_062,suporte_tecnico,medium,negation,True,0.0,True,1.11,"{
+  ""do_not_restart"": ""reiniciar"",
+  ""action"": ""limpar""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_063,suporte_tecnico,hard,entity_swap,True,0.5,True,1.285,"{
+  ""current_owner"": ""nível 1"",
+  ""next_contact"": ""nível 2""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_064,suporte_tecnico,medium,temporal,True,0.0,True,1.313,"{
+  ""incident_start_rel"": ""última_hora"",
+  ""trigger_event"": ""atualização""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_065,suporte_tecnico,hard,multi_entity,True,1.0,True,1.016,"{
+  ""down"": [""billing""],
+  ""slow"": [""auth"", ""search""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_066,suporte_tecnico,easy,multi_entity,True,1.0,True,2.076,"{
+  ""checks"": [
+    ""disco"",
+    ""memória"",
+    ""CPU""
+  ],
+  ""target"": ""Verifique disco, memória e CPU no nó principal.""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_067,suporte_tecnico,medium,coreference,True,0.0,True,1.717,"{
+  ""device"": ""impressor"",
+  ""issue"": ""papel atóxico"",
+  ""instruction"": ""desligue a impressora""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_068,suporte_tecnico,hard,negation,True,0.0,True,1.69,"{
+  ""forbidden"": """",
+  ""precondition"": ""Nunca apague os logs sem antes confirmar que o backup não falhou.""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_069,suporte_tecnico,medium,entity_swap,True,1.0,True,2.399,"{
+  ""record"": ""Em vez de apontar o domínio para o IP antigo, aponte o subdomínio de testes para o IP novo."",
+  ""target_ip"": ""IP novo""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_070,suporte_tecnico,hard,temporal,True,0.0,True,2.008,"{
+  ""window"": ""A janela de manutenção vai das 02h às 04h de domingo"",
+  ""silence_start"": ""15 minutos""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_071,suporte_tecnico,easy,temporal,True,0.5,True,0.962,"{
+  ""opened"": ""ontem"",
+  ""closed"": ""hoje""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_072,suporte_tecnico,medium,multi_entity,True,1.0,True,1.327,"{
+  ""v2_1"": [""A"", ""B""],
+  ""v1_9"": [""C""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_073,suporte_tecnico,hard,coreference,True,1.0,True,2.024,"{
+  ""technician"": ""O técnico"",
+  ""user"": ""o usuário"",
+  ""device"": ""seu computador"",
+  ""cause"": ""disco cheio""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_074,suporte_tecnico,medium,negation,True,0.5,True,1.246,"{
+  ""blocker"": ""Sem a chave SSH correta"",
+  ""affected"": ""o deploy""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_075,suporte_tecnico,hard,entity_swap,True,0.0,True,0.843,"{
+  ""caller"": ""A"",
+  ""callee"": ""B""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_076,suporte_tecnico,easy,negation,True,1.0,True,0.41,"{""packet_loss"": ""false""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_077,suporte_tecnico,medium,temporal,True,1.0,True,1.416,"{
+  ""asset"": ""O certificado SSL expira em 7 dias."",
+  ""expires_in_days"": ""7""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_078,suporte_tecnico,hard,multi_entity,True,1.0,True,1.162,"{
+  ""persistent_volume"": [""redis""],
+  ""ephemeral"": [""web"", ""worker""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_079,suporte_tecnico,medium,coreference,True,1.0,True,1.415,"{
+  ""producer"": ""script"",
+  ""artifact"": ""relatório"",
+  ""location"": ""pasta padrão""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_080,suporte_tecnico,hard,temporal,True,0.0,True,1.813,"{
+  ""condition"": ""Se o alerta persistir por mais de 10 minutos após o restart"",
+  ""action"": ""acione o plantão""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_081,logistica,easy,coreference,True,0.3333,True,1.421,"{
+  ""item"": ""pacote"",
+  ""status"": ""entrega"",
+  ""eta"": ""17h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_082,logistica,medium,negation,True,1.0,True,2.29,"{
+  ""avoid"": ""Não despache a carga frágil pelo transporte comum"",
+  ""use"": ""usar a van climatizada"",
+  ""cargo"": ""carga frágil""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_083,logistica,hard,entity_swap,True,0.3333,True,1.385,"{
+  ""origin"": ""sul"",
+  ""destination"": ""norte"",
+  ""item"": ""paletes""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_084,logistica,medium,temporal,True,0.0,True,1.114,"{
+  ""pickup_rel"": ""coleta"",
+  ""boarding_rel"": ""embarque""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_085,logistica,hard,multi_entity,True,0.75,True,1.041,"{
+  ""lost"": [""C2""],
+  ""at_dc"": [""C3""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_086,logistica,easy,multi_entity,True,1.0,True,1.512,"{
+  ""lots"": [""10"", ""11"", ""12""],
+  ""vehicle"": ""caminhão B""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_087,logistica,medium,coreference,True,0.6667,True,1.356,"{
+  ""actor"": ""motorista"",
+  ""object"": ""carga"",
+  ""action"": ""lacrou""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_088,logistica,hard,negation,True,1.0,True,1.131,"{
+  ""block_until"": [""assinatura do conferente"", ""nota de saída""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_089,logistica,medium,entity_swap,True,0.0,True,1.731,"{
+  ""truck_1_route"": ""caminhão 1"",
+  ""truck_2_route"": ""caminhão 2""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_090,logistica,hard,temporal,True,0.5,True,1.355,"{
+  ""original_due"": ""sexta passada"",
+  ""extension"": ""em dois dias úteis""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_091,logistica,easy,temporal,True,0.0,True,1.309,"{
+  ""action"": ""Descarregar"",
+  ""when"": ""amanhã às 08h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_092,logistica,medium,multi_entity,True,1.0,True,2.16,"{
+  ""batch_1"": [""As entregas de Campinas e Jundiaí saem juntas""],
+  ""batch_2"": [""a de Sorocaba vai no segundo turno.""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_093,logistica,hard,coreference,True,0.5,True,2.601,"{
+  ""dispatcher"": ""O despachante entregou o manifesto ao motorista"",
+  ""driver"": ""ele esqueceu de assiná-lo"",
+  ""document"": ""manifesto"",
+  ""missing_action"": ""assinar""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_094,logistica,medium,negation,True,0.5,True,2.796,"{
+  ""requirement"": ""Sem código de rastreio não é possível localizar a encomenda."",
+  ""action"": ""O cliente deve fornecer um código de rastreio para que possa ser localizada a encomenda.""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_095,logistica,hard,entity_swap,True,0.0,True,0.856,"{
+  ""origin"": ""A"",
+  ""destination"": ""B""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_096,logistica,easy,negation,True,1.0,True,0.559,"{
+  ""max_stack"": ""3""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_097,logistica,medium,temporal,True,1.0,True,0.608,"{
+  ""eta_minutes"": ""40""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_098,logistica,hard,multi_entity,True,1.0,True,1.371,"{
+  ""refrigerated_dock"": [""Norte"", ""Sul""],
+  ""standard"": [""Leste""]
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_099,logistica,medium,coreference,True,1.0,True,1.707,"{
+  ""carrier"": ""A transportadora"",
+  ""item"": ""a devolução"",
+  ""destination"": ""ao setor de triagem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_100,logistica,hard,temporal,True,0.0,True,2.277,"{
+  ""condition"": ""Se o navio não atracar até as 22h de hoje, a janela de descarga passa para depois de amanhã."",
+  ""fallback"": """"
+}"
+google/gemma-2-2b-it,2B,ptbr_001,agenda,easy,coreference,True,0.5,True,2.115,"```json
+{""person"": ""Marina"", ""time"": ""14h"", ""item"": ""relatório"", ""status"": ""marcada""}
+```"
+google/gemma-2-2b-it,2B,ptbr_002,agenda,medium,coreference,True,1.0,True,2.291,"```json
+{""absent_person"": ""Lucas"", ""notified_person"": ""Pedro"", ""location"": ""clínica"", ""new_day"": ""sexta""}
+```"
+google/gemma-2-2b-it,2B,ptbr_003,agenda,hard,entity_swap,True,1.0,True,1.547,"```json
+{""presenter"": ""Rafael"", ""audience"": ""Bia"", ""location"": ""sala 3""}
+```"
+google/gemma-2-2b-it,2B,ptbr_004,agenda,medium,negation,True,1.0,True,2.091,"```json
+{""keep_event"": ""almoço de quinta com a equipe"", ""cancel_or_postpone"": ""café da manhã de quarta""}
+```"
+google/gemma-2-2b-it,2B,ptbr_005,agenda,hard,temporal,True,0.3333,True,2.503,"```json
+{""original_date_rel"": ""anteontem"", ""new_date_rel"": ""há três dias úteis a partir de hoje"", ""event"": ""empurrada""}
+```"
+google/gemma-2-2b-it,2B,ptbr_006,agenda,easy,multi_entity,True,0.75,True,2.279,"```json
+{""participants"": [""Ana"", ""Bruno"", ""Carla""], ""event"": ""workshop"", ""day"": ""terça"", ""time"": ""10h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_007,agenda,medium,coreference,True,0.5,True,2.443,"```json
+{""requester"": ""diretora"", ""assignee"": ""estagiário"", ""task"": ""enviasse a ata"", ""deadline"": ""meio-dia""}
+```"
+google/gemma-2-2b-it,2B,ptbr_008,agenda,hard,negation,True,0.5,True,2.666,"```json
+{""action"": ""Jamais deixe de confirmar a reserva do auditório, exceto se nenhum palestrante responder até terça."", ""exception"": ""Se nenhum palestrante responder até terça""}
+```"
+google/gemma-2-2b-it,2B,ptbr_009,agenda,medium,entity_swap,True,0.3333,True,1.752,"```json
+{""morning_assigned"": ""Tiago"", ""night_assigned"": ""Sofia"", ""day"": ""sábado""}
+```"
+google/gemma-2-2b-it,2B,ptbr_010,agenda,hard,temporal,True,1.0,True,2.904,"```json
+{""past_planned"": ""O treinamento que seria na sexta retrasada acabou acontecendo ontem"", ""actual_date_rel"": ""ontem"", ""next_date_rel"": ""o último dia do mês""}
+```"
+google/gemma-2-2b-it,2B,ptbr_011,agenda,easy,temporal,True,0.6667,True,1.686,"{""event"": ""Agende dentista"", ""day"": ""segunda-feira"", ""time"": ""09h30""} 
+"
+google/gemma-2-2b-it,2B,ptbr_012,agenda,medium,multi_entity,True,1.0,True,1.999,"```json
+{""slot_16h"": [""time de produto"", ""time de dados""], ""slot_17h"": [""financeiro""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_013,agenda,hard,coreference,True,0.6667,True,1.534,"{""speaker"": ""Helena"", ""listener"": ""Júlia"", ""needs_revision"": ""a apresentação""} 
+"
+google/gemma-2-2b-it,2B,ptbr_014,agenda,medium,negation,True,1.0,True,2.066,"{""cancelled"": ""Sem a presença do síndico não haverá assembleia hoje"", ""kept"": ""reunião do conselho continue de pé""} 
+"
+google/gemma-2-2b-it,2B,ptbr_015,agenda,hard,entity_swap,True,0.0,True,1.11,"{""interviewer"": ""o mentor"", ""interviewee"": ""o candidato""} 
+"
+google/gemma-2-2b-it,2B,ptbr_016,agenda,easy,negation,True,0.5,True,1.165,"{""blocked_period"": ""domingo à tarde"", ""action"": ""Não agende""}"
+google/gemma-2-2b-it,2B,ptbr_017,agenda,medium,temporal,True,0.0,True,1.865,"```json
+{""task"": ""pagar o condomínio"", ""trigger_day"": ""10"", ""due_day"": ""12""}
+```"
+google/gemma-2-2b-it,2B,ptbr_018,agenda,hard,multi_entity,True,1.0,True,2.28,"```json
+{""invited"": [""Caio"", ""Eduarda"", ""Félix""], ""confirmed"": [""Félix"", ""Eduarda""], ""unconfirmed"": [""Caio""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_019,agenda,medium,coreference,True,1.0,True,1.605,"```json
+{""giver"": ""O professor"", ""recipient"": ""o aluno"", ""item"": ""o livro""}
+```"
+google/gemma-2-2b-it,2B,ptbr_020,agenda,hard,temporal,True,0.3333,True,2.676,"```json
+{""condition"": ""Se a manutenção não terminar até as 18h de hoje"", ""fallback_time"": ""amanhã no primeiro horário"", ""event"": ""reagendar a entrega""}
+```"
+google/gemma-2-2b-it,2B,ptbr_021,financas_ficticias,easy,coreference,True,0.6667,True,2.095,"```json
+{""bill"": ""Recebi o boleto da energia."", ""action"": ""Vou pagá-lo ainda hoje."", ""when"": ""hoje""}
+```"
+google/gemma-2-2b-it,2B,ptbr_022,financas_ficticias,medium,negation,True,1.0,True,1.677,"{""amount"": ""120"", ""avoid_account"": ""conta corrente"", ""target_account"": ""cartão virtual""} 
+"
+google/gemma-2-2b-it,2B,ptbr_023,financas_ficticias,hard,entity_swap,True,1.0,True,1.689,"```json
+{""debtor"": ""Beta"", ""creditor"": ""Alpha"", ""amount"": 2000}
+```"
+google/gemma-2-2b-it,2B,ptbr_024,financas_ficticias,medium,temporal,True,0.5,True,1.886,"{""statement_closed_rel"": ""A fatura fechou há três dias"", ""due_date_rel"": ""na próxima segunda""} 
+"
+google/gemma-2-2b-it,2B,ptbr_025,financas_ficticias,hard,multi_entity,False,0.0,False,2.919,"```json
+{""positive"": [""Fundo A"", ""Fundo C""], ""non_positive"": [""Fundo B""], ""total_invested"": 300 + 500 + 200}
+```"
+google/gemma-2-2b-it,2B,ptbr_026,financas_ficticias,easy,multi_entity,True,0.0,True,1.509,"{""allocations"": [""R$ 400 para mercado"", ""R$ 150 para farmácia""]}"
+google/gemma-2-2b-it,2B,ptbr_027,financas_ficticias,medium,coreference,True,1.0,True,2.386,"```json
+{""document"": ""O fornecedor enviou a nota fiscal, mas ela veio com o valor errado."", ""issue"": ""valor errado"", ""sender"": ""fornecedor""}
+```"
+google/gemma-2-2b-it,2B,ptbr_028,financas_ficticias,hard,negation,True,0.6667,True,2.108,"```json
+{""limit"": 1000, ""requires_2fa"": false, ""exception"": ""salvo se for para a conta reserva""}
+```"
+google/gemma-2-2b-it,2B,ptbr_029,financas_ficticias,medium,entity_swap,True,0.6667,True,3.497,"```json
+{""source"": ""Em vez de transferir da poupança para a conta de investimentos, faça o inverso: resgate R$ 800 da segunda para a primeira."", ""destination"": ""conta de investimentos"", ""amount"": 800}"
+google/gemma-2-2b-it,2B,ptbr_030,financas_ficticias,hard,temporal,True,0.6667,True,3.804,"```json
+{""request_rel"": ""O reembolso solicitado na semana passada só cai em cinco dias úteis após a aprovação, que ocorreu ontem."", ""approval_rel"": ""que ocorreu ontem."", ""payout_rel"": ""só cai em cinco"
+google/gemma-2-2b-it,2B,ptbr_031,financas_ficticias,easy,temporal,True,1.0,True,1.792,"```json
+{""bill"": ""Agende o pagamento do aluguel para todo dia 5."", ""recurrence_day"": 5}
+```"
+google/gemma-2-2b-it,2B,ptbr_032,financas_ficticias,medium,multi_entity,True,0.5,True,2.011,"```json
+{""paid"": [""R$ 80 de internet"", ""R$ 60 de água""], ""pending"": [""a luz""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_033,financas_ficticias,hard,coreference,True,1.0,True,2.405,"```json
+{""lender"": ""Marta"", ""borrower"": ""Diogo"", ""amount"": ""250"", ""repayment_trigger"": ""o décimo terceiro""}
+```"
+google/gemma-2-2b-it,2B,ptbr_034,financas_ficticias,medium,negation,True,0.6667,True,1.838,"```json
+{""fund"": ""fundo de emergência"", ""action"": ""não resgate nada dele"", ""period"": ""esta semana""}
+```"
+google/gemma-2-2b-it,2B,ptbr_035,financas_ficticias,hard,entity_swap,True,0.3333,True,1.64,"```json
+{""charger"": ""X"", ""charged"": ""Y"", ""fee_type"": ""custódia""}
+```"
+google/gemma-2-2b-it,2B,ptbr_036,financas_ficticias,easy,negation,True,0.5,True,1.898,"```json
+{""exclude"": ""Não inclua gorjeta na divisão da conta."", ""action"": ""Inclua gorjeta na divisão da conta""}
+```"
+google/gemma-2-2b-it,2B,ptbr_037,financas_ficticias,medium,temporal,True,1.0,True,1.177,"{""discount_pct"": ""10"", ""valid_until"": ""fim deste mês""}"
+google/gemma-2-2b-it,2B,ptbr_038,financas_ficticias,hard,multi_entity,True,1.0,True,1.558,"```json
+{""increased"": [""aluguel"", ""condomínio""], ""decreased"": [""seguro""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_039,financas_ficticias,medium,coreference,True,1.0,True,1.626,"```json
+{""reviewer"": ""O contador"", ""document"": ""O balanço"", ""status"": ""Aprovado""}
+```"
+google/gemma-2-2b-it,2B,ptbr_040,financas_ficticias,hard,temporal,True,0.0,True,2.317,"```json
+{""advance"": ""Antecipe a parcela de dezembro para hoje, mas mantenha a de janeiro na data original."", ""keep"": ""a de janeiro na data original""}
+```"
+google/gemma-2-2b-it,2B,ptbr_041,compras,easy,coreference,True,1.0,True,1.054,"{""item"": ""teclado mecânico"", ""arrival"": ""sexta""} 
+"
+google/gemma-2-2b-it,2B,ptbr_042,compras,medium,negation,True,0.6667,True,1.625,"```json
+{""rejected"": """", ""selected"": ""mouse sem fio na cor preta"", ""color"": ""preta""}
+```"
+google/gemma-2-2b-it,2B,ptbr_043,compras,hard,entity_swap,True,1.0,True,1.344,"{""seller"": ""O vendedor"", ""buyer"": ""o cliente"", ""warranty_years"": ""2""}"
+google/gemma-2-2b-it,2B,ptbr_044,compras,medium,temporal,True,0.0,True,1.733,"{""coupon_status"": ""expirou"", ""expired_at"": ""ontem às 23h59""} 
+"
+google/gemma-2-2b-it,2B,ptbr_045,compras,hard,multi_entity,True,0.0,True,1.113,"```json
+{""kept"": [""cadernos""], ""removed"": [""mochila""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_046,compras,easy,multi_entity,True,1.0,True,0.991,"{""items"": [""arroz"", ""feijão"", ""azeite""]} 
+"
+google/gemma-2-2b-it,2B,ptbr_047,compras,medium,coreference,True,1.0,True,1.709,"```json
+{""item"": ""jaqueta errada"", ""action"": ""devolver"", ""when"": ""amanhã""}
+```"
+google/gemma-2-2b-it,2B,ptbr_048,compras,hard,negation,True,0.0,True,1.231,"{""abort_if"": [""frete não for grátis"", ""prazo passar de cinco dias""]}"
+google/gemma-2-2b-it,2B,ptbr_049,compras,medium,entity_swap,True,0.6667,True,1.773,"```json
+{""from_size"": ""camisa P"", ""to_size"": ""camisa M"", ""item"": ""camisa""}
+```"
+google/gemma-2-2b-it,2B,ptbr_050,compras,hard,temporal,True,0.5,True,2.615,"```json
+{""presale_rel"": ""A pré-venda abre em duas semanas, porém o envio só ocorre no trimestre seguinte."", ""shipping_rel"": ""o envio só ocorre no trimestre seguinte""}
+```"
+google/gemma-2-2b-it,2B,ptbr_051,compras,easy,temporal,True,0.0,True,1.712,"{""action"": ""Entregar o pedido hoje até as 18h."", ""deadline"": ""as 18h""} 
+"
+google/gemma-2-2b-it,2B,ptbr_052,compras,medium,multi_entity,True,0.5,True,1.415,"```json
+{""ordered"": [""fone""], ""delivered"": [], ""missing"": [""carregador""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_053,compras,hard,coreference,True,0.6667,True,1.64,"```json
+{""staff"": ""atendente"", ""customer"": ""cliente"", ""defective_item"": ""sola""}
+```"
+google/gemma-2-2b-it,2B,ptbr_054,compras,medium,negation,True,1.0,True,2.107,"```json
+{""requirement"": ""Sem nota fiscal não aceito a troca do aparelho."", ""action"": ""Aceito a troca do aparelho com nota fiscal.""}
+```"
+google/gemma-2-2b-it,2B,ptbr_055,compras,hard,entity_swap,True,0.5,True,1.354,"```json
+{""issuer"": ""loja matriz"", ""recipient"": ""filial e consumidor final""}
+```"
+google/gemma-2-2b-it,2B,ptbr_056,compras,easy,negation,True,1.0,True,0.536,"{""gift_wrap"": ""false""}"
+google/gemma-2-2b-it,2B,ptbr_057,compras,medium,temporal,True,1.0,True,1.366,"{""extended_months"": ""12"", ""starts_after"": ""termino da garantia de fábrica""}"
+google/gemma-2-2b-it,2B,ptbr_058,compras,hard,multi_entity,True,0.6667,True,2.165,"```json
+{""discounted"": [""notebook"", ""tablet""], ""full_price"": [""notebook"", ""tablet""], ""discount_pct"": ""15""}
+```"
+google/gemma-2-2b-it,2B,ptbr_059,compras,medium,coreference,True,1.0,True,1.399,"```json
+{""reviewer"": ""cliente"", ""product"": ""cafeteira"", ""recommended"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_060,compras,hard,temporal,True,0.6667,True,2.029,"```json
+{""payment_method"": ""PIX"", ""timeout_minutes"": ""30"", ""on_timeout"": ""cancela a reserva automaticamente""}
+```"
+google/gemma-2-2b-it,2B,ptbr_061,suporte_tecnico,easy,coreference,True,1.0,True,1.537,"```json
+{""device"": ""roteador"", ""action"": ""reiniciar"", ""when"": ""agora""}
+```"
+google/gemma-2-2b-it,2B,ptbr_062,suporte_tecnico,medium,negation,True,0.5,True,1.652,"{""do_not_restart"": ""Não reinicie o servidor de banco"", ""action"": ""limpe o cache da API""}"
+google/gemma-2-2b-it,2B,ptbr_063,suporte_tecnico,hard,entity_swap,True,0.0,True,1.504,"```json
+{""current_owner"": ""cliente"", ""next_contact"": ""nível 2""}
+```"
+google/gemma-2-2b-it,2B,ptbr_064,suporte_tecnico,medium,temporal,True,0.0,True,2.32,"{""incident_start_rel"": ""O erro começou há duas horas, logo após a atualização das 14h."", ""trigger_event"": ""a atualização das 14h""}"
+google/gemma-2-2b-it,2B,ptbr_065,suporte_tecnico,hard,multi_entity,True,0.75,True,1.045,"```json
+{""down"": [""billing""], ""slow"": [""search""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_066,suporte_tecnico,easy,multi_entity,True,1.0,True,2.159,"```json
+{""checks"": [""Verifique disco, memória e CPU no nó principal.""], ""target"": ""Verifique disco, memória e CPU no nó principal.""}
+```"
+google/gemma-2-2b-it,2B,ptbr_067,suporte_tecnico,medium,coreference,True,0.3333,True,2.247,"```json
+{""device"": ""impressora"", ""issue"": ""atolou"", ""instruction"": ""desligue-a antes de puxar o papel""}
+```"
+google/gemma-2-2b-it,2B,ptbr_068,suporte_tecnico,hard,negation,True,0.0,True,2.687,"```json
+{""forbidden"": ""Nunca apague os logs sem antes confirmar que o backup não falhou."", ""precondition"": ""Confirme que o backup não falhou antes de apagar os logs.""}
+```"
+google/gemma-2-2b-it,2B,ptbr_069,suporte_tecnico,medium,entity_swap,True,1.0,True,2.569,"```json
+{""record"": ""Em vez de apontar o domínio para o IP antigo, aponte o subdomínio de testes para o IP novo."", ""target_ip"": ""IP novo""}
+```"
+google/gemma-2-2b-it,2B,ptbr_070,suporte_tecnico,hard,temporal,True,0.0,True,2.963,"```json
+{""window"": ""A janela de manutenção vai das 02h às 04h de domingo, mas o alerta será silenciado 15 minutos antes."", ""silence_start"": ""15 minutos antes""}
+```"
+google/gemma-2-2b-it,2B,ptbr_071,suporte_tecnico,easy,temporal,True,1.0,True,1.055,"{""opened"": ""ontem"", ""closed"": ""hoje cedo""} 
+"
+google/gemma-2-2b-it,2B,ptbr_072,suporte_tecnico,medium,multi_entity,True,1.0,True,1.397,"{""v2_1"": [""A"", ""B""], ""v1_9"": [""C""]} 
+"
+google/gemma-2-2b-it,2B,ptbr_073,suporte_tecnico,hard,coreference,True,1.0,True,2.056,"```json
+{""technician"": ""O técnico"", ""user"": ""o usuário"", ""device"": ""computador"", ""cause"": ""disco cheio""}
+```"
+google/gemma-2-2b-it,2B,ptbr_074,suporte_tecnico,medium,negation,True,0.5,True,1.584,"```json
+{""blocker"": ""Sem a chave SSH correta o deploy não sobe."", ""affected"": ""deploy""}
+```"
+google/gemma-2-2b-it,2B,ptbr_075,suporte_tecnico,hard,entity_swap,True,0.0,True,1.162,"```json
+{""caller"": ""service A"", ""callee"": ""service B""}
+```"
+google/gemma-2-2b-it,2B,ptbr_076,suporte_tecnico,easy,negation,True,1.0,True,0.535,"{""packet_loss"": ""false""}"
+google/gemma-2-2b-it,2B,ptbr_077,suporte_tecnico,medium,temporal,True,1.0,True,1.564,"{""asset"": ""O certificado SSL expira em 7 dias."", ""expires_in_days"": 7} 
+"
+google/gemma-2-2b-it,2B,ptbr_078,suporte_tecnico,hard,multi_entity,True,1.0,True,1.466,"```json
+{""persistent_volume"": [""redis""], ""ephemeral"": [""web"", ""worker""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_079,suporte_tecnico,medium,coreference,True,0.6667,True,1.543,"```json
+{""producer"": ""script"", ""artifact"": ""relatorio"", ""location"": ""pasta padrão""}
+```"
+google/gemma-2-2b-it,2B,ptbr_080,suporte_tecnico,hard,temporal,True,0.0,True,2.121,"```json
+{""condition"": ""Se o alerta persistir por mais de 10 minutos após o restart"", ""action"": ""acione o plantão""}
+```"
+google/gemma-2-2b-it,2B,ptbr_081,logistica,easy,coreference,True,0.3333,True,2.395,"{""item"": ""O pacote saiu para entrega. Ele deve chegar até as 17h."", ""status"": ""em entrega"", ""eta"": ""até as 17h""} 
+"
+google/gemma-2-2b-it,2B,ptbr_082,logistica,medium,negation,True,1.0,True,1.722,"```json
+{""avoid"": ""transporte comum"", ""use"": ""van climatizada"", ""cargo"": ""carga frágil""}
+```"
+google/gemma-2-2b-it,2B,ptbr_083,logistica,hard,entity_swap,True,0.3333,True,1.69,"```json
+{""origin"": ""filial sul"", ""destination"": ""filial norte"", ""item"": ""paletes""}
+```"
+google/gemma-2-2b-it,2B,ptbr_084,logistica,medium,temporal,True,1.0,True,1.671,"{""pickup_rel"": ""A coleta foi feita anteontem"", ""boarding_rel"": ""o embarque ocorre amanhã""} 
+"
+google/gemma-2-2b-it,2B,ptbr_085,logistica,hard,multi_entity,True,1.0,True,1.539,"```json
+{""lost"": [""C2""], ""at_dc"": [""C1"", ""C3""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_086,logistica,easy,multi_entity,True,1.0,True,1.547,"{""lots"": [""10"", ""11"", ""12""], ""vehicle"": ""caminhão B""} 
+"
+google/gemma-2-2b-it,2B,ptbr_087,logistica,medium,coreference,True,0.6667,True,1.524,"```json
+{""actor"": ""motorista"", ""object"": ""carga"", ""action"": ""conferiu""}
+```"
+google/gemma-2-2b-it,2B,ptbr_088,logistica,hard,negation,True,1.0,True,1.071,"{""block_until"": [""assinatura do conferente"", ""nota de saída""]}"
+google/gemma-2-2b-it,2B,ptbr_089,logistica,medium,entity_swap,True,0.0,True,1.465,"{""truck_1_route"": ""não informado"", ""truck_2_route"": ""não informado""} 
+"
+google/gemma-2-2b-it,2B,ptbr_090,logistica,hard,temporal,True,0.5,True,1.111,"{""original_due"": ""sexta passada"", ""extension"": ""dois dias úteis""}"
+google/gemma-2-2b-it,2B,ptbr_091,logistica,easy,temporal,True,0.0,True,1.806,"{""action"": ""Descarregar o contêiner amanhã às 08h."", ""when"": ""amanhã às 08h""}"
+google/gemma-2-2b-it,2B,ptbr_092,logistica,medium,multi_entity,True,1.0,True,1.848,"```json
+{""batch_1"": [""Campinas"", ""Jundiaí""], ""batch_2"": [""Sorocaba""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_093,logistica,hard,coreference,True,0.5,True,2.475,"```json
+{""dispatcher"": ""O despachante entregou o manifesto ao motorista"", ""driver"": ""ele"", ""document"": ""manifesto"", ""missing_action"": ""assinar""}
+```"
+google/gemma-2-2b-it,2B,ptbr_094,logistica,medium,negation,True,0.5,True,2.276,"```json
+{""requirement"": ""Sem código de rastreio não é possível localizar a encomenda."", ""action"": ""Obter o código de rastreio da encomenda.""}
+```"
+google/gemma-2-2b-it,2B,ptbr_095,logistica,hard,entity_swap,True,1.0,True,1.0,"{""origin"": ""porto A"", ""destination"": ""porto B""} 
+"
+google/gemma-2-2b-it,2B,ptbr_096,logistica,easy,negation,True,1.0,True,0.653,"{""max_stack"": 3} 
+"
+google/gemma-2-2b-it,2B,ptbr_097,logistica,medium,temporal,True,1.0,True,0.596,"{""eta_minutes"": ""40""}"
+google/gemma-2-2b-it,2B,ptbr_098,logistica,hard,multi_entity,True,1.0,True,1.992,"```json
+{""refrigerated_dock"": [""galpões Norte"", ""galpões Sul""], ""standard"": [""galpões Leste""]}
+```"
+google/gemma-2-2b-it,2B,ptbr_099,logistica,medium,coreference,True,1.0,True,1.85,"```json
+{""carrier"": ""transportadora"", ""item"": ""devolução"", ""destination"": ""setor de triagem""}
+```"
+google/gemma-2-2b-it,2B,ptbr_100,logistica,hard,temporal,True,0.0,True,3.206,"```json
+{""condition"": ""Se o navio não atracar até as 22h de hoje, a janela de descarga passa para depois de amanhã."", ""fallback"": ""A janela de descarga será aberta após o atracamento do navio.""}
+```"

@@ -1,0 +1,103 @@
+[{"stream_name":"stderr","time":6.553934603,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.553996777,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.554003468,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.55400737,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.114050688,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.114095419,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.114101082,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.114104974,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.375573835,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":30.375621752,"data":"ENVIRONMENT\n"}
+,{"stream_name":"stdout","time":30.375627444,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":30.3756315,"data":"torch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":30.375635053,"data":"cuda available: True\n"}
+,{"stream_name":"stdout","time":30.375638968,"data":"gpu: Tesla T4\n"}
+,{"stream_name":"stdout","time":30.375642913,"data":"gpu vram: 15.6 GB\n"}
+,{"stream_name":"stdout","time":30.765335541,"data":"Loaded 100 cases from /kaggle/input/datasets/wdservercentral/ptbr-coref-structured-extraction-100/ptbr_coref_extraction_100.csv\n"}
+,{"stream_name":"stdout","time":30.954905288,"data":"Distribuição por domain:\n"}
+,{"stream_name":"stdout","time":30.954932466,"data":"domain\n"}
+,{"stream_name":"stdout","time":30.954937752,"data":"agenda                20\n"}
+,{"stream_name":"stdout","time":30.954941536,"data":"financas_ficticias    20\n"}
+,{"stream_name":"stdout","time":30.954945128,"data":"compras               20\n"}
+,{"stream_name":"stdout","time":30.954948716,"data":"suporte_tecnico       20\n"}
+,{"stream_name":"stdout","time":30.954952324,"data":"logistica             20\n"}
+,{"stream_name":"stdout","time":30.954956021,"data":"\n"}
+,{"stream_name":"stdout","time":30.954959793,"data":"Distribuição por difficulty:\n"}
+,{"stream_name":"stdout","time":30.954963681,"data":"difficulty\n"}
+,{"stream_name":"stdout","time":30.954967305,"data":"medium    40\n"}
+,{"stream_name":"stdout","time":30.954970773,"data":"hard      40\n"}
+,{"stream_name":"stdout","time":30.954974478,"data":"easy      20\n"}
+,{"stream_name":"stdout","time":30.954978016,"data":"\n"}
+,{"stream_name":"stdout","time":30.954981425,"data":"Distribuição por phenomenon:\n"}
+,{"stream_name":"stdout","time":30.954985216,"data":"phenomenon\n"}
+,{"stream_name":"stdout","time":30.954988905,"data":"temporal        25\n"}
+,{"stream_name":"stdout","time":30.954992995,"data":"coreference     21\n"}
+,{"stream_name":"stdout","time":30.954996613,"data":"negation        20\n"}
+,{"stream_name":"stdout","time":30.955000045,"data":"multi_entity    19\n"}
+,{"stream_name":"stdout","time":30.95500353,"data":"entity_swap     15\n"}
+,{"stream_name":"stdout","time":31.562485393,"data":"Helper self-checks passed.\n"}
+,{"stream_name":"stdout","time":31.762715757,"data":"\n"}
+,{"stream_name":"stdout","time":31.762746574,"data":"[1/2] Running Qwen/Qwen2.5-1.5B-Instruct...\n"}
+,{"stream_name":"stderr","time":31.857974995,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":31.857994329,"data":"\n"}
+,{"stream_name":"stderr","time":31.857999048,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":33.417861734,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":33.417904771,"data":"\n"}
+,{"stream_name":"stderr","time":33.417910184,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":97.16859476,"data":"[Qwen/Qwen2.5-1.5B-Instruct] 20/100 | avg_field_score=0.557 | last_dt=2.96s\n"}
+,{"stream_name":"stdout","time":131.860856121,"data":"[Qwen/Qwen2.5-1.5B-Instruct] 40/100 | avg_field_score=0.603 | last_dt=1.83s\n"}
+,{"stream_name":"stdout","time":159.830855944,"data":"[Qwen/Qwen2.5-1.5B-Instruct] 60/100 | avg_field_score=0.580 | last_dt=1.77s\n"}
+,{"stream_name":"stdout","time":188.651776033,"data":"[Qwen/Qwen2.5-1.5B-Instruct] 80/100 | avg_field_score=0.575 | last_dt=1.81s\n"}
+,{"stream_name":"stdout","time":219.351810664,"data":"[Qwen/Qwen2.5-1.5B-Instruct] 100/100 | avg_field_score=0.576 | last_dt=2.28s\n"}
+,{"stream_name":"stdout","time":219.562814318,"data":"Saved incremental artifacts to /kaggle/working/summary.json and /kaggle/working/results.csv\n"}
+,{"stream_name":"stdout","time":219.562863082,"data":"\n"}
+,{"stream_name":"stdout","time":219.562870234,"data":"[2/2] Running google/gemma-2-2b-it...\n"}
+,{"stream_name":"stdout","time":273.771265858,"data":"[google/gemma-2-2b-it] 20/100 | avg_field_score=0.654 | last_dt=2.68s\n"}
+,{"stream_name":"stdout","time":315.629596433,"data":"[google/gemma-2-2b-it] 40/100 | avg_field_score=0.656 | last_dt=2.32s\n"}
+,{"stream_name":"stdout","time":346.564127589,"data":"[google/gemma-2-2b-it] 60/100 | avg_field_score=0.651 | last_dt=2.03s\n"}
+,{"stream_name":"stdout","time":381.754283052,"data":"[google/gemma-2-2b-it] 80/100 | avg_field_score=0.635 | last_dt=2.12s\n"}
+,{"stream_name":"stdout","time":415.412042759,"data":"[google/gemma-2-2b-it] 100/100 | avg_field_score=0.647 | last_dt=3.21s\n"}
+,{"stream_name":"stdout","time":415.416760255,"data":"Saved incremental artifacts to /kaggle/working/summary.json and /kaggle/working/results.csv\n"}
+,{"stream_name":"stdout","time":415.618694067,"data":"=== RESUMO GERAL ===\n"}
+,{"stream_name":"stdout","time":415.618727892,"data":"                     model params   device  n_cases  json_valid_rate  avg_field_score  exact_key_match  avg_latency_s  peak_vram_gb status\n"}
+,{"stream_name":"stdout","time":415.618734653,"data":"Qwen/Qwen2.5-1.5B-Instruct   1.5B Tesla T4      100             1.00           0.5756             1.00          1.600          1.99     OK\n"}
+,{"stream_name":"stdout","time":415.618739575,"data":"      google/gemma-2-2b-it     2B Tesla T4      100             0.99           0.6467             0.99          1.819          3.86     OK\n"}
+,{"stream_name":"stdout","time":415.618744729,"data":"\n"}
+,{"stream_name":"stdout","time":415.618749342,"data":"=== BREAKDOWN POR FENÔMENO ===\n"}
+,{"stream_name":"stdout","time":415.618755042,"data":"  phenomenon                      model  avg_field_score  exact_key_match  json_valid_rate  avg_latency_s\n"}
+,{"stream_name":"stdout","time":415.618760145,"data":" coreference Qwen/Qwen2.5-1.5B-Instruct           0.7381           1.0000           1.0000         1.8164\n"}
+,{"stream_name":"stdout","time":415.618764682,"data":" coreference       google/gemma-2-2b-it           0.7857           1.0000           1.0000         1.9014\n"}
+,{"stream_name":"stdout","time":415.618779562,"data":" entity_swap Qwen/Qwen2.5-1.5B-Instruct           0.4444           1.0000           1.0000         1.5325\n"}
+,{"stream_name":"stdout","time":415.618783105,"data":" entity_swap       google/gemma-2-2b-it           0.5222           1.0000           1.0000         1.6731\n"}
+,{"stream_name":"stdout","time":415.618788483,"data":"multi_entity Qwen/Qwen2.5-1.5B-Instruct           0.7573           1.0000           1.0000         1.5249\n"}
+,{"stream_name":"stdout","time":415.618796066,"data":"multi_entity       google/gemma-2-2b-it           0.7456           0.9474           0.9474         1.7491\n"}
+,{"stream_name":"stdout","time":415.618814491,"data":"    negation Qwen/Qwen2.5-1.5B-Instruct           0.5750           1.0000           1.0000         1.4139\n"}
+,{"stream_name":"stdout","time":415.618818624,"data":"    negation       google/gemma-2-2b-it           0.7000           1.0000           1.0000         1.6594\n"}
+,{"stream_name":"stdout","time":415.618822595,"data":"    temporal Qwen/Qwen2.5-1.5B-Instruct           0.3800           1.0000           1.0000         1.6658\n"}
+,{"stream_name":"stdout","time":415.618826552,"data":"    temporal       google/gemma-2-2b-it           0.4867           1.0000           1.0000         2.0191\n"}
+,{"stream_name":"stdout","time":415.618830583,"data":"\n"}
+,{"stream_name":"stdout","time":415.618833889,"data":"=== BREAKDOWN POR DOMÍNIO ===\n"}
+,{"stream_name":"stdout","time":415.618837849,"data":"            domain                      model  avg_field_score  exact_key_match  json_valid_rate\n"}
+,{"stream_name":"stdout","time":415.618841125,"data":"            agenda Qwen/Qwen2.5-1.5B-Instruct           0.5569             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618844157,"data":"            agenda       google/gemma-2-2b-it           0.6542             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618848969,"data":"           compras Qwen/Qwen2.5-1.5B-Instruct           0.5333             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618852349,"data":"           compras       google/gemma-2-2b-it           0.6417             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618856242,"data":"financas_ficticias Qwen/Qwen2.5-1.5B-Instruct           0.6500             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618859985,"data":"financas_ficticias       google/gemma-2-2b-it           0.6583             0.95             0.95\n"}
+,{"stream_name":"stdout","time":415.618863743,"data":"         logistica Qwen/Qwen2.5-1.5B-Instruct           0.5792             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618867384,"data":"         logistica       google/gemma-2-2b-it           0.6917             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.61887071,"data":"   suporte_tecnico Qwen/Qwen2.5-1.5B-Instruct           0.5583             1.00             1.00\n"}
+,{"stream_name":"stdout","time":415.618873735,"data":"   suporte_tecnico       google/gemma-2-2b-it           0.5875             1.00             1.00\n"}
+,{"stream_name":"stderr","time":422.023199141,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":422.023228948,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":422.15265093,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":422.152684884,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":422.865994434,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":422.96063983,"data":"[NbConvertApp] Writing 360073 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":425.454608254,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":426.047373049,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":426.047408798,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":426.047635924,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":426.0478199,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":426.048182828,"data":"[NbConvertApp] Writing 477552 bytes to __results__.html\n"}
+]
