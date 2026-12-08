@@ -1,0 +1,39 @@
+{
+  "id": "wdservercentral/p4-ptbr-conv-memory",
+  "title": "PT-BR Conversational Memory Benchmark (120)",
+  "subtitle": "120 synthetic PT-BR queries across 24 dialogues for temporal memory & RAG",
+  "description": "Dataset sintético em Português do Brasil (PT-BR) para avaliar memória conversacional com recuperação cross-dialogue, filtro temporal timezone-aware (valid_from <= reference_time < valid_to) e ablação de grounding.\n\nO corpus reúne 24 diálogos, 141 turnos e 140 fatos (incluindo fatos expirados e distratores) com 120 perguntas balanceadas em 5 categorias (24 por categoria): fact_revision, contradiction, coreference, multi_hop e temporal_historical. Todo o conteúdo é sintético, sem dados pessoais reais (zero PII), credenciais ou telemetria.\n\n---\n\nEnglish summary: Synthetic Brazilian Portuguese (PT-BR) benchmark for conversational memory with cross-dialogue retrieval, timezone-aware temporal validity (valid_from <= reference_time < valid_to), and grounding ablation. Includes 24 dialogues, 141 turns, 140 facts (with expired facts and distractors), and 120 balanced queries across 5 categories (24 each): fact_revision, contradiction, coreference, multi_hop, and temporal_historical. Zero PII.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "keywords": [
+    "nlp",
+    "portuguese"
+  ],
+  "resources": [
+    {
+      "path": "conv_memory_ptbr.csv",
+      "description": "120 balanced PT-BR conversational memory queries with gold evidence IDs and ISO-8601 timezone-aware reference timestamps.",
+      "schema": {
+        "fields": [
+          {"name": "dialogue_id", "title": "Dialogue ID", "type": "string", "description": "Source dialogue identifier."},
+          {"name": "domain", "title": "Domain", "type": "string", "description": "Synthetic domain of the dialogue."},
+          {"name": "query_id", "title": "Query ID", "type": "string", "description": "Unique query identifier."},
+          {"name": "category", "title": "Category", "type": "string", "description": "One of: fact_revision, contradiction, coreference, multi_hop, temporal_historical."},
+          {"name": "question_ptbr", "title": "Question (PT-BR)", "type": "string", "description": "Evaluation question in Brazilian Portuguese."},
+          {"name": "reference_time", "title": "Reference Time", "type": "string", "description": "ISO-8601 timezone-aware timestamp for temporal evaluation."},
+          {"name": "expected_answer", "title": "Expected Answer", "type": "string", "description": "Gold target answer string."},
+          {"name": "evidence_fact_ids", "title": "Evidence Fact IDs", "type": "string", "description": "JSON list of gold supporting fact IDs."},
+          {"name": "evidence_turn_ids", "title": "Evidence Turn IDs", "type": "string", "description": "JSON list of gold supporting turn IDs."}
+        ]
+      }
+    },
+    {
+      "path": "conv_memory_ptbr.jsonl",
+      "description": "Full 24 synthetic dialogues with turns, extracted facts (valid_from/valid_to), and 120 queries in JSON Lines format."
+    }
+  ]
+}

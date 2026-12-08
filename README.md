@@ -45,6 +45,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P2 | Benchmark de embeddings PT-BR para RAG | `bge-m3`, `multilingual-e5-small`, `multilingual-e5-base`, `MiniLM-L12-v2` | Concluído | [ptbr-embeddings-rag-benchmark](https://www.kaggle.com/code/wdservercentral/ptbr-embeddings-rag-benchmark) |
 | P3 (Dataset) | 100 casos sintéticos de correferência e extração PT-BR | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-coref-structured-extraction-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-coref-structured-extraction-100) |
 | P3 (Baseline) | Baseline de correferência e extração no dataset P3 | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | `wdservercentral/ptbr-coref-extraction-baseline` |
+| P4 (Dataset) | 120 queries PT-BR de memória conversacional (24 diálogos, 140 fatos) | CSV, JSONL + validador temporal | Publicado (MIT) | [p4-ptbr-conv-memory](https://www.kaggle.com/datasets/wdservercentral/p4-ptbr-conv-memory) |
+| P4 (Baseline) | Ablação temporal cross-dialogue em PT-BR (Tesla T4) | `LexicalRecencyBackend`, `multilingual-e5-small` | Publicado (Tesla T4) | [ptbr-conv-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-conv-memory-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -110,6 +112,21 @@ O `Gemma 2 2B` falhou em 1 JSON (`financas_ficticias` / `multi_entity`), mas ven
   <img src="p3-ptbr-coref-notebook/outputs/benchmark_overall_latency.png" alt="P3 Overall Metrics and Latency Tradeoff" width="32%" />
 </p>
 
+### P4: Memória conversacional e ablação temporal em PT-BR (`p4-ptbr-conv-memory/`)
+
+Avaliação cross-dialogue de 120 queries balanceadas em 5 categorias (`fact_revision`, `contradiction`, `coreference`, `multi_hop`, `temporal_historical`) sobre 24 diálogos e 140 fatos em GPU Tesla T4:
+
+| Backend | Recall@1 | Recall@3 | FullCoverage@3 | MRR | Token F1 | Gold Grounding | Temporal OK | Latência média (ms) | Pico VRAM (GB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `LexicalRecencyBackend(temporal_filter=True)` | 0.5042 | **0.9583** | **0.9167** | 0.7972 | 0.6117 | **0.7768** | **1.0000** | 0.4125 | - |
+| `LexicalRecencyBackend(temporal_filter=False)` | 0.3292 | 0.6750 | 0.5000 | 0.6236 | 0.4605 | 0.6328 | 0.1333 | **0.2242** | - |
+| `intfloat/multilingual-e5-small(temporal_filter=True)` | **0.7292** | 0.9250 | 0.8583 | **0.9472** | **0.6726** | 0.7068 | **1.0000** | 11.6646 | 0.5157 |
+| `intfloat/multilingual-e5-small(temporal_filter=False)` | 0.5500 | 0.8708 | 0.7750 | 0.8361 | 0.6455 | 0.7465 | 0.2833 | 10.5893 | 0.5158 |
+
+<p align="center">
+  <img src="p4-ptbr-conv-memory/outputs/p4_memory_benchmark.png" alt="P4 Conversational Memory Benchmark" width="70%" />
+</p>
+
 ---
 
 ## Estrutura do repositório
@@ -120,6 +137,7 @@ O `Gemma 2 2B` falhou em 1 JSON (`financas_ficticias` / `multi_entity`), mas ven
 ├── p2-ptbr-embeddings/         # Benchmark P2 (notebook e outputs)
 ├── p3-ptbr-coref-dataset/      # Dataset sintético P3 (100 casos + validador)
 ├── p3-ptbr-coref-notebook/     # Notebook baseline P3 (concluído privado + outputs)
+├── p4-ptbr-conv-memory/        # Benchmark P4 (dataset sintético, baseline, testes e outputs)
 ├── LICENSE
 └── README.md
 ```
@@ -138,4 +156,4 @@ O `Gemma 2 2B` falhou em 1 JSON (`financas_ficticias` / `multi_entity`), mas ven
 
 ## Dados e privacidade
 
-Todos os textos, nomes e cenários dos benchmarks P1, P2 e do dataset P3 são sintéticos. Não há dados pessoais reais (PII) nem credenciais no repositório.
+Todos os textos, nomes e cenários dos benchmarks P1, P2, P3 e P4 são sintéticos. Não há dados pessoais reais (PII) nem credenciais no repositório.

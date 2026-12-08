@@ -9,3 +9,5 @@ c1-titanic-baseline/data/
 *.swp
 .DS_Store
 .env
+p4-ptbr-conv-memory/outputs/local_baseline_results.csv
+p4-ptbr-conv-memory/outputs/local_baseline_summary.json

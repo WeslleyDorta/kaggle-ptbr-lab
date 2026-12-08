@@ -28,8 +28,8 @@ SYSTEM_PROMPT = (
 
 TEST_CASES = [
     {
-        "note": "Ontem o Wesley disse que mora em Jundiai e trabalha no seguinte horario: das 7h as 16h de segunda a sexta.",
-        "expected": {"pessoa": "Wesley", "cidade": "Jundiai", "trabalho_inicio": "07:00", "trabalho_fim": "16:00", "dias": ["seg", "ter", "qua", "qui", "sex"]},
+        "note": "Ontem o Lucas disse que mora em Sorocaba e trabalha no seguinte horario: das 7h as 16h de segunda a sexta.",
+        "expected": {"pessoa": "Lucas", "cidade": "Sorocaba", "trabalho_inicio": "07:00", "trabalho_fim": "16:00", "dias": ["seg", "ter", "qua", "qui", "sex"]},
     },
     {
         "note": "A Ana fechou compra de arroz 5kg por R$ 24,90 no Mercado Central na terca-feira passada e reclamou do preco.",
