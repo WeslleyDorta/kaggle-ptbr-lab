@@ -59,9 +59,9 @@ Fidelidade de schema JSON, preenchimento de campos, latência média e pico de V
 
 | Modelo | Params | JSON Válido | Field Score | Exact Key Match | Latência Média (s) | Pico VRAM (GB) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `Qwen/Qwen2.5-1.5B-Instruct` | 1.5B | 100% | 0.94 | 1.00 | 3.06 | 1.99 |
-| `google/gemma-2-2b-it` | 2B | 100% | **1.00** | 1.00 | **2.89** | 3.86 |
-| `google/gemma-3-4b-it` | 4B | 100% | **1.00** | 1.00 | 4.49 | 5.80 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | 1.5B | 100% | 0.96 | 1.00 | 3.04 | 1.99 |
+| `google/gemma-2-2b-it` | 2B | 100% | **1.00** | 1.00 | **2.92** | 3.86 |
+| `google/gemma-3-4b-it` | 4B | 100% | **1.00** | 1.00 | 4.69 | 5.80 |
 
 <p align="center">
   <img src="p1-ptbr-extraction/outputs/p1_accuracy.png" alt="P1 Accuracy" width="48%" />

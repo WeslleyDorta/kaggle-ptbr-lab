@@ -1,73 +1,73 @@
-[{"stream_name":"stderr","time":11.580897252,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":11.580952461999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":11.580960671,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":11.580965652,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stderr","time":12.349908165,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":12.349951513,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":12.349957577,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":12.349961822,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stdout","time":58.410153788,"data":"============================================================\n"}
-,{"stream_name":"stdout","time":58.410229444,"data":"AMBIENTE DE EXECUCAO\n"}
-,{"stream_name":"stdout","time":58.410234339,"data":"============================================================\n"}
-,{"stream_name":"stdout","time":58.410237904,"data":"PyTorch: 2.11.0+cu130\n"}
-,{"stream_name":"stdout","time":58.410240921,"data":"CUDA:    True\n"}
-,{"stream_name":"stdout","time":58.410243786,"data":"GPU:     Tesla T4\n"}
-,{"stream_name":"stdout","time":58.410258916,"data":"VRAM:    15.64 GB\n"}
-,{"stream_name":"stdout","time":58.447114106,"data":"Dataset e metricas validados (10 casos sinteticos PT-BR).\n"}
-,{"stream_name":"stdout","time":58.564964294,"data":"============================================================\n"}
-,{"stream_name":"stdout","time":58.564990383,"data":"RUNNING BENCHMARK\n"}
-,{"stream_name":"stdout","time":58.564995748,"data":"============================================================\n"}
-,{"stream_name":"stdout","time":58.565000183,"data":"[1/3] Loading Qwen/Qwen2.5-1.5B-Instruct...\n"}
-,{"stream_name":"stderr","time":58.850070528,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":58.85010516,"data":"\n"}
-,{"stream_name":"stderr","time":58.850109443,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":60.749988771,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stderr","time":60.750022541,"data":"\n"}
-,{"stream_name":"stderr","time":60.750028663,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
-,{"stream_name":"stdout","time":92.747151391,"data":"case 1: json_valid=True field_score=1.00 exact_key=True latency=6.88s\n"}
-,{"stream_name":"stdout","time":95.006316411,"data":"case 2: json_valid=True field_score=1.00 exact_key=True latency=2.36s\n"}
-,{"stream_name":"stdout","time":97.955678521,"data":"case 3: json_valid=True field_score=1.00 exact_key=True latency=2.95s\n"}
-,{"stream_name":"stdout","time":100.672152785,"data":"case 4: json_valid=True field_score=1.00 exact_key=True latency=2.71s\n"}
-,{"stream_name":"stdout","time":103.107922628,"data":"case 5: json_valid=True field_score=1.00 exact_key=True latency=2.43s\n"}
-,{"stream_name":"stdout","time":105.935744535,"data":"case 6: json_valid=True field_score=1.00 exact_key=True latency=2.83s\n"}
-,{"stream_name":"stdout","time":108.142382794,"data":"case 7: json_valid=True field_score=1.00 exact_key=True latency=2.20s\n"}
-,{"stream_name":"stdout","time":110.873993985,"data":"case 8: json_valid=True field_score=1.00 exact_key=True latency=2.73s\n"}
-,{"stream_name":"stdout","time":113.485315694,"data":"case 9: json_valid=True field_score=1.00 exact_key=True latency=2.61s\n"}
-,{"stream_name":"stdout","time":116.497180663,"data":"case 10: json_valid=True field_score=0.40 exact_key=True latency=2.91s\n"}
-,{"stream_name":"stdout","time":116.705718685,"data":"[2/3] Loading google/gemma-2-2b-it...\n"}
-,{"stream_name":"stdout","time":167.746419263,"data":"case 1: json_valid=True field_score=1.00 exact_key=True latency=4.17s\n"}
-,{"stream_name":"stdout","time":170.211027378,"data":"case 2: json_valid=True field_score=1.00 exact_key=True latency=2.46s\n"}
-,{"stream_name":"stdout","time":173.657400808,"data":"case 3: json_valid=True field_score=1.00 exact_key=True latency=3.45s\n"}
-,{"stream_name":"stdout","time":176.432797267,"data":"case 4: json_valid=True field_score=1.00 exact_key=True latency=2.77s\n"}
-,{"stream_name":"stdout","time":178.982337594,"data":"case 5: json_valid=True field_score=1.00 exact_key=True latency=2.55s\n"}
-,{"stream_name":"stdout","time":181.778513116,"data":"case 6: json_valid=True field_score=1.00 exact_key=True latency=2.79s\n"}
-,{"stream_name":"stdout","time":184.252632447,"data":"case 7: json_valid=True field_score=1.00 exact_key=True latency=2.47s\n"}
-,{"stream_name":"stdout","time":187.232175447,"data":"case 8: json_valid=True field_score=1.00 exact_key=True latency=2.98s\n"}
-,{"stream_name":"stdout","time":189.920014568,"data":"case 9: json_valid=True field_score=1.00 exact_key=True latency=2.69s\n"}
-,{"stream_name":"stdout","time":192.745776291,"data":"case 10: json_valid=True field_score=1.00 exact_key=True latency=2.61s\n"}
-,{"stream_name":"stdout","time":192.946902772,"data":"[3/3] Loading google/gemma-3-4b-it...\n"}
-,{"stream_name":"stdout","time":294.115404011,"data":"case 1: json_valid=True field_score=1.00 exact_key=True latency=6.53s\n"}
-,{"stream_name":"stdout","time":297.841362388,"data":"case 2: json_valid=True field_score=1.00 exact_key=True latency=3.72s\n"}
-,{"stream_name":"stdout","time":302.823225206,"data":"case 3: json_valid=True field_score=1.00 exact_key=True latency=4.98s\n"}
-,{"stream_name":"stdout","time":307.341070168,"data":"case 4: json_valid=True field_score=1.00 exact_key=True latency=4.52s\n"}
-,{"stream_name":"stdout","time":311.395731717,"data":"case 5: json_valid=True field_score=1.00 exact_key=True latency=4.05s\n"}
-,{"stream_name":"stdout","time":315.751957819,"data":"case 6: json_valid=True field_score=1.00 exact_key=True latency=4.35s\n"}
-,{"stream_name":"stdout","time":319.477028631,"data":"case 7: json_valid=True field_score=1.00 exact_key=True latency=3.73s\n"}
-,{"stream_name":"stdout","time":323.904428424,"data":"case 8: json_valid=True field_score=1.00 exact_key=True latency=4.43s\n"}
-,{"stream_name":"stdout","time":327.969210795,"data":"case 9: json_valid=True field_score=1.00 exact_key=True latency=4.06s\n"}
-,{"stream_name":"stdout","time":332.693269133,"data":"case 10: json_valid=True field_score=1.00 exact_key=True latency=4.53s\n"}
-,{"stream_name":"stdout","time":332.763163403,"data":"Resumo salvo em: /kaggle/working/summary.json\n"}
-,{"stream_name":"stdout","time":332.80704694,"data":"Melhor equilibrio (acuracia/latencia): google/gemma-2-2b-it (score=1.00, lat=2.89s, vram=3.86 GB)\n"}
-,{"stream_name":"stdout","time":332.807070977,"data":"Menor pegada de VRAM:                  Qwen/Qwen2.5-1.5B-Instruct (1.99 GB)\n"}
-,{"stream_name":"stderr","time":339.292646891,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":339.292688451,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":339.466087674,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":339.466113965,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":340.264552941,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
-,{"stream_name":"stderr","time":340.361058474,"data":"[NbConvertApp] Writing 366586 bytes to __notebook__.ipynb\n"}
-,{"stream_name":"stderr","time":342.852771654,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
-,{"stream_name":"stderr","time":343.444746042,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
-,{"stream_name":"stderr","time":343.444770804,"data":"[NbConvertApp] Making directory __results___files\n"}
-,{"stream_name":"stderr","time":343.445111778,"data":"[NbConvertApp] Making directory __results___files\n"}
-,{"stream_name":"stderr","time":343.445426385,"data":"[NbConvertApp] Writing 477285 bytes to __results__.html\n"}
+[{"stream_name":"stderr","time":8.980473522,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.980512592,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.980518460999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.980522506,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.589112281,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.589143702,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.589148763,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.589152487,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":40.646448807,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":40.646490857,"data":"AMBIENTE DE EXECUCAO\n"}
+,{"stream_name":"stdout","time":40.646495493,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":40.646499193,"data":"PyTorch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":40.646503102,"data":"CUDA:    True\n"}
+,{"stream_name":"stdout","time":40.64650662,"data":"GPU:     Tesla T4\n"}
+,{"stream_name":"stdout","time":40.646510137,"data":"VRAM:    15.64 GB\n"}
+,{"stream_name":"stdout","time":40.68507778,"data":"Dataset e metricas validados (10 casos sinteticos PT-BR).\n"}
+,{"stream_name":"stdout","time":40.806058628,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":40.806085809,"data":"RUNNING BENCHMARK\n"}
+,{"stream_name":"stdout","time":40.806089056,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":40.806091557,"data":"[1/3] Loading Qwen/Qwen2.5-1.5B-Instruct...\n"}
+,{"stream_name":"stderr","time":41.040781642,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.040815721,"data":"\n"}
+,{"stream_name":"stderr","time":41.040820631,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.728341491,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":42.728370778,"data":"\n"}
+,{"stream_name":"stderr","time":42.728376147,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":75.029721361,"data":"case 1: json_valid=True field_score=1.00 exact_key=True latency=6.07s\n"}
+,{"stream_name":"stdout","time":77.366716849,"data":"case 2: json_valid=True field_score=1.00 exact_key=True latency=2.43s\n"}
+,{"stream_name":"stdout","time":80.35717809,"data":"case 3: json_valid=True field_score=1.00 exact_key=True latency=2.99s\n"}
+,{"stream_name":"stdout","time":83.204083428,"data":"case 4: json_valid=True field_score=1.00 exact_key=True latency=2.85s\n"}
+,{"stream_name":"stdout","time":85.651553462,"data":"case 5: json_valid=True field_score=1.00 exact_key=True latency=2.45s\n"}
+,{"stream_name":"stdout","time":88.513995701,"data":"case 6: json_valid=True field_score=1.00 exact_key=True latency=2.86s\n"}
+,{"stream_name":"stdout","time":90.729672034,"data":"case 7: json_valid=True field_score=1.00 exact_key=True latency=2.21s\n"}
+,{"stream_name":"stdout","time":93.572581424,"data":"case 8: json_valid=True field_score=1.00 exact_key=True latency=2.84s\n"}
+,{"stream_name":"stdout","time":96.261252261,"data":"case 9: json_valid=True field_score=1.00 exact_key=True latency=2.69s\n"}
+,{"stream_name":"stdout","time":99.310101834,"data":"case 10: json_valid=True field_score=0.60 exact_key=True latency=2.97s\n"}
+,{"stream_name":"stdout","time":99.51421783,"data":"[2/3] Loading google/gemma-2-2b-it...\n"}
+,{"stream_name":"stdout","time":147.380028083,"data":"case 1: json_valid=True field_score=1.00 exact_key=True latency=4.19s\n"}
+,{"stream_name":"stdout","time":149.769543332,"data":"case 2: json_valid=True field_score=1.00 exact_key=True latency=2.39s\n"}
+,{"stream_name":"stdout","time":153.202815777,"data":"case 3: json_valid=True field_score=1.00 exact_key=True latency=3.43s\n"}
+,{"stream_name":"stdout","time":156.050485026,"data":"case 4: json_valid=True field_score=1.00 exact_key=True latency=2.85s\n"}
+,{"stream_name":"stdout","time":158.626980138,"data":"case 5: json_valid=True field_score=1.00 exact_key=True latency=2.58s\n"}
+,{"stream_name":"stdout","time":161.545215926,"data":"case 6: json_valid=True field_score=1.00 exact_key=True latency=2.92s\n"}
+,{"stream_name":"stdout","time":164.03638749,"data":"case 7: json_valid=True field_score=1.00 exact_key=True latency=2.49s\n"}
+,{"stream_name":"stdout","time":167.050341282,"data":"case 8: json_valid=True field_score=1.00 exact_key=True latency=3.01s\n"}
+,{"stream_name":"stdout","time":169.824386908,"data":"case 9: json_valid=True field_score=1.00 exact_key=True latency=2.77s\n"}
+,{"stream_name":"stdout","time":172.624586314,"data":"case 10: json_valid=True field_score=1.00 exact_key=True latency=2.59s\n"}
+,{"stream_name":"stdout","time":172.829454673,"data":"[3/3] Loading google/gemma-3-4b-it...\n"}
+,{"stream_name":"stdout","time":245.387252681,"data":"case 1: json_valid=True field_score=1.00 exact_key=True latency=6.75s\n"}
+,{"stream_name":"stdout","time":249.289441079,"data":"case 2: json_valid=True field_score=1.00 exact_key=True latency=3.90s\n"}
+,{"stream_name":"stdout","time":254.486131355,"data":"case 3: json_valid=True field_score=1.00 exact_key=True latency=5.19s\n"}
+,{"stream_name":"stdout","time":259.2741269,"data":"case 4: json_valid=True field_score=1.00 exact_key=True latency=4.79s\n"}
+,{"stream_name":"stdout","time":263.5624068,"data":"case 5: json_valid=True field_score=1.00 exact_key=True latency=4.29s\n"}
+,{"stream_name":"stdout","time":268.074452565,"data":"case 6: json_valid=True field_score=1.00 exact_key=True latency=4.51s\n"}
+,{"stream_name":"stdout","time":271.97279675,"data":"case 7: json_valid=True field_score=1.00 exact_key=True latency=3.90s\n"}
+,{"stream_name":"stdout","time":276.613167037,"data":"case 8: json_valid=True field_score=1.00 exact_key=True latency=4.64s\n"}
+,{"stream_name":"stdout","time":280.862074816,"data":"case 9: json_valid=True field_score=1.00 exact_key=True latency=4.25s\n"}
+,{"stream_name":"stdout","time":285.764036746,"data":"case 10: json_valid=True field_score=1.00 exact_key=True latency=4.69s\n"}
+,{"stream_name":"stdout","time":285.806432238,"data":"Resumo salvo em: /kaggle/working/summary.json\n"}
+,{"stream_name":"stdout","time":285.850896848,"data":"Melhor equilibrio (acuracia/latencia): google/gemma-2-2b-it (score=1.00, lat=2.92s, vram=3.86 GB)\n"}
+,{"stream_name":"stdout","time":285.850922557,"data":"Menor pegada de VRAM:                  Qwen/Qwen2.5-1.5B-Instruct (1.99 GB)\n"}
+,{"stream_name":"stderr","time":292.541868347,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":292.541915309,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":292.687065373,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":292.687090389,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":293.445857834,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":293.545660408,"data":"[NbConvertApp] Writing 366538 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":296.050354861,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":296.643275826,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":296.643307464,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":296.643544468,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":296.643789561,"data":"[NbConvertApp] Writing 477278 bytes to __results__.html\n"}
 ]

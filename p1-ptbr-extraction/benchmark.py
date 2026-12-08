@@ -5,6 +5,7 @@ import gc
 import json
 import re
 import time
+import unicodedata
 from pathlib import Path
 
 import torch
@@ -85,21 +86,27 @@ def field_score(expected: dict, got: dict) -> float:
     """Fraction of expected keys present with matching string/number content (lenient)."""
     if not isinstance(got, dict) or not expected:
         return 0.0
+
+    def _norm(val) -> str:
+        return "".join(
+            c for c in unicodedata.normalize("NFKD", str(val)) if not unicodedata.combining(c)
+        ).lower()
+
     hits = 0
     for k, v in expected.items():
         if k not in got:
             continue
         g = got[k]
         if isinstance(v, list):
-            gs = str(g).lower()
-            hits += float(any(str(item).lower() in gs for item in v))
+            gs = _norm(g)
+            hits += float(any(_norm(item) in gs for item in v))
         elif isinstance(v, (int, float)):
             try:
                 hits += float(abs(float(str(g).replace(",", ".").replace("R$", "")) - float(v)) < 0.01)
             except (ValueError, TypeError):
                 hits += 0.0
         else:
-            hits += float(str(v).lower() in str(g).lower())
+            hits += float(_norm(v) in _norm(g))
     return hits / len(expected)
 
 

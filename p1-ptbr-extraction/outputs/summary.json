@@ -5,9 +5,9 @@
       "params": "1.5B",
       "device": "Tesla T4",
       "json_valid_rate": 1.0,
-      "avg_field_score": 0.94,
+      "avg_field_score": 0.96,
       "exact_key_match": 1.0,
-      "avg_latency_s": 3.06,
+      "avg_latency_s": 3.04,
       "peak_vram_gb": 1.99,
       "status": "OK",
       "cases": [
@@ -16,7 +16,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 6.88,
+          "latency_s": 6.07,
           "output": "{\n    \"pessoa\": \"Lucas\",\n    \"cidade\": \"Sorocaba\",\n    \"trabalho_inicio\": \"07:00\",\n    \"trabalho_fim\": \"16:00\",\n    \"dias\": [\"seg\", \"ter\", \"qua\", \"qui\", \"sex\"]\n}"
         },
         {
@@ -24,7 +24,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.36,
+          "latency_s": 2.43,
           "output": "{\n  \"pessoa\": \"Ana\",\n  \"produto\": \"arroz 5kg\",\n  \"preco\": 24.9,\n  \"local\": \"Mercado Central\"\n}"
         },
         {
@@ -32,7 +32,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.95,
+          "latency_s": 2.99,
           "output": "{\n    \"evento\": \"reuniao\",\n    \"data\": \"15/12\",\n    \"hora\": \"14:30\",\n    \"local\": \"sala 3\",\n    \"duracao_min\": 60\n}"
         },
         {
@@ -40,7 +40,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.71,
+          "latency_s": 2.85,
           "output": "{\n  \"evento\": \"queda de servidor\",\n  \"inicio\": \"03:12\",\n  \"fim\": \"03:47\",\n  \"causa\": \"disco cheio em /var/log\"\n}"
         },
         {
@@ -48,7 +48,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.43,
+          "latency_s": 2.45,
           "output": "{\n  \"pessoa\": \"Marcos\",\n  \"filha\": \"Laura\",\n  \"aniversario_dia\": 20,\n  \"local_festa\": \"sitio da familia\"\n}"
         },
         {
@@ -56,7 +56,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.83,
+          "latency_s": 2.86,
           "output": "{\n  \"pessoa\": \"Beatriz\",\n  \"produto\": \"leite\",\n  \"quantidade\": \"2 litros\",\n  \"preco\": 11.5,\n  \"local\": \"Pao de Acucar\"\n}"
         },
         {
@@ -64,7 +64,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.2,
+          "latency_s": 2.21,
           "output": "{\n  \"pessoa\": \"Paulo\",\n  \"telefone\": \"(11) 99876-5432\",\n  \"cidade\": \"Campinas\"\n}"
         },
         {
@@ -72,7 +72,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.73,
+          "latency_s": 2.84,
           "output": "{\n    \"pessoa\": \"Renata\",\n    \"evento\": \"consulta\",\n    \"data\": \"08/01\",\n    \"hora\": \"09:00\",\n    \"local\": \"clinica Vida\"\n}"
         },
         {
@@ -80,15 +80,15 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.61,
+          "latency_s": 2.69,
           "output": "{\n    \"tecnico\": \"Andre\",\n    \"servico\": \"troca da bateria do roteador\",\n    \"dia\": \"sexta-feira\",\n    \"preco\": 180\n}"
         },
         {
           "case": 10,
           "json_valid": true,
-          "field_score": 0.4,
+          "field_score": 0.6,
           "exact_key_match": true,
-          "latency_s": 2.91,
+          "latency_s": 2.97,
           "output": "{\n  \"parentesco\": \"irmã\",\n  \"pessoa\": \"Bia\",\n  \"cidade\": \"Santos\",\n  \"filhos\": \"Pedro e Camila\",\n  \"aniversario\": \"03/05\"\n}"
         }
       ]
@@ -100,7 +100,7 @@
       "json_valid_rate": 1.0,
       "avg_field_score": 1.0,
       "exact_key_match": 1.0,
-      "avg_latency_s": 2.89,
+      "avg_latency_s": 2.92,
       "peak_vram_gb": 3.86,
       "status": "OK",
       "cases": [
@@ -109,7 +109,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.17,
+          "latency_s": 4.19,
           "output": "```json\n{\"pessoa\": \"Lucas\", \"cidade\": \"Sorocaba\", \"trabalho_inicio\": \"07:00\", \"trabalho_fim\": \"16:00\", \"dias\": [\"seg\", \"ter\", \"qua\", \"qui\", \"sex\"]}\n```"
         },
         {
@@ -117,7 +117,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.46,
+          "latency_s": 2.39,
           "output": "```json\n{\"pessoa\": \"Ana\", \"produto\": \"arroz 5kg\", \"preco\": 24.9, \"local\": \"Mercado Central\"}\n```"
         },
         {
@@ -125,7 +125,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 3.45,
+          "latency_s": 3.43,
           "output": "```json\n{\"evento\": \"reuniao\", \"data\": \"15/12\", \"hora\": \"14:30\", \"local\": \"sala 3\", \"duracao_min\": 60}\n```"
         },
         {
@@ -133,7 +133,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.77,
+          "latency_s": 2.85,
           "output": "{\"evento\": \"queda de servidor\", \"inicio\": \"03:12\", \"fim\": \"03:47\", \"causa\": \"disco cheio em /var/log\"}"
         },
         {
@@ -141,7 +141,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.55,
+          "latency_s": 2.58,
           "output": "```json\n{\"pessoa\": \"Marcos\", \"filha\": \"Laura\", \"aniversario_dia\": 20, \"local_festa\": \"sitio da familia\"}\n```"
         },
         {
@@ -149,7 +149,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.79,
+          "latency_s": 2.92,
           "output": "```json\n{\"pessoa\": \"Beatriz\", \"produto\": \"leite\", \"quantidade\": \"2 litros\", \"preco\": 11.5, \"local\": \"Pao de Acucar\"}\n```"
         },
         {
@@ -157,7 +157,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.47,
+          "latency_s": 2.49,
           "output": "```json\n{\"pessoa\": \"Paulo\", \"telefone\": \"(11) 99876-5432\", \"cidade\": \"Campinas\"}\n```"
         },
         {
@@ -165,7 +165,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.98,
+          "latency_s": 3.01,
           "output": "```json\n{\"pessoa\": \"Renata\", \"evento\": \"consulta\", \"data\": \"08/01\", \"hora\": \"09:00\", \"local\": \"clinica Vida\"}\n```"
         },
         {
@@ -173,7 +173,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.69,
+          "latency_s": 2.77,
           "output": "```json\n{\"tecnico\": \"Andre\", \"servico\": \"troca da bateria do roteador\", \"dia\": \"sexta-feira\", \"preco\": 180}\n```"
         },
         {
@@ -181,7 +181,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 2.61,
+          "latency_s": 2.59,
           "output": "{\"parentesco\": \"irma\", \"pessoa\": \"Camila\", \"cidade\": \"Santos\", \"filhos\": \"Pedro e Bia\", \"aniversario\": \"03/05\"}"
         }
       ]
@@ -193,7 +193,7 @@
       "json_valid_rate": 1.0,
       "avg_field_score": 1.0,
       "exact_key_match": 1.0,
-      "avg_latency_s": 4.49,
+      "avg_latency_s": 4.69,
       "peak_vram_gb": 5.8,
       "status": "OK",
       "cases": [
@@ -202,7 +202,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 6.53,
+          "latency_s": 6.75,
           "output": "```json\n{\"pessoa\": \"Lucas\", \"cidade\": \"Sorocaba\", \"trabalho_inicio\": \"07:00\", \"trabalho_fim\": \"16:00\", \"dias\": [\"seg\", \"ter\", \"qua\", \"qui\", \"sex\"]}\n```"
         },
         {
@@ -210,7 +210,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 3.72,
+          "latency_s": 3.9,
           "output": "```json\n{\"pessoa\": \"Ana\", \"produto\": \"arroz 5kg\", \"preco\": 24.9, \"local\": \"Mercado Central\"}\n```"
         },
         {
@@ -218,7 +218,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.98,
+          "latency_s": 5.19,
           "output": "```json\n{\"evento\": \"reuniao\", \"data\": \"15/12\", \"hora\": \"14:30\", \"local\": \"sala 3\", \"duracao_min\": 60}\n```"
         },
         {
@@ -226,7 +226,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.52,
+          "latency_s": 4.79,
           "output": "```json\n{\"evento\": \"queda de servidor\", \"inicio\": \"03:12\", \"fim\": \"03:47\", \"causa\": \"disco cheio em /var/log\"}\n```"
         },
         {
@@ -234,7 +234,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.05,
+          "latency_s": 4.29,
           "output": "```json\n{\"pessoa\": \"Marcos\", \"filha\": \"Laura\", \"aniversario_dia\": 20, \"local_festa\": \"sitio da familia\"}\n```"
         },
         {
@@ -242,7 +242,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.35,
+          "latency_s": 4.51,
           "output": "```json\n{\"pessoa\": \"Beatriz\", \"produto\": \"leite\", \"quantidade\": \"2 litros\", \"preco\": 11.5, \"local\": \"Pao de Acucar\"}\n```"
         },
         {
@@ -250,7 +250,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 3.73,
+          "latency_s": 3.9,
           "output": "```json\n{\"pessoa\": \"Paulo\", \"telefone\": \"(11) 99876-5432\", \"cidade\": \"Campinas\"}\n```"
         },
         {
@@ -258,7 +258,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.43,
+          "latency_s": 4.64,
           "output": "```json\n{\"pessoa\": \"Renata\", \"evento\": \"consulta\", \"data\": \"08/01\", \"hora\": \"09:00\", \"local\": \"clinica Vida\"}\n```"
         },
         {
@@ -266,7 +266,7 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.06,
+          "latency_s": 4.25,
           "output": "```json\n{\"tecnico\": \"Andre\", \"servico\": \"troca da bateria do roteador\", \"dia\": \"sexta-feira\", \"preco\": 180}\n```"
         },
         {
@@ -274,11 +274,11 @@
           "json_valid": true,
           "field_score": 1.0,
           "exact_key_match": true,
-          "latency_s": 4.53,
+          "latency_s": 4.69,
           "output": "```json\n{\"parentesco\": \"irma\", \"pessoa\": \"Camila\", \"cidade\": \"Santos\", \"filhos\": \"Pedro e Bia\", \"aniversario\": \"03/05\"}\n```"
         }
       ]
     }
   ],
-  "comparison_table_markdown": "| model | params | json_valid_rate | field_score | exact_key | avg_latency_s | peak_vram_gb | status |\n|---|---:|---:|---:|---:|---:|---:|---|\n| Qwen/Qwen2.5-1.5B-Instruct | 1.5B | 1.0 | 0.94 | 1.0 | 3.06 | 1.99 | OK |\n| google/gemma-2-2b-it | 2B | 1.0 | 1.0 | 1.0 | 2.89 | 3.86 | OK |\n| google/gemma-3-4b-it | 4B | 1.0 | 1.0 | 1.0 | 4.49 | 5.8 | OK |"
+  "comparison_table_markdown": "| model | params | json_valid_rate | field_score | exact_key | avg_latency_s | peak_vram_gb | status |\n|---|---:|---:|---:|---:|---:|---:|---|\n| Qwen/Qwen2.5-1.5B-Instruct | 1.5B | 1.0 | 0.96 | 1.0 | 3.04 | 1.99 | OK |\n| google/gemma-2-2b-it | 2B | 1.0 | 1.0 | 1.0 | 2.92 | 3.86 | OK |\n| google/gemma-3-4b-it | 4B | 1.0 | 1.0 | 1.0 | 4.69 | 5.8 | OK |"
 }
