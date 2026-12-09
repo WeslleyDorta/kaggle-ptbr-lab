@@ -9,6 +9,13 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 
 > English summary: Open benchmarks, reproducible Kaggle notebooks, and synthetic Brazilian Portuguese (PT-BR) datasets (zero PII) evaluating small instruction-tuned LLMs for structured JSON extraction, coreference resolution, and multilingual RAG embeddings.
 
+## TL;DR — o que eu descobri
+
+- **P1 — Extração JSON:** Gemma 2 2B atingiu 100% de fidelidade de schema e field score 1.00, com 2,92 s de latência e 3,86 GB de VRAM em Tesla T4.
+- **P2 — Embeddings pra RAG:** bge-m3 gabaritou (MRR@5 1.00), mas o multilingual-e5-small entrega MRR@5 0.95 com só 0,5 GB de VRAM e indexando ~10x mais rápido.
+- **P3 — Correferência (100 casos):** Gemma 2 2B venceu Qwen 2.5 1.5B (0,6467 vs 0,5756 de avg_field_score). Expressões temporais derrubam os dois pra perto de 0,50.
+- **P4 — Memória conversacional:** com filtro temporal, o e5-small chega a MRR 0,9472 e Recall@3 0,9250. Sem filtro, cai pra 0,8361.
+
 ---
 
 ## Perfil e selos no Kaggle
@@ -153,6 +160,26 @@ Avaliação cross-dialogue de 120 queries balanceadas em 5 categorias (`fact_rev
    ```bash
    kaggle kernels push -p p1-ptbr-extraction/
    ```
+
+## Como contribuir
+
+Contribuições bem-vindas — comece por um destes:
+- Novo fenômeno linguístico pro dataset P3/P4 (com validador passando)
+- Novo modelo pequeno no mesmo protocolo de avaliação (mesmos casos, mesma GPU)
+- Correção de docs, tradução EN/PT-BR ou melhoria nos gráficos de resultados
+
+Abra uma issue descrevendo o que quer testar antes de mandar o PR.
+
+## Como citar
+
+```bibtex
+@misc{dorta2026kaggleptbrlab,
+  author = {Weslley Dorta},
+  title = {Kaggle PT-BR Lab: Benchmarks abertos em Português para LLMs e Embeddings},
+  year = {2026},
+  url = {https://github.com/WeslleyDorta/kaggle-ptbr-lab}
+}
+```
 
 ## Dados e privacidade
 
