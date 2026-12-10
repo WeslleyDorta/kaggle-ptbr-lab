@@ -57,6 +57,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P4 (Baseline) | Ablação temporal cross-dialogue em PT-BR (Tesla T4) | `LexicalRecencyBackend`, `multilingual-e5-small` | Publicado (Tesla T4) | [ptbr-conv-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-conv-memory-baseline) |
 | P5 (Dataset) | 100 casos sintéticos de expressões temporais PT-BR (6 subtipos) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-temporal-expressions-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-temporal-expressions-100) |
 | P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-temporal-expressions-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-expressions-baseline) |
+| P6 (Dataset) | 100 casos pareados de expressões temporais ambíguas PT-BR (2 condições: sem/com data de referência) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-ambiguous-temporal-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-ambiguous-temporal-100) |
+| P6 (Baseline) | Baseline pareado de expressões temporais ambíguas no dataset P6 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Rodando (privado) | [ptbr-ambiguous-temporal-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-ambiguous-temporal-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -178,6 +180,8 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p4-ptbr-conv-memory/        # Benchmark P4 (dataset sintético, baseline, testes e outputs)
 ├── p5-ptbr-temporal-dataset/   # Dataset sintético P5 (100 casos + validador)
 ├── p5-ptbr-temporal-notebook/  # Notebook baseline P5 (concluído privado + outputs)
+├── p6-ptbr-ambiguous-dataset/  # Dataset sintético P6 (100 casos pareados + validador)
+├── p6-ptbr-ambiguous-notebook/ # Notebook baseline P6 (privado + outputs)
 ├── LICENSE
 └── README.md
 ```
