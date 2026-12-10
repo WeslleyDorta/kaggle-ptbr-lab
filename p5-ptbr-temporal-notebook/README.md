@@ -30,27 +30,33 @@ Idêntico ao P3, para o resultado ser comparável: mesmos modelos (`Qwen/Qwen2.5
 
 ## Resultados
 
-_A preencher após a rodada no Kaggle (GPU T4). Nenhum resultado foi medido ainda — esta máquina não tem GPU._
+Rodada no Kaggle em 2026-12-09 (kernel `ptbr-temporal-expressions-baseline`, Tesla T4, status `COMPLETE`). Resultados completos em [`outputs/summary.json`](outputs/summary.json) e [`outputs/results.csv`](outputs/results.csv).
 
 | Modelo | Params | Casos | JSON Válido | Field Score | Exact Key Match | Latência Média (s) | Pico VRAM (GB) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `Qwen/Qwen2.5-1.5B-Instruct` | 1.5B | 100 | — | — | — | — | — |
-| `google/gemma-2-2b-it` | 2B | 100 | — | — | — | — | — |
+| `Qwen/Qwen2.5-1.5B-Instruct` | 1.5B | 100 | **100%** | 0.6275 | **1.00** | **1.599** | **1.99** |
+| `google/gemma-2-2b-it` | 2B | 100 | **100%** | **0.7005** | **1.00** | 1.901 | 3.86 |
 
 Referência para comparação (P3, subtipo `temporal`): Qwen 0.38, Gemma 0.4867.
 
 ### Quebra por subtipo temporal
 
-_A preencher após a rodada no Kaggle._
-
 | Subtipo | Casos | `Qwen2.5-1.5B-Instruct` | `google/gemma-2-2b-it` |
 | --- | ---: | ---: | ---: |
-| `relative_date` | 20 | — | — |
-| `absolute_date` | 15 | — | — |
-| `duration` | 19 | — | — |
-| `recurrence` | 16 | — | — |
-| `ambiguous` | 15 | — | — |
-| `temporal_coref` | 15 | — | — |
+| `duration` | 19 | 0.8684 | **0.8772** |
+| `absolute_date` | 15 | 0.6722 | **0.7389** |
+| `relative_date` | 20 | 0.5083 | **0.7333** |
+| `temporal_coref` | 15 | 0.6889 | **0.6978** |
+| `ambiguous` | 15 | 0.4444 | **0.5778** |
+| `recurrence` | 16 | **0.5625** | 0.5313 |
+
+`duration` é o subtipo mais fácil para os dois modelos (~0.87); `ambiguous` é o mais difícil (0.58 Gemma / 0.44 Qwen). `recurrence` é o único subtipo em que o Qwen vence o Gemma. Os scores são mais altos que o subtipo `temporal` do P3 porque o P5 registra a expressão temporal como escrita, sem exigir resolução para uma data de referência — é uma medida diferente, não uma melhora direta sobre o P3.
+
+<p align="center">
+  <img src="outputs/eda_distribution.png" alt="P5 Dataset Distribution" width="32%" />
+  <img src="outputs/benchmark_temporal_subtype.png" alt="P5 Benchmark by Temporal Subtype" width="32%" />
+  <img src="outputs/benchmark_overall_latency.png" alt="P5 Overall Metrics and Latency Tradeoff" width="32%" />
+</p>
 
 ## Como citar
 

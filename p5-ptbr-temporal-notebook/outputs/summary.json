@@ -1,0 +1,242 @@
+{
+  "models": [
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 100,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.6275,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.599,
+      "peak_vram_gb": 1.99,
+      "status": "OK"
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 100,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.7005,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.901,
+      "peak_vram_gb": 3.86,
+      "status": "OK"
+    }
+  ],
+  "by_phenomenon": [
+    {
+      "phenomenon": "absolute_date",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6722,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5521
+    },
+    {
+      "phenomenon": "absolute_date",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7389,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8629
+    },
+    {
+      "phenomenon": "ambiguous",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.4444,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5527
+    },
+    {
+      "phenomenon": "ambiguous",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.5778,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.9073
+    },
+    {
+      "phenomenon": "duration",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.8684,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4838
+    },
+    {
+      "phenomenon": "duration",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.8772,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8095
+    },
+    {
+      "phenomenon": "recurrence",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.5625,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6107
+    },
+    {
+      "phenomenon": "recurrence",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.5313,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6585
+    },
+    {
+      "phenomenon": "relative_date",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.5083,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5677
+    },
+    {
+      "phenomenon": "relative_date",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7333,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.778
+    },
+    {
+      "phenomenon": "temporal_coref",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6889,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8669
+    },
+    {
+      "phenomenon": "temporal_coref",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.6978,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 2.4715
+    }
+  ],
+  "by_domain": [
+    {
+      "domain": "agenda",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6042,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "agenda",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7125,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "compras",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.625,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "compras",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "financas_ficticias",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.625,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "financas_ficticias",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.575,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "logistica",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6667,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "logistica",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7833,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "suporte_tecnico",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6167,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "suporte_tecnico",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7317,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    }
+  ],
+  "by_difficulty": [
+    {
+      "difficulty": "easy",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6722,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "easy",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7222,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "hard",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6056,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "hard",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.7156,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "medium",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "avg_field_score": 0.6104,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "medium",
+      "model": "google/gemma-2-2b-it",
+      "avg_field_score": 0.6729,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0
+    }
+  ]
+}

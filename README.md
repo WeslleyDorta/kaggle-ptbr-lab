@@ -15,6 +15,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P2 — Embeddings pra RAG:** bge-m3 gabaritou (MRR@5 1.00), mas o multilingual-e5-small entrega MRR@5 0.95 com só 0,5 GB de VRAM e indexando ~10x mais rápido.
 - **P3 — Correferência (100 casos):** Gemma 2 2B venceu Qwen 2.5 1.5B (0,6467 vs 0,5756 de avg_field_score). Expressões temporais derrubam os dois pra perto de 0,50.
 - **P4 — Memória conversacional:** com filtro temporal, o e5-small chega a MRR 0,9472 e Recall@3 0,9250. Sem filtro, cai pra 0,8361.
+- **P5 — Expressões temporais:** Gemma 2 2B venceu Qwen 2.5 1.5B (0,7005 vs 0,6275 de field score). Durações são fáceis (~0,87); expressões ambíguas derrubam os dois (0,58 / 0,44).
 
 ---
 
@@ -55,7 +56,7 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P4 (Dataset) | 120 queries PT-BR de memória conversacional (24 diálogos, 140 fatos) | CSV, JSONL + validador temporal | Publicado (MIT) | [p4-ptbr-conv-memory](https://www.kaggle.com/datasets/wdservercentral/p4-ptbr-conv-memory) |
 | P4 (Baseline) | Ablação temporal cross-dialogue em PT-BR (Tesla T4) | `LexicalRecencyBackend`, `multilingual-e5-small` | Publicado (Tesla T4) | [ptbr-conv-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-conv-memory-baseline) |
 | P5 (Dataset) | 100 casos sintéticos de expressões temporais PT-BR (6 subtipos) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-temporal-expressions-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-temporal-expressions-100) |
-| P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Rodando (privado) | [ptbr-temporal-expressions-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-expressions-baseline) |
+| P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-temporal-expressions-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-expressions-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -136,6 +137,34 @@ Avaliação cross-dialogue de 120 queries balanceadas em 5 categorias (`fact_rev
   <img src="p4-ptbr-conv-memory/outputs/p4_memory_benchmark.png" alt="P4 Conversational Memory Benchmark" width="70%" />
 </p>
 
+### P5: Expressões temporais em PT-BR (`p5-ptbr-temporal-notebook/`)
+
+Baseline de 100 casos sintéticos de expressões temporais em 6 subtipos, mesmo protocolo do P3 (Tesla T4, `float16`, `max_new_tokens=160`, `do_sample=False`):
+
+| Modelo | Params | Casos | JSON Válido | Field Score | Exact Key Match | Latência Média (s) | Pico VRAM (GB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `Qwen/Qwen2.5-1.5B-Instruct` | 1.5B | 100 | **100%** | 0.6275 | **1.00** | **1.599** | **1.99** |
+| `google/gemma-2-2b-it` | 2B | 100 | **100%** | **0.7005** | **1.00** | 1.901 | 3.86 |
+
+Quebra de `avg_field_score` por subtipo temporal:
+
+| Subtipo | Casos | `Qwen2.5-1.5B-Instruct` | `google/gemma-2-2b-it` |
+| --- | ---: | ---: | ---: |
+| `duration` | 19 | 0.8684 | **0.8772** |
+| `absolute_date` | 15 | 0.6722 | **0.7389** |
+| `relative_date` | 20 | 0.5083 | **0.7333** |
+| `temporal_coref` | 15 | 0.6889 | **0.6978** |
+| `ambiguous` | 15 | 0.4444 | **0.5778** |
+| `recurrence` | 16 | **0.5625** | 0.5313 |
+
+`duration` é o subtipo mais fácil para os dois modelos (~0.87); `ambiguous` é o mais difícil (0.58 Gemma / 0.44 Qwen). `recurrence` é o único subtipo em que o Qwen vence o Gemma. Os scores são mais altos que o subtipo `temporal` do P3 (0.38 / 0.4867) porque o P5 registra a expressão temporal como escrita, sem exigir resolução para uma data de referência — medida diferente, não melhora direta sobre o P3.
+
+<p align="center">
+  <img src="p5-ptbr-temporal-notebook/outputs/eda_distribution.png" alt="P5 Dataset Distribution" width="32%" />
+  <img src="p5-ptbr-temporal-notebook/outputs/benchmark_temporal_subtype.png" alt="P5 Benchmark by Temporal Subtype" width="32%" />
+  <img src="p5-ptbr-temporal-notebook/outputs/benchmark_overall_latency.png" alt="P5 Overall Metrics and Latency Tradeoff" width="32%" />
+</p>
+
 ---
 
 ## Estrutura do repositório
@@ -147,6 +176,8 @@ Avaliação cross-dialogue de 120 queries balanceadas em 5 categorias (`fact_rev
 ├── p3-ptbr-coref-dataset/      # Dataset sintético P3 (100 casos + validador)
 ├── p3-ptbr-coref-notebook/     # Notebook baseline P3 (concluído privado + outputs)
 ├── p4-ptbr-conv-memory/        # Benchmark P4 (dataset sintético, baseline, testes e outputs)
+├── p5-ptbr-temporal-dataset/   # Dataset sintético P5 (100 casos + validador)
+├── p5-ptbr-temporal-notebook/  # Notebook baseline P5 (concluído privado + outputs)
 ├── LICENSE
 └── README.md
 ```

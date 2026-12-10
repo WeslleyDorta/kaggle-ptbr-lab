@@ -1,0 +1,686 @@
+model,params,id,domain,difficulty,phenomenon,json_valid,field_score,exact_key_match,latency_s,raw_output
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_001,agenda,easy,relative_date,True,0.3333,True,3.322,"{
+  ""event"": ""Reunião"",
+  ""day"": ""amanhã"",
+  ""time"": ""10h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_002,agenda,easy,absolute_date,True,0.6667,True,1.697,"{
+  ""event"": ""Agende dentista"",
+  ""date"": ""12 de março"",
+  ""time"": ""09h30""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_003,agenda,medium,relative_date,True,0.6667,True,2.296,"{
+  ""event"": ""A vistoria foi adiada"",
+  ""original_date_rel"": ""antes de amanhã"",
+  ""new_date_rel"": ""depois de amanhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_004,agenda,medium,duration,True,1.0,True,1.86,"{
+  ""event"": ""O workshop"",
+  ""duration_days"": ""3"",
+  ""start_day"": ""segunda"",
+  ""end_day"": ""quarta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_005,agenda,hard,ambiguous,True,0.6667,True,1.662,"{
+  ""event"": ""Marque a apresentação para sexta."",
+  ""day"": ""sexta"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_006,agenda,medium,recurrence,True,0.6667,True,2.053,"{
+  ""event"": ""Reunião de alinhamento"",
+  ""recurrence"": ""Toda segunda-feira às 09h"",
+  ""time"": ""09h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_007,agenda,hard,temporal_coref,True,0.6667,True,1.78,"{
+  ""event"": ""Entrega"",
+  ""original_date_rel"": ""ontem"",
+  ""new_date_rel"": ""mesma data da próxima semana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_008,agenda,easy,duration,True,1.0,True,1.611,"{
+  ""event"": ""curso"",
+  ""start_date"": ""5 de maio"",
+  ""end_date"": ""9 de maio""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_009,agenda,medium,absolute_date,True,0.75,True,1.874,"{
+  ""event"": ""assembleia"",
+  ""day"": ""20"",
+  ""time"": ""19h"",
+  ""location"": ""salão principal""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_010,agenda,hard,relative_date,True,0.3333,True,2.726,"{
+  ""past_planned"": ""O simulado marcado para a sexta retrasada só aconteceu ontem"",
+  ""actual_date_rel"": ""o próximo ficou para o último dia do mês"",
+  ""next_date_rel"": """"
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_011,agenda,medium,ambiguous,True,0.3333,True,1.546,"{
+  ""event"": ""Vamos nos encontrar"",
+  ""when"": ""no fim do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_012,agenda,easy,recurrence,True,0.3333,True,1.912,"{
+  ""event"": ""Aula de inglês"",
+  ""recurrence"": ""terça e quinta"",
+  ""time"": ""às 18h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_013,agenda,hard,temporal_coref,True,1.0,True,1.712,"{
+  ""event"": ""consulta remarcada"",
+  ""original_day"": ""segunda"",
+  ""new_date_rel"": ""três dias depois""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_014,agenda,medium,duration,True,0.5,True,2.043,"{
+  ""event"": ""Plantão"",
+  ""duration_hours"": ""12"",
+  ""start_time"": ""19h"",
+  ""end_time"": ""07h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_015,agenda,easy,relative_date,True,0.0,True,1.041,"{
+  ""event"": ""Aniversário"",
+  ""day"": ""sexta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_016,agenda,hard,ambiguous,True,0.3333,True,1.427,"{
+  ""action"": ""ligar"",
+  ""when"": ""no início da próxima semana"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_017,agenda,medium,temporal_coref,True,0.6667,True,1.771,"{
+  ""event"": ""prazo é estendido"",
+  ""original_date_rel"": ""hoje"",
+  ""new_date_rel"": ""mes que vem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_018,agenda,easy,absolute_date,True,0.6667,True,1.606,"{
+  ""event"": ""Prova final"",
+  ""date"": ""28/06"",
+  ""time"": ""08h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_019,agenda,medium,recurrence,True,0.5,True,1.232,"{
+  ""event"": ""O relatório é enviado"",
+  ""recurrence_day"": ""10""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_020,agenda,hard,duration,True,1.0,True,1.758,"{
+  ""event"": ""Férias"",
+  ""start_date"": ""15 de dezembro"",
+  ""end_date"": ""5 de janeiro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_021,financas_ficticias,easy,relative_date,True,1.0,True,1.278,"{
+  ""bill"": ""A fatura"",
+  ""due_date_rel"": ""vence amanhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_022,financas_ficticias,easy,absolute_date,True,1.0,True,1.558,"{
+  ""bill"": ""IPVA"",
+  ""payment_date"": ""20 de janeiro"",
+  ""status"": ""pago""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_023,financas_ficticias,medium,duration,True,1.0,True,1.491,"{
+  ""discount_pct"": ""10"",
+  ""duration_days"": ""30"",
+  ""start_rel"": ""hoje""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_024,financas_ficticias,medium,recurrence,True,0.6667,True,2.015,"{
+  ""bill"": ""A assinatura é cobrada todo mês"",
+  ""recurrence"": ""todo mês"",
+  ""recurrence_day"": ""15""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_025,financas_ficticias,hard,ambiguous,True,0.3333,True,1.45,"{
+  ""action"": ""pagar"",
+  ""when"": ""no início do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_026,financas_ficticias,medium,relative_date,True,0.5,True,1.813,"{
+  ""statement_closed_rel"": ""O extrato fechou há três dias"",
+  ""due_date_rel"": ""vencimento cai na próxima segunda""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_027,financas_ficticias,hard,temporal_coref,True,0.6667,True,2.542,"{
+  ""request_rel"": ""O reembolso pedido na semana passada"",
+  ""approval_rel"": ""que saiu ontem"",
+  ""payout_rel"": ""só cai cinco dias úteis depois""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_028,financas_ficticias,easy,duration,True,1.0,True,1.505,"{
+  ""action"": ""Parcelar"",
+  ""installments"": ""12"",
+  ""duration_months"": ""12""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_029,financas_ficticias,medium,absolute_date,True,1.0,True,1.458,"{
+  ""bill"": ""O vencimento da conta de luz"",
+  ""due_date"": ""10/04""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_030,financas_ficticias,hard,ambiguous,True,0.0,True,1.609,"{
+  ""event"": ""O gerente disse que o crédito entra 'em breve'"",
+  ""when"": """",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_031,financas_ficticias,medium,recurrence,True,0.0,True,1.358,"{
+  ""event"": ""O salário cai todo último dia útil do mês."",
+  ""recurrence"": """"
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_032,financas_ficticias,easy,relative_date,True,0.5,True,1.156,"{
+  ""advance"": ""Antecipei"",
+  ""new_date_rel"": ""para hoje""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_033,financas_ficticias,hard,temporal_coref,True,0.5,True,2.129,"{
+  ""debt"": ""A dívida era de janeiro"",
+  ""new_date_rel"": ""mas ela foi renegociada para o mesmo mês do ano que vem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_034,financas_ficticias,medium,duration,True,1.0,True,1.715,"{
+  ""event"": ""O empréstimo tem carência de 90 dias."",
+  ""grace_period_days"": 90
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_035,financas_ficticias,easy,absolute_date,True,0.6667,True,1.605,"{
+  ""payment_method"": ""pix"",
+  ""date"": ""25/12"",
+  ""time"": ""08h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_036,financas_ficticias,hard,relative_date,True,1.0,True,1.632,"{
+  ""issued_rel"": ""Boleto emitido na segunda passada"",
+  ""due_date_rel"": ""sexta desta semana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_037,financas_ficticias,medium,ambiguous,True,0.3333,True,1.867,"{
+  ""discount"": ""O desconto vale até o fim do mês"",
+  ""valid_until"": ""mais ou menos"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_038,financas_ficticias,easy,recurrence,True,0.5,True,1.227,"{
+  ""event"": ""Desconto em folha"",
+  ""recurrence"": ""todo mês""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_039,financas_ficticias,medium,temporal_coref,True,0.5,True,1.396,"{
+  ""invoice_march_due"": ""ontem"",
+  ""invoice_april_due"": ""mes que vem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_040,financas_ficticias,hard,duration,True,0.3333,True,1.892,"{
+  ""event"": ""O fundo rendeu por 6 meses seguidos"",
+  ""duration_months"": ""6"",
+  ""status"": ""cair""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_041,compras,easy,relative_date,True,0.5,True,1.016,"{
+  ""event"": ""Pedido"",
+  ""arrival_rel"": ""Amanhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_042,compras,easy,absolute_date,True,1.0,True,1.127,"{
+  ""event"": ""promoção"",
+  ""date"": ""15/11""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_043,compras,medium,duration,True,1.0,True,1.377,"{
+  ""extended_months"": ""12"",
+  ""starts_after"": ""garantia de fábrica""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_044,compras,medium,recurrence,True,0.5,True,1.395,"{
+  ""event"": ""O mercado entrega toda sexta-feira."",
+  ""recurrence"": ""Toda sexta-feira""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_045,compras,hard,ambiguous,True,0.3333,True,1.243,"{
+  ""event"": ""venda"",
+  ""when"": ""logo"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_046,compras,medium,relative_date,True,0.0,True,1.492,"{
+  ""coupon_status"": ""Ocupado"",
+  ""expired_at"": ""ontem às 23h59""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_047,compras,hard,temporal_coref,True,0.6667,True,1.438,"{
+  ""item"": ""TV"",
+  ""purchase_day"": ""segunda"",
+  ""arrival_rel"": ""três dias""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_048,compras,easy,duration,True,1.0,True,0.653,"{
+  ""shipping_max_business_days"": ""5""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_049,compras,medium,absolute_date,True,0.5,True,1.196,"{
+  ""event"": ""Previação"",
+  ""start_date"": ""01/09""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_050,compras,hard,ambiguous,True,0.6667,True,1.503,"{
+  ""event"": ""prazo de troca"",
+  ""deadline"": ""alguns dias"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_051,compras,medium,recurrence,True,1.0,True,1.346,"{
+  ""event"": ""Assinatura da cesta básica"",
+  ""recurrence_day"": ""20""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_052,compras,easy,relative_date,True,0.5,True,1.374,"{
+  ""event"": ""A entrega foi adiada"",
+  ""new_date_rel"": ""de amanhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_053,compras,hard,temporal_coref,True,0.3333,True,1.818,"{
+  ""item"": ""O tênis"",
+  ""promo_rel"": ""em promoção"",
+  ""price_back_rel"": ""voltou ao preço normal""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_054,compras,medium,duration,True,1.0,True,1.057,"{
+  ""event"": ""O teste grátis"",
+  ""duration_days"": ""7""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_055,compras,easy,absolute_date,True,0.0,True,1.668,"{
+  ""action"": ""Retirar"",
+  ""deadline"": ""na loja até 30/06 às 20h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_056,compras,hard,relative_date,True,0.3333,True,2.397,"{
+  ""event"": ""A oferta que valia até ontem foi prorrogada para a próxima sexta."",
+  ""original_end_rel"": ""vali"",
+  ""new_end_rel"": ""sexta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_057,compras,medium,ambiguous,True,0.6667,True,1.797,"{
+  ""event"": ""O vendedor disse que entrega no fim da semana."",
+  ""when"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_058,compras,easy,recurrence,True,1.0,True,1.201,"{
+  ""event"": ""Feira de ofertas"",
+  ""recurrence"": ""Toda segunda""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_059,compras,medium,temporal_coref,True,1.0,True,1.655,"{
+  ""payment_rel"": ""Boleto paguei anteontem"",
+  ""shipping_rel"": ""Produto entregue no dia seguinte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_060,compras,hard,duration,True,0.5,True,1.85,"{
+  ""event"": ""O produto ficou 45 dias em trânsito antes de chegar."",
+  ""transit_days"": ""45""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_061,suporte_tecnico,easy,relative_date,True,0.5,True,1.297,"{
+  ""event"": ""O erro começou ontem à noite."",
+  ""start_rel"": ""ontem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_062,suporte_tecnico,easy,absolute_date,True,0.6667,True,1.979,"{
+  ""event"": ""manutenção"",
+  ""date"": ""08/02"",
+  ""window"": ""das 02h às 04h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_063,suporte_tecnico,medium,duration,True,1.0,True,1.427,"{
+  ""asset"": ""O certificado SSL expira em 7 dias."",
+  ""expires_in_days"": ""7""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_064,suporte_tecnico,medium,recurrence,True,0.3333,True,1.683,"{
+  ""event"": ""backup"",
+  ""recurrence"": ""todas as vezes"",
+  ""time"": ""às 03h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_065,suporte_tecnico,hard,ambiguous,True,0.3333,True,1.435,"{
+  ""event"": ""O sistema volta"",
+  ""when"": ""'em instantes'"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_066,suporte_tecnico,medium,relative_date,True,0.0,True,1.284,"{
+  ""incident_start_rel"": ""última hora"",
+  ""trigger_event"": ""atualização""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_067,suporte_tecnico,hard,temporal_coref,True,0.3333,True,1.453,"{
+  ""device"": ""n/a"",
+  ""down_day"": ""segunda"",
+  ""back_rel"": ""terça""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_068,suporte_tecnico,easy,recurrence,True,0.5,True,1.101,"{
+  ""event"": ""senha expira"",
+  ""recurrence_days"": 90
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_069,suporte_tecnico,medium,absolute_date,True,1.0,True,1.403,"{
+  ""ticket_opened"": ""03/03"",
+  ""ticket_closed"": ""05/03""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_070,suporte_tecnico,hard,ambiguous,True,0.6667,True,1.258,"{
+  ""event"": ""deploy"",
+  ""when"": ""em breve"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_071,suporte_tecnico,medium,recurrence,True,0.5,True,2.206,"{
+  ""event"": ""A limpeza de logs acontece toda primeira segunda do mês."",
+  ""recurrence"": ""Todas as primeiras segundas-feiras do mês""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_072,suporte_tecnico,easy,relative_date,True,0.5,True,1.228,"{
+  ""event"": ""alerta disparou"",
+  ""triggered_rel"": ""10 minutos""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_073,suporte_tecnico,hard,temporal_coref,True,1.0,True,3.039,"{
+  ""device"": ""roteador"",
+  ""action"": ""reiniciar"",
+  ""when"": ""hoje"",
+  ""fallback_condition"": ""travar de novo amanhã no mesmo horário"",
+  ""fallback_action"": ""trocar o aparelho""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_074,suporte_tecnico,medium,duration,True,1.0,True,1.223,"{
+  ""event"": ""A janela de manutenção"",
+  ""duration_hours"": ""2""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_075,suporte_tecnico,easy,absolute_date,True,0.6667,True,1.64,"{
+  ""event"": ""A atualização"",
+  ""date"": ""20/12"",
+  ""time"": ""22h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_076,suporte_tecnico,hard,relative_date,True,1.0,True,1.785,"{
+  ""failed_backup_rel"": ""O backup de ontem falhou"",
+  ""next_run_rel"": ""o próximo roda daqui a 6 horas""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_077,suporte_tecnico,medium,ambiguous,True,0.3333,True,1.876,"{
+  ""event"": ""O suporte"",
+  ""sla"": ""até 24 horas úteis, aproximadamente"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_078,suporte_tecnico,easy,recurrence,True,0.6667,True,1.977,"{
+  ""event"": ""Verificação de disco"",
+  ""recurrence"": ""toda sexta às 23h"",
+  ""time"": ""23h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_079,suporte_tecnico,medium,temporal_coref,True,0.6667,True,1.779,"{
+  ""ticket_opened"": ""terça"",
+  ""escalated_rel"": ""aberto"",
+  ""escalated_to"": ""nível 2""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_080,suporte_tecnico,hard,duration,True,0.6667,True,1.879,"{
+  ""device"": ""servidor"",
+  ""downtime"": ""3 horas e 20 minutos"",
+  ""downtime_minutes"": 20
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_081,logistica,easy,relative_date,True,1.0,True,1.104,"{
+  ""item"": ""O pacote"",
+  ""arrival_rel"": ""amanhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_082,logistica,easy,absolute_date,True,0.6667,True,1.566,"{
+  ""event"": ""coleta"",
+  ""date"": ""14/05"",
+  ""time"": ""08h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_083,logistica,medium,duration,True,1.0,True,1.168,"{
+  ""shipping_min_business_days"": ""2"",
+  ""shipping_max_business_days"": ""4""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_084,logistica,medium,recurrence,True,0.5,True,1.569,"{
+  ""event"": ""O caminhão sai"",
+  ""recurrence"": ""toda segunda, quarta e sexta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_085,logistica,hard,ambiguous,True,0.6667,True,1.586,"{
+  ""event"": ""A entrega chega"",
+  ""when"": ""'por esses dias'"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_086,logistica,medium,relative_date,True,0.0,True,1.12,"{
+  ""pickup_rel"": ""coleta"",
+  ""boarding_rel"": ""embarque""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_087,logistica,hard,temporal_coref,True,0.6667,True,1.516,"{
+  ""item"": ""A carga"",
+  ""departure_day"": ""segunda"",
+  ""arrival_rel"": ""três dias""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_088,logistica,easy,duration,True,1.0,True,1.11,"{
+  ""event"": ""Descarregamento"",
+  ""duration_minutes"": ""40""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_089,logistica,medium,absolute_date,True,0.5,True,1.299,"{
+  ""event"": ""O navio atraca"",
+  ""date"": ""22/07""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_090,logistica,hard,ambiguous,True,0.6667,True,1.483,"{
+  ""event"": ""prazo"",
+  ""when"": ""no final do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_091,logistica,medium,recurrence,True,0.3333,True,2.139,"{
+  ""event"": ""Entregas no centro"",
+  ""recurrence"": ""todas as vezes do dia útil às 10h"",
+  ""time"": ""10h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_092,logistica,easy,relative_date,True,1.0,True,0.642,"{
+  ""eta_minutes"": ""40""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_093,logistica,hard,temporal_coref,True,1.0,True,1.806,"{
+  ""item"": ""O contêiner"",
+  ""released_rel"": ""ontem"",
+  ""boarding_rel"": ""no mesmo dia da semana que vem""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_094,logistica,medium,duration,True,0.5,True,1.157,"{
+  ""event"": ""Armazenamento cobrado"",
+  ""storage_days"": 12
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_095,logistica,easy,absolute_date,True,0.3333,True,1.606,"{
+  ""event"": ""Vistoria"",
+  ""date"": ""30/09"",
+  ""time"": ""09h""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_096,logistica,hard,relative_date,True,0.5,True,1.351,"{
+  ""original_due"": ""sexta passada"",
+  ""extension"": ""dois dias úteis""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_097,logistica,medium,ambiguous,True,0.3333,True,1.549,"{
+  ""event"": ""previsão"",
+  ""when"": ""na próxima semana, provavelmente"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_098,logistica,easy,recurrence,True,1.0,True,1.357,"{
+  ""event"": ""Rota de coleta semanal"",
+  ""recurrence"": ""toda quinta""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_099,logistica,medium,temporal_coref,True,0.6667,True,2.17,"{
+  ""event"": ""O pedido"",
+  ""departure_rel"": ""saiu para entrega hoje cedo"",
+  ""arrival_rel"": ""deve chegar no dia seguinte pela manhã""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_100,logistica,hard,duration,True,1.0,True,1.417,"{
+  ""event"": ""Viagem"",
+  ""duration_hours"": ""8"",
+  ""stop_minutes"": ""30""
+}"
+google/gemma-2-2b-it,2B,ptbr_001,agenda,easy,relative_date,True,0.6667,True,1.756,"{""event"": ""Reunião com a equipe"", ""day"": ""amanhã"", ""time"": ""10h""} 
+"
+google/gemma-2-2b-it,2B,ptbr_002,agenda,easy,absolute_date,True,0.6667,True,1.953,"```json
+{""event"": ""Agende dentista"", ""date"": ""12 de março"", ""time"": ""09h30""}
+```"
+google/gemma-2-2b-it,2B,ptbr_003,agenda,medium,relative_date,True,1.0,True,3.17,"```json
+{""event"": ""A vistoria estava marcada para anteontem, mas foi adiada para depois de amanhã."", ""original_date_rel"": ""anteontem"", ""new_date_rel"": ""depois de amanhã""}
+```"
+google/gemma-2-2b-it,2B,ptbr_004,agenda,medium,duration,True,1.0,True,2.182,"```json
+{""event"": ""workshop"", ""duration_days"": ""3"", ""start_day"": ""segunda"", ""end_day"": ""quarta""}
+```"
+google/gemma-2-2b-it,2B,ptbr_005,agenda,hard,ambiguous,True,0.6667,True,1.49,"```json
+{""event"": ""apresentação"", ""day"": ""sexta"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_006,agenda,medium,recurrence,True,0.6667,True,2.088,"```json
+{""event"": ""Reunião de alinhamento"", ""recurrence"": ""toda segunda-feira"", ""time"": ""09h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_007,agenda,hard,temporal_coref,True,0.6667,True,3.108,"```json
+{""event"": ""A entrega era para ontem, mas o cliente pediu para passar para o mesmo dia da próxima semana."", ""original_date_rel"": ""ontem"", ""new_date_rel"": ""próxima semana""}
+```"
+google/gemma-2-2b-it,2B,ptbr_008,agenda,easy,duration,True,1.0,True,1.668,"{""event"": ""curso"", ""start_date"": ""5 de maio"", ""end_date"": ""9 de maio""} 
+"
+google/gemma-2-2b-it,2B,ptbr_009,agenda,medium,absolute_date,True,0.75,True,2.101,"```json
+{""event"": ""assembleia"", ""day"": ""20"", ""time"": ""19h"", ""location"": ""salão principal""}
+```"
+google/gemma-2-2b-it,2B,ptbr_010,agenda,hard,relative_date,True,1.0,True,2.997,"```json
+{""past_planned"": ""O simulado marcado para a sexta retrasada só aconteceu ontem;"", ""actual_date_rel"": ""ontem"", ""next_date_rel"": ""o último dia do mês""}
+```"
+google/gemma-2-2b-it,2B,ptbr_011,agenda,medium,ambiguous,True,0.3333,True,2.133,"```json
+{""event"": ""Vamos nos encontrar no fim do mês, pode ser?"", ""when"": ""no fim do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_012,agenda,easy,recurrence,True,0.6667,True,1.715,"{""event"": ""Aula de inglês"", ""recurrence"": ""toda terça e quinta"", ""time"": ""18h""} 
+"
+google/gemma-2-2b-it,2B,ptbr_013,agenda,hard,temporal_coref,True,1.0,True,2.075,"```json
+{""event"": ""consulta remarcada"", ""original_day"": ""segunda"", ""new_date_rel"": ""três dias depois""}
+```"
+google/gemma-2-2b-it,2B,ptbr_014,agenda,medium,duration,True,0.5,True,3.514,"```json
+{""event"": ""O plantão dura 12 horas, das 19h às 07h."", ""duration_hours"": ""12"", ""start_time"": ""19h"", ""end_time"": ""07h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_015,agenda,easy,relative_date,True,0.5,True,1.121,"{""event"": ""o aniversário da firma"", ""day"": ""sexta""} 
+"
+google/gemma-2-2b-it,2B,ptbr_016,agenda,hard,ambiguous,True,0.3333,True,1.891,"```json
+{""action"": ""Me liga quando chegar"", ""when"": ""no começo da semana que vem"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_017,agenda,medium,temporal_coref,True,0.6667,True,3.188,"```json
+{""event"": ""O prazo era hoje, mas a diretora estendeu para a mesma data do mês que vem."", ""original_date_rel"": ""hoje"", ""new_date_rel"": ""data do mês que vem""}
+```"
+google/gemma-2-2b-it,2B,ptbr_018,agenda,easy,absolute_date,True,0.6667,True,1.832,"```json
+{""event"": ""Prova final"", ""date"": ""28/06"", ""time"": ""08h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_019,agenda,medium,recurrence,True,0.5,True,1.479,"{""event"": ""O relatório é enviado todo dia 10."", ""recurrence_day"": ""10""}"
+google/gemma-2-2b-it,2B,ptbr_020,agenda,hard,duration,True,1.0,True,1.992,"```json
+{""event"": ""Férias"", ""start_date"": ""15 de dezembro"", ""end_date"": ""5 de janeiro""}
+```"
+google/gemma-2-2b-it,2B,ptbr_021,financas_ficticias,easy,relative_date,True,1.0,True,1.587,"```json
+{""bill"": ""A fatura vence amanhã."", ""due_date_rel"": ""amanhã""}
+```"
+google/gemma-2-2b-it,2B,ptbr_022,financas_ficticias,easy,absolute_date,True,0.6667,True,2.069,"```json
+{""bill"": ""Paguei o IPVA"", ""payment_date"": ""20 de janeiro"", ""status"": ""pagamento""}
+```"
+google/gemma-2-2b-it,2B,ptbr_023,financas_ficticias,medium,duration,True,1.0,True,1.779,"{""discount_pct"": ""10"", ""duration_days"": ""30"", ""start_rel"": ""hoje""} 
+"
+google/gemma-2-2b-it,2B,ptbr_024,financas_ficticias,medium,recurrence,True,0.6667,True,2.435,"```json
+{""bill"": ""A assinatura é cobrada todo mês no dia 15."", ""recurrence"": ""todo mês"", ""recurrence_day"": 15}
+```"
+google/gemma-2-2b-it,2B,ptbr_025,financas_ficticias,hard,ambiguous,True,0.6667,True,1.58,"```json
+{""action"": ""pagar"", ""when"": ""no começo do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_026,financas_ficticias,medium,relative_date,True,0.5,True,1.872,"{""statement_closed_rel"": ""O extrato fechou há três dias"", ""due_date_rel"": ""na próxima segunda""} 
+"
+google/gemma-2-2b-it,2B,ptbr_027,financas_ficticias,hard,temporal_coref,True,0.6667,True,3.315,"```json
+{""request_rel"": ""O reembolso pedido na semana passada só cai cinco dias úteis depois da aprovação, que saiu ontem."", ""approval_rel"": ""que saiu ontem."", ""payout_rel"": ""cinco dias úteis depois d"
+google/gemma-2-2b-it,2B,ptbr_028,financas_ficticias,easy,duration,True,0.3333,True,1.751,"{""action"": ""Parcele em 12 vezes."", ""installments"": ""12"", ""duration_months"": ""0""}"
+google/gemma-2-2b-it,2B,ptbr_029,financas_ficticias,medium,absolute_date,True,1.0,True,1.895,"{""bill"": ""O vencimento da conta de luz é 10/04."", ""due_date"": ""10/04""}"
+google/gemma-2-2b-it,2B,ptbr_030,financas_ficticias,hard,ambiguous,True,0.3333,True,2.071,"```json
+{""event"": ""O gerente disse que o crédito entra 'em breve'."", ""when"": ""em breve"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_031,financas_ficticias,medium,recurrence,True,0.0,True,1.587,"{""event"": ""O salário cai todo último dia útil do mês."", ""recurrence"": ""Último dia útil do mês""}"
+google/gemma-2-2b-it,2B,ptbr_032,financas_ficticias,easy,relative_date,True,0.5,True,1.829,"```json
+{""advance"": ""Antecipei a parcela de dezembro para hoje."", ""new_date_rel"": ""dezembro""}
+```"
+google/gemma-2-2b-it,2B,ptbr_033,financas_ficticias,hard,temporal_coref,True,0.0,True,2.833,"```json
+{""debt"": ""A dívida era de janeiro, mas ela foi renegociada para o mesmo mês do ano que vem."", ""new_date_rel"": ""janeiro do ano que vem""}
+```"
+google/gemma-2-2b-it,2B,ptbr_034,financas_ficticias,medium,duration,True,1.0,True,1.817,"{""event"": ""O empréstimo tem carência de 90 dias."", ""grace_period_days"": 90} 
+"
+google/gemma-2-2b-it,2B,ptbr_035,financas_ficticias,easy,absolute_date,True,0.6667,True,1.886,"```json
+{""payment_method"": ""pix"", ""date"": ""25/12"", ""time"": ""08h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_036,financas_ficticias,hard,relative_date,True,1.0,True,1.327,"{""issued_rel"": ""segunda passada"", ""due_date_rel"": ""sexta desta semana""}"
+google/gemma-2-2b-it,2B,ptbr_037,financas_ficticias,medium,ambiguous,True,0.6667,True,2.121,"```json
+{""discount"": ""O desconto vale até o fim do mês"", ""valid_until"": ""o fim do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_038,financas_ficticias,easy,recurrence,True,0.5,True,1.179,"{""event"": ""Desconto em folha todo mês."", ""recurrence"": ""todo mês""}"
+google/gemma-2-2b-it,2B,ptbr_039,financas_ficticias,medium,temporal_coref,True,0.0,True,1.346,"{""invoice_march_due"": ""março"", ""invoice_april_due"": ""abril""}"
+google/gemma-2-2b-it,2B,ptbr_040,financas_ficticias,hard,duration,True,0.3333,True,2.229,"```json
+{""event"": ""O fundo rendeu por 6 meses seguidos antes de cair."", ""duration_months"": ""6"", ""status"": ""cair""}
+```"
+google/gemma-2-2b-it,2B,ptbr_041,compras,easy,relative_date,True,0.5,True,1.406,"```json
+{""event"": ""O pedido chega amanhã."", ""arrival_rel"": ""amanhã""}
+```"
+google/gemma-2-2b-it,2B,ptbr_042,compras,easy,absolute_date,True,1.0,True,1.666,"{""event"": ""A promoção é só no dia 15/11."", ""date"": ""15/11""}"
+google/gemma-2-2b-it,2B,ptbr_043,compras,medium,duration,True,1.0,True,1.245,"{""extended_months"": ""12"", ""starts_after"": ""garantia de fábrica""}"
+google/gemma-2-2b-it,2B,ptbr_044,compras,medium,recurrence,True,0.0,True,1.235,"{""event"": ""O mercado entrega toda sexta-feira."", ""recurrence"": ""semanalmente""}"
+google/gemma-2-2b-it,2B,ptbr_045,compras,hard,ambiguous,True,0.0,True,1.981,"```json
+{""event"": ""Chega 'logo', segundo o vendedor."", ""when"": ""segundo o vendedor."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_046,compras,medium,relative_date,True,0.0,True,1.758,"{""coupon_status"": ""expirou"", ""expired_at"": ""ontem às 23h59""} 
+"
+google/gemma-2-2b-it,2B,ptbr_047,compras,hard,temporal_coref,True,1.0,True,1.827,"```json
+{""item"": ""TV"", ""purchase_day"": ""segunda"", ""arrival_rel"": ""três dias depois""}
+```"
+google/gemma-2-2b-it,2B,ptbr_048,compras,easy,duration,True,1.0,True,0.772,"{""shipping_max_business_days"": ""5""}"
+google/gemma-2-2b-it,2B,ptbr_049,compras,medium,absolute_date,True,1.0,True,1.742,"{""event"": ""A pré-venda começa em 01/09."", ""start_date"": ""01/09""}"
+google/gemma-2-2b-it,2B,ptbr_050,compras,hard,ambiguous,True,1.0,True,1.499,"```json
+{""event"": ""troca"", ""deadline"": ""alguns dias"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_051,compras,medium,recurrence,True,1.0,True,1.604,"{""event"": ""Assinatura da cesta básica todo dia 20"", ""recurrence_day"": ""20""}"
+google/gemma-2-2b-it,2B,ptbr_052,compras,easy,relative_date,True,1.0,True,1.692,"{""event"": ""A entrega foi adiada para depois de amanhã."", ""new_date_rel"": ""depois de amanhã""}"
+google/gemma-2-2b-it,2B,ptbr_053,compras,hard,temporal_coref,True,0.3333,True,1.928,"```json
+{""item"": ""tênis"", ""promo_rel"": ""promoção"", ""price_back_rel"": ""R$ normal""}
+```"
+google/gemma-2-2b-it,2B,ptbr_054,compras,medium,duration,True,1.0,True,1.33,"{""event"": ""O teste grátis dura 7 dias."", ""duration_days"": 7} 
+"
+google/gemma-2-2b-it,2B,ptbr_055,compras,easy,absolute_date,True,0.5,True,2.186,"{""action"": ""Retirar na loja até 30/06 às 20h."", ""deadline"": ""30/06 às 20h""}"
+google/gemma-2-2b-it,2B,ptbr_056,compras,hard,relative_date,True,1.0,True,2.912,"```json
+{""event"": ""A oferta que valia até ontem foi prorrogada para a próxima sexta."", ""original_end_rel"": ""até ontem"", ""new_end_rel"": ""a próxima sexta""}
+```"
+google/gemma-2-2b-it,2B,ptbr_057,compras,medium,ambiguous,True,0.6667,True,2.037,"```json
+{""event"": ""O vendedor disse que entrega no fim da semana."", ""when"": ""fim da semana"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_058,compras,easy,recurrence,True,0.5,True,1.244,"{""event"": ""Toda segunda tem feira de ofertas."", ""recurrence"": ""segunda-feira""}"
+google/gemma-2-2b-it,2B,ptbr_059,compras,medium,temporal_coref,True,1.0,True,2.084,"```json
+{""payment_rel"": ""Paguei o boleto anteontem"", ""shipping_rel"": ""o produto saiu para entrega no dia seguinte""}
+```"
+google/gemma-2-2b-it,2B,ptbr_060,compras,hard,duration,True,0.5,True,1.567,"{""event"": ""O produto ficou 45 dias em trânsito antes de chegar."", ""transit_days"": ""45""}"
+google/gemma-2-2b-it,2B,ptbr_061,suporte_tecnico,easy,relative_date,True,1.0,True,1.363,"{""event"": ""O erro começou ontem à noite."", ""start_rel"": ""ontem à noite""}"
+google/gemma-2-2b-it,2B,ptbr_062,suporte_tecnico,easy,absolute_date,True,0.6667,True,2.17,"```json
+{""event"": ""Manutenção"", ""date"": ""08/02"", ""window"": ""02h às 04h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_063,suporte_tecnico,medium,duration,True,1.0,True,1.635,"{""asset"": ""O certificado SSL expira em 7 dias."", ""expires_in_days"": 7} 
+"
+google/gemma-2-2b-it,2B,ptbr_064,suporte_tecnico,medium,recurrence,True,0.6667,True,1.84,"```json
+{""event"": ""Backup roda todo dia"", ""recurrence"": ""todo dia"", ""time"": ""03h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_065,suporte_tecnico,hard,ambiguous,True,0.3333,True,1.988,"```json
+{""event"": ""O sistema volta 'em instantes'."", ""when"": ""em instantes"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_066,suporte_tecnico,medium,relative_date,True,0.0,True,2.338,"{""incident_start_rel"": ""O incidente começou há duas horas, logo após a atualização das 14h."", ""trigger_event"": ""atualização das 14h""}"
+google/gemma-2-2b-it,2B,ptbr_067,suporte_tecnico,hard,temporal_coref,True,1.0,True,1.915,"```json
+{""device"": ""servidor"", ""down_day"": ""segunda"", ""back_rel"": ""no mesmo horário de terça""}
+```"
+google/gemma-2-2b-it,2B,ptbr_068,suporte_tecnico,easy,recurrence,True,0.5,True,1.653,"{""event"": ""A senha expira a cada 90 dias."", ""recurrence_days"": ""90""} 
+"
+google/gemma-2-2b-it,2B,ptbr_069,suporte_tecnico,medium,absolute_date,True,1.0,True,1.555,"{""ticket_opened"": ""03/03"", ""ticket_closed"": ""05/03""} 
+"
+google/gemma-2-2b-it,2B,ptbr_070,suporte_tecnico,hard,ambiguous,True,1.0,True,1.843,"```json
+{""event"": ""deploy vai 'em breve', sem previsão."", ""when"": ""em breve"", ""ambiguous"": ""true""}
+```"
+google/gemma-2-2b-it,2B,ptbr_071,suporte_tecnico,medium,recurrence,True,0.5,True,1.677,"{""event"": ""A limpeza de logs acontece toda primeira segunda do mês."", ""recurrence"": ""primeira segunda do mês""} 
+"
+google/gemma-2-2b-it,2B,ptbr_072,suporte_tecnico,easy,relative_date,True,0.5,True,1.733,"```json
+{""event"": ""O alerta disparou há 10 minutos."", ""triggered_rel"": ""10 minutos""}
+```"
+google/gemma-2-2b-it,2B,ptbr_073,suporte_tecnico,hard,temporal_coref,True,0.8,True,2.974,"```json
+{""device"": ""roteador"", ""action"": ""reiniciar"", ""when"": ""hoje"", ""fallback_condition"": ""amanhã no mesmo horário"", ""fallback_action"": ""trocar o aparelho""}
+```"
+google/gemma-2-2b-it,2B,ptbr_074,suporte_tecnico,medium,duration,True,1.0,True,1.281,"{""event"": ""A janela de manutenção dura 2 horas."", ""duration_hours"": ""2""}"
+google/gemma-2-2b-it,2B,ptbr_075,suporte_tecnico,easy,absolute_date,True,0.6667,True,1.81,"```json
+{""event"": ""A atualização"", ""date"": ""20/12"", ""time"": ""22h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_076,suporte_tecnico,hard,relative_date,True,1.0,True,2.215,"```json
+{""failed_backup_rel"": ""O backup de ontem falhou"", ""next_run_rel"": ""o próximo roda daqui a 6 horas""}
+```"
+google/gemma-2-2b-it,2B,ptbr_077,suporte_tecnico,medium,ambiguous,True,0.3333,True,2.571,"```json
+{""event"": ""O suporte responde em 'até 24 horas úteis, aproximadamente'."", ""sla"": ""até 24 horas úteis, aproximadamente"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_078,suporte_tecnico,easy,recurrence,True,0.6667,True,2.138,"```json
+{""event"": ""Verificação de disco"", ""recurrence"": ""toda sexta às 23h"", ""time"": ""23h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_079,suporte_tecnico,medium,temporal_coref,True,1.0,True,2.438,"```json
+{""ticket_opened"": ""O chamado foi aberto na terça"", ""escalated_rel"": ""no dia seguinte"", ""escalated_to"": ""o nível 2""}
+```"
+google/gemma-2-2b-it,2B,ptbr_080,suporte_tecnico,hard,duration,True,1.0,True,2.169,"```json
+{""device"": ""servidor"", ""downtime"": ""3 horas e 20 minutos"", ""downtime_minutes"": 200}
+```"
+google/gemma-2-2b-it,2B,ptbr_081,logistica,easy,relative_date,True,1.0,True,1.106,"{""item"": ""O pacote chega amanhã."", ""arrival_rel"": ""amanhã""}"
+google/gemma-2-2b-it,2B,ptbr_082,logistica,easy,absolute_date,True,0.6667,True,1.819,"```json
+{""event"": ""Coleta"", ""date"": ""14/05"", ""time"": ""08h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_083,logistica,medium,duration,True,1.0,True,1.605,"{""shipping_min_business_days"": ""2"", ""shipping_max_business_days"": ""4""} 
+"
+google/gemma-2-2b-it,2B,ptbr_084,logistica,medium,recurrence,True,0.0,True,1.552,"{""event"": ""O caminhão sai toda segunda, quarta e sexta."", ""recurrence"": ""segunda, quarta e sexta""}"
+google/gemma-2-2b-it,2B,ptbr_085,logistica,hard,ambiguous,True,0.6667,True,1.906,"```json
+{""event"": ""A entrega chega 'por esses dias'."", ""when"": ""por esses dias"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_086,logistica,medium,relative_date,True,1.0,True,1.671,"{""pickup_rel"": ""A coleta foi feita anteontem"", ""boarding_rel"": ""o embarque ocorre amanhã""} 
+"
+google/gemma-2-2b-it,2B,ptbr_087,logistica,hard,temporal_coref,True,1.0,True,2.421,"```json
+{""item"": ""A carga saiu na segunda e chegou ao destino três dias depois."", ""departure_day"": ""segunda"", ""arrival_rel"": ""três dias depois""}
+```"
+google/gemma-2-2b-it,2B,ptbr_088,logistica,easy,duration,True,1.0,True,1.491,"{""event"": ""O descarregamento leva 40 minutos."", ""duration_minutes"": 40} 
+"
+google/gemma-2-2b-it,2B,ptbr_089,logistica,medium,absolute_date,True,0.5,True,1.249,"{""event"": ""O navio atraca"", ""date"": ""22/07""}"
+google/gemma-2-2b-it,2B,ptbr_090,logistica,hard,ambiguous,True,0.6667,True,1.914,"```json
+{""event"": ""prazo"", ""when"": ""no final do mês, se tudo der certo"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_091,logistica,medium,recurrence,True,0.6667,True,2.028,"```json
+{""event"": ""Entregas no centro todo dia útil"", ""recurrence"": ""todo dia útil"", ""time"": ""10h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_092,logistica,easy,relative_date,True,1.0,True,0.589,"{""eta_minutes"": ""40""}"
+google/gemma-2-2b-it,2B,ptbr_093,logistica,hard,temporal_coref,True,1.0,True,2.995,"```json
+{""item"": ""O contêiner foi liberado ontem e embarca no mesmo dia da semana que vem."", ""released_rel"": ""ontem"", ""boarding_rel"": ""no mesmo dia da semana que vem""}
+```"
+google/gemma-2-2b-it,2B,ptbr_094,logistica,medium,duration,True,1.0,True,2.044,"{""event"": ""A armazenagem é cobrada por dia, e a carga ficou 12 dias no galpão."", ""storage_days"": ""12""}"
+google/gemma-2-2b-it,2B,ptbr_095,logistica,easy,absolute_date,True,0.6667,True,2.01,"```json
+{""event"": ""vistoria do galpão"", ""date"": ""30/09"", ""time"": ""09h""}
+```"
+google/gemma-2-2b-it,2B,ptbr_096,logistica,hard,relative_date,True,0.5,True,1.117,"{""original_due"": ""sexta passada"", ""extension"": ""dois dias úteis""}"
+google/gemma-2-2b-it,2B,ptbr_097,logistica,medium,ambiguous,True,1.0,True,1.584,"```json
+{""event"": ""entrega"", ""when"": ""na próxima semana, provavelmente"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_098,logistica,easy,recurrence,True,1.0,True,1.082,"{""event"": ""Rota de coleta semanal"", ""recurrence"": ""toda quinta""}"
+google/gemma-2-2b-it,2B,ptbr_099,logistica,medium,temporal_coref,True,0.3333,True,2.625,"```json
+{""event"": ""O pedido saiu para entrega hoje cedo e deve chegar no dia seguinte pela manhã."", ""departure_rel"": ""Hoje cedo"", ""arrival_rel"": ""pela manhã""}
+```"
+google/gemma-2-2b-it,2B,ptbr_100,logistica,hard,duration,True,1.0,True,2.31,"{""event"": ""A viagem dura 8 horas, com parada de 30 minutos no meio."", ""duration_hours"": ""8"", ""stop_minutes"": ""30""}"
