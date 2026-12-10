@@ -1,0 +1,101 @@
+id,domain,difficulty,phenomenon,text_ptbr,expected_json,notes
+ptbr_001,agenda,easy,relative_date,Reunião com a equipe amanhã às 10h.,"{""event"": ""reunião com a equipe"", ""day"": ""amanhã"", ""time"": ""10:00""}",Data relativa simples.
+ptbr_002,agenda,easy,absolute_date,Agende dentista para 12 de março às 09h30.,"{""event"": ""dentista"", ""date"": ""12 de março"", ""time"": ""09:30""}",Data absoluta direta.
+ptbr_003,agenda,medium,relative_date,"A vistoria estava marcada para anteontem, mas foi adiada para depois de amanhã.","{""event"": ""vistoria"", ""original_date_rel"": ""anteontem"", ""new_date_rel"": ""depois de amanhã""}",Dois marcos relativos em contraste.
+ptbr_004,agenda,medium,duration,"O workshop dura três dias, de segunda a quarta.","{""event"": ""workshop"", ""duration_days"": 3, ""start_day"": ""segunda"", ""end_day"": ""quarta""}",Duração com início e fim.
+ptbr_005,agenda,hard,ambiguous,Marca a apresentação para sexta.,"{""event"": ""apresentação"", ""day"": ""sexta"", ""ambiguous"": true}",'Sexta' sem mês ou ano: impossível saber qual sexta.
+ptbr_006,agenda,medium,recurrence,Reunião de alinhamento toda segunda-feira às 09h.,"{""event"": ""reunião de alinhamento"", ""recurrence"": ""toda segunda-feira"", ""time"": ""09:00""}",Recorrência semanal com horário.
+ptbr_007,agenda,hard,temporal_coref,"A entrega era para ontem, mas o cliente pediu para passar para o mesmo dia da próxima semana.","{""event"": ""entrega"", ""original_date_rel"": ""ontem"", ""new_date_rel"": ""mesmo dia da próxima semana""}",'O mesmo dia' retoma o dia da entrega original.
+ptbr_008,agenda,easy,duration,O curso vai de 5 a 9 de maio.,"{""event"": ""curso"", ""start_date"": ""5 de maio"", ""end_date"": ""9 de maio""}",Intervalo absoluto com duração implícita.
+ptbr_009,agenda,medium,absolute_date,"A assembleia é no dia 20, às 19h, no salão principal.","{""event"": ""assembleia"", ""day"": 20, ""time"": ""19:00"", ""location"": ""salão principal""}",Dia do mês + hora + local.
+ptbr_010,agenda,hard,relative_date,O simulado marcado para a sexta retrasada só aconteceu ontem; o próximo ficou para o último dia do mês.,"{""past_planned"": ""sexta retrasada"", ""actual_date_rel"": ""ontem"", ""next_date_rel"": ""último dia do mês""}",Três marcos relativos encadeados.
+ptbr_011,agenda,medium,ambiguous,"Vamos nos encontrar no fim do mês, pode ser?","{""event"": ""encontro"", ""when"": ""fim do mês"", ""ambiguous"": true}",'Fim do mês' não fixa um dia.
+ptbr_012,agenda,easy,recurrence,Aula de inglês toda terça e quinta às 18h.,"{""event"": ""aula de inglês"", ""recurrence"": ""toda terça e quinta"", ""time"": ""18:00""}",Recorrência em dois dias da semana.
+ptbr_013,agenda,hard,temporal_coref,"Marquei a consulta para segunda, mas ela foi remarcada para três dias depois.","{""event"": ""consulta"", ""original_day"": ""segunda"", ""new_date_rel"": ""três dias depois""}",'Ela' retoma a consulta; 'três dias depois' ancora na segunda.
+ptbr_014,agenda,medium,duration,"O plantão dura 12 horas, das 19h às 07h.","{""event"": ""plantão"", ""duration_hours"": 12, ""start_time"": ""19:00"", ""end_time"": ""07:00""}",Duração em horas cruzando a meia-noite.
+ptbr_015,agenda,easy,relative_date,O aniversário da firma é na próxima sexta.,"{""event"": ""aniversário da firma"", ""day"": ""próxima sexta""}",Relativa com 'próxima'.
+ptbr_016,agenda,hard,ambiguous,"Me liga quando chegar, pode ser no começo da semana que vem?","{""action"": ""ligar"", ""when"": ""começo da semana que vem"", ""ambiguous"": true}",'Começo da semana' é vago e depende de quem fala.
+ptbr_017,agenda,medium,temporal_coref,"O prazo era hoje, mas a diretora estendeu para a mesma data do mês que vem.","{""event"": ""prazo"", ""original_date_rel"": ""hoje"", ""new_date_rel"": ""mesma data do mês que vem""}",'A mesma data' retoma a data do prazo original.
+ptbr_018,agenda,easy,absolute_date,Prova final em 28/06 às 08h.,"{""event"": ""prova final"", ""date"": ""28/06"", ""time"": ""08:00""}",Data em formato curto.
+ptbr_019,agenda,medium,recurrence,O relatório é enviado todo dia 10.,"{""event"": ""envio de relatório"", ""recurrence_day"": 10}",Recorrência mensal pelo dia.
+ptbr_020,agenda,hard,duration,As férias vão de 15 de dezembro a 5 de janeiro.,"{""event"": ""férias"", ""start_date"": ""15 de dezembro"", ""end_date"": ""5 de janeiro""}",Intervalo cruzando a virada do ano.
+ptbr_021,financas_ficticias,easy,relative_date,A fatura vence amanhã.,"{""bill"": ""fatura"", ""due_date_rel"": ""amanhã""}",Vencimento relativo simples.
+ptbr_022,financas_ficticias,easy,absolute_date,Paguei o IPVA no dia 20 de janeiro.,"{""bill"": ""IPVA"", ""payment_date"": ""20 de janeiro"", ""status"": ""pago""}",Data absoluta de pagamento.
+ptbr_023,financas_ficticias,medium,duration,O desconto de 10% vale por 30 dias a partir de hoje.,"{""discount_pct"": 10, ""duration_days"": 30, ""start_rel"": ""hoje""}",Duração ancorada em 'hoje'.
+ptbr_024,financas_ficticias,medium,recurrence,A assinatura é cobrada todo mês no dia 15.,"{""bill"": ""assinatura"", ""recurrence"": ""mensal"", ""recurrence_day"": 15}",Cobrança mensal fixa.
+ptbr_025,financas_ficticias,hard,ambiguous,Vou pagar no começo do mês.,"{""action"": ""pagar"", ""when"": ""começo do mês"", ""ambiguous"": true}",'Começo do mês' não fixa o dia.
+ptbr_026,financas_ficticias,medium,relative_date,O extrato fechou há três dias e o vencimento cai na próxima segunda.,"{""statement_closed_rel"": ""-3 dias"", ""due_date_rel"": ""próxima segunda""}",Marcos de fatura relativos.
+ptbr_027,financas_ficticias,hard,temporal_coref,"O reembolso pedido na semana passada só cai cinco dias úteis depois da aprovação, que saiu ontem.","{""request_rel"": ""semana passada"", ""approval_rel"": ""ontem"", ""payout_rel"": ""+5 dias úteis a partir de ontem""}",Cadeia temporal com âncora em 'ontem'.
+ptbr_028,financas_ficticias,easy,duration,Parcele em 12 vezes.,"{""action"": ""parcelar"", ""installments"": 12, ""duration_months"": 12}",Parcelamento como duração.
+ptbr_029,financas_ficticias,medium,absolute_date,O vencimento da conta de luz é 10/04.,"{""bill"": ""conta de luz"", ""due_date"": ""10/04""}",Vencimento em formato curto.
+ptbr_030,financas_ficticias,hard,ambiguous,O gerente disse que o crédito entra 'em breve'.,"{""event"": ""entrada de crédito"", ""when"": ""em breve"", ""ambiguous"": true}",'Em breve' não tem prazo definido.
+ptbr_031,financas_ficticias,medium,recurrence,O salário cai todo último dia útil do mês.,"{""event"": ""pagamento de salário"", ""recurrence"": ""todo último dia útil do mês""}",Recorrência com regra de dia útil.
+ptbr_032,financas_ficticias,easy,relative_date,Antecipei a parcela de dezembro para hoje.,"{""advance"": ""parcela de dezembro"", ""new_date_rel"": ""hoje""}",Antecipação para 'hoje'.
+ptbr_033,financas_ficticias,hard,temporal_coref,"A dívida era de janeiro, mas ela foi renegociada para o mesmo mês do ano que vem.","{""debt"": ""dívida de janeiro"", ""new_date_rel"": ""mesmo mês do ano que vem""}",'Ela' retoma a dívida; 'mesmo mês' ancora em janeiro.
+ptbr_034,financas_ficticias,medium,duration,O empréstimo tem carência de 90 dias.,"{""event"": ""empréstimo"", ""grace_period_days"": 90}",Carência como duração.
+ptbr_035,financas_ficticias,easy,absolute_date,O pix foi agendado para 25/12 às 08h.,"{""payment_method"": ""PIX"", ""date"": ""25/12"", ""time"": ""08:00""}",Agendamento absoluto de PIX.
+ptbr_036,financas_ficticias,hard,relative_date,O boleto emitido na segunda passada só pode ser pago até sexta desta semana.,"{""issued_rel"": ""segunda passada"", ""due_date_rel"": ""sexta desta semana""}",Emissão e limite relativos.
+ptbr_037,financas_ficticias,medium,ambiguous,"O desconto vale até o fim do mês, mais ou menos.","{""discount"": ""desconto"", ""valid_until"": ""fim do mês"", ""ambiguous"": true}",Validade vaga com atenuador.
+ptbr_038,financas_ficticias,easy,recurrence,Desconto em folha todo mês.,"{""event"": ""desconto em folha"", ""recurrence"": ""mensal""}",Recorrência mensal simples.
+ptbr_039,financas_ficticias,medium,temporal_coref,A fatura de março venceu ontem e a de abril vence no mesmo dia do mês que vem.,"{""invoice_march_due"": ""ontem"", ""invoice_april_due"": ""mesmo dia do mês que vem""}",'O mesmo dia' retoma o dia do vencimento de março.
+ptbr_040,financas_ficticias,hard,duration,O fundo rendeu por 6 meses seguidos antes de cair.,"{""event"": ""rendimento do fundo"", ""duration_months"": 6, ""status"": ""caiu depois""}",Duração de um período de rendimento.
+ptbr_041,compras,easy,relative_date,O pedido chega amanhã.,"{""event"": ""entrega do pedido"", ""arrival_rel"": ""amanhã""}",Chegada relativa simples.
+ptbr_042,compras,easy,absolute_date,A promoção é só no dia 15/11.,"{""event"": ""promoção"", ""date"": ""15/11""}",Data absoluta de promoção.
+ptbr_043,compras,medium,duration,Garantia estendida válida por 12 meses após a garantia de fábrica.,"{""extended_months"": 12, ""starts_after"": ""garantia de fábrica""}",Encadeamento de garantias.
+ptbr_044,compras,medium,recurrence,O mercado entrega toda sexta-feira.,"{""event"": ""entrega do mercado"", ""recurrence"": ""toda sexta-feira""}",Entrega semanal fixa.
+ptbr_045,compras,hard,ambiguous,"Chega 'logo', segundo o vendedor.","{""event"": ""entrega"", ""when"": ""logo"", ""ambiguous"": true}",'Logo' não quantifica o prazo.
+ptbr_046,compras,medium,relative_date,O cupom expirou ontem às 23h59.,"{""coupon_status"": ""expired"", ""expired_at"": ""ontem 23:59""}",Expiração com hora exata.
+ptbr_047,compras,hard,temporal_coref,Comprei a TV na segunda e ela chegou três dias depois.,"{""item"": ""TV"", ""purchase_day"": ""segunda"", ""arrival_rel"": ""três dias depois""}",'Ela' retoma a TV; 'três dias depois' ancora na segunda.
+ptbr_048,compras,easy,duration,O frete leva até 5 dias úteis.,"{""shipping_max_business_days"": 5}",Prazo máximo de frete.
+ptbr_049,compras,medium,absolute_date,A pré-venda começa em 01/09.,"{""event"": ""pré-venda"", ""start_date"": ""01/09""}",Início absoluto de pré-venda.
+ptbr_050,compras,hard,ambiguous,O prazo de troca é de 'alguns dias'.,"{""event"": ""troca"", ""deadline"": ""alguns dias"", ""ambiguous"": true}",'Alguns dias' é impreciso.
+ptbr_051,compras,medium,recurrence,Assinatura da cesta básica todo dia 20.,"{""event"": ""assinatura da cesta básica"", ""recurrence_day"": 20}",Assinatura mensal pelo dia.
+ptbr_052,compras,easy,relative_date,A entrega foi adiada para depois de amanhã.,"{""event"": ""entrega"", ""new_date_rel"": ""depois de amanhã""}",Adiamento relativo.
+ptbr_053,compras,hard,temporal_coref,O tênis estava em promoção na semana passada e voltou ao preço normal no mesmo dia desta semana.,"{""item"": ""tênis"", ""promo_rel"": ""semana passada"", ""price_back_rel"": ""mesmo dia desta semana""}",'O mesmo dia' retoma o dia da promoção.
+ptbr_054,compras,medium,duration,O teste grátis dura 7 dias.,"{""event"": ""teste grátis"", ""duration_days"": 7}",Duração de trial.
+ptbr_055,compras,easy,absolute_date,Retirar na loja até 30/06 às 20h.,"{""action"": ""retirar na loja"", ""deadline"": ""30/06 20:00""}",Prazo absoluto de retirada.
+ptbr_056,compras,hard,relative_date,A oferta que valia até ontem foi prorrogada para a próxima sexta.,"{""event"": ""oferta"", ""original_end_rel"": ""ontem"", ""new_end_rel"": ""próxima sexta""}",Prorrogação com dois marcos relativos.
+ptbr_057,compras,medium,ambiguous,O vendedor disse que entrega no fim da semana.,"{""event"": ""entrega"", ""when"": ""fim da semana"", ""ambiguous"": true}",'Fim da semana' varia por interpretação.
+ptbr_058,compras,easy,recurrence,Toda segunda tem feira de ofertas.,"{""event"": ""feira de ofertas"", ""recurrence"": ""toda segunda""}",Recorrência semanal simples.
+ptbr_059,compras,medium,temporal_coref,Paguei o boleto anteontem e o produto saiu para entrega no dia seguinte.,"{""payment_rel"": ""anteontem"", ""shipping_rel"": ""dia seguinte""}",'O dia seguinte' retoma o dia do pagamento.
+ptbr_060,compras,hard,duration,O produto ficou 45 dias em trânsito antes de chegar.,"{""event"": ""entrega do produto"", ""transit_days"": 45}",Duração longa de trânsito.
+ptbr_061,suporte_tecnico,easy,relative_date,O erro começou ontem à noite.,"{""event"": ""erro"", ""start_rel"": ""ontem à noite""}",Início relativo de incidente.
+ptbr_062,suporte_tecnico,easy,absolute_date,"A manutenção é no dia 08/02, das 02h às 04h.","{""event"": ""manutenção"", ""date"": ""08/02"", ""window"": ""02:00-04:00""}",Janela absoluta de manutenção.
+ptbr_063,suporte_tecnico,medium,duration,O certificado SSL expira em 7 dias.,"{""asset"": ""certificado SSL"", ""expires_in_days"": 7}",Prazo de expiração.
+ptbr_064,suporte_tecnico,medium,recurrence,O backup roda todo dia às 03h.,"{""event"": ""backup"", ""recurrence"": ""todo dia"", ""time"": ""03:00""}",Backup diário com horário.
+ptbr_065,suporte_tecnico,hard,ambiguous,O sistema volta 'em instantes'.,"{""event"": ""volta do sistema"", ""when"": ""em instantes"", ""ambiguous"": true}",'Em instantes' não é um prazo.
+ptbr_066,suporte_tecnico,medium,relative_date,"O incidente começou há duas horas, logo após a atualização das 14h.","{""incident_start_rel"": ""-2 horas"", ""trigger_event"": ""atualização 14:00""}",Causa e tempo relativos.
+ptbr_067,suporte_tecnico,hard,temporal_coref,O servidor caiu na segunda e voltou no mesmo horário de terça.,"{""device"": ""servidor"", ""down_day"": ""segunda"", ""back_rel"": ""mesmo horário de terça""}",'O mesmo horário' retoma o horário da queda.
+ptbr_068,suporte_tecnico,easy,recurrence,A senha expira a cada 90 dias.,"{""event"": ""expiração de senha"", ""recurrence_days"": 90}",Recorrência por intervalo.
+ptbr_069,suporte_tecnico,medium,absolute_date,O ticket foi aberto em 03/03 e fechado em 05/03.,"{""ticket_opened"": ""03/03"", ""ticket_closed"": ""05/03""}",Ciclo de vida com datas absolutas.
+ptbr_070,suporte_tecnico,hard,ambiguous,"O deploy vai 'em breve', sem previsão.","{""event"": ""deploy"", ""when"": ""em breve"", ""ambiguous"": true}",Previsão vaga de deploy.
+ptbr_071,suporte_tecnico,medium,recurrence,A limpeza de logs acontece toda primeira segunda do mês.,"{""event"": ""limpeza de logs"", ""recurrence"": ""toda primeira segunda do mês""}",Recorrência com regra ordinal.
+ptbr_072,suporte_tecnico,easy,relative_date,O alerta disparou há 10 minutos.,"{""event"": ""alerta"", ""triggered_rel"": ""há 10 minutos""}",Disparo relativo em minutos.
+ptbr_073,suporte_tecnico,hard,temporal_coref,"Reinicie o roteador hoje; se ele travar de novo amanhã no mesmo horário, troque o aparelho.","{""device"": ""roteador"", ""action"": ""reiniciar"", ""when"": ""hoje"", ""fallback_condition"": ""travar de novo amanhã no mesmo horário"", ""fallback_action"": ""trocar o aparelho""}",Condicional temporal com âncora em 'hoje'.
+ptbr_074,suporte_tecnico,medium,duration,A janela de manutenção dura 2 horas.,"{""event"": ""janela de manutenção"", ""duration_hours"": 2}",Duração de janela.
+ptbr_075,suporte_tecnico,easy,absolute_date,A atualização está agendada para 20/12 às 22h.,"{""event"": ""atualização"", ""date"": ""20/12"", ""time"": ""22:00""}",Agendamento absoluto.
+ptbr_076,suporte_tecnico,hard,relative_date,"O backup de ontem falhou, então o próximo roda daqui a 6 horas.","{""failed_backup_rel"": ""ontem"", ""next_run_rel"": ""daqui a 6 horas""}",Falha ontem e próxima execução relativa.
+ptbr_077,suporte_tecnico,medium,ambiguous,"O suporte responde em 'até 24 horas úteis, aproximadamente'.","{""event"": ""resposta do suporte"", ""sla"": ""até 24 horas úteis"", ""ambiguous"": true}",SLA vago com atenuador.
+ptbr_078,suporte_tecnico,easy,recurrence,Verificação de disco toda sexta às 23h.,"{""event"": ""verificação de disco"", ""recurrence"": ""toda sexta"", ""time"": ""23:00""}",Verificação semanal fixa.
+ptbr_079,suporte_tecnico,medium,temporal_coref,O chamado foi aberto na terça e escalado no dia seguinte para o nível 2.,"{""ticket_opened"": ""terça"", ""escalated_rel"": ""dia seguinte"", ""escalated_to"": ""nível 2""}",'O dia seguinte' retoma a terça.
+ptbr_080,suporte_tecnico,hard,duration,O servidor ficou fora do ar por 3 horas e 20 minutos.,"{""device"": ""servidor"", ""downtime"": ""3 horas e 20 minutos"", ""downtime_minutes"": 200}",Duração de indisponibilidade.
+ptbr_081,logistica,easy,relative_date,O pacote chega amanhã.,"{""item"": ""pacote"", ""arrival_rel"": ""amanhã""}",Chegada relativa simples.
+ptbr_082,logistica,easy,absolute_date,A coleta é no dia 14/05 às 08h.,"{""event"": ""coleta"", ""date"": ""14/05"", ""time"": ""08:00""}",Coleta com data e hora.
+ptbr_083,logistica,medium,duration,O transporte leva de 2 a 4 dias úteis.,"{""shipping_min_business_days"": 2, ""shipping_max_business_days"": 4}",Faixa de duração de transporte.
+ptbr_084,logistica,medium,recurrence,"O caminhão sai toda segunda, quarta e sexta.","{""event"": ""saída do caminhão"", ""recurrence"": ""toda segunda, quarta e sexta""}",Saídas em três dias da semana.
+ptbr_085,logistica,hard,ambiguous,A entrega chega 'por esses dias'.,"{""event"": ""entrega"", ""when"": ""por esses dias"", ""ambiguous"": true}",'Por esses dias' não fixa data.
+ptbr_086,logistica,medium,relative_date,A coleta foi feita anteontem e o embarque ocorre amanhã.,"{""pickup_rel"": ""anteontem"", ""boarding_rel"": ""amanhã""}",Marcos logísticos relativos.
+ptbr_087,logistica,hard,temporal_coref,A carga saiu na segunda e chegou ao destino três dias depois.,"{""item"": ""carga"", ""departure_day"": ""segunda"", ""arrival_rel"": ""três dias depois""}",'Três dias depois' ancora na segunda.
+ptbr_088,logistica,easy,duration,O descarregamento leva 40 minutos.,"{""event"": ""descarregamento"", ""duration_minutes"": 40}",Duração em minutos.
+ptbr_089,logistica,medium,absolute_date,O navio atraca em 22/07.,"{""event"": ""atracação do navio"", ""date"": ""22/07""}",Data absoluta de atracação.
+ptbr_090,logistica,hard,ambiguous,"O prazo é 'no final do mês, se tudo der certo'.","{""event"": ""prazo"", ""when"": ""final do mês"", ""ambiguous"": true}",Prazo vago e condicional.
+ptbr_091,logistica,medium,recurrence,Entregas no centro todo dia útil às 10h.,"{""event"": ""entregas no centro"", ""recurrence"": ""todo dia útil"", ""time"": ""10:00""}",Entregas em dias úteis.
+ptbr_092,logistica,easy,relative_date,O caminhão chega em 40 minutos.,"{""eta_minutes"": 40}",ETA relativo em minutos.
+ptbr_093,logistica,hard,temporal_coref,O contêiner foi liberado ontem e embarca no mesmo dia da semana que vem.,"{""item"": ""contêiner"", ""released_rel"": ""ontem"", ""boarding_rel"": ""mesmo dia da semana que vem""}",'O mesmo dia' retoma o dia da liberação.
+ptbr_094,logistica,medium,duration,"A armazenagem é cobrada por dia, e a carga ficou 12 dias no galpão.","{""event"": ""armazenagem"", ""storage_days"": 12}",Duração de armazenagem.
+ptbr_095,logistica,easy,absolute_date,A vistoria do galpão é em 30/09 às 09h.,"{""event"": ""vistoria do galpão"", ""date"": ""30/09"", ""time"": ""09:00""}",Vistoria com data e hora.
+ptbr_096,logistica,hard,relative_date,"O prazo original era sexta passada, mas foi estendido em dois dias úteis.","{""original_due"": ""sexta passada"", ""extension"": ""+2 dias úteis""}",Extensão de prazo relativa.
+ptbr_097,logistica,medium,ambiguous,"A previsão é de entrega 'na próxima semana, provavelmente'.","{""event"": ""entrega"", ""when"": ""na próxima semana"", ""ambiguous"": true}",Previsão vaga com atenuador.
+ptbr_098,logistica,easy,recurrence,"Rota de coleta semanal, toda quinta.","{""event"": ""rota de coleta"", ""recurrence"": ""toda quinta""}",Rota semanal fixa.
+ptbr_099,logistica,medium,temporal_coref,O pedido saiu para entrega hoje cedo e deve chegar no dia seguinte pela manhã.,"{""event"": ""entrega do pedido"", ""departure_rel"": ""hoje cedo"", ""arrival_rel"": ""dia seguinte pela manhã""}",'O dia seguinte' retoma o dia da saída.
+ptbr_100,logistica,hard,duration,"A viagem dura 8 horas, com parada de 30 minutos no meio.","{""event"": ""viagem"", ""duration_hours"": 8, ""stop_minutes"": 30}",Duração com parada.
