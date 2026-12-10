@@ -1,1 +1,76 @@
-{"description":"Dataset sintético com 100 casos em Português do Brasil (PT-BR) para isolar o fenômeno que mais derrubou os modelos leves no P3: expressões temporais. No baseline P3, o subtipo `temporal` ficou em 0.38 (Qwen 2.5 1.5B) e 0.49 (Gemma 2 2B) de `avg_field_score`. Aqui cada caso é temporal, em 6 subtipos: datas relativas (`ontem`, `anteontem`, `há três dias`, `na próxima semana`), datas absolutas (`12 de março`, `28/06`), durações (`3 dias`, `12 meses`, `40 minutos`), recorrência (`todo dia 5`, `toda segunda`), expressões ambíguas (`sexta` sem data, `em breve`, `no fim do mês`) e temporal com correferência (`três dias depois`, `no mesmo dia`).\n\nTodos os 100 registros são sintéticos (zero PII) e divididos igualmente em 5 domínios práticos (20 casos cada): `agenda`, `financas_ficticias`, `compras`, `suporte_tecnico` e `logistica`, em três níveis (`easy`, `medium`, `hard`). O `expected_json` registra a expressão temporal como escrita, sem data de referência fixa, para manter a avaliação determinística; casos ambíguos trazem `\"ambiguous\": true`.\n\n---\n\nEnglish summary: Synthetic 100-case Brazilian Portuguese (PT-BR) dataset isolating temporal expressions, the weakest phenomenon in the P3 baseline (0.38 Qwen 2.5 1.5B, 0.49 Gemma 2 2B avg_field_score). Six subtypes: relative dates, absolute dates, durations, recurrence, ambiguous expressions, and temporal + coreference. Zero PII across 5 domains (20 cases each: `agenda`, `financas_ficticias`, `compras`, `suporte_tecnico`, `logistica`) and 3 difficulty levels (`easy`, `medium`, `hard`). Expected JSON records temporal expressions as written, with no fixed reference date, for deterministic scoring.","id":"wdservercentral/ptbr-temporal-expressions-100","isPrivate":false,"keywords":["nlp","portuguese","llm","structured-extraction","temporal-expressions","synthetic-data"],"licenses":[{"name":"CC0-1.0"}],"resources":[{"description":"100 synthetic PT-BR temporal expression test cases in CSV format.","path":"ptbr_temporal_expressions_100.csv","schema":{"fields":[{"description":"Unique case identifier (ptbr_001 to ptbr_100).","name":"id","title":"ID","type":"string"},{"description":"Domain: agenda, financas_ficticias, compras, suporte_tecnico, logistica.","name":"domain","title":"Domain","type":"string"},{"description":"Difficulty tier: easy, medium, hard.","name":"difficulty","title":"Difficulty","type":"string"},{"description":"Temporal subtype: relative_date, absolute_date, duration, recurrence, ambiguous, temporal_coref.","name":"phenomenon","title":"Temporal subtype","type":"string"},{"description":"Input sentence or short passage in Brazilian Portuguese.","name":"text_ptbr","title":"Text (PT-BR)","type":"string"},{"description":"Target structured JSON string representing the extracted temporal entities/relations.","name":"expected_json","title":"Expected JSON","type":"string"},{"description":"Brief annotation explaining the temporal challenge.","name":"notes","title":"Notes","type":"string"}]}},{"description":"Same 100 synthetic PT-BR temporal expression cases in JSON Lines format.","path":"ptbr_temporal_expressions_100.jsonl"}],"subtitle":"100 synthetic PT-BR cases isolating temporal expressions: relative/absolute dates, durations, recurrence, ambiguity & temporal coreference","title":"PT-BR Temporal Expressions (100 Cases)"}
+{
+  "description": "Dataset sintético com 100 casos em Português do Brasil (PT-BR) para isolar o fenômeno que mais derrubou os modelos leves no P3: expressões temporais. No baseline P3, o subtipo `temporal` ficou em 0.38 (Qwen 2.5 1.5B) e 0.49 (Gemma 2 2B) de `avg_field_score`. Aqui cada caso é temporal, em 6 subtipos: datas relativas (`ontem`, `anteontem`, `há três dias`, `na próxima semana`), datas absolutas (`12 de março`, `28/06`), durações (`3 dias`, `12 meses`, `40 minutos`), recorrência (`todo dia 5`, `toda segunda`), expressões ambíguas (`sexta` sem data, `em breve`, `no fim do mês`) e temporal com correferência (`três dias depois`, `no mesmo dia`).\n\nTodos os 100 registros são sintéticos (zero PII) e divididos igualmente em 5 domínios práticos (20 casos cada): `agenda`, `financas_ficticias`, `compras`, `suporte_tecnico` e `logistica`, em três níveis (`easy`, `medium`, `hard`). O `expected_json` registra a expressão temporal como escrita, sem data de referência fixa, para manter a avaliação determinística; casos ambíguos trazem `\"ambiguous\": true`.\n\n---\n\nEnglish summary: Synthetic 100-case Brazilian Portuguese (PT-BR) dataset isolating temporal expressions, the weakest phenomenon in the P3 baseline (0.38 Qwen 2.5 1.5B, 0.49 Gemma 2 2B avg_field_score). Six subtypes: relative dates, absolute dates, durations, recurrence, ambiguous expressions, and temporal + coreference. Zero PII across 5 domains (20 cases each: `agenda`, `financas_ficticias`, `compras`, `suporte_tecnico`, `logistica`) and 3 difficulty levels (`easy`, `medium`, `hard`). Expected JSON records temporal expressions as written, with no fixed reference date, for deterministic scoring.",
+  "id": "wdservercentral/ptbr-temporal-expressions-100",
+  "isPrivate": false,
+  "keywords": [
+    "nlp",
+    "portuguese",
+    "llm",
+    "structured-extraction",
+    "temporal-expressions",
+    "synthetic-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "resources": [
+    {
+      "description": "100 synthetic PT-BR temporal expression test cases in CSV format.",
+      "path": "ptbr_temporal_expressions_100.csv",
+      "schema": {
+        "fields": [
+          {
+            "description": "Unique case identifier (ptbr_001 to ptbr_100).",
+            "name": "id",
+            "title": "ID",
+            "type": "string"
+          },
+          {
+            "description": "Domain: agenda, financas_ficticias, compras, suporte_tecnico, logistica.",
+            "name": "domain",
+            "title": "Domain",
+            "type": "string"
+          },
+          {
+            "description": "Difficulty tier: easy, medium, hard.",
+            "name": "difficulty",
+            "title": "Difficulty",
+            "type": "string"
+          },
+          {
+            "description": "Temporal subtype: relative_date, absolute_date, duration, recurrence, ambiguous, temporal_coref.",
+            "name": "phenomenon",
+            "title": "Temporal subtype",
+            "type": "string"
+          },
+          {
+            "description": "Input sentence or short passage in Brazilian Portuguese.",
+            "name": "text_ptbr",
+            "title": "Text (PT-BR)",
+            "type": "string"
+          },
+          {
+            "description": "Target structured JSON string representing the extracted temporal entities/relations.",
+            "name": "expected_json",
+            "title": "Expected JSON",
+            "type": "string"
+          },
+          {
+            "description": "Brief annotation explaining the temporal challenge.",
+            "name": "notes",
+            "title": "Notes",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Same 100 synthetic PT-BR temporal expression cases in JSON Lines format.",
+      "path": "ptbr_temporal_expressions_100.jsonl"
+    }
+  ],
+  "subtitle": "100 synthetic PT-BR cases on temporal expressions for small LLMs",
+  "title": "PT-BR Temporal Expressions (100 Cases)"
+}

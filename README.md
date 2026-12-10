@@ -54,8 +54,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P3 (Baseline) | Baseline de correferência e extração no dataset P3 | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | `wdservercentral/ptbr-coref-extraction-baseline` |
 | P4 (Dataset) | 120 queries PT-BR de memória conversacional (24 diálogos, 140 fatos) | CSV, JSONL + validador temporal | Publicado (MIT) | [p4-ptbr-conv-memory](https://www.kaggle.com/datasets/wdservercentral/p4-ptbr-conv-memory) |
 | P4 (Baseline) | Ablação temporal cross-dialogue em PT-BR (Tesla T4) | `LexicalRecencyBackend`, `multilingual-e5-small` | Publicado (Tesla T4) | [ptbr-conv-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-conv-memory-baseline) |
-| P5 (Dataset) | 100 casos sintéticos de expressões temporais PT-BR (6 subtipos) | CSV, JSONL + script validador | Em andamento | - |
-| P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Em andamento | - |
+| P5 (Dataset) | 100 casos sintéticos de expressões temporais PT-BR (6 subtipos) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-temporal-expressions-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-temporal-expressions-100) |
+| P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Rodando (privado) | [ptbr-temporal-expressions-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-expressions-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
