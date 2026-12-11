@@ -68,14 +68,14 @@ Execução no Kaggle (Tesla T4, 2026-12-11): **concluída, completa** — os 4 m
 
 | Modelo | Geração | Estilo | Seleção | Args exatos | Field score | JSON válido | Alucinada | Abstenção | Latência | VRAM |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Qwen 2.5 1.5B | legacy | schema_system | 0,7200 | 0,5900 | 0,6467 | 0,9600 | 0,0200 | 0,2258 | 1,38 s | 3,23 GB |
-| Qwen 2.5 1.5B | legacy | few_shot | 0,7600 | 0,6400 | 0,6917 | 0,9900 | 0,0300 | 0,3235 | 1,48 s | 3,26 GB |
-| Gemma 2 2B | legacy | schema_system | — (401 gated) | — | — | — | — | — | — | — |
-| Gemma 2 2B | legacy | few_shot | — (401 gated) | — | — | — | — | — | — | — |
-| Qwen3.5 2B | current | schema_system | 0,7200 | 0,6400 | 0,6750 | 0,9600 | 0,0000 | 0,2258 | 2,01 s | 4,58 GB |
-| Qwen3.5 2B | current | few_shot | 0,7600 | 0,7000 | 0,7250 | 0,9900 | 0,0000 | 0,3235 | 1,85 s | 4,59 GB |
-| Gemma 4 E2B | current | schema_system | 0,8000 | 0,7400 | 0,7700 | 1,0000 | 0,0000 | 0,4286 | 2,35 s | 10,34 GB |
-| Gemma 4 E2B | current | few_shot | 0,8200 | 0,7500 | 0,7850 | 1,0000 | 0,0000 | 0,4857 | 2,31 s | 10,36 GB |
+| Qwen 2.5 1.5B | legacy | schema_system | 0,7200 | 0,5900 | 0,6467 | 0,9600 | 0,0200 | 0,2258 | 1,46 s | 3,23 GB |
+| Qwen 2.5 1.5B | legacy | few_shot | 0,7600 | 0,6400 | 0,6917 | 0,9900 | 0,0300 | 0,3235 | 1,57 s | 3,26 GB |
+| Gemma 2 2B | legacy | schema_system | 0,7700 | 0,6400 | 0,6950 | 1,0000 | 0,0000 | 0,3429 | 2,03 s | 5,43 GB |
+| Gemma 2 2B | legacy | few_shot | 0,7800 | 0,7000 | 0,7400 | 0,9900 | 0,0100 | 0,4118 | 2,08 s | 5,46 GB |
+| Qwen3.5 2B | current | schema_system | 0,7200 | 0,6400 | 0,6750 | 0,9600 | 0,0000 | 0,2258 | 2,10 s | 4,58 GB |
+| Qwen3.5 2B | current | few_shot | 0,7600 | 0,7000 | 0,7250 | 0,9900 | 0,0000 | 0,3235 | 1,94 s | 4,59 GB |
+| Gemma 4 E2B | current | schema_system | 0,8000 | 0,7400 | 0,7700 | 1,0000 | 0,0000 | 0,4286 | 2,49 s | 10,34 GB |
+| Gemma 4 E2B | current | few_shot | 0,8200 | 0,7500 | 0,7850 | 1,0000 | 0,0000 | 0,4857 | 2,43 s | 10,36 GB |
 
 Chamada falsa nos 35 casos de abstenção esperada: Qwen 2.5 e Qwen3.5 empatam em 0,7742 (schema_system) e 0,6765 (few_shot); Gemma 2 legado faz 0,6571 e 0,5882; Gemma 4 E2B, 0,5714 e 0,5143.
 

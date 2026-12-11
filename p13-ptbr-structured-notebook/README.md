@@ -51,12 +51,12 @@ Execução no Kaggle (Tesla T4, 2026-12-11): **concluída**, 3 modelos × 120 ce
 
 | Modelo | Estilo | JSON válido | Schema válido | Field score | Campo alucinado | Latência (s) | VRAM (GB) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Qwen3.5 2B | schema_only | — | — | — | — | — | — |
-| Qwen3.5 2B | schema_fewshot | — | — | — | — | — | — |
-| Gemma 4 E2B | schema_only | — | — | — | — | — | — |
-| Gemma 4 E2B | schema_fewshot | — | — | — | — | — | — |
-| Qwen 2.5 1.5B | schema_only | — | — | — | — | — | — |
-| Qwen 2.5 1.5B | schema_fewshot | — | — | — | — | — | — |
+| Qwen3.5 2B | schema_only | 1,0000 | 0,7250 | 0,9356 | 0,0694 | 3,36 s | 4,50 GB |
+| Qwen3.5 2B | schema_fewshot | 0,9917 | 0,8000 | 0,9383 | 0,0417 | 3,26 s | 4,52 GB |
+| Gemma 4 E2B | schema_only | 1,0000 | 0,7500 | 0,9400 | 0,1111 | 5,78 s | 10,26 GB |
+| Gemma 4 E2B | schema_fewshot | 1,0000 | 0,8167 | 0,9383 | 0,1250 | 4,75 s | 10,29 GB |
+| Qwen 2.5 1.5B | schema_only | 1,0000 | 0,8167 | 0,9128 | 0,0139 | 2,59 s | 3,13 GB |
+| Qwen 2.5 1.5B | schema_fewshot | 1,0000 | 0,8250 | 0,8997 | 0,0139 | 2,56 s | 3,16 GB |
 
 **Leitura:** JSON válido saturou (~1,00 em todos) e a geração atual extrai mais completo (field score 0,936–0,940 e exact match 0,77–0,80, contra 0,900–0,913 e 0,52–0,58 do Qwen 2.5 legado) — mas inventa mais o que não está no texto: campo alucinado de 0,042–0,069 no Qwen3.5 e 0,111–0,125 no Gemma 4, contra só 0,0139 do legado nos dois estilos. O legado é conservador (respeita o null, e lidera em schema válido: 0,817–0,825) e incompleto; os atuais são completos e preenchem o vazio com valor plausível. É o mesmo gargalo de abstenção do P9–P11, agora em campo null. Few-shot ajudou o Qwen3.5 (alucinação 0,069 → 0,042; schema 0,725 → 0,800) e piorou levemente a alucinação do Gemma 4 (0,111 → 0,125).
 
