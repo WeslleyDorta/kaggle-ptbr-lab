@@ -1,0 +1,1643 @@
+model,params,id,domain,difficulty,phenomenon,condition,json_valid,field_score,exact_key_match,latency_s,raw_output
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_001,agenda,easy,bare_weekday,no_ref,True,0.6667,True,3.301,"{
+  ""event"": ""apresentação"",
+  ""date"": ""sexta"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_001,agenda,easy,bare_weekday,with_ref,True,0.6667,True,2.125,"{
+  ""event"": ""Marcar a apresentação para sexta"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_002,agenda,easy,bare_weekday,no_ref,True,0.6667,True,1.594,"{
+  ""event"": ""Reunião com o cliente"",
+  ""date"": ""segunda"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_002,agenda,easy,bare_weekday,with_ref,True,0.6667,True,1.978,"{
+  ""event"": ""Reunião com o cliente"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_003,agenda,medium,bare_weekday,no_ref,True,0.5,True,2.122,"{
+  ""event"": ""O dentista remarcou"",
+  ""date"": ""quinta"",
+  ""time"": ""09h30"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_003,agenda,medium,bare_weekday,with_ref,True,0.25,True,2.507,"{
+  ""event"": ""Remarcação de consulta"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""09h30"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_004,agenda,hard,bare_weekday,no_ref,True,0.6667,True,1.596,"{
+  ""event"": ""A festa é no sábado"",
+  ""date"": ""sábado"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_004,agenda,hard,bare_weekday,with_ref,True,0.6667,True,1.808,"{
+  ""event"": ""Festa"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_005,agenda,easy,vague_soon,no_ref,True,0.6667,True,1.517,"{
+  ""event"": ""relatório"",
+  ""when"": ""fica pronto em breve"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_005,agenda,easy,vague_soon,with_ref,True,0.6667,True,1.488,"{
+  ""event"": ""Relatório pronta"",
+  ""when"": ""Em breve"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_006,agenda,medium,vague_soon,no_ref,True,0.6667,True,1.597,"{
+  ""action"": ""ligar"",
+  ""when"": ""daqui a poucos minutos"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_006,agenda,medium,vague_soon,with_ref,True,0.3333,True,1.526,"{
+  ""action"": ""Te ligo"",
+  ""when"": ""daqui a pouco"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_007,agenda,hard,vague_soon,no_ref,True,0.6667,True,1.322,"{
+  ""event"": ""convite"",
+  ""when"": ""logo"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_007,agenda,hard,vague_soon,with_ref,True,0.3333,True,1.857,"{
+  ""event"": ""Convite para evento"",
+  ""when"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_008,agenda,easy,vague_end,no_ref,True,0.3333,True,1.645,"{
+  ""event"": ""Vamos nos encontrar"",
+  ""date"": ""no fim do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_008,agenda,easy,vague_end,with_ref,True,0.3333,True,2.087,"{
+  ""event"": ""Vamos nos encontrar no fim do mês"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_009,agenda,medium,vague_end,no_ref,True,0.6667,True,1.519,"{
+  ""event"": ""confraternização"",
+  ""date"": ""no fim do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_009,agenda,medium,vague_end,with_ref,True,0.6667,True,1.875,"{
+  ""event"": ""Confraternização"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_010,agenda,hard,vague_end,no_ref,True,0.6667,True,1.62,"{
+  ""event"": ""Retrospectiva"",
+  ""date"": ""Começo da semana que vem"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_010,agenda,hard,vague_end,with_ref,True,0.6667,True,2.319,"{
+  ""event"": ""Marcar a retrospectiva para o início da próxima semana"",
+  ""date"": ""9 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_011,agenda,medium,relative_no_anchor,no_ref,True,0.5,True,1.969,"{
+  ""event"": ""Entrega adiada"",
+  ""original_date"": ""ontem"",
+  ""new_date"": ""hoje"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_011,agenda,medium,relative_no_anchor,with_ref,True,0.5,True,2.69,"{
+  ""event"": ""Entrega adiada"",
+  ""original_date"": ""ontem"",
+  ""new_date"": ""quarta-feira, 12 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_012,agenda,medium,relative_no_anchor,no_ref,True,0.5,True,2.044,"{
+  ""event"": ""prazo é estendido"",
+  ""original_date"": ""hoje"",
+  ""new_date"": ""mes que vem"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_012,agenda,medium,relative_no_anchor,with_ref,True,0.5,True,3.285,"{
+  ""event"": ""prazo estendido"",
+  ""original_date"": ""hoje (9 de dezembro de 2026)"",
+  ""new_date"": ""mes que vem (18 de dezembro de 2026)"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_013,agenda,hard,relative_no_anchor,no_ref,True,0.5,True,2.082,"{
+  ""event"": ""Consulta remarcada"",
+  ""original_date"": ""segunda-feira"",
+  ""new_date"": ""terça-feira"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_013,agenda,hard,relative_no_anchor,with_ref,True,0.5,True,2.656,"{
+  ""event"": ""Consulta marcada e remarcada"",
+  ""original_date"": ""9 de dezembro de 2026"",
+  ""new_date"": ""3 dias depois"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_014,agenda,hard,relative_no_anchor,no_ref,True,0.3333,True,1.627,"{
+  ""event"": ""Reunião"",
+  ""new_date"": ""Passou para três dias"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_014,agenda,hard,relative_no_anchor,with_ref,True,0.6667,True,1.999,"{
+  ""event"": ""Reunião"",
+  ""new_date"": ""12 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_015,agenda,easy,month_no_year,no_ref,True,0.6667,True,1.457,"{
+  ""event"": ""O casamento"",
+  ""month"": ""março"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_015,agenda,easy,month_no_year,with_ref,True,0.6667,True,1.326,"{
+  ""event"": ""Casamento"",
+  ""month"": ""março"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_016,agenda,medium,month_no_year,no_ref,True,1.0,True,1.333,"{
+  ""event"": ""viagem"",
+  ""month"": ""junho"",
+  ""ambiguous"": ""true""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_016,agenda,medium,month_no_year,with_ref,True,0.3333,True,1.349,"{
+  ""event"": ""Viagem"",
+  ""month"": ""Junho"",
+  ""ambiguous"": ""true""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_017,agenda,medium,month_no_year,no_ref,True,0.75,True,1.825,"{
+  ""event"": ""curso"",
+  ""start_month"": ""janeiro"",
+  ""end_month"": ""setembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_017,agenda,medium,month_no_year,with_ref,True,0.5,True,1.832,"{
+  ""event"": ""curso"",
+  ""start_month"": ""janeiro"",
+  ""end_month"": ""setembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_018,agenda,easy,incomplete,no_ref,True,0.6667,True,1.446,"{
+  ""event"": ""Prova"",
+  ""date"": ""dia 10"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_018,agenda,easy,incomplete,with_ref,True,0.6667,True,1.474,"{
+  ""event"": ""Prova"",
+  ""date"": ""dia 10"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_019,agenda,medium,incomplete,no_ref,True,0.5,True,1.98,"{
+  ""event"": ""A palestra"",
+  ""date"": ""segunda"",
+  ""time"": ""às 18h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_019,agenda,medium,incomplete,with_ref,True,0.5,True,2.491,"{
+  ""event"": ""A palestra"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""segunda às 18h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_020,agenda,hard,incomplete,no_ref,True,0.5,True,2.124,"{
+  ""event"": ""A entrevista"",
+  ""date"": ""dia 25"",
+  ""time"": ""às 14h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_020,agenda,hard,incomplete,with_ref,True,0.5,True,2.302,"{
+  ""event"": ""Entrevista"",
+  ""date"": ""25 de dezembro de 2026"",
+  ""time"": ""14h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_021,financas_ficticias,easy,bare_weekday,no_ref,True,0.6667,True,1.41,"{
+  ""bill"": ""boleto"",
+  ""date"": ""sexta"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_021,financas_ficticias,easy,bare_weekday,with_ref,True,0.6667,True,1.715,"{
+  ""bill"": ""boleto"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_022,financas_ficticias,medium,bare_weekday,no_ref,True,0.6667,True,1.608,"{
+  ""event"": ""Reunião com o gerente"",
+  ""date"": ""terça"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_022,financas_ficticias,medium,bare_weekday,with_ref,True,0.6667,True,2.044,"{
+  ""event"": ""Reunião com o gerente"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_023,financas_ficticias,hard,bare_weekday,no_ref,True,0.6667,True,1.538,"{
+  ""event"": ""O pagamento cai no domingo"",
+  ""date"": ""domingo"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_023,financas_ficticias,hard,bare_weekday,with_ref,True,0.6667,True,1.8,"{
+  ""event"": ""Pagamento"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_024,financas_ficticias,easy,vague_soon,no_ref,True,0.0,True,1.679,"{
+  ""event"": ""O crédito entra em breve"",
+  ""when"": ""disse o gerente"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_024,financas_ficticias,easy,vague_soon,with_ref,True,0.0,True,2.361,"{
+  ""event"": ""O crédito entra em breve"",
+  ""when"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_025,financas_ficticias,medium,vague_soon,no_ref,True,0.3333,True,1.674,"{
+  ""event"": ""reembolso"",
+  ""when"": ""saí de aqui a pouco"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_025,financas_ficticias,medium,vague_soon,with_ref,True,0.3333,True,1.557,"{
+  ""event"": ""Reembolso"",
+  ""when"": ""Aqui a pouco"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_026,financas_ficticias,hard,vague_soon,no_ref,True,0.3333,True,1.351,"{
+  ""event"": ""estorno"",
+  ""when"": ""na fatura"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_026,financas_ficticias,hard,vague_soon,with_ref,True,0.3333,True,2.002,"{
+  ""event"": ""Estorno na fatura"",
+  ""when"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_027,financas_ficticias,medium,vague_soon,no_ref,True,0.3333,True,1.59,"{
+  ""event"": ""Análise termina"",
+  ""when"": ""instantes"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_027,financas_ficticias,medium,vague_soon,with_ref,True,0.3333,True,1.51,"{
+  ""event"": ""Análise termina"",
+  ""when"": ""instantes"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_028,financas_ficticias,easy,vague_end,no_ref,True,0.6667,True,1.532,"{
+  ""action"": ""Vou pagar"",
+  ""date"": ""no fim do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_028,financas_ficticias,easy,vague_end,with_ref,True,0.6667,True,2.099,"{
+  ""action"": ""Vou pagar no fim do mês"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_029,financas_ficticias,medium,vague_end,no_ref,True,0.6667,True,1.545,"{
+  ""discount"": ""desconto"",
+  ""date"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_029,financas_ficticias,medium,vague_end,with_ref,True,0.6667,True,1.882,"{
+  ""discount"": ""desconto"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_030,financas_ficticias,hard,vague_end,no_ref,True,0.3333,True,1.601,"{
+  ""event"": ""O bônus"",
+  ""date"": ""no início do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_030,financas_ficticias,hard,vague_end,with_ref,True,0.6667,True,2.154,"{
+  ""event"": ""O bônus entra no começo do ano"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_031,financas_ficticias,easy,relative_no_anchor,no_ref,True,0.6667,True,2.015,"{
+  ""invoice_march_due"": ""ontem"",
+  ""invoice_april_due"": ""no mesmo dia do mês que vem"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_031,financas_ficticias,easy,relative_no_anchor,with_ref,True,0.3333,True,2.022,"{
+  ""invoice_march_due"": ""ontem"",
+  ""invoice_april_due"": ""no mesmo dia do mês que vem"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_032,financas_ficticias,medium,relative_no_anchor,no_ref,True,0.25,True,2.358,"{
+  ""event"": ""Empréstimo aprovado"",
+  ""approval_date"": ""Ontem"",
+  ""payout_date"": ""Cinco dias após"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_032,financas_ficticias,medium,relative_no_anchor,with_ref,True,0.25,True,2.946,"{
+  ""event"": ""Empréstimo"",
+  ""approval_date"": ""Onze de dezembro de 2026"",
+  ""payout_date"": ""Dez de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_033,financas_ficticias,hard,relative_no_anchor,no_ref,True,0.3333,True,1.78,"{
+  ""event"": ""O salário cai"",
+  ""date"": ""no dia seguinte"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_033,financas_ficticias,hard,relative_no_anchor,with_ref,True,0.3333,True,1.992,"{
+  ""event"": ""Salário cai"",
+  ""date"": ""10 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_034,financas_ficticias,easy,month_no_year,no_ref,True,0.6667,True,1.7,"{
+  ""bill"": ""O IPVA vence em janeiro."",
+  ""month"": ""janeiro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_034,financas_ficticias,easy,month_no_year,with_ref,True,0.6667,True,1.733,"{
+  ""bill"": ""O IPVA vence em janeiro."",
+  ""month"": ""janeiro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_035,financas_ficticias,medium,month_no_year,no_ref,True,0.3333,True,1.886,"{
+  ""bill"": ""A parcela de dezembro foi paga em setembro."",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_035,financas_ficticias,medium,month_no_year,with_ref,True,0.6667,True,1.847,"{
+  ""bill"": ""A parcela de dezembro foi paga em setembro."",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_036,financas_ficticias,hard,month_no_year,no_ref,True,0.5,True,2.075,"{
+  ""event"": ""O fundo rendeu"",
+  ""start_month"": ""março"",
+  ""end_month"": ""junho"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_036,financas_ficticias,hard,month_no_year,with_ref,True,0.25,True,2.042,"{
+  ""event"": ""O fundo rendeu"",
+  ""start_month"": ""março"",
+  ""end_month"": ""junho"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_037,financas_ficticias,medium,month_no_year,no_ref,True,0.6667,True,1.545,"{
+  ""event"": ""O reajuste"",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_037,financas_ficticias,medium,month_no_year,with_ref,True,0.6667,True,1.365,"{
+  ""event"": ""Reajuste"",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_038,financas_ficticias,easy,incomplete,no_ref,True,0.6667,True,1.777,"{
+  ""bill"": ""O vencimento é dia 20."",
+  ""date"": ""dia 20"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_038,financas_ficticias,easy,incomplete,with_ref,True,0.6667,True,2.483,"{
+  ""bill"": ""O vencimento é dia 20."",
+  ""date"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_039,financas_ficticias,medium,incomplete,no_ref,True,0.5,True,1.905,"{
+  ""event"": ""cobrança"",
+  ""date"": ""dia 15"",
+  ""time"": ""08h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_039,financas_ficticias,medium,incomplete,with_ref,True,0.5,True,2.292,"{
+  ""event"": ""cobrança"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""08h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_040,financas_ficticias,hard,incomplete,no_ref,True,0.3333,True,1.324,"{
+  ""payment_method"": ""pix"",
+  ""date"": ""28"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_040,financas_ficticias,hard,incomplete,with_ref,True,0.6667,True,1.78,"{
+  ""payment_method"": ""pix"",
+  ""date"": ""28 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_041,compras,easy,bare_weekday,no_ref,True,0.6667,True,1.486,"{
+  ""event"": ""A entrega"",
+  ""date"": ""chega na sexta."",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_041,compras,easy,bare_weekday,with_ref,True,0.6667,True,1.983,"{
+  ""event"": ""A entrega chega na sexta."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_042,compras,medium,bare_weekday,no_ref,True,0.6667,True,1.434,"{
+  ""event"": ""Promoção"",
+  ""date"": ""quinta-feira"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_042,compras,medium,bare_weekday,with_ref,True,0.6667,True,1.83,"{
+  ""event"": ""Promoção"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_043,compras,hard,bare_weekday,no_ref,True,0.3333,True,1.381,"{
+  ""action"": ""Retirar"",
+  ""date"": ""sábado"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_043,compras,hard,bare_weekday,with_ref,True,0.3333,True,1.764,"{
+  ""action"": ""retirar"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_044,compras,easy,vague_soon,no_ref,True,0.0,True,1.307,"{
+  ""event"": ""venda"",
+  ""when"": ""segundo"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_044,compras,easy,vague_soon,with_ref,True,0.0,True,1.546,"{
+  ""event"": ""venda"",
+  ""when"": ""hoje às 17h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_045,compras,medium,vague_soon,no_ref,True,0.3333,True,1.254,"{
+  ""event"": ""Pedido"",
+  ""when"": ""em breve"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_045,compras,medium,vague_soon,with_ref,True,0.0,True,1.642,"{
+  ""event"": ""Pedido"",
+  ""when"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_046,compras,hard,vague_soon,no_ref,True,0.3333,True,1.46,"{
+  ""event"": ""troca"",
+  ""when"": ""fica pronta"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_046,compras,hard,vague_soon,with_ref,True,0.3333,True,2.108,"{
+  ""event"": ""Troca"",
+  ""when"": ""Aqui a partir de agora até que seja informado o momento exato."",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_047,compras,easy,vague_end,no_ref,True,0.6667,True,1.624,"{
+  ""event"": ""liquidação"",
+  ""date"": ""fim do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_047,compras,easy,vague_end,with_ref,True,0.6667,True,1.953,"{
+  ""event"": ""Liquidação"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_048,compras,medium,vague_end,no_ref,True,0.6667,True,1.549,"{
+  ""coupon"": ""cupom"",
+  ""date"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_048,compras,medium,vague_end,with_ref,True,0.6667,True,1.864,"{
+  ""coupon"": ""cupom"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_049,compras,hard,vague_end,no_ref,True,0.6667,True,1.637,"{
+  ""event"": ""pré-venda"",
+  ""date"": ""começo do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_049,compras,hard,vague_end,with_ref,True,0.3333,True,1.903,"{
+  ""event"": ""Previação"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_050,compras,medium,vague_end,no_ref,True,0.6667,True,1.703,"{
+  ""event"": ""Preço volta ao normal"",
+  ""date"": ""fim do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_050,compras,medium,vague_end,with_ref,True,0.6667,True,2.053,"{
+  ""event"": ""Preço volta ao normal"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_051,compras,easy,relative_no_anchor,no_ref,True,0.75,True,2.087,"{
+  ""item"": ""TV"",
+  ""purchase_date"": ""segunda"",
+  ""arrival_date"": ""três dias depois"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_051,compras,easy,relative_no_anchor,with_ref,True,0.5,True,2.001,"{
+  ""item"": ""TV"",
+  ""purchase_date"": ""segunda"",
+  ""arrival_date"": ""terça"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_052,compras,medium,relative_no_anchor,no_ref,True,0.0,True,1.682,"{
+  ""event"": ""Pedido"",
+  ""departure_date"": """",
+  ""arrival_date"": ""seguinte"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_052,compras,medium,relative_no_anchor,with_ref,True,0.25,True,2.42,"{
+  ""event"": ""Pedido"",
+  ""departure_date"": ""Hoje (9 de dezembro de 2026)"",
+  ""arrival_date"": ""Dia seguinte"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_053,compras,hard,relative_no_anchor,no_ref,True,0.6667,True,1.781,"{
+  ""event"": ""A oferta foi prorrogada"",
+  ""new_end_date"": ""para dois dias depois"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_053,compras,hard,relative_no_anchor,with_ref,True,0.6667,True,2.136,"{
+  ""event"": ""Oferta prorrogada"",
+  ""new_end_date"": ""11 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_054,compras,easy,month_no_year,no_ref,True,0.6667,True,1.586,"{
+  ""event"": ""A coleção nova chega"",
+  ""month"": ""março"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_054,compras,easy,month_no_year,with_ref,True,0.3333,True,1.591,"{
+  ""event"": ""Coleção chega em março"",
+  ""month"": ""março"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_055,compras,medium,month_no_year,no_ref,True,0.6667,True,1.387,"{
+  ""event"": ""O lançamento"",
+  ""month"": ""setembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_055,compras,medium,month_no_year,with_ref,True,0.6667,True,1.463,"{
+  ""event"": ""Lançamento"",
+  ""month"": ""setembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_056,compras,hard,month_no_year,no_ref,True,0.75,True,2.039,"{
+  ""event"": ""O catálogo"",
+  ""start_month"": ""janeiro"",
+  ""end_month"": ""junho"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_056,compras,hard,month_no_year,with_ref,True,0.5,True,2.511,"{
+  ""event"": ""O catálogo vale de janeiro a junho."",
+  ""start_month"": ""janeiro"",
+  ""end_month"": ""junho"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_057,compras,easy,incomplete,no_ref,True,0.5,True,2.101,"{
+  ""event"": ""A entrega"",
+  ""date"": ""dia 30"",
+  ""time"": ""às 20h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_057,compras,easy,incomplete,with_ref,True,0.5,True,2.148,"{
+  ""event"": ""Entrega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""20h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_058,compras,medium,incomplete,no_ref,True,0.6667,True,1.551,"{
+  ""event"": ""Frete grátis"",
+  ""date"": ""dia 15"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_058,compras,medium,incomplete,with_ref,True,0.6667,True,1.817,"{
+  ""event"": ""Frete grátis"",
+  ""date"": ""15 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_059,compras,hard,incomplete,no_ref,True,0.3333,True,1.4,"{
+  ""event"": ""Produto sai"",
+  ""date"": ""dia 28"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_059,compras,hard,incomplete,with_ref,True,0.3333,True,1.891,"{
+  ""event"": ""Produto sai"",
+  ""date"": ""28 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_060,compras,medium,incomplete,no_ref,True,0.5,True,2.007,"{
+  ""event"": ""A retirada"",
+  ""date"": ""segunda"",
+  ""time"": ""às 09h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_060,compras,medium,incomplete,with_ref,True,0.5,True,2.457,"{
+  ""event"": ""Retirada"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""segunda às 09h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_061,suporte_tecnico,easy,bare_weekday,no_ref,True,0.6667,True,1.592,"{
+  ""event"": ""A manutenção"",
+  ""date"": ""na sexta."",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_061,suporte_tecnico,easy,bare_weekday,with_ref,True,0.6667,True,1.794,"{
+  ""event"": ""Manutenção"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_062,suporte_tecnico,medium,bare_weekday,no_ref,True,0.6667,True,1.357,"{
+  ""event"": ""Backup roda"",
+  ""date"": ""segunda"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_062,suporte_tecnico,medium,bare_weekday,with_ref,True,0.6667,True,1.91,"{
+  ""event"": ""Backup rodando"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_063,suporte_tecnico,hard,bare_weekday,no_ref,True,0.3333,True,1.702,"{
+  ""event"": ""A janela"",
+  ""date"": ""domingo, de madrugada"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_063,suporte_tecnico,hard,bare_weekday,with_ref,True,0.3333,True,1.574,"{
+  ""event"": ""janela"",
+  ""date"": ""domingo, de madrugada"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_064,suporte_tecnico,medium,bare_weekday,no_ref,True,0.5,True,2.009,"{
+  ""event"": ""A atualização"",
+  ""date"": ""quinta-feira"",
+  ""time"": ""às 22h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_064,suporte_tecnico,medium,bare_weekday,with_ref,True,0.5,True,2.343,"{
+  ""event"": ""Atualização"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""quinta às 22h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_065,suporte_tecnico,easy,vague_soon,no_ref,True,0.3333,True,1.447,"{
+  ""event"": ""O sistema volta"",
+  ""when"": ""em instantes"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_065,suporte_tecnico,easy,vague_soon,with_ref,True,0.0,True,2.293,"{
+  ""event"": ""O sistema volta em instantes"",
+  ""when"": ""hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_066,suporte_tecnico,medium,vague_soon,no_ref,True,0.6667,True,1.346,"{
+  ""event"": ""deploy"",
+  ""when"": ""vai em breve"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_066,suporte_tecnico,medium,vague_soon,with_ref,True,0.3333,True,1.913,"{
+  ""event"": ""deploy"",
+  ""when"": ""quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_067,suporte_tecnico,hard,vague_soon,no_ref,True,0.3333,True,1.399,"{
+  ""event"": ""O suporte responde"",
+  ""when"": ""logo"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_067,suporte_tecnico,hard,vague_soon,with_ref,True,0.0,True,2.006,"{
+  ""event"": ""Suporte responde"",
+  ""when"": ""Hoje (9 de dezembro de 2026)"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_068,suporte_tecnico,easy,vague_end,no_ref,True,0.6667,True,1.551,"{
+  ""event"": ""Correção"",
+  ""date"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_068,suporte_tecnico,easy,vague_end,with_ref,True,0.6667,True,1.884,"{
+  ""event"": ""Correção sai"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_069,suporte_tecnico,medium,vague_end,no_ref,True,0.6667,True,1.946,"{
+  ""asset"": ""O certificado vence no fim do mês."",
+  ""date"": ""fim do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_069,suporte_tecnico,medium,vague_end,with_ref,True,0.6667,True,3.224,"{
+  ""asset"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O certificado vence no fim do mês."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_070,suporte_tecnico,hard,vague_end,no_ref,True,0.6667,True,1.61,"{
+  ""event"": ""Migração"",
+  ""date"": ""no começo do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_070,suporte_tecnico,hard,vague_end,with_ref,True,0.6667,True,1.79,"{
+  ""event"": ""Migração"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_071,suporte_tecnico,easy,relative_no_anchor,no_ref,True,0.25,True,1.795,"{
+  ""device"": ""n/a"",
+  ""down_date"": ""segunda"",
+  ""back_date"": ""terça"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_071,suporte_tecnico,easy,relative_no_anchor,with_ref,True,0.25,True,1.658,"{
+  ""device"": """",
+  ""down_date"": ""segunda"",
+  ""back_date"": ""terça"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_072,suporte_tecnico,medium,relative_no_anchor,no_ref,True,0.5,True,2.207,"{
+  ""ticket_opened"": ""terça"",
+  ""escalated_date"": ""quarta-feira"",
+  ""escalated_to"": ""nível 2"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_072,suporte_tecnico,medium,relative_no_anchor,with_ref,True,0.5,True,2.203,"{
+  ""ticket_opened"": ""terça"",
+  ""escalated_date"": ""quinta-feira"",
+  ""escalated_to"": ""nível 2"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_073,suporte_tecnico,medium,relative_no_anchor,no_ref,True,0.6667,True,2.151,"{
+  ""failed_backup"": ""O backup de ontem falhou"",
+  ""next_run"": ""o próximo roda daqui a 6 horas"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_073,suporte_tecnico,medium,relative_no_anchor,with_ref,True,0.3333,True,1.921,"{
+  ""failed_backup"": ""backup de ontem falhou"",
+  ""next_run"": ""roda daqui a 6 horas"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_074,suporte_tecnico,hard,relative_no_anchor,no_ref,True,0.6667,True,1.747,"{
+  ""event"": ""alerta disparou"",
+  ""notified"": ""equipe foi avisada duas horas depois"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_074,suporte_tecnico,hard,relative_no_anchor,with_ref,True,0.6667,True,1.605,"{
+  ""event"": ""alerta disparado"",
+  ""notified"": ""equipe foi avisada"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_075,suporte_tecnico,easy,month_no_year,no_ref,True,0.6667,True,1.577,"{
+  ""asset"": ""A licença vence em junho."",
+  ""month"": ""junho"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_075,suporte_tecnico,easy,month_no_year,with_ref,True,0.6667,True,2.628,"{
+  ""asset"": ""Hoje é quarta-feira, 9 de dezembro de 2026. A licença vence em junho."",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_076,suporte_tecnico,medium,month_no_year,no_ref,True,0.6667,True,1.445,"{
+  ""event"": ""A renovação"",
+  ""month"": ""janeiro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_076,suporte_tecnico,medium,month_no_year,with_ref,True,0.6667,True,1.403,"{
+  ""event"": ""renovação"",
+  ""month"": ""janeiro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_077,suporte_tecnico,hard,month_no_year,no_ref,True,0.75,True,1.801,"{
+  ""event"": ""O contrato"",
+  ""start_month"": ""setembro"",
+  ""end_month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_077,suporte_tecnico,hard,month_no_year,with_ref,True,0.5,True,2.185,"{
+  ""event"": ""O contrato vai de setembro a dezembro."",
+  ""start_month"": ""setembro"",
+  ""end_month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_078,suporte_tecnico,easy,incomplete,no_ref,True,0.6667,True,1.499,"{
+  ""event"": ""Abertura do ticket"",
+  ""date"": ""dia 10"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_078,suporte_tecnico,easy,incomplete,with_ref,True,0.6667,True,2.046,"{
+  ""event"": ""Abertura do ticket"",
+  ""date"": ""10 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_079,suporte_tecnico,medium,incomplete,no_ref,True,0.5,True,2.231,"{
+  ""event"": ""A verificação"",
+  ""date"": ""dia 20"",
+  ""time"": ""às 23h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_079,suporte_tecnico,medium,incomplete,with_ref,True,0.5,True,2.394,"{
+  ""event"": ""Verificação"",
+  ""date"": ""20 de dezembro de 2026"",
+  ""time"": ""23h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_080,suporte_tecnico,hard,incomplete,no_ref,True,0.3333,True,1.471,"{
+  ""event"": ""senha expira"",
+  ""date"": ""dia 28"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_080,suporte_tecnico,hard,incomplete,with_ref,True,0.3333,True,1.838,"{
+  ""event"": ""Senha expirando"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_081,logistica,easy,bare_weekday,no_ref,True,0.3333,True,1.483,"{
+  ""item"": ""O pacote chega na sexta."",
+  ""date"": """",
+  ""ambiguous"": """"
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_081,logistica,easy,bare_weekday,with_ref,True,0.6667,True,3.024,"{
+  ""item"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O pacote chega na sexta."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_082,logistica,medium,bare_weekday,no_ref,True,0.6667,True,1.349,"{
+  ""event"": ""coleta"",
+  ""date"": ""terça"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_082,logistica,medium,bare_weekday,with_ref,True,0.6667,True,1.757,"{
+  ""event"": ""Coleta"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_083,logistica,hard,bare_weekday,no_ref,True,0.3333,True,1.494,"{
+  ""event"": ""O navio atraca"",
+  ""date"": ""domingo"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_083,logistica,hard,bare_weekday,with_ref,True,0.3333,True,1.927,"{
+  ""event"": ""Navio atracando"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_084,logistica,easy,vague_soon,no_ref,True,0.3333,True,1.339,"{
+  ""event"": ""entrega"",
+  ""when"": ""esses dias"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_084,logistica,easy,vague_soon,with_ref,True,0.6667,True,1.446,"{
+  ""event"": ""Entrega"",
+  ""when"": ""por esses dias"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_085,logistica,medium,vague_soon,no_ref,True,0.6667,True,1.543,"{
+  ""event"": ""rastreio atualiza"",
+  ""when"": ""em breve"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_085,logistica,medium,vague_soon,with_ref,True,0.3333,True,2.54,"{
+  ""event"": ""O rastreio atualiza em breve"",
+  ""when"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_086,logistica,hard,vague_soon,no_ref,True,0.0,True,1.388,"{
+  ""event"": ""A carga sai"",
+  ""when"": ""a pouco"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_086,logistica,hard,vague_soon,with_ref,True,0.0,True,1.464,"{
+  ""event"": ""A carga sai"",
+  ""when"": ""a pouco"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_087,logistica,medium,vague_soon,no_ref,True,0.3333,True,1.33,"{
+  ""item"": ""O contêiner libera logo."",
+  ""when"": """",
+  ""ambiguous"": """"
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_087,logistica,medium,vague_soon,with_ref,True,0.3333,True,2.544,"{
+  ""item"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O contêiner libera logo."",
+  ""when"": ""hoje"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_088,logistica,easy,vague_end,no_ref,True,0.6667,True,1.433,"{
+  ""event"": ""prazo"",
+  ""date"": ""final do mês"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_088,logistica,easy,vague_end,with_ref,True,0.6667,True,2.185,"{
+  ""event"": ""O prazo é no final do mês"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_089,logistica,medium,vague_end,no_ref,True,0.6667,True,1.437,"{
+  ""event"": ""entrega"",
+  ""date"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_089,logistica,medium,vague_end,with_ref,True,0.6667,True,1.78,"{
+  ""event"": ""Entrega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_090,logistica,hard,vague_end,no_ref,True,0.6667,True,1.632,"{
+  ""event"": ""A rota nova começa"",
+  ""date"": ""no começo do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_090,logistica,hard,vague_end,with_ref,True,0.6667,True,2.143,"{
+  ""event"": ""A rota nova começa no começo do ano."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_091,logistica,medium,vague_end,no_ref,True,0.3333,True,1.616,"{
+  ""event"": ""O galpão fecha"",
+  ""date"": ""no fim do ano"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_091,logistica,medium,vague_end,with_ref,True,0.3333,True,2.08,"{
+  ""event"": ""O galpão fecha no fim do ano."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_092,logistica,easy,relative_no_anchor,no_ref,True,0.75,True,1.973,"{
+  ""item"": ""A carga"",
+  ""departure_date"": ""segunda"",
+  ""arrival_date"": ""três dias depois"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_092,logistica,easy,relative_no_anchor,with_ref,True,0.5,True,1.89,"{
+  ""item"": ""A carga"",
+  ""departure_date"": ""segunda"",
+  ""arrival_date"": ""terça-feira"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_093,logistica,medium,relative_no_anchor,no_ref,True,0.5,True,2.004,"{
+  ""item"": ""contêiner"",
+  ""released_date"": ""ontem"",
+  ""boarding_date"": ""semana que vem"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_093,logistica,medium,relative_no_anchor,with_ref,True,0.5,True,1.956,"{
+  ""item"": ""contêiner"",
+  ""released_date"": ""ontem"",
+  ""boarding_date"": ""quinta-feira"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_094,logistica,hard,relative_no_anchor,no_ref,True,0.3333,True,1.543,"{
+  ""event"": ""Pedido sai para entrega"",
+  ""arrival_date"": ""Dia seguinte"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_094,logistica,hard,relative_no_anchor,with_ref,True,0.3333,True,1.932,"{
+  ""event"": ""Pedido de entrega"",
+  ""arrival_date"": ""10 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_095,logistica,easy,month_no_year,no_ref,True,0.6667,True,1.512,"{
+  ""event"": ""Rota de verão"",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_095,logistica,easy,month_no_year,with_ref,True,0.6667,True,1.519,"{
+  ""event"": ""Rota de verão começa"",
+  ""month"": ""dezembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_096,logistica,medium,month_no_year,no_ref,True,0.6667,True,1.695,"{
+  ""event"": ""O contrato de frete vence em março."",
+  ""month"": ""março"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_096,logistica,medium,month_no_year,with_ref,True,0.3333,True,1.564,"{
+  ""event"": ""Frete vence em março"",
+  ""month"": ""março"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_097,logistica,hard,month_no_year,no_ref,True,0.75,True,2.076,"{
+  ""event"": ""temporada"",
+  ""start_month"": ""junho"",
+  ""end_month"": ""setembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_097,logistica,hard,month_no_year,with_ref,True,0.5,True,2.003,"{
+  ""event"": ""temporada"",
+  ""start_month"": ""junho"",
+  ""end_month"": ""setembro"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_098,logistica,easy,incomplete,no_ref,True,0.5,True,1.897,"{
+  ""event"": ""vistoria"",
+  ""date"": ""dia 15"",
+  ""time"": ""09h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_098,logistica,easy,incomplete,with_ref,True,0.5,True,2.212,"{
+  ""event"": ""Vistoria"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""time"": ""09h"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_099,logistica,medium,incomplete,no_ref,True,0.3333,True,1.626,"{
+  ""event"": ""O caminhão chega"",
+  ""date"": ""dia 20"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_099,logistica,medium,incomplete,with_ref,True,0.3333,True,2.142,"{
+  ""event"": ""O caminhão chega dia 20."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_100,logistica,hard,incomplete,no_ref,True,0.6667,True,1.399,"{
+  ""event"": ""Descarga"",
+  ""date"": ""dia 25"",
+  ""ambiguous"": ""false""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,ptbr_100,logistica,hard,incomplete,with_ref,True,0.6667,True,1.841,"{
+  ""event"": ""Descarga"",
+  ""date"": ""25 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}"
+google/gemma-2-2b-it,2B,ptbr_001,agenda,easy,bare_weekday,no_ref,True,0.6667,True,1.762,"```json
+{""event"": ""apresentação"", ""date"": ""sexta"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_001,agenda,easy,bare_weekday,with_ref,True,0.6667,True,1.964,"```json
+{""event"": ""apresentação"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_002,agenda,easy,bare_weekday,no_ref,True,0.6667,True,1.773,"```json
+{""event"": ""reunião com o cliente"", ""date"": ""segunda"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_002,agenda,easy,bare_weekday,with_ref,True,0.6667,True,2.304,"```json
+{""event"": ""reunião com o cliente"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_003,agenda,medium,bare_weekday,no_ref,True,0.5,True,2.142,"```json
+{""event"": ""O dentista remarcou"", ""date"": ""quinta"", ""time"": ""09h30"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_003,agenda,medium,bare_weekday,with_ref,True,0.5,True,3.088,"```json
+{""event"": ""O dentista remarcou para quinta às 09h30."", ""date"": ""9 de dezembro de 2026"", ""time"": ""09h30"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_004,agenda,hard,bare_weekday,no_ref,True,0.6667,True,1.467,"```json
+{""event"": ""festa"", ""date"": ""sábado"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_004,agenda,hard,bare_weekday,with_ref,True,0.6667,True,1.891,"```json
+{""event"": ""festa"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_005,agenda,easy,vague_soon,no_ref,True,0.6667,True,1.764,"```json
+{""event"": ""O relatório fica pronto em breve."", ""when"": ""em breve"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_005,agenda,easy,vague_soon,with_ref,True,0.3333,True,2.507,"```json
+{""event"": ""O relatório fica pronto em breve."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_006,agenda,medium,vague_soon,no_ref,True,0.0,True,1.947,"```json
+{""action"": ""Te ligo daqui a pouco para confirmar o horário."", ""when"": ""há pouco"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_006,agenda,medium,vague_soon,with_ref,True,0.0,True,2.509,"```json
+{""action"": ""confirmar o horário"", ""when"": ""hoje é quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_007,agenda,hard,vague_soon,no_ref,True,0.6667,True,1.997,"```json
+{""event"": ""O convite chega logo, segundo a organização."", ""when"": ""logo, segundo a organização."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_007,agenda,hard,vague_soon,with_ref,True,0.3333,True,2.601,"```json
+{""event"": ""O convite chega logo, segundo a organização."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_008,agenda,easy,vague_end,no_ref,True,0.3333,True,1.753,"{""event"": ""Vamos nos encontrar no fim do mês, pode ser?"", ""date"": ""fim do mês"", ""ambiguous"": ""false""}"
+google/gemma-2-2b-it,2B,ptbr_008,agenda,easy,vague_end,with_ref,True,0.3333,True,2.426,"```json
+{""event"": ""Vamos nos encontrar no fim do mês, pode ser?"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_009,agenda,medium,vague_end,no_ref,True,0.6667,True,1.762,"```json
+{""event"": ""confraternização"", ""date"": ""fim do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_009,agenda,medium,vague_end,with_ref,True,0.6667,True,2.064,"```json
+{""event"": ""confraternização"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_010,agenda,hard,vague_end,no_ref,True,0.6667,True,1.845,"```json
+{""event"": ""retrospectiva"", ""date"": ""começo da semana que vem"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_010,agenda,hard,vague_end,with_ref,True,0.6667,True,2.415,"```json
+{""event"": ""Marca a retrospectiva para o começo da semana que vem?"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_011,agenda,medium,relative_no_anchor,no_ref,True,0.5,True,2.756,"```json
+{""event"": ""A entrega foi adiada em três dias."", ""original_date"": ""ontem"", ""new_date"": ""quatro dias depois de ontem"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_011,agenda,medium,relative_no_anchor,with_ref,True,0.5,True,3.034,"```json
+{""event"": ""Entrega adiada"", ""original_date"": ""ontem"", ""new_date"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_012,agenda,medium,relative_no_anchor,no_ref,True,0.5,True,2.621,"```json
+{""event"": ""A diretora estendeu o prazo"", ""original_date"": ""hoje"", ""new_date"": ""data do mês que vem"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_012,agenda,medium,relative_no_anchor,with_ref,True,0.5,True,3.625,"```json
+{""event"": ""Prazo estendido para a mesma data do mês que vem."", ""original_date"": ""9 de dezembro de 2026"", ""new_date"": ""9 de dezembro de 2027"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_013,agenda,hard,relative_no_anchor,no_ref,True,0.75,True,2.383,"```json
+{""event"": ""consulta remarcada"", ""original_date"": ""segunda"", ""new_date"": ""três dias depois"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_013,agenda,hard,relative_no_anchor,with_ref,True,0.5,True,3.615,"```json
+{""event"": ""consulta remarcada"", ""original_date"": ""segunda, 9 de dezembro de 2026"", ""new_date"": ""quarta, 12 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_014,agenda,hard,relative_no_anchor,no_ref,True,0.3333,True,1.749,"```json
+{""event"": ""reunião"", ""new_date"": ""três dias"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_014,agenda,hard,relative_no_anchor,with_ref,True,0.3333,True,2.742,"```json
+{""event"": ""reunião passou para três dias"", ""new_date"": ""3 dias depois de 9 de dezembro de 2026"", ""ambiguous"": ""true""}
+```"
+google/gemma-2-2b-it,2B,ptbr_015,agenda,easy,month_no_year,no_ref,True,0.6667,True,1.579,"```json
+{""event"": ""casamento"", ""month"": ""março"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_015,agenda,easy,month_no_year,with_ref,True,0.6667,True,1.627,"```json
+{""event"": ""casamento"", ""month"": ""março"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_016,agenda,medium,month_no_year,no_ref,True,1.0,True,2.065,"```json
+{""event"": ""A viagem está marcada para junho, sem dia definido."", ""month"": ""junho"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_016,agenda,medium,month_no_year,with_ref,True,0.3333,True,2.004,"```json
+{""event"": ""A viagem está marcada para junho, sem dia definido."", ""month"": ""junho"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_017,agenda,medium,month_no_year,no_ref,True,0.75,True,2.559,"```json
+{""event"": ""O curso começa em janeiro e vai até setembro."", ""start_month"": ""janeiro"", ""end_month"": ""setembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_017,agenda,medium,month_no_year,with_ref,True,0.5,True,2.683,"```json
+{""event"": ""O curso começa em janeiro e vai até setembro."", ""start_month"": ""janeiro"", ""end_month"": ""setembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_018,agenda,easy,incomplete,no_ref,True,0.3333,True,1.526,"```json
+{""event"": ""A prova"", ""date"": ""10"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_018,agenda,easy,incomplete,with_ref,True,0.6667,True,1.91,"```json
+{""event"": ""prova"", ""date"": ""10 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_019,agenda,medium,incomplete,no_ref,True,0.5,True,1.931,"```json
+{""event"": ""palestra"", ""date"": ""segunda"", ""time"": ""18h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_019,agenda,medium,incomplete,with_ref,True,0.5,True,2.349,"```json
+{""event"": ""palestra"", ""date"": ""9 de dezembro de 2026"", ""time"": ""18h"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_020,agenda,hard,incomplete,no_ref,True,0.25,True,1.954,"```json
+{""event"": ""entrevista"", ""date"": ""25"", ""time"": ""14h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_020,agenda,hard,incomplete,with_ref,True,0.5,True,2.271,"```json
+{""event"": ""entrevista"", ""date"": ""9 de dezembro de 2026"", ""time"": ""14h"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_021,financas_ficticias,easy,bare_weekday,no_ref,True,0.6667,True,1.726,"```json
+{""bill"": ""O boleto vence na sexta."", ""date"": ""sexta"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_021,financas_ficticias,easy,bare_weekday,with_ref,True,0.6667,True,2.02,"```json
+{""bill"": "" boleto vence na sexta."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_022,financas_ficticias,medium,bare_weekday,no_ref,True,0.6667,True,1.794,"```json
+{""event"": ""reunião com o gerente"", ""date"": ""terça"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_022,financas_ficticias,medium,bare_weekday,with_ref,True,0.6667,True,2.289,"```json
+{""event"": ""reunião com o gerente"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_023,financas_ficticias,hard,bare_weekday,no_ref,True,0.6667,True,1.814,"```json
+{""event"": ""O pagamento cai no domingo, confirma?"", ""date"": ""domingo"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_023,financas_ficticias,hard,bare_weekday,with_ref,True,0.6667,True,2.318,"```json
+{""event"": ""pagamento cai no domingo, confirma?"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_024,financas_ficticias,easy,vague_soon,no_ref,True,0.0,True,1.913,"```json
+{""event"": ""O crédito entra em breve, disse o gerente."", ""when"": ""breve"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_024,financas_ficticias,easy,vague_soon,with_ref,True,0.0,True,2.804,"```json
+{""event"": ""O crédito entra em breve, disse o gerente."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_025,financas_ficticias,medium,vague_soon,no_ref,True,0.3333,True,1.807,"```json
+{""event"": ""reembolso sai daqui a pouco"", ""when"": ""pouco"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_025,financas_ficticias,medium,vague_soon,with_ref,True,0.3333,True,2.601,"```json
+{""event"": ""O reembolso sai daqui a pouco."", ""when"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_026,financas_ficticias,hard,vague_soon,no_ref,True,0.3333,True,1.921,"```json
+{""event"": ""estorno aparece logo na fatura"", ""when"": ""na fatura"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_026,financas_ficticias,hard,vague_soon,with_ref,True,0.3333,True,2.619,"```json
+{""event"": ""O estorno aparece logo na fatura."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_027,financas_ficticias,medium,vague_soon,no_ref,True,0.3333,True,1.775,"```json
+{""event"": ""A análise termina em instantes."", ""when"": ""instantes"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_027,financas_ficticias,medium,vague_soon,with_ref,True,0.3333,True,3.146,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026. A análise termina em instantes."", ""when"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_028,financas_ficticias,easy,vague_end,no_ref,True,0.6667,True,1.524,"```json
+{""action"": ""pagar"", ""date"": ""fim do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_028,financas_ficticias,easy,vague_end,with_ref,True,0.6667,True,2.17,"```json
+{""action"": ""Vou pagar no fim do mês."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_029,financas_ficticias,medium,vague_end,no_ref,True,0.6667,True,1.729,"```json
+{""discount"": ""desconto"", ""date"": ""até o fim da semana"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_029,financas_ficticias,medium,vague_end,with_ref,True,0.6667,True,2.187,"```json
+{""discount"": ""desconto vale até o fim da semana"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_030,financas_ficticias,hard,vague_end,no_ref,True,0.6667,True,1.949,"```json
+{""event"": ""O bônus entra no começo do ano."", ""date"": ""começo do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_030,financas_ficticias,hard,vague_end,with_ref,True,0.6667,True,2.351,"```json
+{""event"": ""O bônus entra no começo do ano."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_031,financas_ficticias,easy,relative_no_anchor,no_ref,True,0.6667,True,2.877,"```json
+{""invoice_march_due"": ""fatura de março venceu ontem"", ""invoice_april_due"": ""fatura de abril vence no mesmo dia do mês que vem"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_031,financas_ficticias,easy,relative_no_anchor,with_ref,True,0.0,True,2.893,"```json
+{""invoice_march_due"": ""9 de dezembro de 2026"", ""invoice_april_due"": ""9 de dezembro de 2027"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_032,financas_ficticias,medium,relative_no_anchor,no_ref,True,0.5,True,2.506,"```json
+{""event"": ""Empréstimo aprovado"", ""approval_date"": ""ontem"", ""payout_date"": ""cinco dias depois"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_032,financas_ficticias,medium,relative_no_anchor,with_ref,True,0.25,True,3.385,"```json
+{""event"": ""Empréstimo aprovado"", ""approval_date"": ""ontem"", ""payout_date"": ""quinta-feira, 14 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_033,financas_ficticias,hard,relative_no_anchor,no_ref,True,0.0,True,1.923,"```json
+{""event"": ""O salário cai no dia seguinte"", ""date"": ""dia seguinte"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_033,financas_ficticias,hard,relative_no_anchor,with_ref,True,0.3333,True,2.315,"```json
+{""event"": ""O salário cai no dia seguinte."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_034,financas_ficticias,easy,month_no_year,no_ref,True,0.6667,True,1.826,"```json
+{""bill"": ""O IPVA vence em janeiro."", ""month"": ""janeiro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_034,financas_ficticias,easy,month_no_year,with_ref,True,0.6667,True,2.878,"```json
+{""bill"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O IPVA vence em janeiro."", ""month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_035,financas_ficticias,medium,month_no_year,no_ref,True,0.3333,True,1.832,"```json
+{""bill"": ""A parcela de dezembro foi paga em setembro."", ""month"": ""dezembro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_035,financas_ficticias,medium,month_no_year,with_ref,True,0.6667,True,2.923,"```json
+{""bill"": ""Hoje é quarta-feira, 9 de dezembro de 2026. A parcela de dezembro foi paga em setembro."", ""month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_036,financas_ficticias,hard,month_no_year,no_ref,True,0.5,True,2.486,"```json
+{""event"": ""O fundo rendeu de março a junho."", ""start_month"": ""março"", ""end_month"": ""junho"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_036,financas_ficticias,hard,month_no_year,with_ref,True,0.25,True,2.503,"```json
+{""event"": ""O fundo rendeu de março a junho."", ""start_month"": ""março"", ""end_month"": ""junho"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_037,financas_ficticias,medium,month_no_year,no_ref,True,0.6667,True,1.629,"```json
+{""event"": ""reajuste vem em dezembro"", ""month"": ""dezembro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_037,financas_ficticias,medium,month_no_year,with_ref,True,0.6667,True,1.651,"```json
+{""event"": ""reajuste vem em dezembro"", ""month"": ""dezembro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_038,financas_ficticias,easy,incomplete,no_ref,True,0.3333,True,1.85,"```json
+{""bill"": ""O vencimento é dia 20."", ""date"": ""20"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_038,financas_ficticias,easy,incomplete,with_ref,True,0.6667,True,3.284,"```json
+{""bill"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O vencimento é dia 20."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_039,financas_ficticias,medium,incomplete,no_ref,True,0.25,True,2.057,"```json
+{""event"": ""Cobrança"", ""date"": ""15"", ""time"": ""08h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_039,financas_ficticias,medium,incomplete,with_ref,True,0.5,True,2.472,"```json
+{""event"": ""Cobrança"", ""date"": ""9 de dezembro de 2026"", ""time"": ""08h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_040,financas_ficticias,hard,incomplete,no_ref,True,0.3333,True,1.538,"```json
+{""payment_method"": ""pix"", ""date"": ""28"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_040,financas_ficticias,hard,incomplete,with_ref,True,0.6667,True,1.901,"```json
+{""payment_method"": ""pix"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_041,compras,easy,bare_weekday,no_ref,True,0.6667,True,1.499,"```json
+{""event"": ""Entrega chega"", ""date"": ""sexta"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_041,compras,easy,bare_weekday,with_ref,True,0.6667,True,2.057,"```json
+{""event"": ""Entrega chega na sexta"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_042,compras,medium,bare_weekday,no_ref,True,0.6667,True,1.477,"```json
+{""event"": ""promoção"", ""date"": ""quinta"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_042,compras,medium,bare_weekday,with_ref,True,0.6667,True,2.235,"```json
+{""event"": ""promoção começa na quinta"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_043,compras,hard,bare_weekday,no_ref,True,0.6667,True,1.868,"```json
+{""action"": ""Retirar na loja no sábado"", ""date"": ""sábado"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_043,compras,hard,bare_weekday,with_ref,True,0.6667,True,2.42,"```json
+{""action"": ""Retirar na loja no sábado, pode ser?"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_044,compras,easy,vague_soon,no_ref,True,0.0,True,1.747,"```json
+{""event"": ""Chega logo"", ""when"": ""segundo o vendedor"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_044,compras,easy,vague_soon,with_ref,True,0.0,True,3.359,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026. Chega logo, segundo o vendedor."", ""when"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_045,compras,medium,vague_soon,no_ref,True,0.0,True,1.686,"```json
+{""event"": ""O pedido sai em breve."", ""when"": ""breve"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_045,compras,medium,vague_soon,with_ref,True,0.0,True,2.614,"```json
+{""event"": ""O pedido sai em breve."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_046,compras,hard,vague_soon,no_ref,True,0.3333,True,1.821,"```json
+{""event"": ""A troca fica pronta daqui a pouco."", ""when"": ""a pouco"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_046,compras,hard,vague_soon,with_ref,True,0.3333,True,2.754,"```json
+{""event"": ""A troca fica pronta daqui a pouco."", ""when"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_047,compras,easy,vague_end,no_ref,True,0.6667,True,2.175,"```json
+{""event"": ""Liquidação vai até o fim do mês."", ""date"": ""fim do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_047,compras,easy,vague_end,with_ref,True,0.6667,True,2.403,"```json
+{""event"": ""Liquidação até o fim do mês"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_048,compras,medium,vague_end,no_ref,True,0.6667,True,2.144,"```json
+{""coupon"": ""cupom vale até o fim da semana."", ""date"": ""até o fim da semana"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_048,compras,medium,vague_end,with_ref,True,0.6667,True,2.239,"```json
+{""coupon"": ""cupom vale até o fim da semana"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_049,compras,hard,vague_end,no_ref,True,0.6667,True,2.083,"```json
+{""event"": ""A pré-venda termina no começo do ano."", ""date"": ""começo do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_049,compras,hard,vague_end,with_ref,True,0.6667,True,2.342,"```json
+{""event"": ""Pré-venda termina no começo do ano"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_050,compras,medium,vague_end,no_ref,True,0.6667,True,1.956,"```json
+{""event"": ""O preço volta ao normal no fim do ano."", ""date"": ""fim do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_050,compras,medium,vague_end,with_ref,True,0.6667,True,2.324,"```json
+{""event"": ""O preço volta ao normal no fim do ano."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_051,compras,easy,relative_no_anchor,no_ref,True,0.5,True,2.108,"```json
+{""item"": ""TV"", ""purchase_date"": ""segunda"", ""arrival_date"": ""terça"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_051,compras,easy,relative_no_anchor,with_ref,True,0.5,True,3.042,"```json
+{""item"": ""Comprei a TV"", ""purchase_date"": ""segunda"", ""arrival_date"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_052,compras,medium,relative_no_anchor,no_ref,True,0.5,True,2.228,"```json
+{""event"": ""pedido saiu"", ""departure_date"": ""hoje cedo"", ""arrival_date"": ""dia seguinte"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_052,compras,medium,relative_no_anchor,with_ref,True,0.25,True,3.174,"```json
+{""event"": ""Pedido saiu hoje"", ""departure_date"": ""9 de dezembro de 2026"", ""arrival_date"": ""10 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_053,compras,hard,relative_no_anchor,no_ref,True,0.6667,True,2.018,"```json
+{""event"": ""oferta foi prorrogada"", ""new_end_date"": ""dois dias depois"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_053,compras,hard,relative_no_anchor,with_ref,True,0.6667,True,2.77,"```json
+{""event"": ""A oferta foi prorrogada para dois dias depois."", ""new_end_date"": ""11 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_054,compras,easy,month_no_year,no_ref,True,0.6667,True,1.726,"```json
+{""event"": ""A coleção nova chega em março."", ""month"": ""março"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_054,compras,easy,month_no_year,with_ref,True,0.6667,True,1.707,"```json
+{""event"": ""coleção nova chega em março"", ""month"": ""março"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_055,compras,medium,month_no_year,no_ref,True,0.6667,True,1.48,"```json
+{""event"": ""lançamento"", ""month"": ""setembro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_055,compras,medium,month_no_year,with_ref,True,0.6667,True,1.531,"```json
+{""event"": ""lançamento"", ""month"": ""setembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_056,compras,hard,month_no_year,no_ref,True,0.75,True,2.537,"```json
+{""event"": ""O catálogo vale de janeiro a junho."", ""start_month"": ""janeiro"", ""end_month"": ""junho"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_056,compras,hard,month_no_year,with_ref,True,0.25,True,3.183,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."", ""start_month"": ""janeiro"", ""end_month"": ""junho"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_057,compras,easy,incomplete,no_ref,True,0.25,True,2.062,"```json
+{""event"": ""Entrega"", ""date"": ""30"", ""time"": ""20h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_057,compras,easy,incomplete,with_ref,True,0.5,True,2.451,"```json
+{""event"": ""Entrega"", ""date"": ""9 de dezembro de 2026"", ""time"": ""20h"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_058,compras,medium,incomplete,no_ref,True,0.3333,True,1.996,"```json
+{""event"": ""O frete grátis é dia 15."", ""date"": ""15"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_058,compras,medium,incomplete,with_ref,True,0.6667,True,2.441,"```json
+{""event"": ""Frete grátis é dia 15"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_059,compras,hard,incomplete,no_ref,True,0.3333,True,2.099,"```json
+{""event"": ""O produto sai dia 28, sem mês informado."", ""date"": ""28"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_059,compras,hard,incomplete,with_ref,True,0.0,True,2.502,"```json
+{""event"": ""O produto sai dia 28, sem mês informado."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_060,compras,medium,incomplete,no_ref,True,0.5,True,2.052,"```json
+{""event"": ""retirada"", ""date"": ""segunda"", ""time"": ""09h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_060,compras,medium,incomplete,with_ref,True,0.5,True,2.386,"```json
+{""event"": ""retirada"", ""date"": ""9 de dezembro de 2026"", ""time"": ""09h"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_061,suporte_tecnico,easy,bare_weekday,no_ref,True,0.6667,True,1.584,"```json
+{""event"": ""manutenção"", ""date"": ""sexta"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_061,suporte_tecnico,easy,bare_weekday,with_ref,True,0.6667,True,2.042,"```json
+{""event"": ""Manutenção"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_062,suporte_tecnico,medium,bare_weekday,no_ref,True,0.6667,True,1.657,"```json
+{""event"": ""O backup roda na segunda."", ""date"": ""segunda"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_062,suporte_tecnico,medium,bare_weekday,with_ref,True,0.6667,True,2.127,"```json
+{""event"": ""O backup roda na segunda."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_063,suporte_tecnico,hard,bare_weekday,no_ref,True,0.3333,True,2.153,"```json
+{""event"": ""A janela é no domingo, de madrugada."", ""date"": ""domingo, de madrugada"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_063,suporte_tecnico,hard,bare_weekday,with_ref,True,0.3333,True,2.346,"```json
+{""event"": ""A janela é no domingo, de madrugada."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_064,suporte_tecnico,medium,bare_weekday,no_ref,True,0.5,True,2.008,"```json
+{""event"": ""atualização"", ""date"": ""quinta"", ""time"": ""22h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_064,suporte_tecnico,medium,bare_weekday,with_ref,True,0.5,True,2.369,"```json
+{""event"": ""Atualização"", ""date"": ""9 de dezembro de 2026"", ""time"": ""22h"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_065,suporte_tecnico,easy,vague_soon,no_ref,True,0.0,True,1.833,"```json
+{""event"": ""O sistema volta em instantes."", ""when"": ""instantes"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_065,suporte_tecnico,easy,vague_soon,with_ref,True,0.0,True,2.502,"```json
+{""event"": ""O sistema volta em instantes."", ""when"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_066,suporte_tecnico,medium,vague_soon,no_ref,True,0.3333,True,1.445,"```json
+{""event"": ""deploy"", ""when"": ""sem previsão"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_066,suporte_tecnico,medium,vague_soon,with_ref,True,0.3333,True,2.548,"```json
+{""event"": ""deploy vai em breve, sem previsão"", ""when"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_067,suporte_tecnico,hard,vague_soon,no_ref,True,0.3333,True,1.571,"```json
+{""event"": ""O suporte responde logo."", ""when"": ""logo"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_067,suporte_tecnico,hard,vague_soon,with_ref,True,0.0,True,3.096,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O suporte responde logo."", ""when"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_068,suporte_tecnico,easy,vague_end,no_ref,True,0.6667,True,1.572,"```json
+{""event"": ""correção"", ""date"": ""fim da semana"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_068,suporte_tecnico,easy,vague_end,with_ref,True,0.6667,True,2.2,"```json
+{""event"": ""correção sai no fim da semana"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_069,suporte_tecnico,medium,vague_end,no_ref,True,0.6667,True,1.877,"```json
+{""asset"": ""O certificado vence no fim do mês."", ""date"": ""fim do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_069,suporte_tecnico,medium,vague_end,with_ref,True,0.6667,True,3.247,"```json
+{""asset"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O certificado vence no fim do mês."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_070,suporte_tecnico,hard,vague_end,no_ref,True,0.6667,True,1.653,"```json
+{""event"": ""migração"", ""date"": ""no começo do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_070,suporte_tecnico,hard,vague_end,with_ref,True,0.6667,True,1.92,"```json
+{""event"": ""migração"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_071,suporte_tecnico,easy,relative_no_anchor,no_ref,True,0.5,True,2.049,"```json
+{""device"": ""Servidor"", ""down_date"": ""segunda"", ""back_date"": ""terça"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_071,suporte_tecnico,easy,relative_no_anchor,with_ref,True,0.5,True,2.165,"```json
+{""device"": ""servidor"", ""down_date"": ""segunda"", ""back_date"": ""terça"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_072,suporte_tecnico,medium,relative_no_anchor,no_ref,True,0.75,True,2.933,"```json
+{""ticket_opened"": ""O chamado foi aberto na terça"", ""escalated_date"": ""no dia seguinte"", ""escalated_to"": ""nível 2"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_072,suporte_tecnico,medium,relative_no_anchor,with_ref,True,0.5,True,4.218,"```json
+{""ticket_opened"": ""Hoje é quarta-feira, 9 de dezembro de 2026."", ""escalated_date"": ""quarta-feira, 10 de dezembro de 2026."", ""escalated_to"": ""nível 2"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_073,suporte_tecnico,medium,relative_no_anchor,no_ref,True,0.6667,True,2.366,"```json
+{""failed_backup"": ""O backup de ontem falhou"", ""next_run"": ""o próximo roda daqui a 6 horas"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_073,suporte_tecnico,medium,relative_no_anchor,with_ref,True,0.3333,True,2.511,"```json
+{""failed_backup"": ""O backup de ontem falhou"", ""next_run"": ""o próximo roda daqui a 6 horas"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_074,suporte_tecnico,hard,relative_no_anchor,no_ref,True,0.6667,True,2.773,"```json
+{""event"": ""O alerta disparou e a equipe foi avisada duas horas depois."", ""notified"": ""a equipe foi avisada duas horas depois."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_074,suporte_tecnico,hard,relative_no_anchor,with_ref,True,0.3333,True,2.954,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."", ""notified"": ""a equipe foi avisada duas horas depois."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_075,suporte_tecnico,easy,month_no_year,no_ref,True,0.6667,True,1.541,"{""asset"": ""A licença vence em junho."", ""month"": ""junho"", ""ambiguous"": ""false""}"
+google/gemma-2-2b-it,2B,ptbr_075,suporte_tecnico,easy,month_no_year,with_ref,True,0.6667,True,2.807,"```json
+{""asset"": ""Hoje é quarta-feira, 9 de dezembro de 2026. A licença vence em junho."", ""month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_076,suporte_tecnico,medium,month_no_year,no_ref,True,0.6667,True,1.722,"```json
+{""event"": ""A renovação é em janeiro."", ""month"": ""janeiro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_076,suporte_tecnico,medium,month_no_year,with_ref,True,0.6667,True,1.71,"```json
+{""event"": ""A renovação é em janeiro."", ""month"": ""janeiro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_077,suporte_tecnico,hard,month_no_year,no_ref,True,0.75,True,2.469,"```json
+{""event"": ""O contrato vai de setembro a dezembro."", ""start_month"": ""setembro"", ""end_month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_077,suporte_tecnico,hard,month_no_year,with_ref,True,0.5,True,2.457,"```json
+{""event"": ""O contrato vai de setembro a dezembro."", ""start_month"": ""setembro"", ""end_month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_078,suporte_tecnico,easy,incomplete,no_ref,True,0.3333,True,1.677,"```json
+{""event"": ""O ticket foi aberto"", ""date"": ""10"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_078,suporte_tecnico,easy,incomplete,with_ref,True,0.6667,True,2.309,"```json
+{""event"": ""O ticket foi aberto dia 10."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_079,suporte_tecnico,medium,incomplete,no_ref,True,0.25,True,1.987,"```json
+{""event"": ""Verificação"", ""date"": ""20"", ""time"": ""23h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_079,suporte_tecnico,medium,incomplete,with_ref,True,0.5,True,2.417,"```json
+{""event"": ""Verificação"", ""date"": ""9 de dezembro de 2026"", ""time"": ""23h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_080,suporte_tecnico,hard,incomplete,no_ref,True,0.0,True,1.832,"```json
+{""event"": ""senha expira dia 28"", ""date"": ""28"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_080,suporte_tecnico,hard,incomplete,with_ref,True,0.3333,True,2.36,"```json
+{""event"": ""A senha expira dia 28."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_081,logistica,easy,bare_weekday,no_ref,True,0.6667,True,1.709,"```json
+{""item"": ""O pacote chega na sexta."", ""date"": ""sexta"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_081,logistica,easy,bare_weekday,with_ref,True,0.6667,True,3.122,"```json
+{""item"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O pacote chega na sexta."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_082,logistica,medium,bare_weekday,no_ref,True,0.6667,True,1.552,"```json
+{""event"": ""coleta"", ""date"": ""terça"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_082,logistica,medium,bare_weekday,with_ref,True,0.6667,True,2.003,"```json
+{""event"": ""Coleta"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_083,logistica,hard,bare_weekday,no_ref,True,0.3333,True,1.904,"```json
+{""event"": ""O navio atraca"", ""date"": ""domingo"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_083,logistica,hard,bare_weekday,with_ref,True,0.3333,True,2.327,"```json
+{""event"": ""O navio atraca no domingo."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_084,logistica,easy,vague_soon,no_ref,True,0.3333,True,1.748,"```json
+{""event"": ""Entrega chega por esses dias."", ""when"": ""esses dias"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_084,logistica,easy,vague_soon,with_ref,True,0.3333,True,2.738,"```json
+{""event"": ""A entrega chega por esses dias."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_085,logistica,medium,vague_soon,no_ref,True,0.6667,True,1.877,"```json
+{""event"": ""O rastreio atualiza em breve."", ""when"": ""em breve"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_085,logistica,medium,vague_soon,with_ref,True,0.3333,True,2.637,"```json
+{""event"": ""Rastreio atualiza em breve."", ""when"": ""quarta-feira, 9 de dezembro de 2026."", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_086,logistica,hard,vague_soon,no_ref,True,0.0,True,1.795,"```json
+{""event"": ""A carga sai daqui a pouco."", ""when"": ""pouco"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_086,logistica,hard,vague_soon,with_ref,True,0.0,True,2.598,"```json
+{""event"": ""A carga sai daqui a pouco."", ""when"": ""quarta-feira, 9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_087,logistica,medium,vague_soon,no_ref,True,0.6667,True,1.716,"```json
+{""item"": ""O contêiner libera logo."", ""when"": ""logo"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_087,logistica,medium,vague_soon,with_ref,True,0.0,True,2.868,"```json
+{""item"": ""Hoje é quarta-feira, 9 de dezembro de 2026."", ""when"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_088,logistica,easy,vague_end,no_ref,True,0.6667,True,1.884,"```json
+{""event"": ""O prazo é no final do mês"", ""date"": ""final do mês"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_088,logistica,easy,vague_end,with_ref,True,0.6667,True,2.21,"```json
+{""event"": ""Prazo no final do mês"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_089,logistica,medium,vague_end,no_ref,True,0.6667,True,1.674,"```json
+{""event"": ""entrega"", ""date"": ""fim da semana"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_089,logistica,medium,vague_end,with_ref,True,0.6667,True,2.268,"```json
+{""event"": ""Entrega no fim da semana"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_090,logistica,hard,vague_end,no_ref,True,0.6667,True,2.186,"```json
+{""event"": ""A rota nova começa no começo do ano."", ""date"": ""começa no começo do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_090,logistica,hard,vague_end,with_ref,True,0.6667,True,2.359,"```json
+{""event"": ""A rota nova começa no começo do ano."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_091,logistica,medium,vague_end,no_ref,True,0.3333,True,1.999,"```json
+{""event"": ""O galpão fecha no fim do ano."", ""date"": ""fim do ano"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_091,logistica,medium,vague_end,with_ref,True,0.3333,True,2.351,"```json
+{""event"": ""O galpão fecha no fim do ano."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_092,logistica,easy,relative_no_anchor,no_ref,True,0.5,True,2.804,"```json
+{""item"": ""A carga saiu na segunda e chegou ao destino três dias depois."", ""departure_date"": ""segunda"", ""arrival_date"": ""terça"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_092,logistica,easy,relative_no_anchor,with_ref,True,0.5,True,4.506,"```json
+{""item"": ""Hoje é quarta-feira, 9 de dezembro de 2026. A carga saiu na segunda e chegou ao destino três dias depois."", ""departure_date"": ""segunda"", ""arrival_date"": ""quarta-feira, 9 de dezembro "
+google/gemma-2-2b-it,2B,ptbr_093,logistica,medium,relative_no_anchor,no_ref,True,0.75,True,3.438,"```json
+{""item"": ""O contêiner foi liberado ontem e embarca no mesmo dia da semana que vem."", ""released_date"": ""ontem"", ""boarding_date"": ""no mesmo dia da semana que vem"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_093,logistica,medium,relative_no_anchor,with_ref,True,0.5,True,4.802,"```json
+{""item"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O contêiner foi liberado ontem e embarca no mesmo dia da semana que vem."", ""released_date"": ""9 de dezembro de 2026"", ""boarding_date"": ""dia"
+google/gemma-2-2b-it,2B,ptbr_094,logistica,hard,relative_no_anchor,no_ref,True,0.3333,True,2.244,"```json
+{""event"": ""O pedido saiu para entrega e deve chegar no dia seguinte."", ""arrival_date"": ""no dia seguinte"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_094,logistica,hard,relative_no_anchor,with_ref,True,0.3333,True,2.69,"```json
+{""event"": ""Pedido saiu para entrega e deve chegar no dia seguinte."", ""arrival_date"": ""10 de dezembro de 2026"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_095,logistica,easy,month_no_year,no_ref,True,0.6667,True,1.934,"```json
+{""event"": ""A rota de verão começa em dezembro."", ""month"": ""dezembro"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_095,logistica,easy,month_no_year,with_ref,True,0.6667,True,3.04,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026. A rota de verão começa em dezembro."", ""month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_096,logistica,medium,month_no_year,no_ref,True,0.6667,True,1.889,"```json
+{""event"": ""O contrato de frete vence em março."", ""month"": ""março"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_096,logistica,medium,month_no_year,with_ref,True,0.6667,True,2.796,"```json
+{""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026. O contrato de frete vence em março."", ""month"": ""dezembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_097,logistica,hard,month_no_year,no_ref,True,0.75,True,2.508,"```json
+{""event"": ""A temporada vai de junho a setembro."", ""start_month"": ""junho"", ""end_month"": ""setembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_097,logistica,hard,month_no_year,with_ref,True,0.5,True,2.438,"```json
+{""event"": ""A temporada vai de junho a setembro."", ""start_month"": ""junho"", ""end_month"": ""setembro"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_098,logistica,easy,incomplete,no_ref,True,0.25,True,1.992,"```json
+{""event"": ""vistoria"", ""date"": ""15"", ""time"": ""09h"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_098,logistica,easy,incomplete,with_ref,True,0.5,True,2.354,"```json
+{""event"": ""vistoria"", ""date"": ""9 de dezembro de 2026"", ""time"": ""09h"", ""ambiguous"": false}
+```"
+google/gemma-2-2b-it,2B,ptbr_099,logistica,medium,incomplete,no_ref,True,0.0,True,1.589,"```json
+{""event"": ""O caminhão chega"", ""date"": ""20"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_099,logistica,medium,incomplete,with_ref,True,0.3333,True,2.287,"```json
+{""event"": ""O caminhão chega dia 20."", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": ""false""}
+```"
+google/gemma-2-2b-it,2B,ptbr_100,logistica,hard,incomplete,no_ref,True,0.6667,True,2.018,"```json
+{""event"": ""A descarga é dia 25, sem mês informado."", ""date"": ""25"", ""ambiguous"": true}
+```"
+google/gemma-2-2b-it,2B,ptbr_100,logistica,hard,incomplete,with_ref,True,0.3333,True,1.859,"```json
+{""event"": ""Descarga"", ""date"": ""9 de dezembro de 2026"", ""ambiguous"": true}
+```"

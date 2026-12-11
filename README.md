@@ -16,6 +16,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P3 — Correferência (100 casos):** Gemma 2 2B venceu Qwen 2.5 1.5B (0,6467 vs 0,5756 de avg_field_score). Expressões temporais derrubam os dois pra perto de 0,50.
 - **P4 — Memória conversacional:** com filtro temporal, o e5-small chega a MRR 0,9472 e Recall@3 0,9250. Sem filtro, cai pra 0,8361.
 - **P5 — Expressões temporais:** Gemma 2 2B venceu Qwen 2.5 1.5B (0,7005 vs 0,6275 de field score). Durações são fáceis (~0,87); expressões ambíguas derrubam os dois (0,58 / 0,44).
+- **P6 — Expressões temporais ambíguas (pareado):** dar a data de referência não ajudou: delta pareado (with_ref − no_ref) de −0,0442 no Qwen 2.5 1.5B e −0,0316 no Gemma 2 2B (field score).
 
 ---
 
@@ -58,7 +59,7 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P5 (Dataset) | 100 casos sintéticos de expressões temporais PT-BR (6 subtipos) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-temporal-expressions-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-temporal-expressions-100) |
 | P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-temporal-expressions-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-expressions-baseline) |
 | P6 (Dataset) | 100 casos pareados de expressões temporais ambíguas PT-BR (2 condições: sem/com data de referência) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-ambiguous-temporal-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-ambiguous-temporal-100) |
-| P6 (Baseline) | Baseline pareado de expressões temporais ambíguas no dataset P6 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Rodando (privado) | [ptbr-ambiguous-temporal-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-ambiguous-temporal-baseline) |
+| P6 (Baseline) | Baseline pareado de expressões temporais ambíguas no dataset P6 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-ambiguous-temporal-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-ambiguous-temporal-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
