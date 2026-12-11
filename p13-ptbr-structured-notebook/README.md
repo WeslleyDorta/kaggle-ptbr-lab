@@ -1,0 +1,72 @@
+# P13 — Extração estruturada em PT-BR para desenvolvimento
+
+Structured outputs é o contrato de saída de quase todo produto com IA: o
+modelo lê texto livre e devolve JSON que o sistema consegue consumir. A
+pergunta do lab não é só "o JSON é válido?", e sim **"o modelo inventa o que
+não está no texto?"**. Informação ausente deve virar `null`. Preencher com
+valor plausível é o mesmo gargalo de abstenção do P9 (gerador que se abstém
+demais), do P10/P11 (agente que chama ferramenta quando devia parar), agora
+na forma de campo alucinado.
+
+## Desenho
+
+- **120 cenários sintéticos**, zero PII, 6 tipos de documento de
+  desenvolvimento × 20: `issue_report`, `pr_descricao`, `log_erro`,
+  `api_erro`, `reuniao_dev` (aninhado, com arrays de objetos) e
+  `deploy_evento`.
+- Schemas de complexidade variada: campos planos, enums fechados, inteiros,
+  booleanos, arrays de strings, array de objetos com dono anulável.
+- **63 cenários têm campo null esperado** (72 campos null no total): a
+  informação simplesmente não está no texto.
+- Gerador determinístico com seed fixa (`build_and_validate.py`): o esperado
+  é construído junto com o texto, e a validação confere que todo valor
+  presente aparece literalmente no texto e que o esperado valida no schema.
+
+## Modelos e protocolo
+
+| Modelo | Geração | Papel |
+|---|---|---|
+| Qwen/Qwen3.5-2B | atual | par principal |
+| google/gemma-4-E2B-it | atual | par principal (só texto, thinking desligado) |
+| Qwen/Qwen2.5-1.5B-Instruct | legada (2024) | âncora de comparabilidade da série |
+
+Tesla T4, float16, `max_new_tokens=256`, `do_sample=False`. Dois estilos de
+prompt: `schema_only` e `schema_fewshot` (2 exemplos de um schema diferente,
+um completo e um com null). 3 modelos × 120 cenários × 2 estilos = 720
+gerações, estimativa de 35–60 min de T4.
+
+## Métricas
+
+- **JSON válido**: a saída parseia como objeto JSON.
+- **Schema válido**: tipos, enums e campos obrigatórios respeitados
+  (validador próprio, sem depender de biblioteca).
+- **Field score**: média por campo (arrays por Jaccard/casamento por tarefa).
+- **Taxa de campo alucinado**: entre os campos com null esperado, quantos o
+  modelo preencheu com valor inventado.
+- Latência média e pico de VRAM por modelo/estilo.
+
+## Resultados
+
+_Preencher após a execução, com os números medidos. Nenhum número inventado._
+
+| Modelo | Estilo | JSON válido | Schema válido | Field score | Campo alucinado | Latência (s) | VRAM (GB) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Qwen3.5 2B | schema_only | — | — | — | — | — | — |
+| Qwen3.5 2B | schema_fewshot | — | — | — | — | — | — |
+| Gemma 4 E2B | schema_only | — | — | — | — | — | — |
+| Gemma 4 E2B | schema_fewshot | — | — | — | — | — | — |
+| Qwen 2.5 1.5B | schema_only | — | — | — | — | — | — |
+| Qwen 2.5 1.5B | schema_fewshot | — | — | — | — | — | — |
+
+## Limitações honestas
+
+Texto sintético e limpo, valores literais no texto, schemas pequenos. Mede o
+contrato de saída e a abstenção via null, não extração de documento real
+bagunçado nem raciocínio. O ativo da série é o dataset/protocolo PT-BR;
+modelo é variável que gira a cada trimestre.
+
+## Arquivos
+
+- `p13-structured-dataset/` — gerador/validador, CSV + JSONL, metadados.
+- `p13-structured-notebook/` — notebook baseline (privado no Kaggle).
+- `build_notebook.py`, `smoke_test.py`, `VALIDATION.md`.
