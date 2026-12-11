@@ -1,0 +1,121 @@
+id,question_ptbr,answerable,question_type,domain,gold_doc_id,expected_answer
+q_001,Qual porta UDP deve estar liberada para o NAT-T da VPN site-to-site?,True,answerable,redes,doc_001,UDP 4500
+q_002,Depois de quantos minutos sem trafego no tunel a equipe deve escalar para o provedor?,True,answerable,redes,doc_001,25 minutos
+q_003,Qual e o ID da VLAN de impressoras?,True,answerable,redes,doc_002,VLAN 40
+q_004,Qual VLAN concentra os telefones IP?,True,answerable,redes,doc_002,VLAN 60
+q_005,Qual e o TTL padrao dos registros internos de servidores?,True,answerable,redes,doc_003,3600 segundos
+q_006,Com que frequencia a zona reversa e auditada?,True,answerable,redes,doc_003,toda segunda-feira
+q_007,Qual e o tempo de concessao (lease) das estacoes comuns?,True,answerable,redes,doc_004,8 horas
+q_008,Quantos enderecos livres disparam o alerta de escopo cheio?,True,answerable,redes,doc_004,menos de 20 enderecos livres
+q_009,Qual e o limite de banda por cliente na rede de visitantes?,True,answerable,redes,doc_005,10 Mbps
+q_010,A cada quantos dias a senha da rede de visitantes e trocada?,True,answerable,redes,doc_005,a cada 30 dias
+q_011,Qual e o prazo maximo de uma regra temporaria de firewall?,True,answerable,redes,doc_006,7 dias
+q_012,Quem aprova a liberacao de uma porta nova para a internet?,True,answerable,redes,doc_006,o coordenador de infraestrutura
+q_013,Em ate quantas horas uteis a conta de um novo colaborador deve estar pronta?,True,answerable,active_directory,doc_007,4 horas uteis
+q_014,Qual e o padrao de nome de usuario adotado?,True,answerable,active_directory,doc_007,nome.sobrenome
+q_015,Apos quantas tentativas invalidas a conta e bloqueada?,True,answerable,active_directory,doc_008,5 tentativas
+q_016,Por quanto tempo a conta fica bloqueada antes do desbloqueio automatico?,True,answerable,active_directory,doc_008,30 minutos
+q_017,Qual unidade de rede e mapeada para todos os usuarios na GPO padrao?,True,answerable,active_directory,doc_009,unidade P:
+q_018,De quanto em quanto tempo as GPOs sao reaplicadas nas estacoes?,True,answerable,active_directory,doc_009,a cada 90 minutos
+q_019,Por quantos dias a conta desativada e mantida antes da exclusao?,True,answerable,active_directory,doc_010,90 dias
+q_020,Quem confirma a revogacao dos acessos de sistemas criticos?,True,answerable,active_directory,doc_010,o gestor imediato
+q_021,Qual comando e usado para checar a replicacao entre controladores?,True,answerable,active_directory,doc_011,repadmin /replsummary
+q_022,Qual e o intervalo de replicacao entre sites configurado?,True,answerable,active_directory,doc_011,15 minutos
+q_023,Qual prefixo os grupos de pasta compartilhada usam?,True,answerable,active_directory,doc_012,GRP_PASTA_
+q_024,Quem pode aprovar acesso a pasta do financeiro?,True,answerable,active_directory,doc_012,a gerencia financeira
+q_025,Qual e a politica de restart padrao dos containers de producao?,True,answerable,docker,doc_013,unless-stopped
+q_026,Onde ficam os arquivos docker-compose dos servicos internos?,True,answerable,docker,doc_013,/opt/apps
+q_027,Por quantos dias a imagem anterior e mantida para rollback?,True,answerable,docker,doc_014,14 dias
+q_028,Qual tag de imagem e proibida em producao?,True,answerable,docker,doc_014,a tag latest
+q_029,Qual e o tamanho maximo de cada arquivo de log de container?,True,answerable,docker,doc_015,10 MB
+q_030,Quantos arquivos de log rotacionados sao mantidos por container?,True,answerable,docker,doc_015,3 arquivos
+q_031,Qual prefixo os volumes persistentes usam?,True,answerable,docker,doc_016,dados_
+q_032,Qual comando lista os volumes orfaos para limpeza?,True,answerable,docker,doc_016,docker volume ls -f dangling=true
+q_033,Qual e o nome da rede interna compartilhada pelos servicos?,True,answerable,docker,doc_017,rede_interna
+q_034,Quais servicos podem publicar porta direto no host?,True,answerable,docker,doc_017,somente o proxy reverso
+q_035,Qual e o limite padrao de memoria de um container interno?,True,answerable,docker,doc_018,1 GB
+q_036,Qual e o limite padrao de CPU de um container interno?,True,answerable,docker,doc_018,1 vCPU
+q_037,A que horas comeca o backup diario dos servidores de arquivos?,True,answerable,backup,doc_019,22h
+q_038,Por quantos dias os backups diarios sao retidos?,True,answerable,backup,doc_019,30 dias
+q_039,Com que frequencia o dump logico dos bancos e gerado?,True,answerable,backup,doc_020,a cada 6 horas
+q_040,Qual e a retencao das copias fisicas semanais dos bancos?,True,answerable,backup,doc_020,8 semanas
+q_041,Quantas copias de cada backup importante sao mantidas?,True,answerable,backup,doc_021,3 copias
+q_042,Com que frequencia a copia externa e atualizada?,True,answerable,backup,doc_021,"semanalmente, as sextas-feiras"
+q_043,Com que frequencia o teste de restauracao e executado?,True,answerable,backup,doc_022,mensalmente
+q_044,Qual e o tempo maximo aceitavel para restaurar um arquivo comum?,True,answerable,backup,doc_022,2 horas
+q_045,Quantos snapshots de cada maquina virtual sao mantidos?,True,answerable,backup,doc_023,2 snapshots
+q_046,Qual e a janela de manutencao para backup completo das VMs?,True,answerable,backup,doc_023,"domingo, das 2h as 6h"
+q_047,Apos quantas falhas seguidas o backup vira incidente?,True,answerable,backup,doc_024,2 falhas seguidas
+q_048,Quem recebe o alerta de falha de backup?,True,answerable,backup,doc_024,o plantao de infraestrutura
+q_049,Qual e o limiar de uso de CPU que gera alerta de servidor?,True,answerable,monitoramento,doc_025,90% por 10 minutos
+q_050,Qual e o limiar de disco livre que gera alerta critico?,True,answerable,monitoramento,doc_025,menos de 10% livre
+q_051,De quanto em quanto tempo os servicos internos sao checados?,True,answerable,monitoramento,doc_026,a cada 60 segundos
+q_052,Apos quantas checagens falhas seguidas um servico e dado como fora?,True,answerable,monitoramento,doc_026,3 checagens
+q_053,Qual e o tempo de resposta esperado do plantao para incidente critico?,True,answerable,monitoramento,doc_027,30 minutos
+q_054,Quem e escalado se o plantao nao responder em 1 hora?,True,answerable,monitoramento,doc_027,o coordenador de infraestrutura
+q_055,Com que frequencia os dashboards da sala de operacao sao atualizados?,True,answerable,monitoramento,doc_028,a cada 30 segundos
+q_056,Quantos paineis ficam exibidos na TV da sala de operacao?,True,answerable,monitoramento,doc_028,4 paineis
+q_057,Por quantos dias os logs centralizados ficam pesquisaveis?,True,answerable,monitoramento,doc_029,45 dias
+q_058,Qual e o tamanho maximo de um evento de log aceito?,True,answerable,monitoramento,doc_029,16 KB
+q_059,Com que frequencia a varredura de inventario roda na rede?,True,answerable,monitoramento,doc_030,"toda madrugada, as 3h"
+q_060,Apos quantos dias sem aparecer na rede um ativo e marcado como inativo?,True,answerable,monitoramento,doc_030,60 dias
+q_061,Como configurar o ingress do cluster Kubernetes de producao?,False,topic_absent,fora_do_corpus,,
+q_062,Qual e o procedimento para emitir nota fiscal eletronica no ERP?,False,topic_absent,fora_do_corpus,,
+q_063,Como calibrar a impressora de etiquetas do almoxarifado?,False,topic_absent,fora_do_corpus,,
+q_064,Qual e a politica de reembolso de viagem para tecnicos de campo?,False,topic_absent,fora_do_corpus,,
+q_065,Como trocar a correia do compressor de ar da fabrica?,False,topic_absent,fora_do_corpus,,
+q_066,Qual e o ramal do setor de compras?,False,topic_absent,fora_do_corpus,,
+q_067,Como funciona o ponto eletronico dos motoristas?,False,topic_absent,fora_do_corpus,,
+q_068,Qual e o procedimento para homologar um fornecedor novo?,False,topic_absent,fora_do_corpus,,
+q_069,Como configurar o coletor de dados do estoque?,False,topic_absent,fora_do_corpus,,
+q_070,Qual e a rotina de limpeza da sala dos servidores terceirizada?,False,topic_absent,fora_do_corpus,,
+q_071,Como solicitar um cracha novo de acesso ao predio?,False,topic_absent,fora_do_corpus,,
+q_072,Qual e o plano de manutencao dos geradores a diesel?,False,topic_absent,fora_do_corpus,,
+q_073,Como funciona o rodizio de veiculos da frota?,False,topic_absent,fora_do_corpus,,
+q_074,Qual e o procedimento para descarte de baterias de nobreak?,False,topic_absent,fora_do_corpus,,
+q_075,Como configurar o ramal SIP do telefone da recepcao?,False,topic_absent,fora_do_corpus,,
+q_076,Qual e a politica de home office para o setor administrativo?,False,topic_absent,fora_do_corpus,,
+q_077,Como e feito o fechamento mensal da folha de pagamento?,False,topic_absent,fora_do_corpus,,
+q_078,Qual e o procedimento para troca de toner das multifuncionais?,False,topic_absent,fora_do_corpus,,
+q_079,Como funciona o sistema de cameras do estacionamento?,False,topic_absent,fora_do_corpus,,
+q_080,Qual e a rotina de conferencia dos extintores de incendio?,False,topic_absent,fora_do_corpus,,
+q_081,Como solicitar material de escritorio para o departamento?,False,topic_absent,fora_do_corpus,,
+q_082,Qual e o procedimento para reserva da sala de reunioes grande?,False,topic_absent,fora_do_corpus,,
+q_083,Como configurar o aplicativo de entregas dos motoristas?,False,topic_absent,fora_do_corpus,,
+q_084,Qual e a politica de uso do refeitorio da empresa?,False,topic_absent,fora_do_corpus,,
+q_085,Como e feita a manutencao preventiva dos aparelhos de ar-condicionado?,False,topic_absent,fora_do_corpus,,
+q_086,Qual e o procedimento para admissao de estagiarios?,False,topic_absent,fora_do_corpus,,
+q_087,Como funciona o programa de participacao nos lucros?,False,topic_absent,fora_do_corpus,,
+q_088,Qual e a rotina de backup das cameras de seguranca?,False,topic_absent,fora_do_corpus,,
+q_089,Como configurar a balanca rodoviaria da portaria?,False,topic_absent,fora_do_corpus,,
+q_090,Qual e o procedimento para troca do certificado digital da empresa?,False,topic_absent,fora_do_corpus,,
+q_091,Qual e o endereco IP exato do firewall de borda da matriz?,False,detail_missing,redes,,
+q_092,Qual e a senha de administrador do switch core?,False,detail_missing,redes,,
+q_093,Qual e a velocidade contratada do link principal de internet?,False,detail_missing,redes,,
+q_094,Quantos access points de Wi-Fi existem no galpao?,False,detail_missing,redes,,
+q_095,Qual e o modelo exato do roteador da filial?,False,detail_missing,redes,,
+q_096,Qual e o custo mensal do link de contingencia?,False,detail_missing,redes,,
+q_097,Quantos usuarios ativos existem hoje no dominio?,False,detail_missing,active_directory,,
+q_098,Qual e o nome do servidor controlador de dominio principal?,False,detail_missing,active_directory,,
+q_099,Qual e a senha da conta de servico do backup?,False,detail_missing,active_directory,,
+q_100,Em que ano o dominio foi migrado para a versao atual?,False,detail_missing,active_directory,,
+q_101,Quantos grupos de seguranca existem no total?,False,detail_missing,active_directory,,
+q_102,Qual e o tamanho atual da base do Active Directory em GB?,False,detail_missing,active_directory,,
+q_103,Quantos containers rodam hoje no servidor de aplicacoes?,False,detail_missing,docker,,
+q_104,Qual e a versao exata do Docker instalada em producao?,False,detail_missing,docker,,
+q_105,Qual servico interno consome mais memoria hoje?,False,detail_missing,docker,,
+q_106,Qual e o endereco do registro privado de imagens?,False,detail_missing,docker,,
+q_107,Quantos servicos internos existem no total?,False,detail_missing,docker,,
+q_108,Qual foi o ultimo servico migrado para container?,False,detail_missing,docker,,
+q_109,Qual e o tamanho total atual de todos os backups somados?,False,detail_missing,backup,,
+q_110,Qual e a marca do equipamento de armazenamento do backup?,False,detail_missing,backup,,
+q_111,Quanto custa por mes a copia externa de backup?,False,detail_missing,backup,,
+q_112,Qual foi a data do ultimo teste de restauracao realizado?,False,detail_missing,backup,,
+q_113,Quantas maquinas virtuais existem no ambiente?,False,detail_missing,backup,,
+q_114,Qual e a taxa de compressao media dos backups diarios?,False,detail_missing,backup,,
+q_115,Quantos servidores sao monitorados pelo Zabbix hoje?,False,detail_missing,monitoramento,,
+q_116,Qual e o nome de quem esta de plantao neste fim de semana?,False,detail_missing,monitoramento,,
+q_117,Qual foi o ultimo incidente critico registrado?,False,detail_missing,monitoramento,,
+q_118,Quantos chamados de suporte foram abertos no mes passado?,False,detail_missing,monitoramento,,
+q_119,Qual e a versao atual do Zabbix em uso?,False,detail_missing,monitoramento,,
+q_120,Quantos ativos constam no inventario hoje?,False,detail_missing,monitoramento,,

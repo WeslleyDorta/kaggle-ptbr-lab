@@ -19,6 +19,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P6 — Expressões temporais ambíguas (pareado):** dar a data de referência não ajudou: delta pareado (with_ref − no_ref) de −0,0442 no Qwen 2.5 1.5B e −0,0316 no Gemma 2 2B (field score).
 - **P7 — Memória de agente (piloto, 20 cenários):** no Qwen, estado consolidado gabarita o fato atual (1,00) e a lista add-only responde o fato velho em 30% dos casos; no Gemma, quem gabarita é o grafo temporal (1,00) e o contexto completo desaba (0,55).
 - **P8 — QLoRA para resolver datas (rodando):** fine-tuning QLoRA 4-bit do Qwen 2.5 1.5B em 3.000 exemplos sintéticos PT-BR para ensinar a resolução ISO que faltou no P6; avaliação base vs ajustado em held-out + teste externo do P6. Resultados ainda não medidos.
+- **P9 — RAG de infra com abstenção (rodando):** 30 runbooks PT-BR e 120 perguntas, metade sem resposta no corpus; BM25 vs bge-m3 vs híbrido+reranker com o Qwen 2.5 1.5B respondendo com citação ou se abstendo. Resultados ainda não medidos.
 
 ---
 
@@ -66,6 +67,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P7 (Baseline) | Baseline de memória de agente no dataset P7 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-agent-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-agent-memory-baseline) |
 | P8 (Dataset) | 3.000 exemplos sintéticos PT-BR de resolução temporal + 200 held-out (treino QLoRA) | CSV, JSONL + gerador | Privado | [ptbr-temporal-qlora-3000](https://www.kaggle.com/datasets/wdservercentral/ptbr-temporal-qlora-3000) |
 | P8 (QLoRA) | QLoRA 4-bit r=8 do Qwen 2.5 1.5B para resolver datas PT-BR (Tesla T4) | Qwen2.5-1.5B-Instruct + adapter LoRA | Rodando (privado) | [ptbr-temporal-qlora-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-qlora-baseline) |
+| P9 (Dataset) | 30 runbooks de infra PT-BR + 120 perguntas, metade sem resposta no corpus | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-infra-rag-abstention](https://www.kaggle.com/datasets/wdservercentral/ptbr-infra-rag-abstention) |
+| P9 (Baseline) | RAG com abstenção: BM25 vs bge-m3 vs híbrido+reranker (Tesla T4) | Qwen2.5-1.5B-Instruct, bge-m3, bge-reranker-base | Rodando (privado) | [ptbr-infra-rag-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-infra-rag-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -193,6 +196,8 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p7-ptbr-agent-memory-notebook/ # Notebook baseline P7 (privado + outputs)
 ├── p8-ptbr-temporal-qlora-dataset/  # Dataset P8 (3.000 treino + 200 held-out + gerador)
 ├── p8-ptbr-temporal-qlora-notebook/ # Notebook QLoRA P8 (privado)
+├── p9-ptbr-infra-rag-dataset/  # Corpus P9 (30 runbooks + 120 perguntas + validador)
+├── p9-ptbr-infra-rag-notebook/ # Notebook baseline P9 (privado)
 ├── LICENSE
 └── README.md
 ```
