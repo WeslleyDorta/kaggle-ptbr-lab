@@ -1,0 +1,130 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "QLoRA 4-bit NF4 r=8 alpha=16, 3 epochs, 3000 synthetic PT-BR",
+  "train_seconds": 1801.764548447,
+  "peak_vram_gb": 4.899924992,
+  "by_model_split": [
+    {
+      "model": "qwen_base",
+      "split": "heldout",
+      "field_score": 0.5617,
+      "date_exact": 0.0,
+      "json_valid": 1.0,
+      "ambiguous_ok": 0.0,
+      "latency_s": 2.9818
+    },
+    {
+      "model": "qwen_base",
+      "split": "p6_external",
+      "field_score": 0.4108,
+      "date_exact": 0.0,
+      "json_valid": 1.0,
+      "ambiguous_ok": 0.0,
+      "latency_s": 2.7901
+    },
+    {
+      "model": "qwen_qlora",
+      "split": "heldout",
+      "field_score": 0.99,
+      "date_exact": 0.97,
+      "json_valid": 1.0,
+      "ambiguous_ok": 1.0,
+      "latency_s": 3.4109
+    },
+    {
+      "model": "qwen_qlora",
+      "split": "p6_external",
+      "field_score": 0.69,
+      "date_exact": 0.46,
+      "json_valid": 0.99,
+      "ambiguous_ok": 0.98,
+      "latency_s": 3.1038
+    }
+  ],
+  "by_model_phenomenon": [
+    {
+      "model": "qwen_base",
+      "phenomenon": "bare_weekday",
+      "field_score": 0.553,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_base",
+      "phenomenon": "incomplete",
+      "field_score": 0.5285,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_base",
+      "phenomenon": "month_no_year",
+      "field_score": 0.5567,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_base",
+      "phenomenon": "relative_no_anchor",
+      "field_score": 0.5108,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_base",
+      "phenomenon": "unambiguous",
+      "field_score": 0.6222,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_base",
+      "phenomenon": "vague_end",
+      "field_score": 0.5745,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_base",
+      "phenomenon": "vague_soon",
+      "field_score": 0.2162,
+      "date_exact": 0.0
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "bare_weekday",
+      "field_score": 0.9583,
+      "date_exact": 1.0
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "incomplete",
+      "field_score": 0.9329,
+      "date_exact": 1.0
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "month_no_year",
+      "field_score": 0.8475,
+      "date_exact": 0.6596
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "relative_no_anchor",
+      "field_score": 0.804,
+      "date_exact": 0.6296
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "unambiguous",
+      "field_score": 1.0,
+      "date_exact": 1.0
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "vague_end",
+      "field_score": 0.922,
+      "date_exact": 0.8511
+    },
+    {
+      "model": "qwen_qlora",
+      "phenomenon": "vague_soon",
+      "field_score": 0.8108,
+      "date_exact": 0.5405
+    }
+  ]
+}

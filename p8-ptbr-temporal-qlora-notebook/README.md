@@ -16,12 +16,28 @@ Treino e held-out vêm do mesmo gerador: o held-out mede aprendizado das conven�
 
 ## Resultados
 
-_Piloto rodando (privado) — resultados ainda não medidos._
+Rodada no Kaggle em 2026-12-11 (kernel `ptbr-temporal-qlora-baseline` v2, Tesla T4, status `COMPLETE`; treino de 30.0 min, pico de 4.90 GB de VRAM). Resultados completos em [`outputs/summary.json`](outputs/summary.json), [`outputs/results.csv`](outputs/results.csv) e [`outputs/results_base.csv`](outputs/results_base.csv). O adapter LoRA ficou só no output do Kaggle (não versionado no git pelo tamanho).
 
-| Modelo | Split | field_score | date_exact | JSON válido |
-| --- | --- | --- | --- | --- |
-| Qwen base | heldout / P6 | — | — | — |
-| Qwen QLoRA | heldout / P6 | — | — | — |
+| Modelo | Split | field_score | date_exact | ambiguous_ok | JSON válido | Latência (s) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Qwen base | heldout | 0.5617 | 0.00 | 0.00 | 1.00 | 2.98 |
+| Qwen base | p6_external | 0.4108 | 0.00 | 0.00 | 1.00 | 2.79 |
+| Qwen QLoRA | heldout | 0.9900 | 0.97 | 1.00 | 1.00 | 3.41 |
+| Qwen QLoRA | p6_external | 0.6900 | 0.46 | 0.98 | 0.99 | 3.10 |
+
+A hipótese se confirma. O Qwen base nunca acerta a data ISO exata (`date_exact` 0.00 nos dois splits, mesmo com a data de referência no prompt — o achado do P6), e o QLoRA leva o held-out a 0.97 de `date_exact` e 0.9900 de `field_score`, com `ambiguous_ok` 1.00. No teste externo do P6 (frases escritas à mão, fora do gerador) o ganho é menor mas real: `field_score` 0.4108 → 0.6900 e `date_exact` 0.00 → 0.46, com `ambiguous_ok` 0.98. Ou seja: SFT sintético ensina a resolução e parte dela generaliza para frases humanas; o resto do gap é distribuição (frases do P6 não seguem as convenções do gerador em todos os casos).
+
+Por subtipo (base + ajustado, splits combinados):
+
+| Subtipo | field_score base | field_score QLoRA | date_exact QLoRA |
+| --- | ---: | ---: | ---: |
+| `bare_weekday` | 0.5530 | 0.9583 | 1.00 |
+| `incomplete` | 0.5285 | 0.9329 | 1.00 |
+| `month_no_year` | 0.5567 | 0.8475 | 0.66 |
+| `relative_no_anchor` | 0.5108 | 0.8040 | 0.63 |
+| `unambiguous` | 0.6222 | 1.0000 | 1.00 |
+| `vague_end` | 0.5745 | 0.9220 | 0.85 |
+| `vague_soon` | 0.2162 | 0.8108 | 0.54 |
 
 ## Arquivos
 

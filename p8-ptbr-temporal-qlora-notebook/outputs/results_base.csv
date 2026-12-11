@@ -1,0 +1,2101 @@
+id,split,phenomenon,model,json_valid,field_score,date_exact,ambiguous_ok,latency_s,raw_output
+p8test_0001,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,5.292414920999988,"```json
+{
+  ""event"": ""Hoje é sexta-feira, 7 de fevereiro de 2025."",
+  ""date"": ""7 de fevereiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0002,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.5119178330000125,"```json
+{
+  ""event"": ""Hoje é terça-feira, 1 de setembro de 2026."",
+  ""date"": ""1 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0003,heldout,vague_soon,qwen_base,True,0.0,False,False,3.8052280220000227,"```json
+{
+  ""event"": ""Hoje é terça-feira, 16 de fevereiro de 2027"",
+  ""date"": ""16 de fevereiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0004,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.058713525999991,"```json
+{
+  ""event"": ""A entrevista com o candidato ficou para a segunda"",
+  ""date"": ""5 de abril de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0005,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.799451024000007,"```json
+{
+  ""event"": ""Reajuste da mensalidade"",
+  ""date"": ""4 de julho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0006,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.4844248910000033,"```json
+{
+  ""event"": ""reunião de planejamento"",
+  ""date"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0007,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.3148790300000144,"```json
+{
+  ""event"": ""O vencimento da fatura está previsto para junho."",
+  ""date"": ""27 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0008,heldout,vague_end,qwen_base,True,0.3333333333333333,False,False,3.4836517400000275,"```json
+{
+  ""event"": ""Hoje é domingo, 15 de novembro de 2026"",
+  ""date"": ""15 de novembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0009,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.6714469609999583,"```json
+{
+  ""event"": ""Renovação do contrato"",
+  ""date"": ""24/04/2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0010,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.568758043999992,"```json
+{
+  ""event"": ""Compra dos materiais"",
+  ""date"": ""7 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0011,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.7100175869999816,"```json
+{
+  ""event"": ""Entrega do pedido"",
+  ""date"": ""de 19 de março de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0012,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.7908512160000214,"```json
+{
+  ""event"": ""O reajuste da mensalidade deve acontecer em breve"",
+  ""date"": ""hoje é quinta-feira, 13 de maio de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0013,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.2417649129999973,"```json
+{
+  ""event"": ""Entrega dos equipamentos"",
+  ""date"": ""final da semana"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0014,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.4414820480000117,"```json
+{
+  ""event"": ""A chegada da encomenda ficou para no mês de fevereiro."",
+  ""date"": ""16 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0015,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.433925313999964,"```json
+{
+  ""event"": ""chegada da encomenda"",
+  ""date"": ""fim do mês"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0016,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.0159652329999744,"```json
+{
+  ""event"": ""manutenção"",
+  ""date"": ""sábado"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0017,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.2133704109999712,"```json
+{
+  ""event"": ""Entrega do pedido"",
+  ""date"": ""dia 6"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0018,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.3316412050000395,"```json
+{
+  ""event"": ""A migração dos dados está prevista para ocorrer em agosto"",
+  ""date"": ""19 de março de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0019,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.6006369599999744,"```json
+{
+  ""event"": ""Encontro com o fornecedor"",
+  ""date"": ""02 às 18h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0020,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.6088629050000236,"```json
+{
+  ""event"": ""Hoje é sexta-feira, 3 de janeiro de 2025"",
+  ""date"": ""6 de janeiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0021,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.040282277000017,"```json
+{
+  ""event"": ""Atualização do sistema"",
+  ""date"": ""segunda-feira, 22 de maio de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0022,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,3.604488733999972,"```json
+{
+  ""event"": ""O reajuste da mensalidade ficou para no começo do mês seguinte."",
+  ""date"": ""4 de maio de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0023,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.8973670820000166,"```json
+{
+  ""event"": ""reunião de planejamento"",
+  ""date"": ""5 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0024,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.674772121999979,"```json
+{
+  ""event"": ""treinamento da equipe"",
+  ""date"": ""06/07/2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0025,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.5428279390000057,"```json
+{
+  ""event"": ""Promoção"",
+  ""date"": ""22 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0026,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.8033960389999493,"```json
+{
+  ""event"": ""teste de contingência"",
+  ""date"": ""13 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0027,heldout,unambiguous,qwen_base,True,0.3333333333333333,False,False,2.7013302080000017,"```json
+{
+  ""event"": ""Backup window closed"",
+  ""date"": ""22 de julho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0028,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.9259481469999855,"```json
+{
+  ""event"": ""treinamento"",
+  ""date"": ""domingo, 26 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0029,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.8847212079999736,"```json
+{
+  ""event"": ""A visita do técnico"",
+  ""date"": ""16 de setembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0030,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.8097110340000313,"```json
+{
+  ""event"": ""expedição dos pedidos"",
+  ""date"": ""27/01/2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0031,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.6522326769999722,"```json
+{
+  ""event"": ""Lembra de a reunião com o cliente em instantes."",
+  ""date"": ""domingo, 4 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0032,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.2122232659999668,"```json
+{
+  ""event"": ""Consulta de retorno"",
+  ""date"": ""fim do mês"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0033,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,3.103969952,"```json
+{
+  ""event"": ""Descarga dos materiais"",
+  ""date"": ""24 de outubro de 2026 às 15h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0034,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.6938401460000136,"```json
+{
+  ""event"": ""Reajuste da mensalidade"",
+  ""date"": ""no começo do mês que vem"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0035,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.871944968999969,"```json
+{
+  ""event"": ""entrevista com o candidato"",
+  ""date"": ""15 de janeiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0036,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.5805806120000057,"```json
+{
+  ""event"": ""Compra dos materiais"",
+  ""date"": ""22/09/2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0037,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.8912068430000204,"```json
+{
+  ""event"": ""entrevista com o candidato"",
+  ""date"": ""10 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0038,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.683973131000016,"```json
+{
+  ""event"": ""A apresentação do projeto"",
+  ""date"": ""29/11/2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0039,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.097037828999987,"```json
+{
+  ""event"": ""Confirma a coleta da mercadoria em breve"",
+  ""date"": ""29 de maio de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0040,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.6719725440000275,"```json
+{
+  ""event"": ""troca do produto"",
+  ""date"": ""23 de junho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0041,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.6537322020000147,"```json
+{
+  ""event"": ""Entrega do pedido"",
+  ""date"": ""27 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0042,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,3.437662705999969,"```json
+{
+  ""event"": ""A chegada do caminhão ficou para dois dias depois"",
+  ""date"": ""domingo, 15 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0043,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.3787069360000146,"```json
+{
+  ""event"": ""Consulta de retorno"",
+  ""date"": ""no começo do mês que vem"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0044,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.6327543330000367,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 17 de dezembro de 2025"",
+  ""date"": ""17 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0045,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.0454637729999945,"```json
+{
+  ""event"": ""apresentação do projeto"",
+  ""date"": ""quarta-feira, 17 de setembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0046,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.6701102220000053,"```json
+{
+  ""event"": ""Entrega dos equipamentos"",
+  ""date"": ""18 de abril de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0047,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.609043834999966,"```json
+{
+  ""event"": ""troca do produto"",
+  ""date"": ""2 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0048,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.75850366100002,"```json
+{
+  ""event"": ""Migração dos dados"",
+  ""date"": ""14 de junho de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0049,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.648737416000017,"```json
+{
+  ""event"": ""consulta de retorno"",
+  ""date"": ""de 5 de julho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0050,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.1925242269999785,"```json
+{
+  ""event"": ""treinamento da equipe"",
+  ""date"": ""julho"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0051,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.659778000000017,"```json
+{
+  ""event"": ""A apresentação do projeto"",
+  ""date"": ""27 de abril de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0052,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.8279902470000025,"```json
+{
+  ""event"": ""Renovação do contrato"",
+  ""date"": ""14 de fevereiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0053,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.824359324999989,"```json
+{
+  ""event"": ""Reajuste da mensalidade"",
+  ""date"": ""19 de abril de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0054,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.882834435999996,"```json
+{
+  ""event"": ""treinamento da equipe"",
+  ""date"": ""para 23 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0055,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,3.552876658999992,"```json
+{
+  ""event"": ""Hoje é domingo, 20 de setembro de 2026."",
+  ""date"": ""20 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0056,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,3.3818313069999704,"```json
+{
+  ""event"": ""A coleta da mercadoria está prevista para sete dias depois"",
+  ""date"": ""12 de maio de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0057,heldout,month_no_year,qwen_base,True,0.3333333333333333,False,False,3.5918059189999667,"```json
+{
+  ""event"": ""Hoje é terça-feira, 16 de setembro de 2025"",
+  ""date"": ""16 de setembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0058,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,2.8054681350000124,"```json
+{
+  ""event"": ""Coletar mercadoria"",
+  ""date"": ""13 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0059,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.7032661270000062,"```json
+{
+  ""event"": ""Descarga dos materiais"",
+  ""date"": ""24 de maio de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0060,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.476132813999982,"```json
+{
+  ""event"": ""O pagamento do boleto está previsto no mês de outubro."",
+  ""date"": ""11 de fevereiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0061,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.182121316000007,"```json
+{
+  ""event"": ""A migração dos dados está prevista para setembro"",
+  ""date"": ""20 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0062,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,3.2632027079999943,"```json
+{
+  ""event"": ""A retirada na loja ficou para no fim deste mês"",
+  ""date"": ""1 de novembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0063,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.6022111319999794,"```json
+{
+  ""event"": ""troca do produto"",
+  ""date"": ""7 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0064,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.7933080120000113,"```json
+{
+  ""event"": ""expedição dos pedidos"",
+  ""date"": ""27 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0065,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,4.375458533000028,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 20 de janeiro de 2027. Marca a migração dos dados em abril."",
+  ""date"": ""20 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0066,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.4645498719999637,"```json
+{
+  ""event"": ""Entrega dos equipamentos"",
+  ""date"": ""ficou para no final da semana"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0067,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.1529657709999697,"```json
+{
+  ""event"": ""visita à loja"",
+  ""date"": ""dezembro"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0068,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.7541603860000237,"```json
+{
+  ""event"": ""entrevista com o candidato"",
+  ""date"": ""9 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0069,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.4660616389999745,"```json
+{
+  ""event"": ""A janela de backup deve acontecer em instantes"",
+  ""date"": ""Hoje é sábado, 19 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0070,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.417195783000011,"```json
+{
+  ""event"": ""reunião de planejamento"",
+  ""date"": ""final do mês"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0071,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.6903680509999504,"```json
+{
+  ""event"": ""A apresentação do projeto"",
+  ""date"": ""11 de julho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0072,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.6013897739999834,"```json
+{
+  ""event"": ""Consulta de retorno"",
+  ""date"": ""12 de janeiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0073,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,3.2150065649999533,"```json
+{
+  ""event"": ""Encomenda marcada para chegar no dia 11"",
+  ""date"": ""25 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0074,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.475548591000006,"```json
+{
+  ""event"": ""fatura"",
+  ""date"": ""11/11/2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0075,heldout,vague_end,qwen_base,True,0.3333333333333333,False,False,3.557272049000005,"```json
+{
+  ""event"": ""Hoje é terça-feira, 1 de junho de 2027"",
+  ""date"": ""1 de junho de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0076,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.434307590000003,"```json
+{
+  ""event"": ""reunião de planejamento"",
+  ""date"": ""começo do mês"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0077,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,3.198508259999983,"```json
+{
+  ""event"": ""A revisão dos acessos está prevista para daqui a três dias."",
+  ""date"": ""4 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0078,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.6855545249999864,"```json
+{
+  ""event"": ""cobrança do serviço"",
+  ""date"": ""25 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0079,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.425838080999995,"```json
+{
+  ""event"": ""encontro com o fornecedor"",
+  ""date"": ""fim deste mês"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0080,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.622146138000005,"```json
+{
+  ""event"": ""cobrança do serviço"",
+  ""date"": ""6 de junho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0081,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.6897390760000235,"```json
+{
+  ""event"": ""Renovação do contrato"",
+  ""date"": ""13 de julho de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0082,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.8475685169999565,"```json
+{
+  ""event"": ""entrevista com o candidato"",
+  ""date"": ""13 de novembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0083,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.5884831189999886,"```json
+{
+  ""event"": ""Compra dos materiais"",
+  ""date"": ""2 de julho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0084,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,3.143690059999983,"```json
+{
+  ""event"": ""reunião de planejamento"",
+  ""date"": ""22 de janeiro de 2026 às 15h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0085,heldout,month_no_year,qwen_base,True,0.3333333333333333,False,False,3.520961371999988,"```json
+{
+  ""event"": ""Hoje é domingo, 12 de julho de 2026."",
+  ""date"": ""12 de julho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0086,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,4.176528367000003,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 31 de dezembro de 2025"",
+  ""date"": ""Hoje é quarta-feira, 31 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0087,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,2.910200988999975,"```json
+{
+  ""event"": ""Atualizar sistema"",
+  ""date"": ""Sexta-feira, 6 de junho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0088,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.135856455999999,"```json
+{
+  ""event"": ""troca do servidor"",
+  ""date"": ""sete dias"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0089,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.826617098999975,"```json
+{
+  ""event"": ""teste de contingência"",
+  ""date"": ""para 20 de junho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0090,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.572803446000023,"```json
+{
+  ""event"": ""A visita do técnico"",
+  ""date"": ""25 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0091,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.9269249010000067,"```json
+{
+  ""event"": ""Hoje é quinta-feira, 27 de novembro de 2025"",
+  ""date"": ""Marque a migração dos dados para daqui a 10 dias."",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0092,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.323470063000002,"```json
+{
+  ""event"": ""Depósito do aluguel"",
+  ""date"": ""terça, 8 de março de 2027, às 14h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0093,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,3.613628198000015,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 10 de junho de 2026."",
+  ""date"": ""10 de junho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0094,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.3262958989999447,"```json
+{
+  ""event"": ""A rota de entrega está prevista para ser realizada em julho"",
+  ""date"": ""1 de setembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0095,heldout,vague_end,qwen_base,True,0.3333333333333333,False,False,3.679581277000011,"```json
+{
+  ""event"": ""Hoje é sexta-feira, 11 de dezembro de 2026."",
+  ""date"": ""11 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0096,heldout,unambiguous,qwen_base,True,0.3333333333333333,False,False,3.581764679999992,"```json
+{
+  ""event"": ""Hoje é terça-feira, 18 de março de 2025."",
+  ""date"": ""07/05/2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0097,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,3.6789308090000077,"```json
+{
+  ""event"": ""O pagamento do boleto ficou para no mês de julho."",
+  ""date"": ""segunda-feira, 11 de agosto de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0098,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.6601796770000874,"```json
+{
+  ""event"": ""O início da promoção deve acontecer daqui a pouco."",
+  ""date"": ""hoje é sexta-feira, 4 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0099,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.478851758000019,"```json
+{
+  ""event"": ""Lembra de a atualização do sistema sábado."",
+  ""date"": ""sábado"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0100,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,3.348737165999978,"```json
+{
+  ""event"": ""O fechamento do caixa está previsto para daqui a 5 dias."",
+  ""date"": ""5 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0101,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.5898739259999957,"```json
+{
+  ""event"": ""A compra dos materiais ficou para na terça."",
+  ""date"": ""hoje é terça-feira, 8 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0102,heldout,unambiguous,qwen_base,True,0.3333333333333333,False,False,2.722255309999923,"```json
+{
+  ""event"": ""Coleta de mercadorias"",
+  ""date"": ""30/10/2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0103,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.661039513999981,"```json
+{
+  ""event"": ""Entrega do pedido"",
+  ""date"": ""19 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0104,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.264974391999999,"```json
+{
+  ""event"": ""Reunião de Planejamento"",
+  ""date"": ""novembro"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0105,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,2.752772111000013,"```json
+{
+  ""event"": ""Transferência marcada"",
+  ""date"": ""28 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0106,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.1442551599999433,"```json
+{
+  ""event"": ""cobrança do serviço"",
+  ""date"": ""domingo"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0107,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.6012277240000685,"```json
+{
+  ""event"": ""A visita do técnico"",
+  ""date"": ""24 de abril de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0108,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.5904381959999228,"```json
+{
+  ""event"": ""transferência programada"",
+  ""date"": ""3 de junho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0109,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,3.4736005969999724,"```json
+{
+  ""event"": ""O teste de contingência ficou para dia 09 às 18h"",
+  ""date"": ""5 de maio de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0110,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.6097205540000914,"```json
+{
+  ""event"": ""Hoje é domingo, 16 de março de 2025"",
+  ""date"": ""domingo, 16 de março de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0111,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.580689201999917,"```json
+{
+  ""event"": ""treinamento da equipe"",
+  ""date"": ""8 de abril de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0112,heldout,month_no_year,qwen_base,True,0.3333333333333333,False,False,2.8101432049999175,"```json
+{
+  ""event"": ""Promoção para maio"",
+  ""date"": ""21 de janeiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0113,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.842116068999985,"```json
+{
+  ""event"": ""chegada da encomenda"",
+  ""date"": ""28 de junho de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0114,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.0727038109999967,"```json
+{
+  ""event"": ""teste de contingência"",
+  ""date"": ""março"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0115,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.6629415179999114,"```json
+{
+  ""event"": ""retirada na loja"",
+  ""date"": ""dia 27 às 15h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0116,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.7341720900000155,"```json
+{
+  ""event"": ""Descarga dos materiais"",
+  ""date"": ""13 de novembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0117,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.5899689189999435,"```json
+{
+  ""event"": ""Entrega dos equipamentos"",
+  ""date"": ""ficou para no início do próximo mês"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0118,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.972217363000027,"```json
+{
+  ""event"": ""O embarque da carga ficou para em abril"",
+  ""date"": ""3 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0119,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.7713177620000806,"```json
+{
+  ""event"": ""Atualização do sistema"",
+  ""date"": ""24 de fevereiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0120,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.6992959110000356,"```json
+{
+  ""event"": ""renovação do contrato"",
+  ""date"": ""13 de agosto de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0121,heldout,vague_soon,qwen_base,True,0.0,False,False,3.7214722779999647,"```json
+{
+  ""event"": ""Hoje é sexta-feira, 23 de outubro de 2026"",
+  ""date"": ""23 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0122,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.902203325999949,"```json
+{
+  ""event"": ""Rota de entrega para agosto"",
+  ""date"": ""17 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0123,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,2.7321285460000126,"```json
+{
+  ""event"": ""Coletar mercadoria"",
+  ""date"": ""30 de agosto de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0124,heldout,vague_soon,qwen_base,True,0.0,False,False,3.6083881299999803,"```json
+{
+  ""event"": ""Hoje é segunda-feira, 25 de janeiro de 2027."",
+  ""date"": ""25 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0125,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.8248857319999843,"```json
+{
+  ""event"": ""A retirada na loja"",
+  ""date"": ""21 de janeiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0126,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.9565629920000447,"```json
+{
+  ""event"": ""Embarque da carga"",
+  ""date"": ""para 28 de julho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0127,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.050898453000059,"```json
+{
+  ""event"": ""Lembra de a coleta da mercadoria sábado."",
+  ""date"": ""9 de abril de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0128,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.4662014540000428,"```json
+{
+  ""event"": ""A visita à loja deve acontecer já já."",
+  ""date"": ""Hoje é domingo, 27 de dezembro de 2026."",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0129,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.973763522000013,"```json
+{
+  ""event"": ""Compra dos materiais deve acontecer domingo"",
+  ""date"": ""5 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0130,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.8864597059999824,"```json
+{
+  ""event"": ""entrevista com o candidato"",
+  ""date"": ""9 de fevereiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0131,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.5255499240000745,"```json
+{
+  ""event"": ""Promoção"",
+  ""date"": ""9 de setembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0132,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.1383890439999504,"```json
+{
+  ""event"": ""transferência programada ficou para a próxima semana"",
+  ""date"": ""19 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0133,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.3294088689999626,"```json
+{
+  ""event"": ""transferência programada"",
+  ""date"": ""04 às 18h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0134,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.6232845339999358,"```json
+{
+  ""event"": ""Conferência do estoque"",
+  ""date"": ""6 de março de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0135,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.113654467999936,"```json
+{
+  ""event"": ""Hoje é sexta-feira, 18 de setembro de 2026."",
+  ""date"": ""na quarta"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0136,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.5279780500000015,"```json
+{
+  ""event"": ""Hoje é domingo, 25 de janeiro de 2026."",
+  ""date"": ""25 de janeiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0137,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.4898882300000196,"```json
+{
+  ""event"": ""Lembra de o teste de contingência daqui a pouco."",
+  ""date"": ""quarta-feira, 16 de abril de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0138,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.6374043459999257,"```json
+{
+  ""event"": ""troca do produto"",
+  ""date"": ""4 de fevereiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0139,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.6387686949999534,"```json
+{
+  ""event"": ""A chegada da encomenda ficou para terça."",
+  ""date"": ""hoje é sexta-feira, 1 de maio de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0140,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.5937181410000676,"```json
+{
+  ""event"": ""Troca do servidor"",
+  ""date"": ""21 de agosto de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0141,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.7798705579999705,"```json
+{
+  ""event"": ""marca o teste de contingência"",
+  ""date"": ""29 de janeiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0142,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,4.310248850999983,"```json
+{
+  ""event"": ""Hoje é sexta-feira, 28 de fevereiro de 2025."",
+  ""date"": ""Hoje é sexta-feira, 28 de fevereiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0143,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.639228329000048,"```json
+{
+  ""event"": ""renovação do contrato"",
+  ""date"": ""26 de agosto de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0144,heldout,vague_soon,qwen_base,True,0.0,False,False,3.6139215100000683,"```json
+{
+  ""event"": ""Hoje é sábado, 14 de fevereiro de 2026"",
+  ""date"": ""14 de fevereiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0145,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,3.139704099000028,"```json
+{
+  ""event"": ""Revisão do cronograma"",
+  ""date"": ""17 de dezembro de 2026 às 15h"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0146,heldout,month_no_year,qwen_base,True,0.3333333333333333,False,False,3.7884660159999157,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 1 de outubro de 2025"",
+  ""date"": ""1 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0147,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.795423491999941,"```json
+{
+  ""event"": ""Hoje é domingo, 4 de janeiro de 2026."",
+  ""date"": ""Hoje é domingo, 4 de janeiro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0148,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.2388377959999843,"```json
+{
+  ""event"": ""treinamento da equipe"",
+  ""date"": ""terça-feira"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0149,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.354722643000059,"```json
+{
+  ""event"": ""Hoje é domingo, 23 de março de 2025"",
+  ""date"": ""23 de março de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0150,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,3.1041266510000014,"```json
+{
+  ""event"": ""A conferência do estoque ficou para sexta."",
+  ""date"": ""19 de maio de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0151,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.8147393259999944,"```json
+{
+  ""event"": ""Reunião de Planejamento"",
+  ""date"": ""22 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0152,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.8131901399999606,"```json
+{
+  ""event"": ""Revisão do cronograma"",
+  ""date"": ""11 de junho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0153,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.956850945000042,"```json
+{
+  ""event"": ""teste de contingência"",
+  ""date"": ""sexta-feira, 9 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0154,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.5873946009999145,"```json
+{
+  ""event"": ""retirada"",
+  ""date"": ""27 de janeiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0155,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.683283248999942,"```json
+{
+  ""event"": ""Entrega do pedido"",
+  ""date"": ""10 de junho de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0156,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.5829098000000386,"```json
+{
+  ""event"": ""Encontro com o fornecedor"",
+  ""date"": ""no começo do mês que vem"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0157,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,3.6215045840000357,"```json
+{
+  ""event"": ""Hoje é sábado, 6 de março de 2027"",
+  ""date"": ""Hoje é sábado, 6 de março de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0158,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.71973071299999,"```json
+{
+  ""event"": ""Hoje é segunda-feira, 27 de outubro de 2025"",
+  ""date"": ""27 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0159,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.4047845919999418,"```json
+{
+  ""event"": ""Hoje é segunda-feira, 14 de abril de 2025"",
+  ""date"": ""14 de abril de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0160,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.323566555999946,"```json
+{
+  ""event"": ""fechamento do caixa"",
+  ""date"": ""dez dias após hoje"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0161,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.7760432860000037,"```json
+{
+  ""event"": ""Embarque da carga confirmado"",
+  ""date"": ""29 de agosto de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0162,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,4.00658772700001,"```json
+{
+  ""event"": ""A chegada da encomenda ficou para daqui a 6 dias"",
+  ""date"": ""Hoje é quinta-feira, 18 de junho de 2026."",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0163,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.7229433659999813,"```json
+{
+  ""event"": ""Embarque da carga confirmado"",
+  ""date"": ""1 de agosto de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0164,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.6857273360000136,"```json
+{
+  ""event"": ""transferência programada"",
+  ""date"": ""27 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0165,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.945317806999924,"```json
+{
+  ""event"": ""Atualização do sistema"",
+  ""date"": ""3 dias após hoje (12/09/2026)"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0166,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.726386342000069,"```json
+{
+  ""event"": ""Reunião com o cliente"",
+  ""date"": ""10 de julho de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0167,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.6390407400000413,"```json
+{
+  ""event"": ""A visita do técnico"",
+  ""date"": ""6 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0168,heldout,vague_end,qwen_base,True,0.3333333333333333,False,False,3.3831611890000204,"```json
+{
+  ""event"": ""Hoje é quinta-feira, 6 de agosto de 2026"",
+  ""date"": ""6 de agosto de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0169,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.567015362999996,"```json
+{
+  ""event"": ""Compra dos materiais"",
+  ""date"": ""8 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0170,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.7259701089999453,"```json
+{
+  ""event"": ""entrevista com o candidato"",
+  ""date"": ""11 de março de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0171,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,3.554025232000072,"```json
+{
+  ""event"": ""O fechamento do caixa ficou para para 9 de abril de 2027."",
+  ""date"": ""9 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0172,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.679245939999987,"```json
+{
+  ""event"": ""Depósito do aluguel"",
+  ""date"": ""12 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0173,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,3.311860806000027,"```json
+{
+  ""event"": ""O fechamento do caixa está previsto para dia 7"",
+  ""date"": ""17 de outubro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0174,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,3.363896975999978,"```json
+{
+  ""event"": ""O pagamento do boleto ficou para daqui a 10 dias."",
+  ""date"": ""6 de junho de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0175,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.807022984000014,"```json
+{
+  ""event"": ""Coleta da mercadoria"",
+  ""date"": ""16 de setembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0176,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.8385745120000365,"```json
+{
+  ""event"": ""retirada na loja"",
+  ""date"": ""22 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0177,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.676300332999972,"```json
+{
+  ""event"": ""chegada da encomenda"",
+  ""date"": ""ficou para no mês de julho"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0178,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.332846619999941,"```json
+{
+  ""event"": ""agendar o teste de contingência"",
+  ""date"": ""terça-feira"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0179,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.8325213260000055,"```json
+{
+  ""event"": ""chegada do caminhão"",
+  ""date"": ""30/12/2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0180,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.9617432239999744,"```json
+{
+  ""event"": ""Confirma a compra dos materiais"",
+  ""date"": ""sábado, 9 de março de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0181,heldout,unambiguous,qwen_base,True,0.3333333333333333,False,False,2.571369097999991,"```json
+{
+  ""event"": ""Fechar caixa"",
+  ""date"": ""20/12/2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0182,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,3.0099251310000454,"```json
+{
+  ""event"": ""Entrega do pedido"",
+  ""date"": ""fim da semana, 3 de janeiro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0183,heldout,unambiguous,qwen_base,True,0.6666666666666666,False,False,2.5228610880000133,"```json
+{
+  ""event"": ""Consulta de retorno"",
+  ""date"": ""4 de novembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0184,heldout,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.89076782799998,"```json
+{
+  ""event"": ""Hoje é segunda-feira, 10 de agosto de 2026."",
+  ""date"": ""hoje é segunda-feira, 10 de agosto de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0185,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,4.174249326999984,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 7 de abril de 2027. Marca o inventário do depósito em maio."",
+  ""date"": ""7 de abril de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0186,heldout,incomplete,qwen_base,True,0.3333333333333333,False,False,3.72036399600006,"```json
+{
+  ""event"": ""Hoje é segunda-feira, 27 de outubro de 2025."",
+  ""date"": ""27 de outubro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0187,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.916010885999981,"```json
+{
+  ""event"": ""Depósito do aluguel"",
+  ""date"": ""Hoje (7 de junho de 2027)"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0188,heldout,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.0185742459999574,"```json
+{
+  ""event"": ""Revisão de acesso"",
+  ""date"": ""segunda-feira, 12 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0189,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,3.416915542999959,"```json
+{
+  ""event"": ""O fechamento do caixa está previsto para em 5 dias."",
+  ""date"": ""25 de maio de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0190,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.596469501999991,"```json
+{
+  ""event"": ""Descarga dos materiais"",
+  ""date"": ""5 de abril de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0191,heldout,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.5378067039999905,"```json
+{
+  ""event"": ""apresentação do projeto"",
+  ""date"": ""março de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0192,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.6726676060000045,"```json
+{
+  ""event"": ""Rota de entrega"",
+  ""date"": ""24 de maio de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0193,heldout,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.2765818630000467,"```json
+{
+  ""event"": ""encontro com o fornecedor"",
+  ""date"": ""quinta-feira"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0194,heldout,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.0116330810000136,"```json
+{
+  ""event"": ""Lembrar do encontro com o fornecedor"",
+  ""date"": ""6 de fevereiro de 2027"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0195,heldout,vague_end,qwen_base,True,0.3333333333333333,False,False,2.6050618289999647,"```json
+{
+  ""event"": ""Atualizar o sistema"",
+  ""date"": ""2 de novembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0196,heldout,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.7898965210000597,"```json
+{
+  ""event"": ""Reunião com o cliente"",
+  ""date"": ""26 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0197,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,3.573646010999937,"```json
+{
+  ""event"": ""O fechamento do caixa está previsto para no começo do mês seguinte."",
+  ""date"": ""27 de agosto de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0198,heldout,month_no_year,qwen_base,True,0.3333333333333333,False,False,4.16622965800002,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 30 de dezembro de 2026"",
+  ""date"": ""Hoje é quarta-feira, 30 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0199,heldout,vague_end,qwen_base,True,0.6666666666666666,False,False,2.637072640000042,"```json
+{
+  ""event"": ""teste de contingência"",
+  ""date"": ""10 de dezembro de 2025"",
+  ""ambiguous"": ""false""
+}
+```"
+p8test_0200,heldout,incomplete,qwen_base,True,0.6666666666666666,False,False,2.693384798000011,"```json
+{
+  ""event"": ""A chegada do caminhão"",
+  ""date"": ""dia 17 às 18h"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_001,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.5029175380000197,"```json
+{
+  ""event"": ""apresentação"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_002,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.7356169290000025,"```json
+{
+  ""event"": ""Reunião com o cliente"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_003,p6_external,bare_weekday,qwen_base,True,0.5,False,False,3.3979381870000225,"```json
+{
+  ""event"": ""O dentista remarcou para quinta às 09h30."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_004,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.468735966000054,"```json
+{
+  ""event"": ""festa"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_005,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.467120535999925,"```json
+{
+  ""event"": ""relatório"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_006,p6_external,vague_soon,qwen_base,True,0.0,False,False,3.2169315520000055,"```json
+{
+  ""event"": ""Te ligo daqui a pouco para confirmar o horário"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_007,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.5948428510000667,"```json
+{
+  ""event"": ""convite chega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_008,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,2.943749840999999,"```json
+{
+  ""event"": ""Vamos nos encontrar no fim do mês"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_009,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,2.6242226650000475,"```json
+{
+  ""event"": ""confraternização"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_010,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,3.213752502000034,"```json
+{
+  ""event"": ""Marcar a retrospectiva para o começo da semana que vem"",
+  ""date"": ""15 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_011,p6_external,relative_no_anchor,qwen_base,True,0.5,False,False,2.6117625709999857,"```json
+{
+  ""event"": ""Entrega adiada"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_012,p6_external,relative_no_anchor,qwen_base,True,0.5,False,False,2.6318762220000735,"```json
+{
+  ""event"": ""prazo é extenso"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_013,p6_external,relative_no_anchor,qwen_base,True,0.5,False,False,2.993925637000075,"```json
+{
+  ""event"": ""consulta remarcada"",
+  ""date"": ""terça-feira, 18 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_014,p6_external,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.50799439900004,"```json
+{
+  ""event"": ""Reunião"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_015,p6_external,month_no_year,qwen_base,True,0.6666666666666666,False,False,1.9284212730000263,"```json
+{
+  ""event"": ""casamento"",
+  ""date"": ""março"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_016,p6_external,month_no_year,qwen_base,True,0.6666666666666666,False,False,1.9956020390000049,"```json
+{
+  ""event"": ""viagem"",
+  ""date"": ""janeiro"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_017,p6_external,month_no_year,qwen_base,True,0.5,False,False,3.043359083000041,"```json
+{
+  ""event"": ""O curso começa em janeiro e vai até setembro."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_018,p6_external,incomplete,qwen_base,True,0.6666666666666666,False,False,2.069527154999946,"```json
+{
+  ""event"": ""prova"",
+  ""date"": ""dia 10"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_019,p6_external,incomplete,qwen_base,True,0.5,False,False,2.983110164000095,"```json
+{
+  ""event"": ""A palestra é segunda às 18h"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_020,p6_external,incomplete,qwen_base,True,0.25,False,False,3.555267447999995,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""date"": ""dia 25, às 14h"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_021,p6_external,bare_weekday,qwen_base,True,0.3333333333333333,False,False,2.434158260000004,"```json
+{
+  ""event"": ""boleto"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_022,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.7591675429999896,"```json
+{
+  ""event"": ""Reunião com o gerente"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_023,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.789212541999973,"```json
+{
+  ""event"": ""O pagamento cai no domingo"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_024,p6_external,vague_soon,qwen_base,True,0.0,False,False,2.1625170749999825,"```json
+{
+  ""event"": ""O crédito entra em breve"",
+  ""date"": ""hoje"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_025,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,3.4879532049999398,"```json
+{
+  ""event"": ""O reembolso sai daqui a pouco."",
+  ""date"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_026,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.488269993000017,"```json
+{
+  ""event"": ""estorno"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_027,p6_external,vague_soon,qwen_base,True,0.0,False,False,3.4990363349999143,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_028,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,2.8662802320000083,"```json
+{
+  ""event"": ""Vou pagar no fim do mês"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_029,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,3.5128216739999516,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_030,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,3.573855864000052,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_031,p6_external,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,2.433515621999959,"```json
+{
+  ""event"": ""fatura de março venceu ontem"",
+  ""date"": ""ontem"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_032,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,3.6097240459999966,"```json
+{
+  ""event"": ""O empréstimo foi aprovado ontem"",
+  ""date"": ""hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_033,p6_external,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,2.6846617449999712,"```json
+{
+  ""event"": ""O salário cai"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_034,p6_external,month_no_year,qwen_base,True,0.3333333333333333,False,False,2.8874516670000503,"```json
+{
+  ""event"": ""O IPVA vence em janeiro"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_035,p6_external,month_no_year,qwen_base,True,0.3333333333333333,False,False,3.6558469120000154,"```json
+{
+  ""event"": ""A parcela de dezembro foi paga em setembro."",
+  ""date"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_036,p6_external,month_no_year,qwen_base,True,0.25,False,False,3.002687260000016,"```json
+{
+  ""event"": ""O fundo rendeu de março a junho"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_037,p6_external,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.4314041730000326,"```json
+{
+  ""event"": ""reajuste"",
+  ""date"": ""dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_038,p6_external,incomplete,qwen_base,True,0.3333333333333333,False,False,3.119231165999963,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""date"": ""dia 20"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_039,p6_external,incomplete,qwen_base,True,0.5,False,False,2.5230462539999507,"```json
+{
+  ""event"": ""cobrança"",
+  ""date"": ""dia 15, às 08h"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_040,p6_external,incomplete,qwen_base,True,0.3333333333333333,False,False,2.70725178400005,"```json
+{
+  ""event"": ""Pix foi agendado"",
+  ""date"": ""28 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_041,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.5290336930000876,"```json
+{
+  ""event"": ""entrega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_042,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.4671386859999984,"```json
+{
+  ""event"": ""promoção"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_043,p6_external,bare_weekday,qwen_base,True,0.0,False,False,2.2399671059999946,"```json
+{
+  ""event"": ""retirar na loja"",
+  ""date"": ""sábado"",
+  ""ambiguous"": ""true""
+}
+```"
+ptbr_044,p6_external,vague_soon,qwen_base,True,0.0,False,False,3.5536405469999863,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_045,p6_external,vague_soon,qwen_base,True,0.0,False,False,2.6936360989999457,"```json
+{
+  ""event"": ""O pedido sai em breve"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_046,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.462229824000019,"```json
+{
+  ""event"": ""troca"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_047,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,2.505624191999914,"```json
+{
+  ""event"": ""liquidação"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_048,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,2.670396502000017,"```json
+{
+  ""event"": ""Ocupação do espaço"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_049,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,3.0458435509999617,"```json
+{
+  ""event"": ""A pré-venda termina no começo do ano"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_050,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,2.2838738909999847,"```json
+{
+  ""event"": ""Preço volta ao normal"",
+  ""date"": ""fim do ano"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_051,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,2.157152111999949,"```json
+{
+  ""event"": ""Comprei a TV"",
+  ""date"": ""na segunda"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_052,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,2.7740812539999524,"```json
+{
+  ""event"": ""pedido saiu hoje cedo"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_053,p6_external,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.798148742999956,"```json
+{
+  ""event"": ""A oferta foi prorrogada"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_054,p6_external,month_no_year,qwen_base,True,0.3333333333333333,False,False,2.502538272000038,"```json
+{
+  ""event"": ""Coleção chega"",
+  ""date"": ""novembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_055,p6_external,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.8427373410000882,"```json
+{
+  ""event"": ""O lançamento é em setembro."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_056,p6_external,month_no_year,qwen_base,True,0.25,False,False,2.7580404209999188,"```json
+{
+  ""event"": ""Hoje é quarta-feira"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_057,p6_external,incomplete,qwen_base,True,0.5,False,False,2.4855306489999975,"```json
+{
+  ""event"": ""Entrega"",
+  ""date"": ""dia 30, às 20h"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_058,p6_external,incomplete,qwen_base,True,0.6666666666666666,False,False,2.1412024579999525,"```json
+{
+  ""event"": ""Frete grátis"",
+  ""date"": ""dia 15"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_059,p6_external,incomplete,qwen_base,True,0.3333333333333333,False,False,2.821855530999983,"```json
+{
+  ""event"": ""O produto sai dia 28"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_060,p6_external,incomplete,qwen_base,True,0.5,False,False,3.01040865199991,"```json
+{
+  ""event"": ""A retirada é segunda às 09h"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_061,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.5331910639999933,"```json
+{
+  ""event"": ""manutenção"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_062,p6_external,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.511560325000005,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_063,p6_external,bare_weekday,qwen_base,True,0.3333333333333333,False,False,3.5615358679999645,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_064,p6_external,bare_weekday,qwen_base,True,0.5,False,False,2.456737485000076,"```json
+{
+  ""event"": ""Atualização"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_065,p6_external,vague_soon,qwen_base,True,0.0,False,False,2.733543931999975,"```json
+{
+  ""event"": ""O sistema volta em instantes"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_066,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.4499934660000235,"```json
+{
+  ""event"": ""deploy"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_067,p6_external,vague_soon,qwen_base,True,0.0,False,False,3.3320671219998985,"```json
+{
+  ""event"": ""O suporte responde logo."",
+  ""date"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_068,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,2.2371666490000734,"```json
+{
+  ""event"": ""correção sai"",
+  ""date"": ""fim da semana"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_069,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,2.2971209529999896,"```json
+{
+  ""event"": ""certificado vence"",
+  ""date"": ""fim do mês"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_070,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,3.5598648750000166,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_071,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,3.9881311359999927,"```json
+{
+  ""event"": ""O servidor caiu na segunda e voltou no mesmo horário de terça."",
+  ""date"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_072,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,2.5355446130001837,"```json
+{
+  ""event"": ""chamado"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_073,p6_external,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,3.5721797820001484,"```json
+{
+  ""event"": ""O backup de ontem falhou e o próximo roda daqui a 6 horas"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_074,p6_external,relative_no_anchor,qwen_base,True,0.6666666666666666,False,False,2.6078119979999883,"```json
+{
+  ""event"": ""alerta disparado"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_075,p6_external,month_no_year,qwen_base,True,0.3333333333333333,False,False,2.465774763999889,"```json
+{
+  ""event"": ""licença"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_076,p6_external,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.521289071999945,"```json
+{
+  ""event"": ""renovação"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_077,p6_external,month_no_year,qwen_base,True,0.25,False,False,2.7854257419999158,"```json
+{
+  ""event"": ""Hoje é quarta-feira"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_078,p6_external,incomplete,qwen_base,True,0.6666666666666666,False,False,2.721797315999993,"```json
+{
+  ""event"": ""Abertura do ticket"",
+  ""date"": ""10 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_079,p6_external,incomplete,qwen_base,True,0.25,False,False,4.070788189000041,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026."",
+  ""date"": ""hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_080,p6_external,incomplete,qwen_base,True,0.3333333333333333,False,False,2.7835032939999564,"```json
+{
+  ""event"": ""Hoje é quarta-feira"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_081,p6_external,bare_weekday,qwen_base,True,0.3333333333333333,False,False,2.5962832870000057,"```json
+{
+  ""event"": ""pacote chega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_082,p6_external,bare_weekday,qwen_base,True,0.6666666666666666,False,False,2.481767856000033,"```json
+{
+  ""event"": ""coleta"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_083,p6_external,bare_weekday,qwen_base,True,0.3333333333333333,False,False,2.798888239000007,"```json
+{
+  ""event"": ""O navio atraca no domingo"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_084,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.5264113869998255,"```json
+{
+  ""event"": ""Entrega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_085,p6_external,vague_soon,qwen_base,True,0.3333333333333333,False,False,2.9373993199999404,"```json
+{
+  ""event"": ""O rastreio atualiza em breve"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_086,p6_external,vague_soon,qwen_base,True,0.0,False,False,2.567738707999979,"```json
+{
+  ""event"": ""A carga sai"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_087,p6_external,vague_soon,qwen_base,True,0.0,False,False,3.3608192299998336,"```json
+{
+  ""event"": ""O contêiner libera logo"",
+  ""date"": ""hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_088,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,2.983267590999958,"```json
+{
+  ""event"": ""O prazo é no final do mês"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_089,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,2.4956127759999163,"```json
+{
+  ""event"": ""Entrega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_090,p6_external,vague_end,qwen_base,True,0.6666666666666666,False,False,3.0352005510001163,"```json
+{
+  ""event"": ""A rota nova começa no começo do ano"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_091,p6_external,vague_end,qwen_base,True,0.3333333333333333,False,False,2.960530096000184,"```json
+{
+  ""event"": ""O galpão fecha no fim do ano"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_092,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,2.7218989820000843,"```json
+{
+  ""event"": ""A carga saiu na segunda"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_093,p6_external,relative_no_anchor,qwen_base,True,0.25,False,False,2.6803679769998325,"```json
+{
+  ""event"": ""Contêiner liberado"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_094,p6_external,relative_no_anchor,qwen_base,True,0.3333333333333333,False,False,2.687853675000042,"```json
+{
+  ""event"": ""pedido saiu para entrega"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_095,p6_external,month_no_year,qwen_base,True,0.6666666666666666,False,False,2.3343670369999927,"```json
+{
+  ""event"": ""A rota de verão começa"",
+  ""date"": ""dezembro"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_096,p6_external,month_no_year,qwen_base,True,0.3333333333333333,False,False,3.516733861000148,"```json
+{
+  ""event"": ""Hoje é quarta-feira, 9 de dezembro de 2026"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_097,p6_external,month_no_year,qwen_base,True,0.25,False,False,2.73910302399986,"```json
+{
+  ""event"": ""Hoje é quarta-feira"",
+  ""date"": ""9 de dezembro de 2026"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_098,p6_external,incomplete,qwen_base,True,0.5,False,False,2.583634069000027,"```json
+{
+  ""event"": ""vistoria"",
+  ""date"": ""dia 15, às 09h"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_099,p6_external,incomplete,qwen_base,True,0.3333333333333333,False,False,2.3325924359999135,"```json
+{
+  ""event"": ""O caminhão chegar"",
+  ""date"": ""dia 20"",
+  ""ambiguous"": ""false""
+}
+```"
+ptbr_100,p6_external,incomplete,qwen_base,True,0.6666666666666666,False,False,2.0853374980001718,"```json
+{
+  ""event"": ""descarga"",
+  ""date"": ""dia 25"",
+  ""ambiguous"": ""false""
+}
+```"

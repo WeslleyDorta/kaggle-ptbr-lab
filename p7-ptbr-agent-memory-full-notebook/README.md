@@ -16,17 +16,19 @@ Protocolo idêntico ao P3–P6: `Qwen/Qwen2.5-1.5B-Instruct` e `google/gemma-2-2
 
 ## Resultados (versão completa)
 
-_A preencher após a rodada no Kaggle (GPU T4)._
+Rodada no Kaggle em 2026-12-11 (kernel `ptbr-agent-memory-full`, Tesla T4, status `COMPLETE`). Resultados completos em [`outputs/summary.json`](outputs/summary.json) e [`outputs/results.csv`](outputs/results.csv) (2.000 linhas: 2 modelos × 200 cenários × 5 abordagens).
 
 | Modelo | Abordagem | Cenários | JSON Válido | Estado atual | Superseded | Field Score | Latência Média (s) | Pico VRAM (GB) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `long_context` | 200 | — | — | — | — | — | — |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `dense_rag` | 200 | — | — | — | — | — | — |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `state_first_oracle` | 200 | — | — | — | — | — | — |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `mem0_style` | 200 | — | — | — | — | — | — |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `temporal_graph_oracle` | 200 | — | — | — | — | — | — |
-| `google/gemma-2-2b-it` | `long_context` | 200 | — | — | — | — | — | — |
-| `google/gemma-2-2b-it` | `dense_rag` | 200 | — | — | — | — | — | — |
-| `google/gemma-2-2b-it` | `state_first_oracle` | 200 | — | — | — | — | — | — |
-| `google/gemma-2-2b-it` | `mem0_style` | 200 | — | — | — | — | — | — |
-| `google/gemma-2-2b-it` | `temporal_graph_oracle` | 200 | — | — | — | — | — | — |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `long_context` | 200 | **100%** | 0.960 | 0.030 | 0.4850 | 1.5950 | 2.00 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `dense_rag` | 200 | **100%** | 0.785 | 0.210 | 0.3950 | 1.5060 | 2.00 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `state_first_oracle` | 200 | **100%** | 0.985 | 0.000 | 0.9600 | 1.4890 | 1.99 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `mem0_style` | 200 | **100%** | 0.495 | 0.430 | 0.6250 | 1.5370 | 1.99 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `temporal_graph_oracle` | 200 | **100%** | 0.875 | 0.030 | 0.8425 | 1.5010 | 2.00 |
+| `google/gemma-2-2b-it` | `long_context` | 200 | **100%** | 0.840 | 0.000 | 0.4250 | 1.7430 | 3.88 |
+| `google/gemma-2-2b-it` | `dense_rag` | 200 | **100%** | 0.845 | 0.105 | 0.4250 | 1.8220 | 3.88 |
+| `google/gemma-2-2b-it` | `state_first_oracle` | 200 | **100%** | 0.975 | 0.000 | 0.9600 | 1.7860 | 3.87 |
+| `google/gemma-2-2b-it` | `mem0_style` | 200 | **100%** | 0.795 | 0.070 | 0.6600 | 1.8360 | 3.87 |
+| `google/gemma-2-2b-it` | `temporal_graph_oracle` | 200 | **100%** | 1.000 | 0.000 | 0.6800 | 1.8370 | 3.87 |
+
+Com 200 cenários o quadro do piloto se confirma e fica mais nítido. O teto state-first é a melhor abordagem nos dois modelos (Qwen 0.985, Gemma 0.975 de estado atual, `superseded` 0.000 nos dois): quando a memória entrega só o fato consolidado, o modelo pequeno quase não erra. A lista add-only continua sendo o modo de falha clássico no Qwen (`mem0_style` 0.495 de estado atual, 0.430 de fato velho — pior que os 0.30 do piloto), enquanto no Gemma ela fica em 0.795 com 0.070 de `superseded`. O `dense_rag` com bge-m3 real não resolve o problema de revisão: recupera turnos parecidos, inclusive o fato antigo (Qwen 0.785 / `superseded` 0.210; Gemma 0.845 / 0.105) — similaridade semântica não sabe qual fato é o vigente. Contexto completo depende do modelo: Qwen resolve bem (0.960), Gemma não (0.840). O grafo temporal gabarita no Gemma (1.000) mas no Qwen erra por `other` (0.875, `other` 0.095), não por fato velho. JSON válido foi 100% nas 10 combinações. Leitura prática: para memória de agente com modelo pequeno, consolidar o estado (ou datar a validade) vale mais que recuperar mais contexto.
