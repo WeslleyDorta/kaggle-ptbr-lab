@@ -21,6 +21,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P8 — QLoRA para resolver datas:** o Qwen base nunca acerta a data ISO exata (0,00 nos dois splits); após QLoRA em 3.000 exemplos sintéticos, vai a 0,97 de date_exact no held-out e 0,46 no teste externo do P6 (field_score 0,41 → 0,69). SFT sintético ensina a resolução que a data de referência no prompt não ensinou.
 - **P9 — RAG de infra com abstenção (v2 rodando):** 30 runbooks PT-BR e 120 perguntas, metade sem resposta no corpus; BM25 vs bge-m3 vs híbrido+reranker com o Qwen 2.5 1.5B respondendo com citação ou se abstendo. Resultados ainda não medidos.
 - **P10 — Tool calling em PT-BR para desenvolvimento (rodando):** 100 cenários em que um desenvolvedor pede uma ação em português e o modelo recebe um catálogo de 5–8 ferramentas com schemas JSON; 35 casos esperam abstenção (sem ferramenta que sirva ou faltando argumento obrigatório). Gemma 2 2B vs Qwen 2.5 1.5B, prompt schema vs few-shot. Resultados ainda não medidos.
+- **P11 — Atualização de modelos (rodando):** mesmo protocolo de tool calling do P10 com 4 modelos — âncoras legadas (Qwen 2.5 1.5B, Gemma 2 2B) vs geração atual pequena (Qwen3.5-2B, Gemma 4 E2B, Apache-2.0, verificados no Hugging Face). Pergunta: os achados transferem ou o gargalo mudou? Resultados ainda não medidos.
 
 ---
 
@@ -74,6 +75,7 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P9 (Baseline) | RAG com abstenção: BM25 vs bge-m3 vs híbrido+reranker (Tesla T4) | Qwen2.5-1.5B-Instruct, bge-m3, bge-reranker-base | Rodando (privado) | [ptbr-infra-rag-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-infra-rag-baseline) |
 | P10 (Dataset) | 100 cenários PT-BR de tool calling para dev, 35 de abstenção esperada | CSV, JSONL + script validador | Criado (CC0-1.0) | [ptbr-tool-calling-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-tool-calling-100) |
 | P10 (Baseline) | Tool calling: seleção, argumentos e abstenção, schema vs few-shot (Tesla T4) | Qwen2.5-1.5B-Instruct, Gemma 2 2B IT | Rodando (privado) | [ptbr-tool-calling-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-tool-calling-baseline) |
+| P11 (Baseline) | Tool calling P10 com 4 modelos: legados vs geração atual (Tesla T4) | Qwen2.5-1.5B, Gemma 2 2B, Qwen3.5-2B, Gemma 4 E2B | Rodando (privado) | [ptbr-tool-calling-model-refresh](https://www.kaggle.com/code/wdservercentral/ptbr-tool-calling-model-refresh) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -207,6 +209,7 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p9-ptbr-infra-rag-notebook/ # Notebook baseline P9 (privado)
 ├── p10-ptbr-tool-calling-dataset/  # Dataset P10 (100 cenários de tool calling + validador)
 ├── p10-ptbr-tool-calling-notebook/ # Notebook baseline P10 (privado, rodando)
+├── p11-ptbr-tool-calling-model-refresh-notebook/ # Notebook P11 model refresh (privado, rodando; usa dataset P10)
 ├── LICENSE
 └── README.md
 ```
