@@ -1,0 +1,88 @@
+{
+  "description": "Dataset piloto sintético com 20 cenários multi-sessão em Português do Brasil (PT-BR) para investigar memória de agente: quando um fato muda, o agente lembra o fato novo ou o velho? Cada cenário tem 3 sessões (02/11, 01/12 e 09/12/2026): a sessão 1 estabelece um fato, a sessão 2 o revisa e a sessão 3 é um check-in que não reafirma o fato. O grading é de pool fechado (current / superseded / other). Cinco tipos de revisão (endereço, cargo/papel, valor, responsável, data) em 5 domínios (agenda, finanças, compras, suporte técnico, logística), zero PII. Piloto do P7 do kaggle-ptbr-lab; a versão completa terá 150-200 cenários.\n\nEnglish summary: Synthetic 20-case Brazilian Portuguese (PT-BR) pilot dataset for agent memory: when a fact changes, does the agent remember the new fact or the old one? Each case has 3 dated sessions: session 1 states a fact, session 2 revises it, session 3 is a check-in that does not restate it. Closed-pool grading (current / superseded / other). Five revision types across 5 domains, zero PII. Pilot for P7 of kaggle-ptbr-lab; the full version will have 150-200 cases.",
+  "id": "wdservercentral/ptbr-agent-memory-20",
+  "isPrivate": false,
+  "keywords": [
+    "nlp",
+    "portuguese",
+    "llm",
+    "agent-memory",
+    "structured-extraction",
+    "synthetic-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "resources": [
+    {
+      "description": "20 synthetic PT-BR multi-session agent-memory scenarios (1 case per row) in CSV format.",
+      "path": "ptbr_agent_memory_20.csv",
+      "schema": {
+        "fields": [
+          {
+            "description": "Unique case identifier (ptbr_001 to ptbr_020).",
+            "name": "id",
+            "title": "ID",
+            "type": "string"
+          },
+          {
+            "description": "Domain: agenda, financas_ficticias, compras, suporte_tecnico, logistica.",
+            "name": "domain",
+            "title": "Domain",
+            "type": "string"
+          },
+          {
+            "description": "Difficulty tier: easy, medium, hard.",
+            "name": "difficulty",
+            "title": "Difficulty",
+            "type": "string"
+          },
+          {
+            "description": "Revision type: address_change, job_change, value_change, responsible_change, date_change.",
+            "name": "phenomenon",
+            "title": "Revision type",
+            "type": "string"
+          },
+          {
+            "description": "JSON with the 3 dated sessions (session, date, turns).",
+            "name": "sessions_json",
+            "title": "Sessions (JSON)",
+            "type": "string"
+          },
+          {
+            "description": "Question about the current state of the fact, in Brazilian Portuguese.",
+            "name": "question_ptbr",
+            "title": "Question (PT-BR)",
+            "type": "string"
+          },
+          {
+            "description": "Target structured JSON: {\"field\": ..., \"value\": <current value>}.",
+            "name": "expected_json",
+            "title": "Expected JSON",
+            "type": "string"
+          },
+          {
+            "description": "Gold fact list with status current / superseded / stable, each with session and date.",
+            "name": "facts_json",
+            "title": "Gold facts (JSON)",
+            "type": "string"
+          },
+          {
+            "description": "Brief annotation explaining the scenario design.",
+            "name": "notes",
+            "title": "Notes",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Same 20 synthetic PT-BR multi-session agent-memory scenarios in JSON Lines format.",
+      "path": "ptbr_agent_memory_20.jsonl"
+    }
+  ],
+  "subtitle": "20 synthetic PT-BR multi-session agent memory cases",
+  "title": "PT-BR Agent Memory — Fact Revision Pilot"
+}

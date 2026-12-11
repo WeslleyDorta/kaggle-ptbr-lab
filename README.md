@@ -17,6 +17,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P4 — Memória conversacional:** com filtro temporal, o e5-small chega a MRR 0,9472 e Recall@3 0,9250. Sem filtro, cai pra 0,8361.
 - **P5 — Expressões temporais:** Gemma 2 2B venceu Qwen 2.5 1.5B (0,7005 vs 0,6275 de field score). Durações são fáceis (~0,87); expressões ambíguas derrubam os dois (0,58 / 0,44).
 - **P6 — Expressões temporais ambíguas (pareado):** dar a data de referência não ajudou: delta pareado (with_ref − no_ref) de −0,0442 no Qwen 2.5 1.5B e −0,0316 no Gemma 2 2B (field score).
+- **P7 — Memória de agente (piloto, 20 cenários):** quando um fato muda ao longo de várias sessões, o agente lembra o fato novo ou o velho? Piloto rodando; resultados ainda não medidos.
 
 ---
 
@@ -60,6 +61,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P5 (Baseline) | Baseline de expressões temporais no dataset P5 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-temporal-expressions-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-expressions-baseline) |
 | P6 (Dataset) | 100 casos pareados de expressões temporais ambíguas PT-BR (2 condições: sem/com data de referência) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-ambiguous-temporal-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-ambiguous-temporal-100) |
 | P6 (Baseline) | Baseline pareado de expressões temporais ambíguas no dataset P6 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-ambiguous-temporal-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-ambiguous-temporal-baseline) |
+| P7 (Dataset) | 20 cenários multi-sessão PT-BR de revisão de fato (piloto, Hindsight como referência) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-agent-memory-20](https://www.kaggle.com/datasets/wdservercentral/ptbr-agent-memory-20) |
+| P7 (Baseline) | Baseline de memória de agente no dataset P7 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Rodando (privado) | [ptbr-agent-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-agent-memory-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -183,6 +186,8 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p5-ptbr-temporal-notebook/  # Notebook baseline P5 (concluído privado + outputs)
 ├── p6-ptbr-ambiguous-dataset/  # Dataset sintético P6 (100 casos pareados + validador)
 ├── p6-ptbr-ambiguous-notebook/ # Notebook baseline P6 (privado + outputs)
+├── p7-ptbr-agent-memory-dataset/  # Dataset piloto P7 (20 cenários multi-sessão + validador)
+├── p7-ptbr-agent-memory-notebook/ # Notebook baseline P7 (privado)
 ├── LICENSE
 └── README.md
 ```
