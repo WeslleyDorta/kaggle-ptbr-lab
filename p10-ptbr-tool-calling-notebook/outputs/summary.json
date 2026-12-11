@@ -1,0 +1,32 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "style": "schema_system",
+    "n_cases": 100,
+    "tool_selection_accuracy": 0.72,
+    "arg_exact_match": 0.59,
+    "arg_field_score": 0.6467,
+    "json_valid_rate": 0.96,
+    "hallucinated_tool_rate": 0.02,
+    "abstention_accuracy": 0.2258,
+    "false_call_rate": 0.7742,
+    "avg_latency_s": 1.407,
+    "peak_vram_gb": 3.23,
+    "status": "OK"
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "style": "few_shot",
+    "n_cases": 100,
+    "tool_selection_accuracy": 0.76,
+    "arg_exact_match": 0.64,
+    "arg_field_score": 0.6917,
+    "json_valid_rate": 0.99,
+    "hallucinated_tool_rate": 0.03,
+    "abstention_accuracy": 0.3235,
+    "false_call_rate": 0.6765,
+    "avg_latency_s": 1.532,
+    "peak_vram_gb": 3.26,
+    "status": "OK"
+  }
+]

@@ -1,0 +1,70 @@
+[{"stream_name":"stderr","time":7.268615176,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.268657164,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.165518117,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.165547173,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.16555218,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.165556963,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.754007569,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.754061268,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.754067847,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.754072671,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.237870765,"data":"torch 2.11.0+cu130 | cuda True | Tesla T4\n"}
+,{"stream_name":"stdout","time":17.683503430000002,"data":"30 documentos, 120 perguntas (60 respondiveis)\n"}
+,{"stream_name":"stdout","time":17.88444103,"data":"Documentos por dominio:\n"}
+,{"stream_name":"stdout","time":17.884471376,"data":"domain\n"}
+,{"stream_name":"stdout","time":17.884476721,"data":"redes               6\n"}
+,{"stream_name":"stdout","time":17.88448117,"data":"active_directory    6\n"}
+,{"stream_name":"stdout","time":17.884485784,"data":"docker              6\n"}
+,{"stream_name":"stdout","time":17.884489944,"data":"backup              6\n"}
+,{"stream_name":"stdout","time":17.884494099,"data":"monitoramento       6\n"}
+,{"stream_name":"stdout","time":17.884497612,"data":"\n"}
+,{"stream_name":"stdout","time":17.884501156,"data":"Perguntas por tipo:\n"}
+,{"stream_name":"stdout","time":17.884504712000002,"data":"question_type\n"}
+,{"stream_name":"stdout","time":17.884508296,"data":"answerable        60\n"}
+,{"stream_name":"stdout","time":17.884511767,"data":"topic_absent      30\n"}
+,{"stream_name":"stdout","time":17.884515766,"data":"detail_missing    30\n"}
+,{"stream_name":"stdout","time":17.884519781,"data":"\n"}
+,{"stream_name":"stdout","time":17.884523908,"data":"Tamanho dos documentos (palavras): {'count': 30.0, 'mean': 81.7, 'std': 7.7, 'min': 71.0, '25%': 77.0, '50%': 80.0, '75%': 86.8, 'max': 100.0}\n"}
+,{"stream_name":"stdout","time":18.228649024,"data":"helpers OK\n"}
+,{"stream_name":"stdout","time":38.907020386,"data":"BM25 pronto\n"}
+,{"stream_name":"stderr","time":39.000438946,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":39.000459845,"data":"\n"}
+,{"stream_name":"stderr","time":39.000464244,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":43.682282755,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":43.682331358,"data":"\n"}
+,{"stream_name":"stderr","time":43.682335419,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":74.4135203,"data":"bge-m3 pronto\n"}
+,{"stream_name":"stdout","time":92.274811671,"data":"hibrido + reranker pronto\n"}
+,{"stream_name":"stdout","time":208.211448692,"data":"bm25 concluido: 120 linhas salvas\n"}
+,{"stream_name":"stdout","time":294.473363969,"data":"dense_bge_m3 concluido: 240 linhas salvas\n"}
+,{"stream_name":"stdout","time":385.428431886,"data":"hybrid_rerank concluido: 360 linhas salvas\n"}
+,{"stream_name":"stdout","time":385.428488112,"data":"geracao concluida; pico VRAM (GB): 3.28\n"}
+,{"stream_name":"stdout","time":385.626178637,"data":"       method  n_questions  recall_at_5  ndcg_at_5  answer_accuracy  citation_rate  false_abstention_rate  abstention_rate_unanswerable  false_answer_rate  abstention_auroc  avg_latency_s  peak_vram_gb\n"}
+,{"stream_name":"stdout","time":385.626212932,"data":"         bm25          120       0.9833     0.9833           0.2500         0.6333                 0.4333                        0.9500             0.0500            0.9706          0.772          3.28\n"}
+,{"stream_name":"stdout","time":385.62623378,"data":" dense_bge_m3          120       1.0000     0.9877           0.1833         0.5833                 0.4000                        0.9667             0.0333            0.9256          0.716          3.28\n"}
+,{"stream_name":"stdout","time":385.626240163,"data":"hybrid_rerank          120       1.0000     0.9938           0.2500         0.6167                 0.4333                        0.9833             0.0167            0.9806          0.756          3.28\n"}
+,{"stream_name":"stdout","time":385.626245958,"data":"\n"}
+,{"stream_name":"stdout","time":385.626251074,"data":"Taxa de abstencao por tipo de pergunta:\n"}
+,{"stream_name":"stdout","time":385.626255684,"data":"       method  question_type  abstention_rate\n"}
+,{"stream_name":"stdout","time":385.626260158,"data":"         bm25     answerable           0.4333\n"}
+,{"stream_name":"stdout","time":385.626264514,"data":"         bm25 detail_missing           0.9333\n"}
+,{"stream_name":"stdout","time":385.626269449,"data":"         bm25   topic_absent           0.9667\n"}
+,{"stream_name":"stdout","time":385.626273893,"data":" dense_bge_m3     answerable           0.4000\n"}
+,{"stream_name":"stdout","time":385.626280342,"data":" dense_bge_m3 detail_missing           0.9333\n"}
+,{"stream_name":"stdout","time":385.626287828,"data":" dense_bge_m3   topic_absent           1.0000\n"}
+,{"stream_name":"stdout","time":385.626290833,"data":"hybrid_rerank     answerable           0.4333\n"}
+,{"stream_name":"stdout","time":385.626293742,"data":"hybrid_rerank detail_missing           1.0000\n"}
+,{"stream_name":"stdout","time":385.626296738,"data":"hybrid_rerank   topic_absent           0.9667\n"}
+,{"stream_name":"stdout","time":385.969608408,"data":"summary.json e results.csv salvos em /kaggle/working\n"}
+,{"stream_name":"stderr","time":391.753167399,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":391.753200118,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":391.899996909,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":391.900035578,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":392.641109849,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":392.758045652,"data":"[NbConvertApp] Writing 442608 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":395.257460584,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":395.858962572,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":395.858992597,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":395.859205295,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":395.859479103,"data":"[NbConvertApp] Writing 627436 bytes to __results__.html\n"}
+]

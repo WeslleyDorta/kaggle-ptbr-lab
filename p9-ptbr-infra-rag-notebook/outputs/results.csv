@@ -1,0 +1,387 @@
+method,question_id,question_type,domain,answerable,gold_doc_id,retrieved_doc_ids,top1_score,recall_at_5,ndcg_at_5,answer,abstained,correct,cited_gold,latency_s
+bm25,q_001,answerable,redes,True,doc_001,doc_001 doc_007 doc_017 doc_006 doc_028,29.237089922263106,1.0,1.0,[doc_001] Porta UDP 4500 deve estar liberada nos dois firewalls.,False,True,True,1.643
+bm25,q_002,answerable,redes,True,doc_001,doc_001 doc_007 doc_008 doc_029 doc_003,12.880722385356972,1.0,1.0,[doc_001] 25 minutos,False,True,True,0.671
+bm25,q_003,answerable,redes,True,doc_002,doc_002 doc_004 doc_028 doc_005 doc_011,7.334507470408273,1.0,1.0,[doc_002],False,False,True,0.517
+bm25,q_004,answerable,redes,True,doc_002,doc_002 doc_017 doc_013 doc_016 doc_018,11.49769417004883,1.0,1.0,[Vlan 60],False,True,False,0.464
+bm25,q_005,answerable,redes,True,doc_003,doc_003 doc_025 doc_019 doc_013 doc_020,11.292335058410124,1.0,1.0,[Todo o documento] doc_003,False,False,False,0.626
+bm25,q_006,answerable,redes,True,doc_003,doc_003 doc_011 doc_025 doc_022 doc_009,9.464945932363028,1.0,1.0,[doc_025],False,False,False,0.492
+bm25,q_007,answerable,redes,True,doc_004,doc_004 doc_009 doc_023 doc_003 doc_012,10.773104100787442,1.0,1.0,[doc_004] Lease das estacoes comuns e de 8 horas.,False,True,True,0.983
+bm25,q_008,answerable,redes,True,doc_004,doc_004 doc_025 doc_024 doc_029 doc_020,13.763739054374021,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.588
+bm25,q_009,answerable,redes,True,doc_005,doc_005 doc_018 doc_030 doc_017 doc_028,17.54692476784647,1.0,1.0,[doc_005] Nao sei com base nos documentos.,True,False,True,0.826
+bm25,q_010,answerable,redes,True,doc_005,doc_005 doc_028 doc_030 doc_010 doc_017,16.62279390089735,1.0,1.0,[doc_028] Paineis exibidos na TV da sala de operacao e o que cada um mostra. Os dashboards da sala de operacao sao atualizados a cada 30 segundos.,False,False,False,2.012
+bm25,q_011,answerable,redes,True,doc_006,doc_006 doc_021 doc_015 doc_001 doc_003,6.405652722385862,1.0,1.0,[doc_006] Nao sei com base nos documentos.,True,False,True,0.84
+bm25,q_012,answerable,redes,True,doc_006,doc_006 doc_001 doc_024 doc_017 doc_004,15.989169379707068,1.0,1.0,Doc_001,False,False,False,0.45
+bm25,q_013,answerable,active_directory,True,doc_007,doc_007 doc_010 doc_022 doc_027 doc_008,24.36488202264528,1.0,1.0,"[doc_007] Runbook: criacao de contas no Active Directory
+A conta de um novo colaborador deve estar pronta em ate 4 horas uteis apos o chamado aprovado.",False,True,True,2.048
+bm25,q_014,answerable,active_directory,True,doc_007,doc_007 doc_012 doc_016 doc_009 doc_018,9.32902568836471,1.0,1.0,Doc_007,False,False,False,0.432
+bm25,q_015,answerable,active_directory,True,doc_008,doc_008 doc_007 doc_010 doc_026 doc_001,16.89956441528458,1.0,1.0,[doc_008] A conta e bloqueada apos 5 tentativas invalidas de senha em 30 minutos.,False,True,True,1.315
+bm25,q_016,answerable,active_directory,True,doc_008,doc_008 doc_010 doc_007 doc_012 doc_011,13.626494581399214,1.0,1.0,[doc_008] Nao sei com base nos documentos.,True,False,True,0.816
+bm25,q_017,answerable,active_directory,True,doc_009,doc_009 doc_013 doc_017 doc_028 doc_012,7.548963844477381,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.573
+bm25,q_018,answerable,active_directory,True,doc_009,doc_009 doc_004 doc_021 doc_003 doc_020,17.549264928772473,1.0,1.0,[doc_009] Nao sei com base nos documentos.,True,False,True,0.905
+bm25,q_019,answerable,active_directory,True,doc_010,doc_010 doc_014 doc_008 doc_011 doc_030,14.326399187168985,1.0,1.0,"[doc_010] Runbook: desligamento e revogacao de acessos
+A conta desativada e mantida por 90 dias antes da exclusao definitiva.",False,True,True,1.828
+bm25,q_020,answerable,active_directory,True,doc_010,doc_010 doc_024 doc_007 doc_020 doc_019,15.985956058931858,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.545
+bm25,q_021,answerable,active_directory,True,doc_011,doc_011 doc_001 doc_017 doc_006 doc_026,17.845867868003037,1.0,1.0,[doc_011] Nao sei com base nos documentos.,True,False,True,0.832
+bm25,q_022,answerable,active_directory,True,doc_011,doc_011 doc_001 doc_017 doc_024 doc_003,17.17658740791373,1.0,1.0,[doc_011] Nao sei com base nos documentos.,True,False,True,0.834
+bm25,q_023,answerable,active_directory,True,doc_012,doc_012 doc_016 doc_017 doc_013 doc_009,15.332916976922313,1.0,1.0,[doc_012],False,False,True,0.535
+bm25,q_024,answerable,active_directory,True,doc_012,doc_012 doc_022 doc_024 doc_009 doc_002,10.452868081601103,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.555
+bm25,q_025,answerable,docker,True,doc_013,doc_013 doc_015 doc_008 doc_004 doc_011,13.409387079586152,1.0,1.0,[doc_013] Nao sei com base nos documentos.,True,False,True,0.83
+bm25,q_026,answerable,docker,True,doc_013,doc_013 doc_016 doc_017 doc_015 doc_026,16.317702050411725,1.0,1.0,/doc_013,False,False,False,0.437
+bm25,q_027,answerable,docker,True,doc_014,doc_014 doc_018 doc_015 doc_013 doc_010,14.289843536386982,1.0,1.0,[doc_014],False,False,True,0.517
+bm25,q_028,answerable,docker,True,doc_014,doc_014 doc_013 doc_004 doc_015 doc_017,11.735519829793038,1.0,1.0,[doc_014],False,False,True,0.522
+bm25,q_029,answerable,docker,True,doc_015,doc_015 doc_018 doc_005 doc_029 doc_014,11.731598020665256,1.0,1.0,[doc_015] Nao sei com base nos documentos.,True,False,True,0.84
+bm25,q_030,answerable,docker,True,doc_015,doc_015 doc_019 doc_018 doc_023 doc_029,15.47090576582551,1.0,1.0,Doc_015,False,False,False,0.438
+bm25,q_031,answerable,docker,True,doc_016,doc_016 doc_012 doc_013 doc_002 doc_017,15.670659909548148,1.0,1.0,[doc_016],False,False,True,0.528
+bm25,q_032,answerable,docker,True,doc_016,doc_016 doc_011 doc_017 doc_013 doc_018,12.804322373191036,1.0,1.0,[doc_016],False,False,True,0.543
+bm25,q_033,answerable,docker,True,doc_017,doc_017 doc_012 doc_016 doc_005 doc_026,15.871804563162858,1.0,1.0,[doc_017],False,False,True,0.524
+bm25,q_034,answerable,docker,True,doc_017,doc_017 doc_026 doc_006 doc_001 doc_013,11.265769449309422,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.578
+bm25,q_035,answerable,docker,True,doc_018,doc_018 doc_015 doc_003 doc_013 doc_005,16.155438549099184,1.0,1.0,[doc_018] Nao sei com base nos documentos.,True,False,True,0.838
+bm25,q_036,answerable,docker,True,doc_018,doc_018 doc_015 doc_003 doc_013 doc_025,15.44278984491054,1.0,1.0,[doc_018] Nao sei com base nos documentos.,True,False,True,0.826
+bm25,q_037,answerable,backup,True,doc_019,doc_019 doc_020 doc_022 doc_028 doc_025,18.18834053542172,1.0,1.0,"[doc_019] Runbook: backup diario dos servidores de arquivos
+Rotina de backup dos servidores de arquivos e janela de execucao noturna. O backup diario dos servidores de arquivos comeca as 22h, fora do horario comercial.",False,True,True,2.813
+bm25,q_038,answerable,backup,True,doc_019,doc_019 doc_029 doc_016 doc_014 doc_015,13.644349886368815,1.0,1.0,[doc_019] Nao sei com base nos documentos.,True,False,True,0.832
+bm25,q_039,answerable,backup,True,doc_020,doc_020 doc_011 doc_025 doc_010 doc_019,19.866406225161775,1.0,1.0,[doc_020] doc_id=20,False,False,True,0.718
+bm25,q_040,answerable,backup,True,doc_020,doc_020 doc_023 doc_029 doc_021 doc_012,16.38664321822523,1.0,1.0,[doc_023] Nao sei com base nos documentos.,True,False,False,0.843
+bm25,q_041,answerable,backup,True,doc_021,doc_021 doc_020 doc_023 doc_028 doc_019,13.414849588203861,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.56
+bm25,q_042,answerable,backup,True,doc_021,doc_021 doc_020 doc_011 doc_025 doc_022,12.628847049111851,1.0,1.0,"[doc_021] Como a copia externa e mantida e a regra de redundancia adotada. Sao mantidas 3 copias de cada backup importante, em 2 midias diferentes, 1 fora do predio. A copia externa e atualizada semanalmente, as sextas-feiras, antes do fim do expediente.",False,True,True,3.335
+bm25,q_043,answerable,backup,True,doc_022,doc_022 doc_011 doc_009 doc_008 doc_010,11.073052843449164,1.0,1.0,"[doc_022] Teste periodico de restauracao para garantir que o backup realmente volta. O teste de restauracao e executado mensalmente, com registro do resultado em chamado.",False,True,True,1.938
+bm25,q_044,answerable,backup,True,doc_022,doc_022 doc_015 doc_006 doc_001 doc_018,6.583943126881518,1.0,1.0,[doc_022] Nao sei com base nos documentos.,True,False,True,0.85
+bm25,q_045,answerable,backup,True,doc_023,doc_023 doc_015 doc_028 doc_020 doc_026,14.293396381998363,1.0,1.0,"[doc_023] Runbook: backup de maquinas virtuais
+Snapshot e backup das maquinas virtuais dos servicos internos. Sao mantidos 2 snapshots de cada maquina virtual, o do dia e o da semana anterior.",False,True,True,2.334
+bm25,q_046,answerable,backup,True,doc_023,doc_023 doc_019 doc_004 doc_002 doc_024,13.769039643840102,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.574
+bm25,q_047,answerable,backup,True,doc_024,doc_024 doc_026 doc_023 doc_019 doc_020,10.613031476699142,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.558
+bm25,q_048,answerable,backup,True,doc_024,doc_024 doc_023 doc_019 doc_020 doc_022,10.354550728662588,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.559
+bm25,q_049,answerable,monitoramento,True,doc_025,doc_025 doc_018 doc_013 doc_024 doc_029,12.810451315621894,1.0,1.0,[doc_025] Nao sei com base nos documentos.,True,False,True,0.844
+bm25,q_050,answerable,monitoramento,True,doc_025,doc_025 doc_027 doc_024 doc_029 doc_030,15.92507677367249,1.0,1.0,Doc_025,False,False,False,0.491
+bm25,q_051,answerable,monitoramento,True,doc_026,doc_026 doc_017 doc_016 doc_013 doc_029,9.80268483228348,1.0,1.0,"[doc_026] Runbook: uptime de servicos internos
+Runbook diz que os servicos internos sao checados a cada 60 segundos pelo monitor de uptime.",False,True,True,1.901
+bm25,q_052,answerable,monitoramento,True,doc_026,doc_026 doc_024 doc_014 doc_016 doc_008,17.757829905845213,1.0,1.0,[doc_026] doc_id=26,False,False,True,0.732
+bm25,q_053,answerable,monitoramento,True,doc_027,doc_027 doc_025 doc_024 doc_029 doc_026,12.202132481514665,1.0,1.0,Doc_027,False,False,False,0.46
+bm25,q_054,answerable,monitoramento,True,doc_027,doc_027 doc_024 doc_021 doc_018 doc_028,17.335067736822765,1.0,1.0,Doc_024,False,False,False,0.469
+bm25,q_055,answerable,monitoramento,True,doc_028,doc_028 doc_016 doc_015 doc_029 doc_026,23.24022591018992,1.0,1.0,[doc_028] Runbook: dashboards da sala de operacao [doc_id=028] Os dashboards da sala de operacao sao atualizados a cada 30 segundos.,False,True,True,1.989
+bm25,q_056,answerable,monitoramento,True,doc_028,doc_028 doc_029 doc_002 doc_005 doc_017,25.97281114350161,1.0,1.0,"[doc_028] Runbook: dashboards da sala de operacao
+
+Nao sei com base nos documentos.",True,False,True,1.294
+bm25,q_057,answerable,monitoramento,True,doc_029,doc_029 doc_013 doc_017 doc_014 doc_015,15.516717585166973,1.0,1.0,"[doc_029] Runbook: logs centralizados e retencao
+Os logs centralizados ficam pesquisáveis por 45 dias.",False,True,True,1.572
+bm25,q_058,answerable,monitoramento,True,doc_029,doc_015 doc_003 doc_004 doc_006 doc_002,5.2058574659035095,0.0,0.0,Nao sei com base nos documentos.,True,False,False,0.611
+bm25,q_059,answerable,monitoramento,True,doc_030,doc_030 doc_005 doc_023 doc_028 doc_002,17.227044649061803,1.0,1.0,"[doc_030] Runbook: inventario de ativos e varredura
+
+Varredura roda toda madrugada, as 3h, sem impactar o horario comercial.",False,True,True,2.022
+bm25,q_060,answerable,monitoramento,True,doc_030,doc_030 doc_005 doc_026 doc_002 doc_007,17.74726207960671,1.0,1.0,[doc_030] Nao sei com base nos documentos.,True,False,True,0.874
+bm25,q_061,topic_absent,fora_do_corpus,False,,doc_014 doc_004 doc_013 doc_021 doc_016,3.6792046089417973,,,Nao sei com base nos documentos.,True,,,0.573
+bm25,q_062,topic_absent,fora_do_corpus,False,,doc_001 doc_018 doc_014 doc_013 doc_002,3.740887700901935,,,Nao sei com base nos documentos.,True,,,0.6
+bm25,q_063,topic_absent,fora_do_corpus,False,,doc_021 doc_016 doc_026 doc_030 doc_003,2.2000536687234313,,,Nao sei com base nos documentos.,True,,,0.601
+bm25,q_064,topic_absent,fora_do_corpus,False,,doc_006 doc_013 doc_008 doc_001 doc_026,2.809164305775668,,,N/A,False,,,0.374
+bm25,q_065,topic_absent,fora_do_corpus,False,,doc_016 doc_030 doc_014 doc_021 doc_028,2.9557275867096933,,,Nao sei com base nos documentos.,True,,,0.604
+bm25,q_066,topic_absent,fora_do_corpus,False,,doc_012 doc_021 doc_022 doc_027 doc_024,0.6778913739842244,,,Nao sei com base nos documentos.,True,,,0.588
+bm25,q_067,topic_absent,fora_do_corpus,False,,doc_026 doc_016 doc_003 doc_020 doc_019,2.6996984196833766,,,Nao sei com base nos documentos.,True,,,0.602
+bm25,q_068,topic_absent,fora_do_corpus,False,,doc_001 doc_007 doc_006 doc_022 doc_024,3.5269756879625183,,,Nao sei com base nos documentos.,True,,,0.609
+bm25,q_069,topic_absent,fora_do_corpus,False,,doc_016 doc_020 doc_021 doc_026 doc_030,6.23454274663707,,,Nao sei com base nos documentos.,True,,,0.599
+bm25,q_070,topic_absent,fora_do_corpus,False,,doc_028 doc_019 doc_016 doc_025 doc_003,8.676114659327084,,,Nao sei com base nos documentos.,True,,,0.606
+bm25,q_071,topic_absent,fora_do_corpus,False,,doc_002 doc_021 doc_012 doc_026 doc_030,6.855916266984858,,,Nao sei com base nos documentos.,True,,,0.597
+bm25,q_072,topic_absent,fora_do_corpus,False,,doc_020 doc_019 doc_011 doc_026 doc_025,1.817047259349452,,,Nao sei com base nos documentos.,True,,,0.597
+bm25,q_073,topic_absent,fora_do_corpus,False,,doc_030 doc_016 doc_014 doc_028 doc_026,2.5650706608543663,,,Nao sei com base nos documentos.,True,,,0.609
+bm25,q_074,topic_absent,fora_do_corpus,False,,doc_001 doc_006 doc_029 doc_027 doc_026,3.4193752274576577,,,Nao sei com base nos documentos.,True,,,0.611
+bm25,q_075,topic_absent,fora_do_corpus,False,,doc_005 doc_016 doc_030 doc_014 doc_021,4.303150869925194,,,Nao sei com base nos documentos.,True,,,0.601
+bm25,q_076,topic_absent,fora_do_corpus,False,,doc_002 doc_006 doc_013 doc_008 doc_001,4.604233029500353,,,Nao sei com base nos documentos.,True,,,0.615
+bm25,q_077,topic_absent,fora_do_corpus,False,,doc_030 doc_026 doc_028 doc_016 doc_014,4.1792312842250965,,,Nao sei com base nos documentos.,True,,,0.591
+bm25,q_078,topic_absent,fora_do_corpus,False,,doc_001 doc_023 doc_004 doc_002 doc_012,3.39383453724683,,,Nao sei com base nos documentos.,True,,,0.635
+bm25,q_079,topic_absent,fora_do_corpus,False,,doc_021 doc_016 doc_026 doc_030 doc_003,2.201763614905947,,,Nao sei com base nos documentos.,True,,,0.596
+bm25,q_080,topic_absent,fora_do_corpus,False,,doc_019 doc_020 doc_011 doc_025 doc_026,4.885605098180209,,,Nao sei com base nos documentos.,True,,,0.587
+bm25,q_081,topic_absent,fora_do_corpus,False,,doc_012 doc_026 doc_014 doc_030 doc_016,3.128211460504264,,,Nao sei com base nos documentos.,True,,,0.592
+bm25,q_082,topic_absent,fora_do_corpus,False,,doc_028 doc_001 doc_004 doc_005 doc_018,7.626227516362825,,,Nao sei com base nos documentos.,True,,,0.616
+bm25,q_083,topic_absent,fora_do_corpus,False,,doc_026 doc_016 doc_003 doc_020 doc_019,2.7298490236700657,,,Nao sei com base nos documentos.,True,,,0.58
+bm25,q_084,topic_absent,fora_do_corpus,False,,doc_030 doc_025 doc_013 doc_008 doc_006,4.397413227410118,,,Nao sei com base nos documentos.,True,,,0.595
+bm25,q_085,topic_absent,fora_do_corpus,False,,doc_026 doc_016 doc_003 doc_020 doc_019,2.7559668516804874,,,Nao sei com base nos documentos.,True,,,0.595
+bm25,q_086,topic_absent,fora_do_corpus,False,,doc_001 doc_006 doc_029 doc_027 doc_026,3.39383453724683,,,Nao sei com base nos documentos.,True,,,0.594
+bm25,q_087,topic_absent,fora_do_corpus,False,,doc_002 doc_001 doc_026 doc_030 doc_021,2.4301260124808617,,,Nao sei com base nos documentos.,True,,,0.602
+bm25,q_088,topic_absent,fora_do_corpus,False,,doc_023 doc_019 doc_012 doc_024 doc_020,6.243116207020711,,,Nao sei com base nos documentos.,True,,,0.575
+bm25,q_089,topic_absent,fora_do_corpus,False,,doc_030 doc_016 doc_014 doc_028 doc_026,2.5244325887086894,,,Nao sei com base nos documentos.,True,,,0.594
+bm25,q_090,topic_absent,fora_do_corpus,False,,doc_030 doc_001 doc_028 doc_016 doc_011,4.745675828916849,,,Nao sei com base nos documentos.,True,,,0.618
+bm25,q_091,detail_missing,redes,False,,doc_006 doc_001 doc_004 doc_002 doc_028,7.081994457738487,,,Nao sei com base nos documentos.,True,,,0.617
+bm25,q_092,detail_missing,redes,False,,doc_008 doc_012 doc_011 doc_010 doc_009,4.170059239907642,,,Nao sei com base nos documentos.,True,,,0.588
+bm25,q_093,detail_missing,redes,False,,doc_001 doc_006 doc_012 doc_021 doc_022,7.24809551955394,,,Nao sei com base nos documentos.,True,,,0.592
+bm25,q_094,detail_missing,redes,False,,doc_005 doc_002 doc_013 doc_025 doc_010,6.0572097401676945,,,Nao sei com base nos documentos.,True,,,0.588
+bm25,q_095,detail_missing,redes,False,,doc_001 doc_028 doc_011 doc_005 doc_023,4.500891407820509,,,N/A,False,,,0.353
+bm25,q_096,detail_missing,redes,False,,doc_001 doc_012 doc_021 doc_022 doc_027,4.526432098031337,,,Nao sei com base nos documentos.,True,,,0.592
+bm25,q_097,detail_missing,active_directory,False,,doc_011 doc_030 doc_013 doc_002 doc_025,4.496495688943991,,,Nao sei com base nos documentos.,True,,,0.593
+bm25,q_098,detail_missing,active_directory,False,,doc_011 doc_013 doc_007 doc_001 doc_012,4.929440799545634,,,Nao sei com base nos documentos.,True,,,0.595
+bm25,q_099,detail_missing,active_directory,False,,doc_008 doc_010 doc_011 doc_023 doc_007,5.204112319793281,,,Nao sei com base nos documentos.,True,,,0.579
+bm25,q_100,detail_missing,active_directory,False,,doc_011 doc_014 doc_027 doc_028 doc_006,6.313684682101332,,,N/A,False,,,0.347
+bm25,q_101,detail_missing,active_directory,False,,doc_012 doc_007 doc_013 doc_002 doc_025,7.32576153897325,,,Nao sei com base nos documentos.,True,,,0.592
+bm25,q_102,detail_missing,active_directory,False,,doc_007 doc_005 doc_018 doc_028 doc_004,7.285982469380227,,,Nao sei com base nos documentos.,True,,,0.593
+bm25,q_103,detail_missing,docker,False,,doc_013 doc_015 doc_018 doc_017 doc_002,11.530633324593044,,,Nao sei com base nos documentos.,True,,,0.579
+bm25,q_104,detail_missing,docker,False,,doc_013 doc_014 doc_016 doc_004 doc_015,9.823167238927493,,,Nao sei com base nos documentos.,True,,,0.587
+bm25,q_105,detail_missing,docker,False,,doc_018 doc_014 doc_015 doc_016 doc_013,8.481911366635867,,,Nao sei com base nos documentos.,True,,,0.586
+bm25,q_106,detail_missing,docker,False,,doc_004 doc_022 doc_014 doc_005 doc_012,3.3081198524099977,,,Nao sei com base nos documentos.,True,,,0.596
+bm25,q_107,detail_missing,docker,False,,doc_017 doc_026 doc_013 doc_029 doc_016,4.947362350467195,,,Nao sei com base nos documentos.,True,,,0.574
+bm25,q_108,detail_missing,docker,False,,doc_018 doc_015 doc_026 doc_014 doc_016,6.5956983058646514,,,Nao sei com base nos documentos.,True,,,0.602
+bm25,q_109,detail_missing,backup,False,,doc_013 doc_019 doc_002 doc_017 doc_003,4.658104613262796,,,Nao sei com base nos documentos.,True,,,0.586
+bm25,q_110,detail_missing,backup,False,,doc_024 doc_023 doc_019 doc_021 doc_022,3.9404335092862732,,,Nao sei com base nos documentos.,True,,,0.551
+bm25,q_111,detail_missing,backup,False,,doc_021 doc_020 doc_024 doc_019 doc_023,11.865372270256353,,,Nao sei com base nos documentos.,True,,,0.55
+bm25,q_112,detail_missing,backup,False,,doc_022 doc_012 doc_011 doc_008 doc_009,7.173799133980159,,,Nao sei com base nos documentos.,True,,,0.563
+bm25,q_113,detail_missing,backup,False,,doc_023 doc_013 doc_002 doc_025 doc_010,8.826221159473343,,,Nao sei com base nos documentos.,True,,,0.57
+bm25,q_114,detail_missing,backup,False,,doc_019 doc_020 doc_011 doc_026 doc_025,7.94848397491961,,,Nao sei com base nos documentos.,True,,,0.558
+bm25,q_115,detail_missing,monitoramento,False,,doc_025 doc_019 doc_026 doc_029 doc_028,7.284388696717127,,,Nao sei com base nos documentos.,True,,,0.562
+bm25,q_116,detail_missing,monitoramento,False,,doc_024 doc_023 doc_007 doc_021 doc_027,4.67594199999198,,,Nao sei com base nos documentos.,True,,,0.571
+bm25,q_117,detail_missing,monitoramento,False,,doc_027 doc_024 doc_025 doc_020 doc_022,6.178340599201668,,,Nao sei com base nos documentos.,True,,,0.549
+bm25,q_118,detail_missing,monitoramento,False,,doc_028 doc_013 doc_002 doc_025 doc_010,3.480402225287486,,,Nao sei com base nos documentos.,True,,,0.578
+bm25,q_119,detail_missing,monitoramento,False,,doc_025 doc_014 doc_013 doc_004 doc_001,8.75161692895815,,,Nao sei com base nos documentos.,True,,,0.581
+bm25,q_120,detail_missing,monitoramento,False,,doc_030 doc_013 doc_002 doc_025 doc_010,9.199137271516474,,,Nao sei com base nos documentos.,True,,,0.581
+dense_bge_m3,q_001,answerable,redes,True,doc_001,doc_001 doc_006 doc_003 doc_017 doc_002,0.840377688407898,1.0,1.0,[doc_001],False,False,True,0.553
+dense_bge_m3,q_002,answerable,redes,True,doc_001,doc_027 doc_001 doc_026 doc_003 doc_030,0.7596864700317383,1.0,0.6309297535714575,[doc_026],False,False,False,0.543
+dense_bge_m3,q_003,answerable,redes,True,doc_002,doc_002 doc_023 doc_030 doc_001 doc_005,0.7774139642715454,1.0,1.0,[doc_002],False,False,True,0.542
+dense_bge_m3,q_004,answerable,redes,True,doc_002,doc_002 doc_001 doc_006 doc_003 doc_023,0.8040653467178345,1.0,1.0,Doc_002,False,False,False,0.475
+dense_bge_m3,q_005,answerable,redes,True,doc_003,doc_003 doc_018 doc_029 doc_016 doc_026,0.8025248050689697,1.0,1.0,[Todo o documento] doc_003,False,False,False,0.659
+dense_bge_m3,q_006,answerable,redes,True,doc_003,doc_003 doc_011 doc_026 doc_030 doc_010,0.7635306715965271,1.0,1.0,[doc_026],False,False,False,0.536
+dense_bge_m3,q_007,answerable,redes,True,doc_004,doc_004 doc_009 doc_027 doc_006 doc_026,0.7591298818588257,1.0,1.0,[doc_004] Lease das estacoes comuns e de 8 horas.,False,True,True,1.007
+dense_bge_m3,q_008,answerable,redes,True,doc_004,doc_004 doc_025 doc_024 doc_027 doc_026,0.7675464749336243,1.0,1.0,[doc_004] Nao sei com base nos documentos.,True,False,True,0.832
+dense_bge_m3,q_009,answerable,redes,True,doc_005,doc_005 doc_018 doc_006 doc_017 doc_001,0.8083131313323975,1.0,1.0,[doc_005] Limites de banda de 10 Mbps para clientes na rede de visitantes.,False,True,True,1.216
+dense_bge_m3,q_010,answerable,redes,True,doc_005,doc_005 doc_006 doc_010 doc_003 doc_001,0.7872544527053833,1.0,1.0,[doc_005] Nao sei com base nos documentos.,True,False,True,0.869
+dense_bge_m3,q_011,answerable,redes,True,doc_006,doc_006 doc_001 doc_005 doc_003 doc_018,0.8124281167984009,1.0,1.0,[doc_006] Nao sei com base nos documentos.,True,False,True,0.872
+dense_bge_m3,q_012,answerable,redes,True,doc_006,doc_006 doc_001 doc_017 doc_005 doc_010,0.7914639711380005,1.0,1.0,Doc_001,False,False,False,0.467
+dense_bge_m3,q_013,answerable,active_directory,True,doc_007,doc_007 doc_026 doc_030 doc_010 doc_008,0.8141067028045654,1.0,1.0,"[doc_007] Runbook: criacao de contas no Active Directory
+A conta de um novo colaborador deve estar pronta em ate 4 horas uteis apos o chamado aprovado.",False,True,True,2.072
+dense_bge_m3,q_014,answerable,active_directory,True,doc_007,doc_007 doc_018 doc_005 doc_012 doc_006,0.7817220091819763,1.0,1.0,Doc_005,False,False,False,0.466
+dense_bge_m3,q_015,answerable,active_directory,True,doc_008,doc_008 doc_010 doc_006 doc_024 doc_007,0.8234238624572754,1.0,1.0,[doc_008] A conta e bloqueada apos 5 tentativas invalidas de senha em 30 minutos.,False,True,True,1.335
+dense_bge_m3,q_016,answerable,active_directory,True,doc_008,doc_008 doc_010 doc_020 doc_006 doc_030,0.8304152488708496,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.6
+dense_bge_m3,q_017,answerable,active_directory,True,doc_009,doc_009 doc_012 doc_002 doc_018 doc_007,0.8129939436912537,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.57
+dense_bge_m3,q_018,answerable,active_directory,True,doc_009,doc_009 doc_020 doc_011 doc_027 doc_004,0.8230529427528381,1.0,1.0,[doc_009] Nao sei com base nos documentos.,True,False,True,0.856
+dense_bge_m3,q_019,answerable,active_directory,True,doc_010,doc_010 doc_008 doc_020 doc_006 doc_030,0.8050764799118042,1.0,1.0,[doc_010],False,False,True,0.539
+dense_bge_m3,q_020,answerable,active_directory,True,doc_010,doc_010 doc_006 doc_011 doc_008 doc_027,0.7887253165245056,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.573
+dense_bge_m3,q_021,answerable,active_directory,True,doc_011,doc_011 doc_010 doc_022 doc_012 doc_006,0.8342494964599609,1.0,1.0,[doc_011] doc_011,False,False,True,0.728
+dense_bge_m3,q_022,answerable,active_directory,True,doc_011,doc_011 doc_003 doc_001 doc_006 doc_029,0.8063042759895325,1.0,1.0,[doc_003] Nao sei com base nos documentos.,True,False,False,0.861
+dense_bge_m3,q_023,answerable,active_directory,True,doc_012,doc_012 doc_007 doc_009 doc_016 doc_013,0.8107470273971558,1.0,1.0,[doc_012],False,False,True,0.534
+dense_bge_m3,q_024,answerable,active_directory,True,doc_012,doc_012 doc_006 doc_007 doc_008 doc_009,0.7507926821708679,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.574
+dense_bge_m3,q_025,answerable,docker,True,doc_013,doc_013 doc_015 doc_018 doc_004 doc_030,0.7584375143051147,1.0,1.0,[doc_013] Nao sei com base nos documentos.,True,False,True,0.825
+dense_bge_m3,q_026,answerable,docker,True,doc_013,doc_013 doc_016 doc_015 doc_019 doc_017,0.8482704162597656,1.0,1.0,/doc_013,False,False,False,0.441
+dense_bge_m3,q_027,answerable,docker,True,doc_014,doc_014 doc_022 doc_023 doc_020 doc_021,0.8238602876663208,1.0,1.0,"[doc_014] Runbook: atualizacao de imagens e rollback
+A imagem anterior de cada servico e mantida por 14 dias para rollback rapido.",False,True,True,1.709
+dense_bge_m3,q_028,answerable,docker,True,doc_014,doc_014 doc_013 doc_004 doc_007 doc_011,0.7108184099197388,1.0,1.0,[doc_014],False,False,True,0.538
+dense_bge_m3,q_029,answerable,docker,True,doc_015,doc_015 doc_018 doc_029 doc_013 doc_016,0.8248234987258911,1.0,1.0,[doc_015] doc_id=10,False,False,True,0.714
+dense_bge_m3,q_030,answerable,docker,True,doc_015,doc_015 doc_029 doc_019 doc_016 doc_023,0.8516197204589844,1.0,1.0,Doc_015 [doc_015] Nao sei com base nos documentos.,True,False,True,1.06
+dense_bge_m3,q_031,answerable,docker,True,doc_016,doc_016 doc_012 doc_029 doc_023 doc_007,0.7963772416114807,1.0,1.0,[doc_016] doc_016,False,False,True,0.722
+dense_bge_m3,q_032,answerable,docker,True,doc_016,doc_016 doc_028 doc_030 doc_015 doc_029,0.7488008141517639,1.0,1.0,[doc_016] doc_016,False,False,True,0.717
+dense_bge_m3,q_033,answerable,docker,True,doc_017,doc_017 doc_026 doc_003 doc_016 doc_005,0.8090030550956726,1.0,1.0,[doc_017],False,False,True,0.528
+dense_bge_m3,q_034,answerable,docker,True,doc_017,doc_017 doc_016 doc_004 doc_001 doc_006,0.7691415548324585,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.598
+dense_bge_m3,q_035,answerable,docker,True,doc_018,doc_018 doc_015 doc_013 doc_017 doc_016,0.837954580783844,1.0,1.0,[doc_018],False,False,True,0.548
+dense_bge_m3,q_036,answerable,docker,True,doc_018,doc_018 doc_015 doc_013 doc_017 doc_025,0.854988157749176,1.0,1.0,[doc_018] Nao sei com base nos documentos.,True,False,True,0.851
+dense_bge_m3,q_037,answerable,backup,True,doc_019,doc_019 doc_023 doc_020 doc_022 doc_021,0.8858644366264343,1.0,1.0,"[doc_019] Runbook: backup diario dos servidores de arquivos
+Rotina de backup dos servidores de arquivos e janela de execucao noturna. O backup diario dos servidores de arquivos comeca as 22h, fora do horario comercial.",False,True,True,2.822
+dense_bge_m3,q_038,answerable,backup,True,doc_019,doc_019 doc_020 doc_023 doc_022 doc_021,0.8481192588806152,1.0,1.0,[doc_019] Nao sei com base nos documentos.,True,False,True,0.823
+dense_bge_m3,q_039,answerable,backup,True,doc_020,doc_020 doc_029 doc_019 doc_023 doc_008,0.8409541845321655,1.0,1.0,[doc_020] doc_id=20,False,False,True,0.706
+dense_bge_m3,q_040,answerable,backup,True,doc_020,doc_020 doc_021 doc_023 doc_022 doc_019,0.8051581978797913,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.561
+dense_bge_m3,q_041,answerable,backup,True,doc_021,doc_021 doc_020 doc_019 doc_023 doc_024,0.8102717399597168,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.594
+dense_bge_m3,q_042,answerable,backup,True,doc_021,doc_021 doc_020 doc_023 doc_019 doc_014,0.8180705904960632,1.0,1.0,[doc_021] Nao sei com base nos documentos.,True,False,True,0.835
+dense_bge_m3,q_043,answerable,backup,True,doc_022,doc_022 doc_011 doc_020 doc_021 doc_003,0.843795120716095,1.0,1.0,"[doc_022] Teste periodico de restauracao para garantir que o backup realmente volta. O teste de restauracao e executado mensalmente, com registro do resultado em chamado.",False,True,True,1.928
+dense_bge_m3,q_044,answerable,backup,True,doc_022,doc_022 doc_019 doc_020 doc_023 doc_029,0.7881523966789246,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.552
+dense_bge_m3,q_045,answerable,backup,True,doc_023,doc_023 doc_016 doc_014 doc_021 doc_019,0.8360612392425537,1.0,1.0,"[doc_023] Runbook: backup de maquinas virtuais
+Snapshot e backup das maquinas virtuais dos servicos internos. Sao mantidos 2 snapshots de cada maquina virtual, o do dia e o da semana anterior.",False,True,True,2.34
+dense_bge_m3,q_046,answerable,backup,True,doc_023,doc_023 doc_019 doc_016 doc_020 doc_024,0.8301563858985901,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.572
+dense_bge_m3,q_047,answerable,backup,True,doc_024,doc_024 doc_019 doc_020 doc_022 doc_023,0.8207442760467529,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.56
+dense_bge_m3,q_048,answerable,backup,True,doc_024,doc_024 doc_019 doc_020 doc_023 doc_022,0.8524324297904968,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.549
+dense_bge_m3,q_049,answerable,monitoramento,True,doc_025,doc_018 doc_025 doc_026 doc_029 doc_004,0.8197076320648193,1.0,0.6309297535714575,[doc_025] Nao sei com base nos documentos.,True,False,True,0.85
+dense_bge_m3,q_050,answerable,monitoramento,True,doc_025,doc_025 doc_004 doc_029 doc_026 doc_027,0.750160276889801,1.0,1.0,Doc_025,False,False,False,0.458
+dense_bge_m3,q_051,answerable,monitoramento,True,doc_026,doc_026 doc_003 doc_020 doc_016 doc_029,0.83351069688797,1.0,1.0,Doc_026,False,False,False,0.457
+dense_bge_m3,q_052,answerable,monitoramento,True,doc_026,doc_026 doc_022 doc_024 doc_016 doc_010,0.8273745775222778,1.0,1.0,[doc_026] doc_id=26,False,False,True,0.765
+dense_bge_m3,q_053,answerable,monitoramento,True,doc_027,doc_027 doc_025 doc_026 doc_029 doc_024,0.8552141189575195,1.0,1.0,Doc_027,False,False,False,0.453
+dense_bge_m3,q_054,answerable,monitoramento,True,doc_027,doc_027 doc_026 doc_030 doc_022 doc_025,0.8374879360198975,1.0,1.0,Coordenador de infraestrutura,False,False,False,0.529
+dense_bge_m3,q_055,answerable,monitoramento,True,doc_028,doc_028 doc_015 doc_016 doc_019 doc_023,0.8258215188980103,1.0,1.0,[doc_028] Runbook: dashboards da sala de operacao [doc_id=028] Os dashboards da sala de operacao sao atualizados a cada 30 segundos.,False,True,True,1.955
+dense_bge_m3,q_056,answerable,monitoramento,True,doc_028,doc_028 doc_002 doc_030 doc_001 doc_004,0.8405345678329468,1.0,1.0,"[doc_028] Runbook: dashboards da sala de operacao
+
+Nao sei com base nos documentos.",True,False,True,1.304
+dense_bge_m3,q_057,answerable,monitoramento,True,doc_029,doc_029 doc_020 doc_015 doc_019 doc_010,0.8351812958717346,1.0,1.0,"[doc_029] Runbook: logs centralizados e retencao
+Logs centralizados ficam pesquisáveis por 45 dias.",False,True,True,1.494
+dense_bge_m3,q_058,answerable,monitoramento,True,doc_029,doc_029 doc_015 doc_018 doc_016 doc_005,0.7753740549087524,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.581
+dense_bge_m3,q_059,answerable,monitoramento,True,doc_030,doc_030 doc_023 doc_005 doc_006 doc_016,0.8163995146751404,1.0,1.0,"[doc_030] Runbook: inventario de ativos e varredura
+Runbook diz que a varredura de inventario roda toda madrugada, as 3h.",False,True,True,1.908
+dense_bge_m3,q_060,answerable,monitoramento,True,doc_030,doc_030 doc_010 doc_026 doc_006 doc_001,0.8033966422080994,1.0,1.0,Doc_030,False,False,False,0.478
+dense_bge_m3,q_061,topic_absent,fora_do_corpus,False,,doc_013 doc_007 doc_018 doc_004 doc_017,0.7492989301681519,,,Nao sei com base nos documentos.,True,,,0.587
+dense_bge_m3,q_062,topic_absent,fora_do_corpus,False,,doc_029 doc_007 doc_004 doc_012 doc_021,0.668118417263031,,,Nao sei com base nos documentos.,True,,,0.606
+dense_bge_m3,q_063,topic_absent,fora_do_corpus,False,,doc_004 doc_002 doc_030 doc_013 doc_009,0.7080081105232239,,,Nao sei com base nos documentos.,True,,,0.59
+dense_bge_m3,q_064,topic_absent,fora_do_corpus,False,,doc_022 doc_003 doc_027 doc_006 doc_020,0.6847984194755554,,,Nao sei com base nos documentos.,True,,,0.578
+dense_bge_m3,q_065,topic_absent,fora_do_corpus,False,,doc_013 doc_004 doc_011 doc_006 doc_024,0.6890102028846741,,,Nao sei com base nos documentos.,True,,,0.579
+dense_bge_m3,q_066,topic_absent,fora_do_corpus,False,,doc_030 doc_012 doc_016 doc_011 doc_002,0.6918719410896301,,,Nao sei com base nos documentos.,True,,,0.578
+dense_bge_m3,q_067,topic_absent,fora_do_corpus,False,,doc_001 doc_004 doc_006 doc_030 doc_003,0.6996426582336426,,,Nao sei com base nos documentos.,True,,,0.601
+dense_bge_m3,q_068,topic_absent,fora_do_corpus,False,,doc_006 doc_007 doc_017 doc_001 doc_004,0.7184845209121704,,,Nao sei com base nos documentos.,True,,,0.596
+dense_bge_m3,q_069,topic_absent,fora_do_corpus,False,,doc_013 doc_004 doc_015 doc_016 doc_029,0.7652619481086731,,,Nao sei com base nos documentos.,True,,,0.569
+dense_bge_m3,q_070,topic_absent,fora_do_corpus,False,,doc_019 doc_030 doc_026 doc_021 doc_016,0.725635826587677,,,Nao sei com base nos documentos.,True,,,0.575
+dense_bge_m3,q_071,topic_absent,fora_do_corpus,False,,doc_027 doc_006 doc_007 doc_017 doc_004,0.7072274088859558,,,Nao sei com base nos documentos.,True,,,0.588
+dense_bge_m3,q_072,topic_absent,fora_do_corpus,False,,doc_011 doc_004 doc_013 doc_016 doc_009,0.6973826885223389,,,Nao sei com base nos documentos.,True,,,0.572
+dense_bge_m3,q_073,topic_absent,fora_do_corpus,False,,doc_016 doc_017 doc_030 doc_015 doc_014,0.7030587196350098,,,Nao sei com base nos documentos.,True,,,0.57
+dense_bge_m3,q_074,topic_absent,fora_do_corpus,False,,doc_030 doc_010 doc_024 doc_022 doc_025,0.6961386203765869,,,Nao sei com base nos documentos.,True,,,0.578
+dense_bge_m3,q_075,topic_absent,fora_do_corpus,False,,doc_002 doc_005 doc_006 doc_004 doc_017,0.7435470223426819,,,Nao sei com base nos documentos.,True,,,0.6
+dense_bge_m3,q_076,topic_absent,fora_do_corpus,False,,doc_002 doc_009 doc_006 doc_030 doc_011,0.7089095711708069,,,Nao sei com base nos documentos.,True,,,0.589
+dense_bge_m3,q_077,topic_absent,fora_do_corpus,False,,doc_020 doc_010 doc_008 doc_021 doc_022,0.6935292482376099,,,Nao sei com base nos documentos.,True,,,0.568
+dense_bge_m3,q_078,topic_absent,fora_do_corpus,False,,doc_003 doc_016 doc_030 doc_028 doc_006,0.7024532556533813,,,Nao sei com base nos documentos.,True,,,0.581
+dense_bge_m3,q_079,topic_absent,fora_do_corpus,False,,doc_028 doc_014 doc_023 doc_003 doc_029,0.7002530694007874,,,Nao sei com base nos documentos.,True,,,0.602
+dense_bge_m3,q_080,topic_absent,fora_do_corpus,False,,doc_027 doc_029 doc_021 doc_010 doc_006,0.7010294795036316,,,Nao sei com base nos documentos.,True,,,0.576
+dense_bge_m3,q_081,topic_absent,fora_do_corpus,False,,doc_002 doc_004 doc_007 doc_012 doc_013,0.7136123776435852,,,Nao sei com base nos documentos.,True,,,0.58
+dense_bge_m3,q_082,topic_absent,fora_do_corpus,False,,doc_007 doc_004 doc_029 doc_016 doc_002,0.7340251207351685,,,Nao sei com base nos documentos.,True,,,0.588
+dense_bge_m3,q_083,topic_absent,fora_do_corpus,False,,doc_013 doc_015 doc_003 doc_017 doc_004,0.7178086042404175,,,Nao sei com base nos documentos.,True,,,0.582
+dense_bge_m3,q_084,topic_absent,fora_do_corpus,False,,doc_009 doc_012 doc_010 doc_011 doc_006,0.7310420870780945,,,Nao sei com base nos documentos.,True,,,0.574
+dense_bge_m3,q_085,topic_absent,fora_do_corpus,False,,doc_028 doc_016 doc_029 doc_011 doc_030,0.7205380201339722,,,Nao sei com base nos documentos.,True,,,0.57
+dense_bge_m3,q_086,topic_absent,fora_do_corpus,False,,doc_006 doc_007 doc_004 doc_009 doc_010,0.7370922565460205,,,Nao sei com base nos documentos.,True,,,0.584
+dense_bge_m3,q_087,topic_absent,fora_do_corpus,False,,doc_007 doc_009 doc_010 doc_012 doc_011,0.7244440317153931,,,Nao sei com base nos documentos.,True,,,0.579
+dense_bge_m3,q_088,topic_absent,fora_do_corpus,False,,doc_019 doc_023 doc_020 doc_021 doc_022,0.7760791778564453,,,Nao sei com base nos documentos.,True,,,0.547
+dense_bge_m3,q_089,topic_absent,fora_do_corpus,False,,doc_017 doc_006 doc_015 doc_003 doc_028,0.7312192916870117,,,Nao sei com base nos documentos.,True,,,0.577
+dense_bge_m3,q_090,topic_absent,fora_do_corpus,False,,doc_005 doc_006 doc_001 doc_010 doc_011,0.6887431740760803,,,Nao sei com base nos documentos.,True,,,0.589
+dense_bge_m3,q_091,detail_missing,redes,False,,doc_006 doc_001 doc_017 doc_003 doc_005,0.7867025136947632,,,Nao sei com base nos documentos.,True,,,0.599
+dense_bge_m3,q_092,detail_missing,redes,False,,doc_005 doc_006 doc_008 doc_004 doc_011,0.7064781785011292,,,Nao sei com base nos documentos.,True,,,0.584
+dense_bge_m3,q_093,detail_missing,redes,False,,doc_001 doc_005 doc_006 doc_003 doc_017,0.7600831985473633,,,Nao sei com base nos documentos.,True,,,0.603
+dense_bge_m3,q_094,detail_missing,redes,False,,doc_002 doc_005 doc_009 doc_006 doc_001,0.7228424549102783,,,Nao sei com base nos documentos.,True,,,0.604
+dense_bge_m3,q_095,detail_missing,redes,False,,doc_001 doc_002 doc_011 doc_028 doc_003,0.7235302329063416,,,Nao sei com base nos documentos.,True,,,0.589
+dense_bge_m3,q_096,detail_missing,redes,False,,doc_001 doc_006 doc_005 doc_003 doc_010,0.7212951183319092,,,Nao sei com base nos documentos.,True,,,0.632
+dense_bge_m3,q_097,detail_missing,active_directory,False,,doc_007 doc_011 doc_030 doc_010 doc_003,0.7270966172218323,,,Nao sei com base nos documentos.,True,,,0.586
+dense_bge_m3,q_098,detail_missing,active_directory,False,,doc_011 doc_003 doc_016 doc_001 doc_006,0.7739665508270264,,,Nao sei com base nos documentos.,True,,,0.588
+dense_bge_m3,q_099,detail_missing,active_directory,False,,doc_019 doc_024 doc_023 doc_020 doc_022,0.7913258075714111,,,Nao sei com base nos documentos.,True,,,0.553
+dense_bge_m3,q_100,detail_missing,active_directory,False,,doc_011 doc_016 doc_007 doc_003 doc_014,0.7209254503250122,,,N/A,False,,,0.343
+dense_bge_m3,q_101,detail_missing,active_directory,False,,doc_012 doc_007 doc_020 doc_009 doc_010,0.7338960766792297,,,Nao sei com base nos documentos.,True,,,0.581
+dense_bge_m3,q_102,detail_missing,active_directory,False,,doc_016 doc_015 doc_018 doc_007 doc_009,0.703782856464386,,,N/A,False,,,0.348
+dense_bge_m3,q_103,detail_missing,docker,False,,doc_013 doc_015 doc_018 doc_019 doc_023,0.7821969985961914,,,Nao sei com base nos documentos.,True,,,0.581
+dense_bge_m3,q_104,detail_missing,docker,False,,doc_013 doc_004 doc_016 doc_007 doc_009,0.7865546941757202,,,Nao sei com base nos documentos.,True,,,0.582
+dense_bge_m3,q_105,detail_missing,docker,False,,doc_018 doc_016 doc_026 doc_003 doc_023,0.7695866823196411,,,Nao sei com base nos documentos.,True,,,0.567
+dense_bge_m3,q_106,detail_missing,docker,False,,doc_014 doc_016 doc_017 doc_015 doc_013,0.733318567276001,,,Nao sei com base nos documentos.,True,,,0.574
+dense_bge_m3,q_107,detail_missing,docker,False,,doc_026 doc_016 doc_003 doc_017 doc_013,0.7801072597503662,,,Nao sei com base nos documentos.,True,,,0.574
+dense_bge_m3,q_108,detail_missing,docker,False,,doc_015 doc_018 doc_016 doc_013 doc_023,0.7524660229682922,,,Nao sei com base nos documentos.,True,,,0.57
+dense_bge_m3,q_109,detail_missing,backup,False,,doc_020 doc_019 doc_023 doc_024 doc_022,0.7814568281173706,,,Nao sei com base nos documentos.,True,,,0.55
+dense_bge_m3,q_110,detail_missing,backup,False,,doc_023 doc_019 doc_020 doc_024 doc_021,0.773216724395752,,,Nao sei com base nos documentos.,True,,,0.554
+dense_bge_m3,q_111,detail_missing,backup,False,,doc_021 doc_020 doc_023 doc_019 doc_022,0.7384541630744934,,,Nao sei com base nos documentos.,True,,,0.546
+dense_bge_m3,q_112,detail_missing,backup,False,,doc_022 doc_020 doc_011 doc_014 doc_029,0.8185797929763794,,,Nao sei com base nos documentos.,True,,,0.556
+dense_bge_m3,q_113,detail_missing,backup,False,,doc_023 doc_030 doc_002 doc_018 doc_028,0.7766468524932861,,,Nao sei com base nos documentos.,True,,,0.576
+dense_bge_m3,q_114,detail_missing,backup,False,,doc_019 doc_020 doc_023 doc_021 doc_022,0.8208557963371277,,,Nao sei com base nos documentos.,True,,,0.559
+dense_bge_m3,q_115,detail_missing,monitoramento,False,,doc_025 doc_026 doc_030 doc_023 doc_019,0.7879421710968018,,,Nao sei com base nos documentos.,True,,,0.566
+dense_bge_m3,q_116,detail_missing,monitoramento,False,,doc_027 doc_021 doc_006 doc_030 doc_010,0.7031712532043457,,,Nao sei com base nos documentos.,True,,,0.566
+dense_bge_m3,q_117,detail_missing,monitoramento,False,,doc_027 doc_029 doc_010 doc_025 doc_015,0.7370277643203735,,,Nao sei com base nos documentos.,True,,,0.575
+dense_bge_m3,q_118,detail_missing,monitoramento,False,,doc_010 doc_007 doc_001 doc_006 doc_024,0.6776491403579712,,,Nao sei com base nos documentos.,True,,,0.577
+dense_bge_m3,q_119,detail_missing,monitoramento,False,,doc_025 doc_014 doc_023 doc_021 doc_020,0.7375436425209045,,,Nao sei com base nos documentos.,True,,,0.566
+dense_bge_m3,q_120,detail_missing,monitoramento,False,,doc_030 doc_015 doc_029 doc_019 doc_004,0.786756157875061,,,Nao sei com base nos documentos.,True,,,0.573
+hybrid_rerank,q_001,answerable,redes,True,doc_001,doc_001 doc_006 doc_007 doc_005 doc_017,6.32421875,1.0,1.0,[doc_001] Porta UDP 4500 deve estar liberada nos dois firewalls.,False,True,True,1.252
+hybrid_rerank,q_002,answerable,redes,True,doc_001,doc_001 doc_027 doc_005 doc_008 doc_003,3.53515625,1.0,1.0,[doc_001] 25 minutos,False,True,True,0.696
+hybrid_rerank,q_003,answerable,redes,True,doc_002,doc_005 doc_002 doc_004 doc_003 doc_030,-7.9609375,1.0,0.6309297535714575,Nao sei com base nos documentos.,True,False,False,0.595
+hybrid_rerank,q_004,answerable,redes,True,doc_002,doc_002 doc_005 doc_001 doc_003 doc_006,-6.64453125,1.0,1.0,Doc_001,False,False,False,0.495
+hybrid_rerank,q_005,answerable,redes,True,doc_003,doc_003 doc_018 doc_012 doc_007 doc_025,2.607421875,1.0,1.0,[Todo o documento] [doc_003],False,False,True,0.738
+hybrid_rerank,q_006,answerable,redes,True,doc_003,doc_003 doc_005 doc_022 doc_011 doc_010,-0.052764892578125,1.0,1.0,"[doc_005] Runbook: Wi-Fi corporativo e rede de visitantes
+A zona reversa e auditada toda segunda-feira pela equipe de infraestrutura.",False,True,False,1.681
+hybrid_rerank,q_007,answerable,redes,True,doc_004,doc_004 doc_009 doc_005 doc_006 doc_003,-1.37109375,1.0,1.0,[doc_004] Lease das estacoes comuns e de 8 horas.,False,True,True,1.03
+hybrid_rerank,q_008,answerable,redes,True,doc_004,doc_004 doc_025 doc_024 doc_029 doc_027,5.5859375,1.0,1.0,[doc_004] Nao sei com base nos documentos.,True,False,True,0.85
+hybrid_rerank,q_009,answerable,redes,True,doc_005,doc_005 doc_018 doc_010 doc_025 doc_030,4.53515625,1.0,1.0,[doc_005] Nao sei com base nos documentos.,True,False,True,0.844
+hybrid_rerank,q_010,answerable,redes,True,doc_005,doc_005 doc_010 doc_030 doc_014 doc_020,5.703125,1.0,1.0,[doc_010] Nao sei com base nos documentos.,True,False,False,0.847
+hybrid_rerank,q_011,answerable,redes,True,doc_006,doc_006 doc_010 doc_018 doc_003 doc_021,-4.68359375,1.0,1.0,[doc_006] Nao sei com base nos documentos.,True,False,True,0.865
+hybrid_rerank,q_012,answerable,redes,True,doc_006,doc_006 doc_010 doc_012 doc_011 doc_007,4.40625,1.0,1.0,[doc_010],False,False,False,0.541
+hybrid_rerank,q_013,answerable,active_directory,True,doc_007,doc_007 doc_027 doc_010 doc_020 doc_022,6.90234375,1.0,1.0,"[doc_007] Runbook: criacao de contas no Active Directory
+A conta de um novo colaborador deve estar pronta em ate 4 horas uteis após o chamado aprovado.",False,True,True,2.007
+hybrid_rerank,q_014,answerable,active_directory,True,doc_007,doc_007 doc_012 doc_011 doc_010 doc_003,-2.2890625,1.0,1.0,Doc_007,False,False,False,0.459
+hybrid_rerank,q_015,answerable,active_directory,True,doc_008,doc_008 doc_010 doc_024 doc_007 doc_011,6.78515625,1.0,1.0,[doc_008] A conta e bloqueada apos 5 tentativas invalidas de senha em 30 minutos.,False,True,True,1.329
+hybrid_rerank,q_016,answerable,active_directory,True,doc_008,doc_008 doc_010 doc_030 doc_011 doc_026,5.6484375,1.0,1.0,[doc_008] Nao sei com base nos documentos.,True,False,True,0.829
+hybrid_rerank,q_017,answerable,active_directory,True,doc_009,doc_009 doc_007 doc_028 doc_012 doc_018,1.3115234375,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.573
+hybrid_rerank,q_018,answerable,active_directory,True,doc_009,doc_009 doc_011 doc_004 doc_020 doc_027,8.546875,1.0,1.0,[doc_009] Nao sei com base nos documentos.,True,False,True,0.839
+hybrid_rerank,q_019,answerable,active_directory,True,doc_010,doc_010 doc_014 doc_008 doc_029 doc_030,7.640625,1.0,1.0,"[doc_010] Runbook: desligamento e revogacao de acessos
+A conta desativada e mantida por 90 dias antes da exclusao definitiva.",False,True,True,1.821
+hybrid_rerank,q_020,answerable,active_directory,True,doc_010,doc_010 doc_027 doc_012 doc_006 doc_025,6.35546875,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.57
+hybrid_rerank,q_021,answerable,active_directory,True,doc_011,doc_011 doc_017 doc_022 doc_028 doc_009,6.3515625,1.0,1.0,[doc_011] doc_id=11,False,False,True,0.713
+hybrid_rerank,q_022,answerable,active_directory,True,doc_011,doc_011 doc_017 doc_003 doc_001 doc_006,3.416015625,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.582
+hybrid_rerank,q_023,answerable,active_directory,True,doc_012,doc_012 doc_016 doc_009 doc_005 doc_004,7.20703125,1.0,1.0,[doc_012],False,False,True,0.537
+hybrid_rerank,q_024,answerable,active_directory,True,doc_012,doc_012 doc_008 doc_009 doc_010 doc_006,4.3984375,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.582
+hybrid_rerank,q_025,answerable,docker,True,doc_013,doc_013 doc_009 doc_018 doc_027 doc_030,1.9091796875,1.0,1.0,[doc_013],False,False,True,0.534
+hybrid_rerank,q_026,answerable,docker,True,doc_013,doc_013 doc_017 doc_016 doc_029 doc_015,6.64453125,1.0,1.0,/doc_013,False,False,False,0.458
+hybrid_rerank,q_027,answerable,docker,True,doc_014,doc_014 doc_010 doc_021 doc_019 doc_020,7.03515625,1.0,1.0,"[doc_014] Runbook: atualizacao de imagens e rollback
+A imagem anterior de cada servico e mantida por 14 dias para rollback rapido.",False,True,True,1.707
+hybrid_rerank,q_028,answerable,docker,True,doc_014,doc_014 doc_013 doc_018 doc_017 doc_015,2.42578125,1.0,1.0,[doc_014],False,False,True,0.534
+hybrid_rerank,q_029,answerable,docker,True,doc_015,doc_015 doc_018 doc_029 doc_013 doc_016,5.703125,1.0,1.0,[doc_015] doc_id=10,False,False,True,0.717
+hybrid_rerank,q_030,answerable,docker,True,doc_015,doc_015 doc_021 doc_023 doc_018 doc_029,10.015625,1.0,1.0,Doc_015,False,False,False,0.444
+hybrid_rerank,q_031,answerable,docker,True,doc_016,doc_016 doc_012 doc_009 doc_018 doc_002,3.298828125,1.0,1.0,[doc_016],False,False,True,0.539
+hybrid_rerank,q_032,answerable,docker,True,doc_016,doc_016 doc_030 doc_011 doc_029 doc_013,-1.044921875,1.0,1.0,[doc_016] doc_016,False,False,True,0.75
+hybrid_rerank,q_033,answerable,docker,True,doc_017,doc_017 doc_003 doc_026 doc_016 doc_029,3.197265625,1.0,1.0,[doc_017],False,False,True,0.531
+hybrid_rerank,q_034,answerable,docker,True,doc_017,doc_017 doc_003 doc_029 doc_013 doc_004,3.408203125,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.571
+hybrid_rerank,q_035,answerable,docker,True,doc_018,doc_018 doc_015 doc_029 doc_013 doc_003,7.2890625,1.0,1.0,[doc_018] Nao sei com base nos documentos.,True,False,True,0.838
+hybrid_rerank,q_036,answerable,docker,True,doc_018,doc_018 doc_025 doc_015 doc_013 doc_029,6.85546875,1.0,1.0,[doc_018] Nao sei com base nos documentos.,True,False,True,0.83
+hybrid_rerank,q_037,answerable,backup,True,doc_019,doc_019 doc_020 doc_022 doc_023 doc_028,8.4609375,1.0,1.0,"[doc_019] Runbook: backup diario dos servidores de arquivos
+Rotina de backup dos servidores de arquivos e janela de execucao noturna. O backup diario dos servidores de arquivos comeca as 22h, fora do horario comercial.",False,True,True,2.742
+hybrid_rerank,q_038,answerable,backup,True,doc_019,doc_019 doc_020 doc_029 doc_023 doc_022,7.37890625,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.549
+hybrid_rerank,q_039,answerable,backup,True,doc_020,doc_020 doc_025 doc_004 doc_008 doc_026,3.12109375,1.0,1.0,[doc_020] doc_id=20,False,False,True,0.723
+hybrid_rerank,q_040,answerable,backup,True,doc_020,doc_020 doc_029 doc_021 doc_012 doc_011,-1.1572265625,1.0,1.0,[doc_029] Nao sei com base nos documentos.,True,False,False,0.836
+hybrid_rerank,q_041,answerable,backup,True,doc_021,doc_021 doc_023 doc_020 doc_015 doc_016,6.21875,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.556
+hybrid_rerank,q_042,answerable,backup,True,doc_021,doc_021 doc_029 doc_014 doc_015 doc_022,-1.9541015625,1.0,1.0,[doc_021] Nao sei com base nos documentos.,True,False,True,0.819
+hybrid_rerank,q_043,answerable,backup,True,doc_022,doc_022 doc_011 doc_029 doc_027 doc_009,4.04296875,1.0,1.0,"[doc_022] Teste periodico de restauracao para garantir que o backup realmente volta. O teste de restauracao e executado mensalmente, com registro do resultado em chamado.",False,True,True,1.942
+hybrid_rerank,q_044,answerable,backup,True,doc_022,doc_022 doc_029 doc_020 doc_019 doc_018,0.7470703125,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.565
+hybrid_rerank,q_045,answerable,backup,True,doc_023,doc_023 doc_021 doc_015 doc_016 doc_020,7.71484375,1.0,1.0,"[doc_023] Runbook: backup de maquinas virtuais
+Snapshot e backup das maquinas virtuais dos servicos internos. Sao mantidos 2 snapshots de cada maquina virtual, o do dia e o da semana anterior.",False,True,True,2.384
+hybrid_rerank,q_046,answerable,backup,True,doc_023,doc_023 doc_019 doc_005 doc_029 doc_003,0.865234375,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.584
+hybrid_rerank,q_047,answerable,backup,True,doc_024,doc_024 doc_026 doc_023 doc_022 doc_021,3.80078125,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.561
+hybrid_rerank,q_048,answerable,backup,True,doc_024,doc_024 doc_022 doc_020 doc_019 doc_023,2.541015625,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.559
+hybrid_rerank,q_049,answerable,monitoramento,True,doc_025,doc_025 doc_018 doc_019 doc_030 doc_029,4.41796875,1.0,1.0,[doc_025] Nao sei com base nos documentos.,True,False,True,0.843
+hybrid_rerank,q_050,answerable,monitoramento,True,doc_025,doc_025 doc_027 doc_004 doc_020 doc_026,5.2890625,1.0,1.0,[doc_025] Discos com menos de 10% livre gera alerta critico imediato.,False,True,True,1.301
+hybrid_rerank,q_051,answerable,monitoramento,True,doc_026,doc_026 doc_029 doc_020 doc_030 doc_023,6.88671875,1.0,1.0,Doc_026,False,False,False,0.462
+hybrid_rerank,q_052,answerable,monitoramento,True,doc_026,doc_026 doc_016 doc_018 doc_015 doc_014,7.41015625,1.0,1.0,[doc_026],False,False,True,0.539
+hybrid_rerank,q_053,answerable,monitoramento,True,doc_027,doc_027 doc_025 doc_009 doc_029 doc_010,5.71875,1.0,1.0,"[doc_027] Runbook: plantao e escalonamento de incidentes
+Tempos de resposta e escalonamento fora do horario comercial. Para incidente critico, o plantao responde em ate 30 minutos.",False,True,True,2.33
+hybrid_rerank,q_054,answerable,monitoramento,True,doc_027,doc_027 doc_029 doc_025 doc_026 doc_030,7.484375,1.0,1.0,Coordenador de infraestrutura,False,False,False,0.532
+hybrid_rerank,q_055,answerable,monitoramento,True,doc_028,doc_028 doc_016 doc_021 doc_029 doc_026,4.11328125,1.0,1.0,[doc_028] Runbook: dashboards da sala de operacao [doc_id=028] Os dashboards da sala de operacao sao atualizados a cada 30 segundos.,False,True,True,1.994
+hybrid_rerank,q_056,answerable,monitoramento,True,doc_028,doc_028 doc_030 doc_002 doc_029 doc_017,5.58203125,1.0,1.0,[doc_028] Runbook: dashboards da sala de operacao,False,False,True,0.934
+hybrid_rerank,q_057,answerable,monitoramento,True,doc_029,doc_029 doc_030 doc_020 doc_018 doc_014,8.0546875,1.0,1.0,[doc_029] Runbook: logs centralizados e retencao [doc_id] Nao sei com base nos documentos.,True,False,True,1.402
+hybrid_rerank,q_058,answerable,monitoramento,True,doc_029,doc_029 doc_015 doc_018 doc_005 doc_004,-2.662109375,1.0,1.0,Nao sei com base nos documentos.,True,False,False,0.587
+hybrid_rerank,q_059,answerable,monitoramento,True,doc_030,doc_030 doc_005 doc_028 doc_026 doc_002,3.560546875,1.0,1.0,"[doc_030] Runbook: inventario de ativos e varredura
+Runbook diz que a varredura de inventario roda toda madrugada, as 3h.",False,True,True,1.929
+hybrid_rerank,q_060,answerable,monitoramento,True,doc_030,doc_030 doc_005 doc_008 doc_010 doc_026,6.234375,1.0,1.0,[doc_030] Nao sei com base nos documentos.,True,False,True,0.861
+hybrid_rerank,q_061,topic_absent,fora_do_corpus,False,,doc_013 doc_015 doc_014 doc_017 doc_004,-7.203125,,,Nao sei com base nos documentos.,True,,,0.577
+hybrid_rerank,q_062,topic_absent,fora_do_corpus,False,,doc_012 doc_010 doc_004 doc_029 doc_007,-7.25390625,,,Nao sei com base nos documentos.,True,,,0.585
+hybrid_rerank,q_063,topic_absent,fora_do_corpus,False,,doc_014 doc_011 doc_004 doc_030 doc_012,-10.1875,,,Nao sei com base nos documentos.,True,,,0.566
+hybrid_rerank,q_064,topic_absent,fora_do_corpus,False,,doc_006 doc_027 doc_022 doc_001 doc_013,-10.1953125,,,N/A,False,,,0.348
+hybrid_rerank,q_065,topic_absent,fora_do_corpus,False,,doc_030 doc_004 doc_021 doc_011 doc_028,-8.4296875,,,Nao sei com base nos documentos.,True,,,0.567
+hybrid_rerank,q_066,topic_absent,fora_do_corpus,False,,doc_012 doc_016 doc_021 doc_023 doc_027,-10.0703125,,,Nao sei com base nos documentos.,True,,,0.571
+hybrid_rerank,q_067,topic_absent,fora_do_corpus,False,,doc_030 doc_004 doc_003 doc_002 doc_028,-2.708984375,,,Nao sei com base nos documentos.,True,,,0.58
+hybrid_rerank,q_068,topic_absent,fora_do_corpus,False,,doc_007 doc_010 doc_006 doc_001 doc_026,-7.58984375,,,Nao sei com base nos documentos.,True,,,0.587
+hybrid_rerank,q_069,topic_absent,fora_do_corpus,False,,doc_004 doc_015 doc_009 doc_030 doc_029,-4.63671875,,,Nao sei com base nos documentos.,True,,,0.583
+hybrid_rerank,q_070,topic_absent,fora_do_corpus,False,,doc_029 doc_025 doc_030 doc_026 doc_022,-9.4296875,,,Nao sei com base nos documentos.,True,,,0.566
+hybrid_rerank,q_071,topic_absent,fora_do_corpus,False,,doc_011 doc_006 doc_026 doc_002 doc_010,-7.47265625,,,Nao sei com base nos documentos.,True,,,0.578
+hybrid_rerank,q_072,topic_absent,fora_do_corpus,False,,doc_029 doc_009 doc_004 doc_011 doc_016,-10.171875,,,Nao sei com base nos documentos.,True,,,0.593
+hybrid_rerank,q_073,topic_absent,fora_do_corpus,False,,doc_030 doc_004 doc_005 doc_026 doc_006,-3.064453125,,,Nao sei com base nos documentos.,True,,,0.596
+hybrid_rerank,q_074,topic_absent,fora_do_corpus,False,,doc_008 doc_010 doc_024 doc_029 doc_022,-9.546875,,,Nao sei com base nos documentos.,True,,,0.559
+hybrid_rerank,q_075,topic_absent,fora_do_corpus,False,,doc_005 doc_006 doc_017 doc_004 doc_003,-6.36328125,,,Nao sei com base nos documentos.,True,,,0.594
+hybrid_rerank,q_076,topic_absent,fora_do_corpus,False,,doc_012 doc_009 doc_010 doc_008 doc_029,-7.65234375,,,Nao sei com base nos documentos.,True,,,0.582
+hybrid_rerank,q_077,topic_absent,fora_do_corpus,False,,doc_008 doc_027 doc_028 doc_030 doc_026,-9.796875,,,Nao sei com base nos documentos.,True,,,0.572
+hybrid_rerank,q_078,topic_absent,fora_do_corpus,False,,doc_001 doc_004 doc_006 doc_002 doc_023,-10.1953125,,,Nao sei com base nos documentos.,True,,,0.636
+hybrid_rerank,q_079,topic_absent,fora_do_corpus,False,,doc_030 doc_028 doc_004 doc_026 doc_003,-2.701171875,,,Nao sei com base nos documentos.,True,,,0.582
+hybrid_rerank,q_080,topic_absent,fora_do_corpus,False,,doc_004 doc_027 doc_021 doc_019 doc_006,-10.0234375,,,Nao sei com base nos documentos.,True,,,0.585
+hybrid_rerank,q_081,topic_absent,fora_do_corpus,False,,doc_017 doc_012 doc_018 doc_013 doc_004,-5.07421875,,,Nao sei com base nos documentos.,True,,,0.581
+hybrid_rerank,q_082,topic_absent,fora_do_corpus,False,,doc_004 doc_028 doc_018 doc_016 doc_005,-10.1953125,,,Nao sei com base nos documentos.,True,,,0.579
+hybrid_rerank,q_083,topic_absent,fora_do_corpus,False,,doc_017 doc_004 doc_003 doc_030 doc_018,-6.11328125,,,Nao sei com base nos documentos.,True,,,0.581
+hybrid_rerank,q_084,topic_absent,fora_do_corpus,False,,doc_012 doc_009 doc_030 doc_013 doc_011,-9.7421875,,,Nao sei com base nos documentos.,True,,,0.581
+hybrid_rerank,q_085,topic_absent,fora_do_corpus,False,,doc_004 doc_022 doc_006 doc_021 doc_029,-5.84765625,,,Nao sei com base nos documentos.,True,,,0.58
+hybrid_rerank,q_086,topic_absent,fora_do_corpus,False,,doc_009 doc_004 doc_006 doc_005 doc_002,-8.1015625,,,Nao sei com base nos documentos.,True,,,0.605
+hybrid_rerank,q_087,topic_absent,fora_do_corpus,False,,doc_012 doc_009 doc_030 doc_008 doc_010,-4.5,,,Nao sei com base nos documentos.,True,,,0.577
+hybrid_rerank,q_088,topic_absent,fora_do_corpus,False,,doc_019 doc_020 doc_021 doc_023 doc_004,-8.765625,,,Nao sei com base nos documentos.,True,,,0.579
+hybrid_rerank,q_089,topic_absent,fora_do_corpus,False,,doc_005 doc_030 doc_004 doc_003 doc_007,-6.921875,,,Nao sei com base nos documentos.,True,,,0.594
+hybrid_rerank,q_090,topic_absent,fora_do_corpus,False,,doc_010 doc_008 doc_030 doc_001 doc_016,-9.6875,,,Nao sei com base nos documentos.,True,,,0.57
+hybrid_rerank,q_091,detail_missing,redes,False,,doc_006 doc_001 doc_004 doc_002 doc_005,-9.5859375,,,Nao sei com base nos documentos.,True,,,0.608
+hybrid_rerank,q_092,detail_missing,redes,False,,doc_007 doc_012 doc_008 doc_009 doc_011,-9.0625,,,Nao sei com base nos documentos.,True,,,0.572
+hybrid_rerank,q_093,detail_missing,redes,False,,doc_005 doc_003 doc_001 doc_029 doc_012,-0.2291259765625,,,Nao sei com base nos documentos.,True,,,0.597
+hybrid_rerank,q_094,detail_missing,redes,False,,doc_005 doc_001 doc_004 doc_003 doc_017,-4.73046875,,,Nao sei com base nos documentos.,True,,,0.596
+hybrid_rerank,q_095,detail_missing,redes,False,,doc_012 doc_009 doc_011 doc_001 doc_017,-10.0625,,,Nao sei com base nos documentos.,True,,,0.612
+hybrid_rerank,q_096,detail_missing,redes,False,,doc_001 doc_027 doc_026 doc_021 doc_011,-10.1953125,,,Nao sei com base nos documentos.,True,,,0.571
+hybrid_rerank,q_097,detail_missing,active_directory,False,,doc_005 doc_007 doc_010 doc_011 doc_002,-9.2421875,,,Nao sei com base nos documentos.,True,,,0.585
+hybrid_rerank,q_098,detail_missing,active_directory,False,,doc_017 doc_008 doc_011 doc_010 doc_012,-7.2578125,,,Nao sei com base nos documentos.,True,,,0.568
+hybrid_rerank,q_099,detail_missing,active_directory,False,,doc_023 doc_020 doc_008 doc_019 doc_010,-7.71484375,,,Nao sei com base nos documentos.,True,,,0.556
+hybrid_rerank,q_100,detail_missing,active_directory,False,,doc_011 doc_007 doc_014 doc_001 doc_006,-9.4609375,,,Nao sei com base nos documentos.,True,,,0.598
+hybrid_rerank,q_101,detail_missing,active_directory,False,,doc_012 doc_007 doc_010 doc_026 doc_030,-6.03515625,,,Nao sei com base nos documentos.,True,,,0.577
+hybrid_rerank,q_102,detail_missing,active_directory,False,,doc_015 doc_007 doc_018 doc_009 doc_013,-8.125,,,Nao sei com base nos documentos.,True,,,0.594
+hybrid_rerank,q_103,detail_missing,docker,False,,doc_015 doc_018 doc_013 doc_004 doc_016,-6.98828125,,,Nao sei com base nos documentos.,True,,,0.587
+hybrid_rerank,q_104,detail_missing,docker,False,,doc_013 doc_014 doc_016 doc_018 doc_017,-1.0078125,,,Nao sei com base nos documentos.,True,,,0.57
+hybrid_rerank,q_105,detail_missing,docker,False,,doc_018 doc_029 doc_023 doc_030 doc_015,-2.921875,,,Nao sei com base nos documentos.,True,,,0.568
+hybrid_rerank,q_106,detail_missing,docker,False,,doc_018 doc_017 doc_004 doc_016 doc_015,-7.609375,,,Nao sei com base nos documentos.,True,,,0.567
+hybrid_rerank,q_107,detail_missing,docker,False,,doc_018 doc_004 doc_030 doc_029 doc_015,-7.85546875,,,Nao sei com base nos documentos.,True,,,0.571
+hybrid_rerank,q_108,detail_missing,docker,False,,doc_015 doc_018 doc_017 doc_016 doc_013,-9.4375,,,Nao sei com base nos documentos.,True,,,0.581
+hybrid_rerank,q_109,detail_missing,backup,False,,doc_015 doc_018 doc_029 doc_020 doc_024,-9.84375,,,Nao sei com base nos documentos.,True,,,0.553
+hybrid_rerank,q_110,detail_missing,backup,False,,doc_018 doc_029 doc_020 doc_019 doc_022,-5.74609375,,,Nao sei com base nos documentos.,True,,,0.563
+hybrid_rerank,q_111,detail_missing,backup,False,,doc_020 doc_022 doc_021 doc_029 doc_018,-9.265625,,,Nao sei com base nos documentos.,True,,,0.567
+hybrid_rerank,q_112,detail_missing,backup,False,,doc_022 doc_029 doc_021 doc_010 doc_009,-7.23046875,,,Nao sei com base nos documentos.,True,,,0.576
+hybrid_rerank,q_113,detail_missing,backup,False,,doc_005 doc_017 doc_004 doc_023 doc_016,-9.15625,,,Nao sei com base nos documentos.,True,,,0.575
+hybrid_rerank,q_114,detail_missing,backup,False,,doc_019 doc_020 doc_022 doc_023 doc_015,-7.44140625,,,Nao sei com base nos documentos.,True,,,0.557
+hybrid_rerank,q_115,detail_missing,monitoramento,False,,doc_025 doc_026 doc_029 doc_005 doc_030,-2.205078125,,,Nao sei com base nos documentos.,True,,,0.565
+hybrid_rerank,q_116,detail_missing,monitoramento,False,,doc_027 doc_007 doc_030 doc_021 doc_006,-8.8203125,,,Nao sei com base nos documentos.,True,,,0.57
+hybrid_rerank,q_117,detail_missing,monitoramento,False,,doc_027 doc_025 doc_029 doc_024 doc_022,-9.453125,,,Nao sei com base nos documentos.,True,,,0.556
+hybrid_rerank,q_118,detail_missing,monitoramento,False,,doc_026 doc_010 doc_007 doc_015 doc_029,-10.1171875,,,Nao sei com base nos documentos.,True,,,0.565
+hybrid_rerank,q_119,detail_missing,monitoramento,False,,doc_025 doc_014 doc_002 doc_021 doc_003,-6.703125,,,Nao sei com base nos documentos.,True,,,0.579
+hybrid_rerank,q_120,detail_missing,monitoramento,False,,doc_030 doc_015 doc_010 doc_029 doc_004,-7.296875,,,Nao sei com base nos documentos.,True,,,0.572

@@ -46,13 +46,25 @@ Nota honesta de desenho: o corpus e pequeno (30 documentos) e as perguntas respo
 
 ## Resultados
 
-_A preencher apos a rodada no Kaggle (GPU T4). Nenhum resultado de geracao foi medido ainda — esta maquina nao tem GPU. O unico numero medido offline e o dry-run de recuperacao BM25 em CPU (recall@5 0,983, nDCG@5 0,983, AUROC do top-1 0,971), que serve de sanidade do desenho, nao de resultado do benchmark._
+Rodada v2 no Kaggle (Tesla T4, 2026-12-11), kernel COMPLETE. Outputs em `outputs/` (`summary.json`, `results.csv` com 360 linhas, graficos e log).
 
 | Metodo | Recall@5 | nDCG@5 | Acuracia | Citacao | Abstencao falsa | Resposta falsa | AUROC abstencao |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `bm25` | — | — | — | — | — | — | — |
-| `dense_bge_m3` | — | — | — | — | — | — | — |
-| `hybrid_rerank` | — | — | — | — | — | — | — |
+| `bm25` | 0,9833 | 0,9833 | 0,2500 | 0,6333 | 0,4333 | 0,0500 | 0,9706 |
+| `dense_bge_m3` | 1,0000 | 0,9877 | 0,1833 | 0,5833 | 0,4000 | 0,0333 | 0,9256 |
+| `hybrid_rerank` | 1,0000 | 0,9938 | 0,2500 | 0,6167 | 0,4333 | 0,0167 | 0,9806 |
+
+Abstencao por tipo de pergunta:
+
+| Metodo | Respondiveis (falsa) | `detail_missing` | `topic_absent` |
+| --- | ---: | ---: | ---: |
+| `bm25` | 0,4333 | 0,9333 | 0,9667 |
+| `dense_bge_m3` | 0,4000 | 0,9333 | 1,0000 |
+| `hybrid_rerank` | 0,4333 | 1,0000 | 0,9667 |
+
+Latencia media de geracao: 0,72-0,77 s/pergunta; pico de VRAM 3,28 GB nos tres metodos.
+
+**Leitura:** a recuperacao saturou como previsto (recall@5 de 0,98 a 1,00) e o hibrido+reranker foi o melhor no que importava — menor taxa de resposta falsa (0,0167) e maior AUROC de abstencao (0,9806). O gargalo nao foi recuperar, foi gerar: mesmo com o documento de ouro no contexto, o Qwen 1.5B se absteve em 40-43% das perguntas respondiveis e a acuracia da resposta ficou em 0,18-0,25. Ou seja, o prompt de abstencao ficou forte demais para um modelo de 1,5B — ele prefere dizer que nao sabe a responder com o contexto na frente. A invencao nas sem-resposta foi baixa (0,02-0,05), o oposto do padrao do MIRAGE-PT, justamente porque a abstencao foi forcada. O proximo passo e calibrar esse equilibrio: limiar de score de recuperacao (AUROC ~0,98 sugere que funciona) em vez de depender so da obediencia do gerador, e testar um gerador maior.
 
 Referencia externa (MIRAGE-PT): sistemas de RAG em portugues respondendo quase sempre mesmo com 57% a 73,8% das perguntas sem resposta no corpus. **Nao e comparavel a este lab** — outro corpus, outros modelos, outra escala e outra proporcao de perguntas sem resposta (aqui e 50%). A comparacao honesta e interna: qual recuperador acha o documento certo, quanto o gerador inventa quando nao ha resposta e se o score de recuperacao ja separaria os dois casos.
 
@@ -69,9 +81,8 @@ Referencia externa (MIRAGE-PT): sistemas de RAG em portugues respondendo quase s
 
 ## Proximos passos
 
-1. Subir dataset e kernel no Kaggle e rodar (privado, GPU T4).
-2. Baixar `summary.json`/`results.csv`, preencher a tabela acima e commitar.
-3. Se o sinal aparecer: calibrar limiar de abstencao por score, ampliar o corpus e testar um gerador maior para separar erro de recuperacao de erro de geracao.
+1. Calibrar limiar de abstencao por score de recuperacao e medir o equilibrio abstencao falsa vs resposta falsa.
+2. Ampliar o corpus e testar um gerador maior (geracao atual, ver P11) para separar erro de recuperacao de erro de geracao.
 
 ## Como citar
 

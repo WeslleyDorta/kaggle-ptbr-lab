@@ -1,0 +1,191 @@
+[{"stream_name":"stderr","time":6.027573045,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.02761917,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.811609524,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.811640968,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.811647355,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.811654675,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.363869508,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.363902468,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.363907389,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.363911198,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.48916893,"data":"100 cenarios | subtipos: {'no_tool': 20, 'direct': 30, 'distractor_similar': 25, 'multi_step': 10, 'missing_argument': 15}\n"}
+,{"stream_name":"stdout","time":9.489199601,"data":"com ferramenta de ouro: 65 | abstencao esperada: 35\n"}
+,{"stream_name":"stdout","time":9.695678193,"data":"subtype\n"}
+,{"stream_name":"stdout","time":9.695706046,"data":"direct                30\n"}
+,{"stream_name":"stdout","time":9.695711196,"data":"distractor_similar    25\n"}
+,{"stream_name":"stdout","time":9.695715108,"data":"no_tool               20\n"}
+,{"stream_name":"stdout","time":9.6957196,"data":"missing_argument      15\n"}
+,{"stream_name":"stdout","time":9.695723534,"data":"multi_step            10\n"}
+,{"stream_name":"stdout","time":9.695727212,"data":"\n"}
+,{"stream_name":"stdout","time":9.695730452,"data":"Ferramentas de ouro mais frequentes:\n"}
+,{"stream_name":"stdout","time":9.695733754,"data":"expected_tool\n"}
+,{"stream_name":"stdout","time":9.695736935,"data":"send_message           4\n"}
+,{"stream_name":"stdout","time":9.695740091,"data":"schedule_meeting       4\n"}
+,{"stream_name":"stdout","time":9.69574327,"data":"create_pull_request    4\n"}
+,{"stream_name":"stdout","time":9.695746468,"data":"rollback_deploy        4\n"}
+,{"stream_name":"stdout","time":9.695749652,"data":"close_issue            4\n"}
+,{"stream_name":"stdout","time":9.695752867,"data":"merge_pull_request     4\n"}
+,{"stream_name":"stdout","time":9.695756004,"data":"search_code            4\n"}
+,{"stream_name":"stdout","time":9.695759127,"data":"deploy_service         3\n"}
+,{"stream_name":"stdout","time":9.695762183,"data":"list_issues            3\n"}
+,{"stream_name":"stdout","time":9.695765323,"data":"assign_issue           3\n"}
+,{"stream_name":"stdout","time":9.695768432,"data":"\n"}
+,{"stream_name":"stdout","time":9.69577156,"data":"Tamanho do catalogo: Counter({6: 45, 5: 22, 8: 17, 7: 16})\n"}
+,{"stream_name":"stderr","time":32.408464746,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":32.40850651,"data":"\n"}
+,{"stream_name":"stderr","time":32.408516379,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":32.434907412,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stderr","time":33.242815399,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":33.242843578,"data":"\n"}
+,{"stream_name":"stderr","time":33.242847983,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":198.518277151,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.72, 'arg_exact_match': 0.59, 'arg_field_score': 0.6467, 'json_valid_rate': 0.96, 'hallucinated_tool_rate': 0.02, 'abstention_accuracy': 0.2258, 'false_call_rate': 0.7742, 'avg_latency_s': 1.407, 'peak_vram_gb': 3.23, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":351.794725032,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.76, 'arg_exact_match': 0.64, 'arg_field_score': 0.6917, 'json_valid_rate': 0.99, 'hallucinated_tool_rate': 0.03, 'abstention_accuracy': 0.3235, 'false_call_rate': 0.6765, 'avg_latency_s': 1.532, 'peak_vram_gb': 3.26, 'status': 'OK'}\n"}
+,{"stream_name":"stderr","time":355.093440843,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":355.094047177,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":355.094064952,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":355.094070818,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":355.094075597,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":355.094080137,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":355.094084178,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":355.094088548,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":355.094093026,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":355.094136351,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":355.094142017,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":355.094146371,"data":"Exception encountered at \"In [4]\":\n"}
+,{"stream_name":"stderr","time":355.094150861,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":355.094155028,"data":"HTTPStatusError                           Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":355.094159489,"data":"HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json'\n"}
+,{"stream_name":"stderr","time":355.094164083,"data":"For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"}
+,{"stream_name":"stderr","time":355.094177918,"data":"\n"}
+,{"stream_name":"stderr","time":355.094181898,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":355.094185705,"data":"\n"}
+,{"stream_name":"stderr","time":355.094189491,"data":"GatedRepoError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":355.09419322,"data":"GatedRepoError: 401 Client Error. (Request ID: Root=1-6b1c0a0e-5d3c4c414f43ec7b3b2d09b0;97890281-0988-4dd2-af4a-d4300fa5d783)\n"}
+,{"stream_name":"stderr","time":355.094196999,"data":"\n"}
+,{"stream_name":"stderr","time":355.094200506,"data":"Cannot access gated repo for url https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json.\n"}
+,{"stream_name":"stderr","time":355.094205931,"data":"Access to model google/gemma-2-2b-it is restricted. You must have access to it and be authenticated to access it. Please log in.\n"}
+,{"stream_name":"stderr","time":355.094208943,"data":"\n"}
+,{"stream_name":"stderr","time":355.094212189,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":355.094215778,"data":"\n"}
+,{"stream_name":"stderr","time":355.094218795,"data":"OSError                                   Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":355.094221903,"data":"OSError: You are trying to access a gated repo.\n"}
+,{"stream_name":"stderr","time":355.094225174,"data":"Make sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\n"}
+,{"stream_name":"stderr","time":355.09422843,"data":"401 Client Error. (Request ID: Root=1-6b1c0a0e-5d3c4c414f43ec7b3b2d09b0;97890281-0988-4dd2-af4a-d4300fa5d783)\n"}
+,{"stream_name":"stderr","time":355.094231979,"data":"\n"}
+,{"stream_name":"stderr","time":355.094235018,"data":"Cannot access gated repo for url https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json.\n"}
+,{"stream_name":"stderr","time":355.094238768,"data":"Access to model google/gemma-2-2b-it is restricted. You must have access to it and be authenticated to access it. Please log in.\n"}
+,{"stream_name":"stderr","time":355.09424251,"data":"\n"}
+,{"stream_name":"stderr","time":355.094245549,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":355.094249105,"data":"\n"}
+,{"stream_name":"stderr","time":355.094252022,"data":"HTTPStatusError                           Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":355.094277418,"data":"HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json'\n"}
+,{"stream_name":"stderr","time":355.094281619,"data":"For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"}
+,{"stream_name":"stderr","time":355.094284915,"data":"\n"}
+,{"stream_name":"stderr","time":355.094287988,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":355.094291361,"data":"\n"}
+,{"stream_name":"stderr","time":355.094294729,"data":"GatedRepoError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":355.094298094,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py in cached_files(path_or_repo_id, filenames, cache_dir, force_download, proxies, token, revision, local_files_only, subfolder, repo_type, user_agent, _raise_exceptions_for_gated_repo, _raise_exceptions_for_missing_entries, _raise_exceptions_for_connection_errors, tqdm_class, **deprecated_kwargs)\n"}
+,{"stream_name":"stderr","time":355.094307541,"data":"    536             # This is slightly better for only 1 file\n"}
+,{"stream_name":"stderr","time":355.094310997,"data":"--\u003e 537             hf_hub_download(\n"}
+,{"stream_name":"stderr","time":355.094314509,"data":"    538                 path_or_repo_id,\n"}
+,{"stream_name":"stderr","time":355.094317983,"data":"\n"}
+,{"stream_name":"stderr","time":355.094321166,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py in _inner_fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094324956,"data":"     88 \n"}
+,{"stream_name":"stderr","time":355.094327895,"data":"---\u003e 89         return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094331277,"data":"     90 \n"}
+,{"stream_name":"stderr","time":355.094334524,"data":"\n"}
+,{"stream_name":"stderr","time":355.094337997,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py in _inner(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094341194,"data":"    265         try:\n"}
+,{"stream_name":"stderr","time":355.0943447,"data":"--\u003e 266             return fn(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094348224,"data":"    267         finally:\n"}
+,{"stream_name":"stderr","time":355.094351446,"data":"\n"}
+,{"stream_name":"stderr","time":355.094354523,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py in hf_hub_download(repo_id, filename, subfolder, repo_type, revision, library_name, library_version, cache_dir, local_dir, user_agent, force_download, etag_timeout, token, local_files_only, headers, endpoint, tqdm_class, dry_run)\n"}
+,{"stream_name":"stderr","time":355.094360921,"data":"   1046     else:\n"}
+,{"stream_name":"stderr","time":355.094364072,"data":"-\u003e 1047         return _hf_hub_download_to_cache_dir(\n"}
+,{"stream_name":"stderr","time":355.094367707,"data":"   1048             # Destination\n"}
+,{"stream_name":"stderr","time":355.094371329,"data":"\n"}
+,{"stream_name":"stderr","time":355.094374659,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py in _hf_hub_download_to_cache_dir(cache_dir, repo_id, filename, repo_type, revision, endpoint, etag_timeout, headers, token, local_files_only, force_download, tqdm_class, dry_run)\n"}
+,{"stream_name":"stderr","time":355.094379067,"data":"   1193         if head_call_error is not None:\n"}
+,{"stream_name":"stderr","time":355.094382546,"data":"-\u003e 1194             _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n"}
+,{"stream_name":"stderr","time":355.094386268,"data":"   1195 \n"}
+,{"stream_name":"stderr","time":355.094389588,"data":"\n"}
+,{"stream_name":"stderr","time":355.094393402,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py in _raise_on_head_call_error(head_call_error, force_download, local_files_only)\n"}
+,{"stream_name":"stderr","time":355.094397745,"data":"   1952         # Unauthorized =\u003e likely a token issue =\u003e let's raise the actual error\n"}
+,{"stream_name":"stderr","time":355.09440139,"data":"-\u003e 1953         raise head_call_error\n"}
+,{"stream_name":"stderr","time":355.094404634,"data":"   1954     elif isinstance(head_call_error, FileMetadataError):\n"}
+,{"stream_name":"stderr","time":355.094408041,"data":"\n"}
+,{"stream_name":"stderr","time":355.094411601,"data":"GatedRepoError: 401 Client Error. (Request ID: Root=1-6b1c0a0e-650ceac40800c359786d7cff;a0e71fd3-ce34-4929-88de-4603949ce4db)\n"}
+,{"stream_name":"stderr","time":355.094415803,"data":"\n"}
+,{"stream_name":"stderr","time":355.094422466,"data":"Cannot access gated repo for url https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json.\n"}
+,{"stream_name":"stderr","time":355.094426194,"data":"Access to model google/gemma-2-2b-it is restricted. You must have access to it and be authenticated to access it. Please log in.\n"}
+,{"stream_name":"stderr","time":355.094430291,"data":"\n"}
+,{"stream_name":"stderr","time":355.094434088,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":355.094437581,"data":"\n"}
+,{"stream_name":"stderr","time":355.094440886,"data":"OSError                                   Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":355.094444552,"data":"/tmp/ipykernel_23/2370998963.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":355.094448941,"data":"     26 all_rows, summaries = [], []\n"}
+,{"stream_name":"stderr","time":355.094452402,"data":"     27 for model_name in MODELS:\n"}
+,{"stream_name":"stderr","time":355.094456146,"data":"---\u003e 28     tokenizer = AutoTokenizer.from_pretrained(model_name)\n"}
+,{"stream_name":"stderr","time":355.094459713,"data":"     29     model = AutoModelForCausalLM.from_pretrained(\n"}
+,{"stream_name":"stderr","time":355.094463095,"data":"     30         model_name, torch_dtype=torch.float16, device_map=\"cuda\")\n"}
+,{"stream_name":"stderr","time":355.094466606,"data":"\n"}
+,{"stream_name":"stderr","time":355.094470298,"data":"/usr/local/lib/python3.13/dist-packages/transformers/models/auto/tokenization_auto.py in from_pretrained(cls, pretrained_model_name_or_path, *inputs, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094474311,"data":"    803                 )\n"}
+,{"stream_name":"stderr","time":355.094477694,"data":"    804             except (ValueError, OSError):\n"}
+,{"stream_name":"stderr","time":355.094481479,"data":"--\u003e 805                 config = PreTrainedConfig.from_pretrained(pretrained_model_name_or_path, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094485597,"data":"    806 \n"}
+,{"stream_name":"stderr","time":355.094489283,"data":"    807         config_model_type = config.model_type\n"}
+,{"stream_name":"stderr","time":355.094493266,"data":"\n"}
+,{"stream_name":"stderr","time":355.094496858,"data":"/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py in from_pretrained(cls, pretrained_model_name_or_path, cache_dir, force_download, local_files_only, token, revision, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094500754,"data":"    867         kwargs[\"revision\"] = revision\n"}
+,{"stream_name":"stderr","time":355.094504377,"data":"    868 \n"}
+,{"stream_name":"stderr","time":355.094507989,"data":"--\u003e 869         config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094511648,"data":"    870         if cls.base_config_key and cls.base_config_key in config_dict:\n"}
+,{"stream_name":"stderr","time":355.094515239,"data":"    871             config_dict = config_dict[cls.base_config_key]\n"}
+,{"stream_name":"stderr","time":355.094520235,"data":"\n"}
+,{"stream_name":"stderr","time":355.094524402,"data":"/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py in get_config_dict(cls, pretrained_model_name_or_path, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094528527,"data":"    917         original_kwargs = copy.deepcopy(kwargs)\n"}
+,{"stream_name":"stderr","time":355.094532792,"data":"    918         # Get config dict associated with the base config file\n"}
+,{"stream_name":"stderr","time":355.094537067,"data":"--\u003e 919         config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094543486,"data":"    920         if config_dict is None:\n"}
+,{"stream_name":"stderr","time":355.094547507,"data":"    921             return {}, kwargs\n"}
+,{"stream_name":"stderr","time":355.094551374,"data":"\n"}
+,{"stream_name":"stderr","time":355.094554924,"data":"/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py in _get_config_dict(cls, pretrained_model_name_or_path, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094558645,"data":"    969             try:\n"}
+,{"stream_name":"stderr","time":355.094562189,"data":"    970                 # Load from local folder or from cache or download from model Hub and cache\n"}
+,{"stream_name":"stderr","time":355.094565974,"data":"--\u003e 971                 resolved_config_file = cached_file(\n"}
+,{"stream_name":"stderr","time":355.094569778,"data":"    972                     pretrained_model_name_or_path,\n"}
+,{"stream_name":"stderr","time":355.094573627,"data":"    973                     configuration_file,\n"}
+,{"stream_name":"stderr","time":355.094577312,"data":"\n"}
+,{"stream_name":"stderr","time":355.094580476,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py in cached_file(path_or_repo_id, filename, **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094584232,"data":"    368     ```\n"}
+,{"stream_name":"stderr","time":355.094587531,"data":"    369     \"\"\"\n"}
+,{"stream_name":"stderr","time":355.094590938,"data":"--\u003e 370     file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)\n"}
+,{"stream_name":"stderr","time":355.094594516,"data":"    371     file = file[0] if file is not None else file\n"}
+,{"stream_name":"stderr","time":355.094598,"data":"    372     return file\n"}
+,{"stream_name":"stderr","time":355.094601327,"data":"\n"}
+,{"stream_name":"stderr","time":355.094604521,"data":"/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py in cached_files(path_or_repo_id, filenames, cache_dir, force_download, proxies, token, revision, local_files_only, subfolder, repo_type, user_agent, _raise_exceptions_for_gated_repo, _raise_exceptions_for_missing_entries, _raise_exceptions_for_connection_errors, tqdm_class, **deprecated_kwargs)\n"}
+,{"stream_name":"stderr","time":355.094608518,"data":"    608             if not _raise_exceptions_for_gated_repo:\n"}
+,{"stream_name":"stderr","time":355.094611881,"data":"    609                 return None\n"}
+,{"stream_name":"stderr","time":355.094615186,"data":"--\u003e 610             raise OSError(\n"}
+,{"stream_name":"stderr","time":355.094618584,"data":"    611                 \"You are trying to access a gated repo.\\nMake sure to have access to it at \"\n"}
+,{"stream_name":"stderr","time":355.094622663,"data":"    612                 f\"https://huggingface.co/{path_or_repo_id}.\\n{str(e)}\"\n"}
+,{"stream_name":"stderr","time":355.094626046,"data":"\n"}
+,{"stream_name":"stderr","time":355.094629463,"data":"OSError: You are trying to access a gated repo.\n"}
+,{"stream_name":"stderr","time":355.094633008,"data":"Make sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\n"}
+,{"stream_name":"stderr","time":355.094636886,"data":"401 Client Error. (Request ID: Root=1-6b1c0a0e-650ceac40800c359786d7cff;a0e71fd3-ce34-4929-88de-4603949ce4db)\n"}
+,{"stream_name":"stderr","time":355.094640617,"data":"\n"}
+,{"stream_name":"stderr","time":355.094643806,"data":"Cannot access gated repo for url https://huggingface.co/google/gemma-2-2b-it/resolve/299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8/config.json.\n"}
+,{"stream_name":"stderr","time":355.094650136,"data":"Access to model google/gemma-2-2b-it is restricted. You must have access to it and be authenticated to access it. Please log in.\n"}
+,{"stream_name":"stderr","time":355.094654104,"data":"\n"}
+,{"stream_name":"stderr","time":357.211770273,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":357.211797923,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":357.345190284,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":357.345212961,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":358.072680074,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":358.164986979,"data":"[NbConvertApp] Writing 177301 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":360.737512306,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":361.364037734,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":361.364079798,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":361.364335518,"data":"[NbConvertApp] Writing 434591 bytes to __results__.html\n"}
+]
