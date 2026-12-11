@@ -1,0 +1,438 @@
+{
+ "create_pull_request": {
+  "name": "create_pull_request",
+  "description": "Abre um pull request de uma branch para outra.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "head_branch": {
+     "type": "string"
+    },
+    "base_branch": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "head_branch",
+    "base_branch",
+    "title"
+   ]
+  }
+ },
+ "run_migration": {
+  "name": "run_migration",
+  "description": "Executa as migracoes pendentes de um banco de dados.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database",
+    "environment"
+   ]
+  }
+ },
+ "merge_pull_request": {
+  "name": "merge_pull_request",
+  "description": "Faz merge de um pull request existente pelo numero.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "pr_number": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "repo",
+    "pr_number"
+   ]
+  }
+ },
+ "list_issues": {
+  "name": "list_issues",
+  "description": "Lista issues de um repositorio, com filtro opcional de estado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "state": {
+     "type": "string"
+    },
+    "label": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ "search_docs": {
+  "name": "search_docs",
+  "description": "Busca na documentacao interna e de APIs.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ "rollback_deploy": {
+  "name": "rollback_deploy",
+  "description": "Reverte o deploy de um servico para a versao anterior.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ "run_tests": {
+  "name": "run_tests",
+  "description": "Executa a suite de testes de um repositorio ou modulo.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "module": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ "search_code": {
+  "name": "search_code",
+  "description": "Busca um trecho de codigo ou simbolo nos repositorios.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    },
+    "repo": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ "restart_service": {
+  "name": "restart_service",
+  "description": "Reinicia um servico em um ambiente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ "assign_issue": {
+  "name": "assign_issue",
+  "description": "Atribui uma issue existente a uma pessoa do time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "issue_number": {
+     "type": "integer"
+    },
+    "assignee": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "issue_number",
+    "assignee"
+   ]
+  }
+ },
+ "get_logs": {
+  "name": "get_logs",
+  "description": "Busca os logs recentes de um servico em um ambiente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    },
+    "lines": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ "delete_branch": {
+  "name": "delete_branch",
+  "description": "Apaga uma branch do repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "branch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "branch"
+   ]
+  }
+ },
+ "send_message": {
+  "name": "send_message",
+  "description": "Envia uma mensagem para um canal ou pessoa do time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "channel": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "text"
+   ]
+  }
+ },
+ "create_branch": {
+  "name": "create_branch",
+  "description": "Cria uma branch nova a partir de uma branch base.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "branch": {
+     "type": "string"
+    },
+    "from_branch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "branch"
+   ]
+  }
+ },
+ "close_issue": {
+  "name": "close_issue",
+  "description": "Fecha uma issue existente pelo numero.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "issue_number": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "repo",
+    "issue_number"
+   ]
+  }
+ },
+ "create_issue": {
+  "name": "create_issue",
+  "description": "Cria uma issue (tarefa/bug) em um repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "body": {
+     "type": "string"
+    },
+    "label": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "title"
+   ]
+  }
+ },
+ "deploy_service": {
+  "name": "deploy_service",
+  "description": "Publica (deploy) um servico em um ambiente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ "read_file": {
+  "name": "read_file",
+  "description": "Le o conteudo de um arquivo do repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "path"
+   ]
+  }
+ },
+ "schedule_meeting": {
+  "name": "schedule_meeting",
+  "description": "Agenda uma reuniao com participantes, data e duracao.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "participants": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "date": {
+     "type": "string"
+    },
+    "duration_minutes": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "title",
+    "participants",
+    "date"
+   ]
+  }
+ },
+ "write_file": {
+  "name": "write_file",
+  "description": "Cria ou sobrescreve um arquivo no repositorio com o conteudo dado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "path": {
+     "type": "string"
+    },
+    "content": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "path",
+    "content"
+   ]
+  }
+ },
+ "query_database": {
+  "name": "query_database",
+  "description": "Executa uma consulta de leitura (SELECT) em um banco de dados.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    },
+    "sql": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database",
+    "sql"
+   ]
+  }
+ }
+}

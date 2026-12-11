@@ -22,6 +22,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P9 — RAG de infra com abstenção (concluído):** recuperação saturou (recall@5 0,98–1,00; híbrido+reranker melhor, resposta falsa 0,0167, AUROC 0,9806), mas o gerador de 1,5B se absteve em 40–43% das respondíveis e acertou só 0,18–0,25 das respostas. Gargalo é geração/abstenção, não recuperação.
 - **P10 — Tool calling em PT-BR para desenvolvimento (concluído, v2):** Gemma 2 2B seleciona melhor (0,77–0,78 contra 0,72–0,76 do Qwen 2.5 1.5B) e se abstém um pouco mais, mas os dois chamam ferramenta em 59–77% dos casos em que deviam se abster. Few-shot ajuda os dois em tudo. O gargalo do agente pequeno não é escolher a ferramenta — é saber quando não chamar.
 - **P11 — Atualização de modelos (concluído, parcial):** mesmo protocolo do P10 na geração atual. Gemma 4 E2B é o melhor em tudo (seleção 0,80–0,82, abstenção 0,43–0,49), mas ainda chama em 51–57% dos casos de abstenção esperada; Qwen3.5-2B empata com o Qwen 2.5 em seleção e abstenção (melhora só nos argumentos). O achado transfere: modelo novo melhora a chamada, não resolve o "não chamar". Gemma 2 legado não rodou no P11 (401 gated no HF; no P10 v2 ele entrou via Kaggle Models).
+- **P12 — Calibração de abstenção (rodando):** QLoRA r=8 no Qwen3.5-2B com 3.000 cenários balanceados (55% chamada / 45% abstenção), avaliado base vs ajustado nos 100 cenários do P10. Ataca o gargalo do P9-P11: modelo pequeno sabe escolher, não sabe se abster. Resultados ainda não medidos.
 - **P13 — Structured outputs para desenvolvimento (rodando):** 120 textos de dev (issue, PR, log, erro de API, reunião, deploy) para extrair em JSON com schema fixo; 63 cenários têm campo null esperado. Qwen3.5-2B e Gemma 4 E2B contra a âncora legada Qwen 2.5 1.5B, schema-only vs schema+few-shot. Resultados ainda não medidos.
 
 ---
@@ -77,6 +78,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P10 (Dataset) | 100 cenários PT-BR de tool calling para dev, 35 de abstenção esperada | CSV, JSONL + script validador | Criado (CC0-1.0) | [ptbr-tool-calling-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-tool-calling-100) |
 | P10 (Baseline) | Tool calling: seleção, argumentos e abstenção, schema vs few-shot (Tesla T4) | Qwen2.5-1.5B-Instruct, Gemma 2 2B IT | Concluído v2 (privado) | [ptbr-tool-calling-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-tool-calling-baseline) |
 | P11 (Baseline) | Tool calling P10 com 4 modelos: legados vs geração atual (Tesla T4) | Qwen2.5-1.5B, Gemma 2 2B, Qwen3.5-2B, Gemma 4 E2B | Concluído parcial — Gemma 2 gated (privado) | [ptbr-tool-calling-model-refresh](https://www.kaggle.com/code/wdservercentral/ptbr-tool-calling-model-refresh) |
+| P12 (Dataset) | 3.000 cenários PT-BR de tool calling para treino, 45% abstenção esperada | CSV, JSONL + gerador | Criado (privado) | [ptbr-tool-calling-abstention-3000](https://www.kaggle.com/datasets/wdservercentral/ptbr-tool-calling-abstention-3000) |
+| P12 (QLoRA) | Calibração de abstenção: QLoRA r=8, base vs ajustado no teste P10 (Tesla T4) | Qwen3.5-2B + adapter LoRA (fallback Qwen2.5-1.5B) | Rodando (privado) | [ptbr-abstention-calibration](https://www.kaggle.com/code/wdservercentral/ptbr-abstention-calibration) |
 | P13 (Dataset) | 120 cenários PT-BR de extração estruturada dev, 63 com campo null esperado | CSV, JSONL + script validador | Criado (CC0-1.0) | [ptbr-structured-dev-120](https://www.kaggle.com/datasets/wdservercentral/ptbr-structured-dev-120) |
 | P13 (Baseline) | Structured outputs: JSON/schema válido, field score e campo alucinado, schema-only vs few-shot (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B, Qwen2.5-1.5B | Rodando (privado) | [ptbr-structured-outputs-dev](https://www.kaggle.com/code/wdservercentral/ptbr-structured-outputs-dev) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
@@ -213,6 +216,8 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p10-ptbr-tool-calling-dataset/  # Dataset P10 (100 cenários de tool calling + validador)
 ├── p10-ptbr-tool-calling-notebook/ # Notebook baseline P10 (privado, concluído v2)
 ├── p11-ptbr-tool-calling-model-refresh-notebook/ # Notebook P11 model refresh (privado, concluído parcial; usa dataset P10)
+├── p12-ptbr-abstention-dataset/ # Dataset P12 treino abstencao 3000 (privado)
+├── p12-ptbr-abstention-notebook/ # Notebook P12 QLoRA calibracao (privado, rodando)
 ├── p13-ptbr-structured-dataset/  # Dataset P13 (120 cenários de extração + validador)
 ├── p13-ptbr-structured-notebook/ # Notebook baseline P13 (privado, rodando)
 ├── LICENSE
