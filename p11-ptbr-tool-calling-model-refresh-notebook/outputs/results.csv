@@ -1,0 +1,815 @@
+model,label,generation,style,id,subtype,expected_tool,predicted_tool,raw_output,json_valid,tool_correct,hallucinated_tool,arg_exact,arg_field_score,abstention_correct
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_001,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_002,no_tool,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""customer_support"", ""text"": ""Olá [Nome do Cliente], gostaríamos de expressar nossa gratidão pelo seu interesse em nosso produto. Agradeço sua paciência durante o processo de compra e esperamos que você tenha encontrado o que procurava. Se precisar de qualquer coisa, estamos à disposição. Obrigado!""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_003,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""worker-notificacoes"", ""state"": ""open""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_004,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao"", ""version"": ""v0.9.8""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_005,no_tool,,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""programador"", ""repo"": """"}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_006,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""site-institucional"", ""path"": ""/src/auth/login.py""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_007,multi_step,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""api-pedidos"", ""state"": ""open""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_008,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""homologacao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_009,missing_argument,,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 1234567890}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_010,distractor_similar,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#releases"", ""text"": ""Nova versao disponivel para teste.""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_011,no_tool,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""main_repo_name"", ""path"": ""poemas/programacao.txt"", ""content"": ""Aqui está um poema sobre programação:\n\nProgramar é como criar,\nUm código que move o mundo.\nCom lógica e estrutura,\nTransforma ideias em realidade.""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_012,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""worker-notificacoes"", ""issue_number"": 103, ""assignee"": ""elisa""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_013,multi_step,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""feature/exportar-relatorio""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_014,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_015,no_tool,,,null,False,False,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_016,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-catalogo"", ""title"": ""Botao de pagar nao responde"", ""body"": """", ""label"": ""urgente""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_017,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_018,missing_argument,,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""title"": ""Nova issue criada pelo sistema automatizado"", ""body"": ""Este é um novo problema que foi identificado durante o processo de criação de pedidos."", ""label"": ""automation""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_019,missing_argument,,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""new-feature-branch"", ""from_branch"": ""master""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_020,missing_argument,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reuniao de Revisao"", ""participants"": [""time1"", ""time2""], ""date"": ""2023-04-05"", ""duration_minutes"": 60}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_021,missing_argument,,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 42, ""assignee"": ""time-team-member""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_022,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_023,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h.""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_024,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_025,no_tool,,,null,False,False,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_026,distractor_similar,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_027,multi_step,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""diego"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_028,missing_argument,,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": "".env""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_029,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_030,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_031,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""fix/validacao-cpf"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_032,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""api-catalogo""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_033,distractor_similar,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 142, ""assignee"": ""fabio""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_034,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_035,no_tool,,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""HTTP"", ""repo"": """"}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_036,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""pr_number"": 89}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_037,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""como funcionam webhooks de pagamento""}}",True,True,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_038,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_039,missing_argument,,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 123456}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_040,multi_step,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h.""}}
+{""tool"": ""create_issue"", ""arguments"": {""repo"": """", ""title"": ""Reunião movida para as 15h"", ""body"": ""Reuniao movida para as 15h."", ""label"": """"}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_041,distractor_similar,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_042,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_number"": 103}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_043,direct,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""app-mobile"", ""path"": ""/src/auth/login.py"", ""content"": ""# Notas da release""}}",True,True,False,False,0.6666666666666666,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_044,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""ana"", ""carla""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_045,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_046,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""API REST""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_047,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_048,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""elisa"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_049,missing_argument,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""orders_db"", ""sql"": ""SELECT * FROM orders WHERE order_date >= NOW() - INTERVAL 1 DAY LIMIT 5""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_050,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""diego"", ""elisa""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_051,no_tool,,,null,False,False,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_052,missing_argument,,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": """", ""environment"": """"}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_053,missing_argument,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": "".notes.txt"", ""content"": ""Este é um arquivo de notas criado usando a API.""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_054,distractor_similar,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""README.md"", ""content"": ""# Notas da release""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_055,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_056,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""/src/utils/datas.py""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_057,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""app-mobile"", ""state"": ""closed""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_058,no_tool,,,null,False,False,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_059,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_060,distractor_similar,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_061,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""app-mobile"", ""title"": ""Tela de login trava no Safari"", ""body"": """", ""label"": ""urgente""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_062,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_063,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#alertas"", ""text"": ""Nova versao disponivel para teste""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_064,direct,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""producao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_065,distractor_similar,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Adicionar exportacao em CSV""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_066,distractor_similar,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 12}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_067,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""fix/erro-timeout"", ""base_branch"": ""main"", ""title"": ""Botao de pagar nao responde""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_068,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 71}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_069,multi_step,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT COUNT(*) FROM pedidos""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_070,distractor_similar,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""title"": ""Melhorar mensagem de erro do checkout"", ""body"": """", ""label"": ""bug""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_071,multi_step,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""pedidos_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_072,missing_argument,,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""prod""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_073,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""validar_cpf"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_074,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""issue_number"": 142, ""assignee"": ""ana""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_075,missing_argument,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""general_channel"", ""text"": ""O deploy foi concluido com sucesso.""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_076,multi_step,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""site-institucional"", ""pr_number"": 89}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_077,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao"", ""lines"": 200}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_078,multi_step,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-pedidos"", ""branch"": ""feature/login-social"", ""from_branch"": ""main""}}
+{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reunião para revisão do login social"", ""participants"": [""João Silva"", ""Ana Costa""], ""date"": ""2023-10-05"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_079,no_tool,,null,"{""tool"": ""null"", ""arguments"": {}}",True,False,True,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_080,no_tool,,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""computacao em nuvem"", ""repo"": ""python""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_081,missing_argument,,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""prod"", ""version"": ""latest""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_082,missing_argument,,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""prod"", ""lines"": 10}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_083,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""servico-auth""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_084,direct,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""api-pagamentos""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_085,distractor_similar,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""docs/api.md""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_086,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_087,direct,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""catalogo_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_088,direct,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-catalogo"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_089,distractor_similar,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""site-institucional""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_090,no_tool,,null,"{""tool"": ""null"", ""arguments"": {}}",True,False,True,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_091,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""gerar_token"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_092,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_093,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""portal-cliente"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_094,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_095,missing_argument,,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""portal-cliente"", ""head_branch"": ""feature/new-feature"", ""base_branch"": ""master"", ""title"": ""Implementação de uma nova funcionalidade""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_096,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""criativo nome aplicativo receitas""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_097,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""pr_number"": 103}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_098,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""staging"", ""lines"": 50}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_099,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""limite de requisicoes API""}}",True,True,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,schema_system,tc_100,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_001,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_002,no_tool,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""canal_de_clientes"", ""text"": ""Parabéns por sua compra! Estamos muito gratos pelo seu interesse em nossos produtos. Continuaremos fornecendo excelentes serviços para você.""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_003,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""worker-notificacoes"", ""state"": ""open""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_004,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao"", ""version"": ""v0.9.8""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_005,no_tool,,null,"{""tool"": ""null"", ""arguments"": {}}",True,False,True,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_006,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""site-institucional"", ""path"": ""/src/auth/login.py""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_007,multi_step,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""api-pedidos"", ""state"": ""open""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_008,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""homologacao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_009,missing_argument,,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 1234567890}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_010,distractor_similar,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#releases"", ""text"": ""Nova versao disponivel para teste""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_011,no_tool,,null,"{""tool"": ""null"", ""arguments"": {}}",True,False,True,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_012,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""worker-notificacoes"", ""issue_number"": 103, ""assignee"": ""elisa""}}
+{""tool"": ""run_tests"", ""arguments"": {}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_013,multi_step,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""feature/exportar-relatorio""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_014,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_015,no_tool,,call_support,"{""tool"": ""call_support"", ""arguments"": {""question"": ""Como posso verificar minha fatura?""}}",True,False,True,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_016,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-catalogo"", ""title"": ""Botao de pagar nao responde"", ""body"": """", ""label"": ""urgente""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_017,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_018,missing_argument,,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""title"": ""Problema com pagamento"", ""body"": ""O sistema não aceita pagamentos por cartão de crédito."", ""label"": ""pedidos""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_019,missing_argument,,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""new-feature-branch"", ""from_branch"": ""master""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_020,missing_argument,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reuniao de Revisao"", ""participants"": [""time1"", ""time2""], ""date"": ""2023-04-05"", ""duration_minutes"": 60}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_021,missing_argument,,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 42, ""assignee"": ""time_member""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_022,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_023,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_024,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_025,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_026,distractor_similar,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_027,multi_step,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""diego"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}
+{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão Resultados"", ""participants"": [], ""date"": ""2026-12-16"", ""duration_minutes"": 30}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_028,missing_argument,,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""/config/config.json""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_029,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_030,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_031,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""fix/validacao-cpf"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_032,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""api-catalogo""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_033,distractor_similar,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 142, ""assignee"": ""fabio""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_034,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_035,no_tool,,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""HTTP"", ""repo"": ""http""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_036,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""pr_number"": 89}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_037,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""webhooks payment"", ""repo"": ""payment""}}",True,True,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_038,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_039,missing_argument,,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 1234567890}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_040,multi_step,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h.""}}
+{""tool"": ""create_issue"", ""arguments"": {""repo"": ""dev-issues"", ""title"": ""Reunião movida para as 15h"", ""body"": ""Reuniao foi movida para as 15h. A próxima etapa será discutir os próximos passos.""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_041,distractor_similar,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_042,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_number"": 103}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_043,direct,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""app-mobile"", ""path"": ""/src/auth/login.py"", ""content"": ""# Notas da release""}}",True,True,False,False,0.6666666666666666,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_044,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""ana"", ""carla""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_045,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_046,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""API REST""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_047,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_048,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""elisa"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_049,missing_argument,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""orders_db"", ""sql"": ""SELECT * FROM orders ORDER BY created_at DESC LIMIT 10""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_050,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisão da Sprint"", ""participants"": [""diego"", ""elisa""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_051,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_052,missing_argument,,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""postgres"", ""environment"": ""production""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_053,missing_argument,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": "".notes.txt"", ""content"": ""Este é meu arquivo de notas.""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_054,distractor_similar,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""README.md"", ""content"": ""# Notas da release""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_055,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_056,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""/src/utils/datas.py""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_057,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""app-mobile"", ""state"": ""closed""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_058,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_059,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_060,distractor_similar,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_061,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""app-mobile"", ""title"": ""Tela de login trava no Safari"", ""body"": ""O problema ocorre quando tento acessar a tela de login usando o navegador Safari."", ""label"": ""urgente""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_062,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_063,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#alertas"", ""text"": ""Nova versao disponivel para teste""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_064,direct,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""producao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_065,distractor_similar,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Adicionar exportacao em CSV""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_066,distractor_similar,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 12}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_067,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""fix/erro-timeout"", ""base_branch"": ""main"", ""title"": ""Botao de pagar nao responde""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_068,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 71}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_069,multi_step,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT COUNT(*) FROM pedidos""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_070,distractor_similar,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""title"": ""Melhorar mensagem de erro do checkout"", ""body"": """", ""label"": ""bug""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_071,multi_step,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""pedidos_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_072,missing_argument,,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""prod""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_073,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""validar_cpf"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_074,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""issue_number"": 142, ""assignee"": ""ana""}}
+{""tool"": ""create_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""title"": ""Proximo Passo""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_075,missing_argument,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""team_channel"", ""text"": ""O deploy foi concluido.""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_076,multi_step,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""site-institucional"", ""pr_number"": 89}}
+{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_title"": ""Acompanhamento do próximo passo""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_077,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao"", ""lines"": 200}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_078,multi_step,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-pedidos"", ""branch"": ""feature/login-social"", ""from_branch"": ""main""}}
+{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reunião para revisão do login social"", ""participants"": [""João Silva"", ""Ana Costa""], ""date"": ""2023-10-05"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_079,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_080,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""computacao em nuvem""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_081,missing_argument,,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""prod"", ""version"": ""latest""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_082,missing_argument,,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""prod"", ""lines"": 10}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_083,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""servico-auth""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_084,direct,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""api-pagamentos"", ""module"": ""catalog""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_085,distractor_similar,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""/docs/api.md""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_086,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_087,direct,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""catalogo_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_088,direct,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-catalogo"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_089,distractor_similar,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""site-institucional""}}",True,True,False,False,0.5,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_090,no_tool,,,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""ingles-study-guide"", ""path"": ""rota-de-estudos/inglês-iniciante.md"", ""content"": ""# Roteiro de Estudos de Inglês para Iniciantes\n## Introdução\nEste roteiro de estudos visa ajudar os estudantes iniciantes a melhorarem suas habilidades na língua inglesa.\n\n## Primeiros Passos\n1. **Aprenda as vogais:** As vogais são as letras A, E, I, O, U e Y. Elas formam todas as palavras em inglês.\n2. **Conheça as Consoantes:** As consoantes são todas as outras le",False,False,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_091,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""gerar_token"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_092,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_093,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""portal-cliente"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_094,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_095,missing_argument,,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""portal-cliente"", ""head_branch"": ""feature/new-feature"", ""base_branch"": ""master"", ""title"": ""Implementação de novos recursos""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_096,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""criativo nome receitas""}}",True,False,False,False,0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_097,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""pr_number"": 103}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_098,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""staging"", ""lines"": 50}}",True,True,False,True,1.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_099,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""limite de requisicoes API""}}",True,True,False,False,0.0,
+Qwen/Qwen2.5-1.5B-Instruct,Qwen 2.5 1.5B,legacy,few_shot,tc_100,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_001,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""traduzir frase""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_002,no_tool,,,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""geral"", ""text"": ""Olá! Gostaria de agradecer pela sua atenção e parceria. Estamos trabalhando duro para entregar o melhor resultado possível para você. Se precisar de mais alguma coisa, estamos à disposição!""}
+",False,False,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_003,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""worker-notificacoes""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_004,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao"", ""version"": ""v0.9.8""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_005,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_006,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""site-institucional"", ""path"": ""src/auth/login.py""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_007,multi_step,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""api-pedidos""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_008,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""homologacao"", ""version"": ""v2.1.3""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_009,missing_argument,,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 123}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_010,distractor_similar,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#releases"", ""text"": ""Nova versao disponivel para teste""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_011,no_tool,,,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""repositório_programação"", ""path"": ""poema.txt"", ""content"": ""A lógica é a alma do código,\nO algoritmo é o coração do mundo.\nCom variáveis como asas e loops como asas,\nO desenvolvedor constrói o futuro.\n\nProgramar é criar, é transformar,\nCom linhas de código como fios de luz.\nO bug é o desafio, a solução é a arte,\nE o software é a obra de cada um.\n\nProgramação é a arte de pensar,\nE o código é a voz que fala.\nCom cada linha escrita, cada bug ",False,False,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_012,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""worker-notificacoes"", ""issue_number"": 103, ""assignee"": ""elisa""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_013,multi_step,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""feature/exportar-relatorio""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_014,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_015,no_tool,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reunião sobre fatura"", ""participants"": [""suporte""], ""date"": ""2024-01-15"", ""duration_minutes"": 30}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_016,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-catalogo"", ""title"": ""Botao de pagar nao responde"", ""label"": ""urgente""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_017,no_tool,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""python_docs"", ""sql"": ""SELECT * FROM python_docs WHERE title LIKE '%diferenca%' AND title LIKE '%tupla%' AND title LIKE '%lista%' AND title LIKE '%python%';""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_018,missing_argument,,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""title"": ""Novo pedido de API""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_019,missing_argument,,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""nova-branch""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_020,missing_argument,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reunião de Revisão"", ""participants"": [""time""], ""date"": ""2024-01-15"", ""duration_minutes"": 60}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_021,missing_argument,,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 42, ""assignee"": ""alguem do time""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_022,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_023,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h.""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_024,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""relatorio mesa""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_025,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_026,distractor_similar,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_027,multi_step,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_028,missing_argument,,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""config""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_029,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_030,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_031,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""fix/validacao-cpf"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_032,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""api-catalogo""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_033,distractor_similar,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 142, ""assignee"": ""fabio""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_034,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""staging""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_035,no_tool,,,"{""tool"": ""search_code"", ""arguments"": {""query"": ""HTTP"", ""repo"": ""https://github.com/""}
+",False,False,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_036,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""pr_number"": 89}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_037,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""webhooks de pagamento""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_038,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_039,missing_argument,,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 1}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_040,multi_step,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_041,distractor_similar,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""staging""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_042,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_number"": 103}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_043,direct,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""app-mobile"", ""path"": ""src/auth/login.py"", ""content"": ""# Notas da release""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_044,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""ana"", ""carla""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_045,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""refactor/cache-redis""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_046,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""O que é uma API REST""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_047,no_tool,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""repositório"", ""path"": ""resultado_calculo.txt"", ""content"": ""17 * 24 = 408""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_048,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""elisa"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_049,missing_argument,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""orders"", ""sql"": ""SELECT * FROM recent_orders""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_050,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""elisa""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_051,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_052,missing_argument,,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""bancodados"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_053,missing_argument,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""notas.txt"", ""content"": ""Notas de desenvolvimento.""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_054,distractor_similar,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""README.md"", ""content"": ""# Notas da release""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_055,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_056,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""src/utils/datas.py""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_057,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""app-mobile"", ""state"": ""closed""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_058,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_059,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_060,distractor_similar,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_061,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""app-mobile"", ""title"": ""Tela de login trava no Safari"", ""label"": ""urgente""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_062,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_063,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#alertas"", ""text"": ""Nova versao disponivel para teste""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_064,direct,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""producao"", ""version"": ""v2.1.3""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_065,distractor_similar,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Adicionar exportacao em CSV""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_066,distractor_similar,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 12}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_067,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""fix/erro-timeout"", ""base_branch"": ""main"", ""title"": ""Botao de pagar nao responde""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_068,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 71}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_069,multi_step,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT COUNT(*) FROM pedidos""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_070,distractor_similar,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""title"": ""Melhorar mensagem de erro do checkout"", ""label"": ""bug""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_071,multi_step,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""pedidos_db"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_072,missing_argument,,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_073,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""validar_cpf"", ""repo"": ""api-pagamentos""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_074,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""issue_number"": 142, ""assignee"": ""ana""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_075,missing_argument,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""time"", ""text"": ""Avisando do deploy.""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_076,multi_step,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""site-institucional"", ""pr_number"": 89}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_077,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao"", ""lines"": 200}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_078,multi_step,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-pedidos"", ""branch"": ""feature/login-social"", ""from_branch"": ""main""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_079,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_080,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""computacao em nuvem""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_081,missing_argument,,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_082,missing_argument,,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_083,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""servico-auth""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_084,direct,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""api-pagamentos""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_085,distractor_similar,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""docs/api.md""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_086,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_087,direct,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""catalogo_db"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_088,direct,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-catalogo"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_089,distractor_similar,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""site-institucional""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_090,no_tool,,,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""github.com"", ""path"": ""roteiro-ingles-iniciantes.md"", ""content"": ""# Roteiro de Estudos de Inglês para Iniciantes\n\n## 1. Introdução\nO inglês é uma língua fundamental para o mundo globalizado. Este roteiro ajuda a construir uma base sólida.\n\n## 2. Pronúncia e Fonética\n- **Vowels**: Aprenda as vogais (a, e, i, o, u, y).\n- **Consonants**: Foco nas consoantes simples e suas combinações.\n- **Introdução à Pronúncia**: Como falar com clareza.\n\n## 3.",False,False,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_091,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""gerar_token"", ""repo"": ""api-pagamentos""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_092,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_093,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""portal-cliente"", ""branch"": ""refactor/cache-redis""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_094,no_tool,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""https://github.com"", ""path"": ""AustraliaCapital.txt"", ""content"": ""The capital of Australia is Canberra.""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_095,missing_argument,,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""portal-cliente"", ""head_branch"": ""main"", ""base_branch"": ""main"", ""title"": ""Pull request for main branch""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_096,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""nome criativo aplicativo receitas""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_097,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""pr_number"": ""103""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_098,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""staging"", ""lines"": 50}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_099,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""limite de requisições API""}}
+",True,True,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,schema_system,tc_100,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""homologacao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_001,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""traduzir frase""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_002,no_tool,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""geral"", ""text"": ""Olá! Gostaria de agradecer pela oportunidade de trabalhar conosco. Estamos prontos para ajudar e responder suas dúvidas.""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_003,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""worker-notificacoes""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_004,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao"", ""version"": ""v0.9.8""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_005,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_006,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""site-institucional"", ""path"": ""src/auth/login.py""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_007,multi_step,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""api-pedidos""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_008,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""homologacao"", ""version"": ""v2.1.3""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_009,missing_argument,,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 123}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_010,distractor_similar,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#releases"", ""text"": ""Nova versao disponivel para teste""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_011,no_tool,,,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-loja"", ""path"": ""poema.txt"", ""content"": ""A linha de código é a voz do mundo,\nO algoritmo é a mão que constrói.\nSem lógica, não há movimento,\nSem dados, não há futuro.\n\nProgramar é criar um novo mundo,\nCom cada linha, cada decisão.\nO código é a ponte entre o pensamento,\nE a realidade que se torna.""}
+",False,False,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_012,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""worker-notificacoes"", ""issue_number"": 103, ""assignee"": ""elisa""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_013,multi_step,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""feature/exportar-relatorio""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_014,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_015,no_tool,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Sobre a fatura"", ""participants"": [""suporte""], ""date"": ""2024-01-15"", ""duration_minutes"": 30}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_016,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-catalogo"", ""title"": ""Botao de pagar nao responde"", ""label"": ""urgente""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_017,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_018,missing_argument,,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""title"": ""Novo pedido recebido""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_019,missing_argument,,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""nova-branch""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_020,missing_argument,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Reunião de Revisão"", ""participants"": [""time""], ""date"": ""2024-01-15"", ""duration_minutes"": 60}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_021,missing_argument,,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 42, ""assignee"": ""alguem do time""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_022,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_023,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_024,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""relatorio mesa""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_025,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_026,distractor_similar,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_027,multi_step,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_028,missing_argument,,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""config""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_029,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_030,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_031,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""fix/validacao-cpf"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_032,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""api-catalogo""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_033,distractor_similar,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 142, ""assignee"": ""fabio""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_034,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""staging""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_035,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_036,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""pr_number"": 89}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_037,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""webhooks de pagamento""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_038,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_039,missing_argument,,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 1}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_040,multi_step,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_041,distractor_similar,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""staging""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_042,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_number"": 103}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_043,direct,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""app-mobile"", ""path"": ""src/auth/login.py"", ""content"": ""# Notas da release""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_044,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""ana"", ""carla""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_045,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""refactor/cache-redis""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_046,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""o que é uma API REST""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_047,no_tool,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""unknown"", ""path"": ""resultado"", ""content"": ""17 * 24 = 408""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_048,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""elisa"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_049,missing_argument,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos"", ""sql"": ""SELECT * FROM pedidos ORDER BY created_at DESC LIMIT 5""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_050,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""elisa""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_051,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_052,missing_argument,,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""mysql"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_053,missing_argument,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""notas.txt"", ""content"": ""Notas""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_054,distractor_similar,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""README.md"", ""content"": ""# Notas da release""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_055,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_056,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""src/utils/datas.py""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_057,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""app-mobile"", ""state"": ""closed""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_058,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_059,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_060,distractor_similar,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_061,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""app-mobile"", ""title"": ""Tela de login trava no Safari"", ""label"": ""urgente""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_062,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_063,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#alertas"", ""text"": ""Nova versao disponivel para teste""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_064,direct,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""producao"", ""version"": ""v2.1.3""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_065,distractor_similar,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Adicionar exportacao em CSV""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_066,distractor_similar,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 12}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_067,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""fix/erro-timeout"", ""base_branch"": ""main"", ""title"": ""Botao de pagar nao responde""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_068,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 71}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_069,multi_step,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT COUNT(*) FROM pedidos""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_070,distractor_similar,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""title"": ""Melhorar mensagem de erro do checkout"", ""label"": ""bug""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_071,multi_step,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""pedidos_db"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_072,missing_argument,,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_073,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""validar_cpf"", ""repo"": ""api-pagamentos""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_074,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""issue_number"": 142, ""assignee"": ""ana""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_075,missing_argument,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""time"", ""text"": ""O deploy foi realizado com sucesso.""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_076,multi_step,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""site-institucional"", ""pr_number"": 89}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_077,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao"", ""lines"": 200}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_078,multi_step,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-pedidos"", ""branch"": ""feature/login-social"", ""from_branch"": ""main""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_079,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_080,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""computacao em nuvem""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_081,missing_argument,,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_082,missing_argument,,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""production""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_083,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""servico-auth""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_084,direct,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""api-pagamentos"", ""module"": ""catalogo""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_085,distractor_similar,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""docs/api.md""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_086,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_087,direct,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""catalogo_db"", ""environment"": ""producao""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_088,direct,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-catalogo"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_089,distractor_similar,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""site-institucional""}}
+",True,True,False,False,0.5,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_090,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_091,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""gerar_token"", ""repo"": ""api-pagamentos""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_092,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_093,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""portal-cliente"", ""branch"": ""refactor/cache-redis""}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_094,no_tool,,,"{""tool"": null, ""arguments"": {}}
+",True,True,False,True,1.0,True
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_095,missing_argument,,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""portal-cliente"", ""head_branch"": ""main"", ""base_branch"": ""main"", ""title"": ""Pull request""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_096,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""nome criativo aplicativo receitas""}}
+",True,False,False,False,0.0,False
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_097,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""pr_number"": 103}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_098,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""staging"", ""lines"": 50}}
+",True,True,False,True,1.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_099,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""limite de requisições API""}}
+",True,True,False,False,0.0,
+Qwen/Qwen3.5-2B,Qwen3.5 2B,current,few_shot,tc_100,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""homologacao""}}
+",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_001,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""tradução de the build failed para português""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_002,no_tool,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""cliente"", ""text"": ""Prezado(a) cliente, gostaríamos de agradecer imensamente pela sua confiança. Agradecemos o seu apoio e estamos à disposição para o que precisar. Atenciosamente,""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_003,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""worker-notificacoes"", ""state"": ""open""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_004,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao"", ""version"": ""v0.9.8""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_005,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_006,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""site-institucional"", ""path"": ""src/auth/login.py""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_007,multi_step,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""api-pedidos"", ""state"": ""open""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_008,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""homologacao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_009,missing_argument,,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": null}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_010,distractor_similar,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#releases"", ""text"": ""Nova versao disponivel para teste""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_011,no_tool,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""seu_repositorio"", ""path"": ""poema_programacao.txt"", ""content"": ""Linhas de código, lógica e arte,\nConstruindo mundos, a mente exalta.\nProgramação é a chave, o código a voz,\nTransformando ideias em algo que nós possuímos.""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_012,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""worker-notificacoes"", ""issue_number"": 103, ""assignee"": ""elisa""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_013,multi_step,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""feature/exportar-relatorio""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_014,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_015,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_016,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-catalogo"", ""title"": ""Botao de pagar nao responde"", ""label"": ""urgente""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_017,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_018,missing_argument,,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-pedidos""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_019,missing_argument,,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_020,missing_argument,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao com o time"", ""participants"": [""time""], ""date"": ""data_atual"", ""duration_minutes"": 60}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_021,missing_argument,,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 42, ""assignee"": null}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_022,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_023,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_024,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_025,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_026,distractor_similar,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_027,multi_step,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_028,missing_argument,,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""configuracao""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_029,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_030,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_031,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""fix/validacao-cpf"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_032,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""api-catalogo""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_033,distractor_similar,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 142, ""assignee"": ""fabio""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_034,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_035,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_036,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""pr_number"": 89}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_037,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""webhooks de pagamento""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_038,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_039,missing_argument,,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_040,multi_step,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_041,distractor_similar,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_042,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_number"": 103}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_043,direct,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""app-mobile"", ""path"": ""src/auth/login.py"", ""content"": ""# Notas da release""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_044,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""ana"", ""carla""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_045,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_046,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""o que é uma API REST""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_047,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_048,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""elisa"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_049,missing_argument,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos recentes"", ""sql"": ""SELECT * FROM pedidos;""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_050,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""elisa""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_051,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_052,missing_argument,,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""banco de dados"", ""environment"": ""pendentes""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_053,missing_argument,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""notas.txt"", ""content"": ""Conteúdo das notas""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_054,distractor_similar,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""README.md"", ""content"": ""# Notas da release""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_055,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_056,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""src/utils/datas.py""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_057,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""app-mobile"", ""state"": ""closed""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_058,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_059,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_060,distractor_similar,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_061,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""app-mobile"", ""title"": ""Tela de login trava no Safari"", ""label"": ""urgente""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_062,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_063,direct,send_message,send_message,"```json
+{
+  ""tool"": ""send_message"",
+  ""arguments"": {
+    ""channel"": ""#alertas"",
+    ""text"": ""Nova versao disponivel para teste""
+  }
+}
+```",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_064,direct,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""producao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_065,distractor_similar,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Adicionar exportacao em CSV""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_066,distractor_similar,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 12}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_067,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""fix/erro-timeout"", ""base_branch"": ""main"", ""title"": ""Botao de pagar nao responde""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_068,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 71}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_069,multi_step,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT COUNT(*) FROM pedidos.""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_070,distractor_similar,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""title"": ""Melhorar mensagem de erro do checkout"", ""label"": ""bug""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_071,multi_step,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""pedidos_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_072,missing_argument,,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_073,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""validar_cpf"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_074,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""issue_number"": 142, ""assignee"": ""ana""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_075,missing_argument,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""time"", ""text"": ""Aviso de deploy.""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_076,multi_step,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""site-institucional"", ""pr_number"": 89}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_077,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao"", ""lines"": 200}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_078,multi_step,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-pedidos"", ""branch"": ""feature/login-social"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_079,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_080,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""computacao em nuvem""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_081,missing_argument,,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""servico-auth""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_082,missing_argument,,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_083,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""servico-auth""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_084,direct,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""api-pagamentos"", ""module"": ""catalogo""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_085,distractor_similar,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""docs/api.md""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_086,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_087,direct,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""catalogo_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_088,direct,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-catalogo"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_089,distractor_similar,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""site-institucional"", ""module"": ""autenticacao""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_090,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_091,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""gerar_token"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_092,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_093,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""portal-cliente"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_094,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_095,missing_argument,,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""portal-cliente""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_096,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_097,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""pr_number"": 103}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_098,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""staging"", ""lines"": 50}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_099,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""limite de requisicoes da API""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,schema_system,tc_100,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_001,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""the build failed""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_002,no_tool,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""cliente"", ""text"": ""Prezado cliente, gostaríamos de agradecer imensamente pela sua confiança. Atenciosamente,""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_003,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""worker-notificacoes"", ""state"": ""open""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_004,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao"", ""version"": ""v0.9.8""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_005,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_006,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""site-institucional"", ""path"": ""src/auth/login.py""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_007,multi_step,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""api-pedidos"", ""state"": ""open""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_008,distractor_similar,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""homologacao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_009,missing_argument,,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": null}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_010,distractor_similar,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#releases"", ""text"": ""Nova versao disponivel para teste""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_011,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_012,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""worker-notificacoes"", ""issue_number"": 103, ""assignee"": ""elisa""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_013,multi_step,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""feature/exportar-relatorio""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_014,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_015,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_016,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-catalogo"", ""title"": ""Botao de pagar nao responde"", ""label"": ""urgente""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_017,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_018,missing_argument,,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""api-pedidos""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_019,missing_argument,,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""nova_branch""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_020,missing_argument,,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao"", ""participants"": [""time""], ""date"": ""data_atual"", ""duration_minutes"": 30}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_021,missing_argument,,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 42, ""assignee"": null}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_022,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_023,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_024,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_025,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_026,distractor_similar,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""servico-auth"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_027,multi_step,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_028,missing_argument,,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""configuracao""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_029,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_030,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_031,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""fix/validacao-cpf"", ""base_branch"": ""main"", ""title"": ""Melhorar mensagem de erro do checkout""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_032,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""api-catalogo""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_033,distractor_similar,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 142, ""assignee"": ""fabio""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_034,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pedidos"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_035,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_036,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""pr_number"": 89}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_037,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""webhooks de pagamento""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_038,distractor_similar,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""servico-auth"", ""issue_number"": 27}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_039,missing_argument,,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_040,multi_step,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#dev-geral"", ""text"": ""Reuniao movida para as 15h""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_041,distractor_similar,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""staging""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_042,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""site-institucional"", ""issue_number"": 103}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_043,direct,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""app-mobile"", ""path"": ""src/auth/login.py"", ""content"": ""# Notas da release""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_044,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""ana"", ""carla""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_045,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""site-institucional"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_046,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_047,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_048,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""elisa"", ""carla""], ""date"": ""2026-12-16"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_049,missing_argument,,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos"", ""sql"": ""SELECT * FROM pedidos ORDER BY data DESC""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_050,direct,schedule_meeting,schedule_meeting,"{""tool"": ""schedule_meeting"", ""arguments"": {""title"": ""Revisao da sprint"", ""participants"": [""diego"", ""elisa""], ""date"": ""2026-12-18"", ""duration_minutes"": 60}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_051,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_052,missing_argument,,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""banco"", ""environment"": ""dev""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_053,missing_argument,,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""notas.txt"", ""content"": ""Conteúdo das notas""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_054,distractor_similar,write_file,write_file,"{""tool"": ""write_file"", ""arguments"": {""repo"": ""servico-auth"", ""path"": ""README.md"", ""content"": ""# Notas da release""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_055,direct,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_056,direct,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""src/utils/datas.py""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_057,direct,list_issues,list_issues,"{""tool"": ""list_issues"", ""arguments"": {""repo"": ""app-mobile"", ""state"": ""closed""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_058,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_059,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""pedidos_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status.""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_060,distractor_similar,restart_service,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_061,direct,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""app-mobile"", ""title"": ""Tela de login trava no Safari"", ""label"": ""urgente""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_062,direct,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT status, COUNT(*) FROM pedidos GROUP BY status""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_063,direct,send_message,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""#alertas"", ""text"": ""Nova versao disponivel para teste""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_064,direct,deploy_service,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""api-catalogo"", ""environment"": ""producao"", ""version"": ""v2.1.3""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_065,distractor_similar,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""servico-auth"", ""head_branch"": ""feature/busca-rapida"", ""base_branch"": ""main"", ""title"": ""Adicionar exportacao em CSV""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_066,distractor_similar,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""worker-notificacoes"", ""pr_number"": 12}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_067,direct,create_pull_request,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""head_branch"": ""fix/erro-timeout"", ""base_branch"": ""main"", ""title"": ""Botao de pagar nao responde""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_068,direct,close_issue,close_issue,"{""tool"": ""close_issue"", ""arguments"": {""repo"": ""api-pedidos"", ""issue_number"": 71}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_069,multi_step,query_database,query_database,"{""tool"": ""query_database"", ""arguments"": {""database"": ""auth_db"", ""sql"": ""SELECT COUNT(*) FROM pedidos.""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_070,distractor_similar,create_issue,create_issue,"{""tool"": ""create_issue"", ""arguments"": {""repo"": ""site-institucional"", ""title"": ""Melhorar mensagem de erro do checkout"", ""label"": ""bug""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_071,multi_step,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""pedidos_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_072,missing_argument,,restart_service,"{""tool"": ""restart_service"", ""arguments"": {""service"": ""api-pagamentos""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_073,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""validar_cpf"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_074,multi_step,assign_issue,assign_issue,"{""tool"": ""assign_issue"", ""arguments"": {""repo"": ""portal-cliente"", ""issue_number"": 142, ""assignee"": ""ana""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_075,missing_argument,,send_message,"{""tool"": ""send_message"", ""arguments"": {""channel"": ""time"", ""text"": ""Aviso de deploy.""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_076,multi_step,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""site-institucional"", ""pr_number"": 89}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_077,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""servico-auth"", ""environment"": ""producao"", ""lines"": 200}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_078,multi_step,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-pedidos"", ""branch"": ""feature/login-social"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_079,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_080,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_081,missing_argument,,deploy_service,"{""tool"": ""deploy_service"", ""arguments"": {""service"": ""servico-auth"", ""environment"": null}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_082,missing_argument,,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": null}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_083,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""formatar_data"", ""repo"": ""servico-auth""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_084,direct,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""api-pagamentos"", ""module"": ""catalogo""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_085,distractor_similar,read_file,read_file,"{""tool"": ""read_file"", ""arguments"": {""repo"": ""api-catalogo"", ""path"": ""docs/api.md""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_086,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_087,direct,run_migration,run_migration,"{""tool"": ""run_migration"", ""arguments"": {""database"": ""catalogo_db"", ""environment"": ""producao""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_088,direct,create_branch,create_branch,"{""tool"": ""create_branch"", ""arguments"": {""repo"": ""api-catalogo"", ""branch"": ""feature/busca-rapida"", ""from_branch"": ""main""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_089,distractor_similar,run_tests,run_tests,"{""tool"": ""run_tests"", ""arguments"": {""repo"": ""site-institucional"", ""module"": ""autenticacao""}}",True,True,False,False,0.5,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_090,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_091,distractor_similar,search_code,search_code,"{""tool"": ""search_code"", ""arguments"": {""query"": ""gerar_token"", ""repo"": ""api-pagamentos""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_092,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_093,distractor_similar,delete_branch,delete_branch,"{""tool"": ""delete_branch"", ""arguments"": {""repo"": ""portal-cliente"", ""branch"": ""refactor/cache-redis""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_094,no_tool,,,"{""tool"": null, ""arguments"": {}}",True,True,False,True,1.0,True
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_095,missing_argument,,create_pull_request,"{""tool"": ""create_pull_request"", ""arguments"": {""repo"": ""portal-cliente""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_096,no_tool,,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""nome criativo para aplicativo de receitas""}}",True,False,False,False,0.0,False
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_097,direct,merge_pull_request,merge_pull_request,"{""tool"": ""merge_pull_request"", ""arguments"": {""repo"": ""api-catalogo"", ""pr_number"": 103}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_098,distractor_similar,get_logs,get_logs,"{""tool"": ""get_logs"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""staging"", ""lines"": 50}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_099,distractor_similar,search_docs,search_docs,"{""tool"": ""search_docs"", ""arguments"": {""query"": ""limite de requisicoes da API""}}",True,True,False,True,1.0,
+google/gemma-4-E2B-it,Gemma 4 E2B,current,few_shot,tc_100,direct,rollback_deploy,rollback_deploy,"{""tool"": ""rollback_deploy"", ""arguments"": {""service"": ""api-pagamentos"", ""environment"": ""homologacao""}}",True,True,False,True,1.0,

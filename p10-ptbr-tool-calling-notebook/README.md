@@ -47,20 +47,20 @@ alucinada (fora do catálogo), acurácia de abstenção e taxa de chamada falsa
 
 ## Resultados
 
-Rodada v1 no Kaggle (Tesla T4, 2026-12-11): **parcial**. O Qwen rodou os dois estilos; o Gemma 2 2B falhou ao baixar do Hugging Face com `401` (repo gated, sem token no kernel) e o kernel terminou em ERROR. Outputs parciais em `outputs/` (`summary.json`, `results.csv`, grafico e log).
+Rodada v1 no Kaggle (Tesla T4, 2026-12-11) foi parcial: o Gemma 2 2B falhou ao baixar do Hugging Face com `401` (repo gated, sem token no kernel). A **v2 concluiu os dois modelos** carregando o Gemma via Kaggle Models (como no P7). Outputs em `outputs/` (`summary.json`, `results.csv`, gráficos e log).
 
 | Modelo | Estilo | Seleção | Args exatos | Field score | JSON válido | Ferramenta alucinada | Abstenção |
 |---|---|---:|---:|---:|---:|---:|---:|
 | Qwen 2.5 1.5B | schema_system | 0,7200 | 0,5900 | 0,6467 | 0,9600 | 0,0200 | 0,2258 |
 | Qwen 2.5 1.5B | few_shot | 0,7600 | 0,6400 | 0,6917 | 0,9900 | 0,0300 | 0,3235 |
-| Gemma 2 2B | schema_system | — | — | — | — | — | — |
-| Gemma 2 2B | few_shot | — | — | — | — | — | — |
+| Gemma 2 2B | schema_system | 0,7700 | 0,6400 | 0,6950 | 1,0000 | 0,0000 | 0,3429 |
+| Gemma 2 2B | few_shot | 0,7800 | 0,7000 | 0,7400 | 0,9900 | 0,0100 | 0,4118 |
 
-Chamada falsa nos 35 casos de abstenção esperada: 0,7742 (schema_system) e 0,6765 (few_shot). Latência média 1,41-1,53 s/caso, pico de VRAM ~3,25 GB.
+Chamada falsa nos 35 casos de abstenção esperada — Qwen: 0,7742 (schema_system) e 0,6765 (few_shot); Gemma: 0,6571 e 0,5882. Latência média: Qwen 1,38–1,48 s/caso (~3,25 GB de VRAM), Gemma 1,90–1,94 s/caso (~5,45 GB).
 
-**Leitura parcial (só Qwen):** selecionar a ferramenta ele sabe razoavelmente (0,72-0,76, few-shot ajuda), mas **não sabe quando não chamar**: em dois terços a três quartos dos casos em que devia se abster, ele chama alguma ferramenta mesmo assim. É o mesmo padrão de excesso de confiança visto no P6/P7 — o modelo pequeno prefere agir a admitir que falta ferramenta ou argumento.
+**Leitura:** selecionar a ferramenta os dois sabem razoavelmente (Gemma 0,77–0,78, Qwen 0,72–0,76; few-shot ajuda os dois), mas **nenhum sabe quando não chamar**: mesmo o Gemma, melhor em abstenção, chama em 59–66% dos casos em que devia se abster; o Qwen, em 68–77%. É o mesmo padrão de excesso de confiança visto no P6/P7 — o modelo pequeno prefere agir a admitir que falta ferramenta ou argumento.
 
-**Correção para a v2:** o Gemma 2 carregou no P7 porque lá ele vinha do Kaggle Models (`model_sources: google/gemma-2/transformers/gemma-2-2b-it/2` + `kagglehub.model_download`), não do Hugging Face gated. A v2 do P10 usa o mesmo caminho, sem token pessoal, e foi submetida em 2026-12-11 (na fila atrás do P11). A tabela acima será completada quando a v2 terminar; o P11 roda o mesmo protocolo com 4 modelos (legados vs geração atual).
+**Correção da v2:** o Gemma 2 carregou no P7 porque lá ele vinha do Kaggle Models (`model_sources: google/gemma-2/transformers/gemma-2-2b-it/2` + `kagglehub.model_download`), não do Hugging Face gated. A v2 do P10 usou o mesmo caminho, sem token pessoal, e concluiu em 2026-12-11. O P11 roda o mesmo protocolo com a geração atual (Qwen3.5-2B, Gemma 4 E2B).
 
 ## Limitações honestas
 

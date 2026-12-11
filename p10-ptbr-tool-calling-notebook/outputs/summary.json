@@ -10,7 +10,7 @@
     "hallucinated_tool_rate": 0.02,
     "abstention_accuracy": 0.2258,
     "false_call_rate": 0.7742,
-    "avg_latency_s": 1.407,
+    "avg_latency_s": 1.375,
     "peak_vram_gb": 3.23,
     "status": "OK"
   },
@@ -25,8 +25,38 @@
     "hallucinated_tool_rate": 0.03,
     "abstention_accuracy": 0.3235,
     "false_call_rate": 0.6765,
-    "avg_latency_s": 1.532,
+    "avg_latency_s": 1.479,
     "peak_vram_gb": 3.26,
+    "status": "OK"
+  },
+  {
+    "model": "google/gemma-2-2b-it",
+    "style": "schema_system",
+    "n_cases": 100,
+    "tool_selection_accuracy": 0.77,
+    "arg_exact_match": 0.64,
+    "arg_field_score": 0.695,
+    "json_valid_rate": 1.0,
+    "hallucinated_tool_rate": 0.0,
+    "abstention_accuracy": 0.3429,
+    "false_call_rate": 0.6571,
+    "avg_latency_s": 1.896,
+    "peak_vram_gb": 5.43,
+    "status": "OK"
+  },
+  {
+    "model": "google/gemma-2-2b-it",
+    "style": "few_shot",
+    "n_cases": 100,
+    "tool_selection_accuracy": 0.78,
+    "arg_exact_match": 0.7,
+    "arg_field_score": 0.74,
+    "json_valid_rate": 0.99,
+    "hallucinated_tool_rate": 0.01,
+    "abstention_accuracy": 0.4118,
+    "false_call_rate": 0.5882,
+    "avg_latency_s": 1.944,
+    "peak_vram_gb": 5.46,
     "status": "OK"
   }
 ]
