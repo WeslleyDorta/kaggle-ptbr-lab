@@ -1,1 +1,18 @@
-{"code_file":"ptbr_tool_calling_model_refresh.ipynb","competition_sources":[],"dataset_sources":["wdservercentral/ptbr-tool-calling-100"],"enable_gpu":true,"enable_internet":true,"id":"wdservercentral/ptbr-tool-calling-model-refresh","is_private":true,"kernel_sources":[],"kernel_type":"notebook","language":"python","model_sources":[],"title":"ptbr-tool-calling-model-refresh"}
+{
+  "code_file": "ptbr_tool_calling_model_refresh.ipynb",
+  "competition_sources": [],
+  "dataset_sources": [
+    "wdservercentral/ptbr-tool-calling-100"
+  ],
+  "enable_gpu": true,
+  "enable_internet": true,
+  "id": "wdservercentral/ptbr-tool-calling-model-refresh",
+  "is_private": true,
+  "kernel_sources": [],
+  "kernel_type": "notebook",
+  "language": "python",
+  "model_sources": [
+    "google/gemma-2/transformers/gemma-2-2b-it/2"
+  ],
+  "title": "ptbr-tool-calling-model-refresh"
+}
