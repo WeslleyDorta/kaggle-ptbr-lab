@@ -64,7 +64,7 @@ chamada falsa, latência média e pico de VRAM por modelo.
 
 ## Resultados
 
-Execução no Kaggle (Tesla T4, 2026-12-11): **concluída, parcial** — 3 dos 4 modelos rodaram. O Gemma 2 2B legado falhou ao baixar do Hugging Face com `401` (repo gated; este notebook não usa o caminho Kaggle Models que o P10 v2 usou) e ficou registrado como `LOAD_ERROR` no resumo, sem derrubar o kernel. Outputs em `outputs/` (`summary.json`, `results.csv`, gráficos e log).
+Execução no Kaggle (Tesla T4, 2026-12-11): **concluída, completa** — os 4 modelos rodaram. A primeira rodada foi parcial (Gemma 2 2B com `401` gated no Hugging Face); a rerun carregou o Gemma 2 via Kaggle Models, como no P10 v2, e fechou a tabela. Outputs em `outputs/` (`summary.json`, `results.csv`, gráficos e log).
 
 | Modelo | Geração | Estilo | Seleção | Args exatos | Field score | JSON válido | Alucinada | Abstenção | Latência | VRAM |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -77,9 +77,9 @@ Execução no Kaggle (Tesla T4, 2026-12-11): **concluída, parcial** — 3 dos 4
 | Gemma 4 E2B | current | schema_system | 0,8000 | 0,7400 | 0,7700 | 1,0000 | 0,0000 | 0,4286 | 2,35 s | 10,34 GB |
 | Gemma 4 E2B | current | few_shot | 0,8200 | 0,7500 | 0,7850 | 1,0000 | 0,0000 | 0,4857 | 2,31 s | 10,36 GB |
 
-Chamada falsa nos 35 casos de abstenção esperada: Qwen 2.5 e Qwen3.5 empatam em 0,7742 (schema_system) e 0,6765 (few_shot); Gemma 4 E2B faz 0,5714 e 0,5143.
+Chamada falsa nos 35 casos de abstenção esperada: Qwen 2.5 e Qwen3.5 empatam em 0,7742 (schema_system) e 0,6765 (few_shot); Gemma 2 legado faz 0,6571 e 0,5882; Gemma 4 E2B, 0,5714 e 0,5143.
 
-**Leitura:** o achado do P10 transfere para a geração atual. O Gemma 4 E2B é o melhor em todas as métricas e o único com JSON sempre válido e zero ferramenta alucinada, mas ainda chama ferramenta em mais da metade dos casos em que devia se abster. O Qwen3.5-2B não move seleção nem abstenção em relação ao Qwen 2.5 1.5B — melhora só nos argumentos (+0,05/+0,06 de args exatos) e zera a alucinação de ferramenta. Modelo novo melhora a qualidade da chamada; o "saber não chamar" continua sendo o gargalo, e few-shot segue ajudando todo mundo. Custo: o Gemma 4 usa ~10,4 GB de VRAM e ~2,3 s/caso, contra ~3,2 GB e ~1,4 s do Qwen legado.
+**Leitura:** com a tabela completa, o Gemma 2 legado (seleção 0,77–0,78, abstenção 0,34–0,41) fica em segundo, à frente dos dois Qwen — a ordem de abstenção é Gemma 4 > Gemma 2 > Qwens. O achado do P10 transfere para a geração atual. O Gemma 4 E2B é o melhor em todas as métricas e o único com JSON sempre válido e zero ferramenta alucinada, mas ainda chama ferramenta em mais da metade dos casos em que devia se abster. O Qwen3.5-2B não move seleção nem abstenção em relação ao Qwen 2.5 1.5B — melhora só nos argumentos (+0,05/+0,06 de args exatos) e zera a alucinação de ferramenta. Modelo novo melhora a qualidade da chamada; o "saber não chamar" continua sendo o gargalo, e few-shot segue ajudando todo mundo. Custo: o Gemma 4 usa ~10,4 GB de VRAM e ~2,3 s/caso, contra ~3,2 GB e ~1,4 s do Qwen legado.
 
 ## Limitações honestas
 

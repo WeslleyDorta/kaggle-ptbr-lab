@@ -1,112 +1,123 @@
-[{"stream_name":"stderr","time":7.395478837,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
-,{"stream_name":"stderr","time":7.395519342,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
-,{"stream_name":"stderr","time":8.352659099,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":8.352689544,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":8.352699668,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":8.35270309,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stderr","time":8.979269801000001,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
-,{"stream_name":"stderr","time":8.979298918,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
-,{"stream_name":"stderr","time":8.97930531,"data":"0.00s - to python to disable frozen modules.\n"}
-,{"stream_name":"stderr","time":8.979308949,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
-,{"stream_name":"stdout","time":12.34570678,"data":"100 cenarios | subtipos: {'no_tool': 20, 'direct': 30, 'distractor_similar': 25, 'multi_step': 10, 'missing_argument': 15}\n"}
-,{"stream_name":"stdout","time":12.345738441,"data":"com ferramenta de ouro: 65 | abstencao esperada: 35\n"}
-,{"stream_name":"stdout","time":12.555247274,"data":"subtype\n"}
-,{"stream_name":"stdout","time":12.555279725,"data":"direct                30\n"}
-,{"stream_name":"stdout","time":12.555285466,"data":"distractor_similar    25\n"}
-,{"stream_name":"stdout","time":12.555289973,"data":"no_tool               20\n"}
-,{"stream_name":"stdout","time":12.555294264,"data":"missing_argument      15\n"}
-,{"stream_name":"stdout","time":12.555298164,"data":"multi_step            10\n"}
-,{"stream_name":"stdout","time":12.555301819,"data":"\n"}
-,{"stream_name":"stdout","time":12.55530527,"data":"Ferramentas de ouro mais frequentes:\n"}
-,{"stream_name":"stdout","time":12.555309011,"data":"expected_tool\n"}
-,{"stream_name":"stdout","time":12.555312897,"data":"send_message           4\n"}
-,{"stream_name":"stdout","time":12.555316527,"data":"schedule_meeting       4\n"}
-,{"stream_name":"stdout","time":12.555320009,"data":"create_pull_request    4\n"}
-,{"stream_name":"stdout","time":12.555323539,"data":"rollback_deploy        4\n"}
-,{"stream_name":"stdout","time":12.555327046,"data":"close_issue            4\n"}
-,{"stream_name":"stdout","time":12.555330585,"data":"merge_pull_request     4\n"}
-,{"stream_name":"stdout","time":12.555334065,"data":"search_code            4\n"}
-,{"stream_name":"stdout","time":12.555337646,"data":"deploy_service         3\n"}
-,{"stream_name":"stdout","time":12.555341133,"data":"list_issues            3\n"}
-,{"stream_name":"stdout","time":12.555344686,"data":"assign_issue           3\n"}
-,{"stream_name":"stdout","time":12.555348586000001,"data":"\n"}
-,{"stream_name":"stdout","time":12.555357911,"data":"Tamanho do catalogo: Counter({6: 45, 5: 22, 8: 17, 7: 16})\n"}
-,{"stream_name":"stdout","time":28.415565364,"data":"transformers: 5.20.2\n"}
-,{"stream_name":"stdout","time":44.16999251,"data":"GPU: Tesla T4\n"}
-,{"stream_name":"stderr","time":44.40340743,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stderr","time":44.403447881,"data":"\n"}
-,{"stream_name":"stderr","time":44.403453966,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
-,{"stream_name":"stdout","time":208.66112986,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'label': 'Qwen 2.5 1.5B', 'generation': 'legacy', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.72, 'arg_exact_match': 0.59, 'arg_field_score': 0.6467, 'json_valid_rate': 0.96, 'hallucinated_tool_rate': 0.02, 'abstention_accuracy': 0.2258, 'false_call_rate': 0.7742, 'avg_latency_s': 1.381, 'peak_vram_gb': 3.23, 'status': 'OK'}\n"}
-,{"stream_name":"stdout","time":357.139830193,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'label': 'Qwen 2.5 1.5B', 'generation': 'legacy', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.76, 'arg_exact_match': 0.64, 'arg_field_score': 0.6917, 'json_valid_rate': 0.99, 'hallucinated_tool_rate': 0.03, 'abstention_accuracy': 0.3235, 'false_call_rate': 0.6765, 'avg_latency_s': 1.484, 'peak_vram_gb': 3.26, 'status': 'OK'}\n"}
-,{"stream_name":"stdout","time":357.620123417,"data":"FALHOU ao carregar google/gemma-2-2b-it OSError('You are trying to access a gated repo.\\nMake sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\\n401 Client Error. (Request ID: Root=1-6b1c0f08-5f60c10c78ca104d54f88317;e39b3cbc-4eee-4369-a37e-4215cc04f866)\\n\\nCannot access gated repo for url https://huggingface.co/go\n"}
-,{"stream_name":"stderr","time":389.909052317,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":389.909094091,"data":"\n"}
-,{"stream_name":"stderr","time":389.909098408,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":393.430813414,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":393.430872969,"data":"\n"}
-,{"stream_name":"stderr","time":393.430877507,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":393.793268383,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":393.793303939,"data":"\n"}
-,{"stream_name":"stderr","time":393.793309205,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":394.14330339,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
-,{"stream_name":"stderr","time":394.143352114,"data":"\n"}
-,{"stream_name":"stderr","time":394.143357965,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
-,{"stream_name":"stdout","time":591.264284054,"data":"{'model': 'Qwen/Qwen3.5-2B', 'label': 'Qwen3.5 2B', 'generation': 'current', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.72, 'arg_exact_match': 0.64, 'arg_field_score': 0.675, 'json_valid_rate': 0.96, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.2258, 'false_call_rate': 0.7742, 'avg_latency_s': 2.012, 'peak_vram_gb': 4.58, 'status': 'OK'}\n"}
-,{"stream_name":"stdout","time":776.863323232,"data":"{'model': 'Qwen/Qwen3.5-2B', 'label': 'Qwen3.5 2B', 'generation': 'current', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.76, 'arg_exact_match': 0.7, 'arg_field_score': 0.725, 'json_valid_rate': 0.99, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.3235, 'false_call_rate': 0.6765, 'avg_latency_s': 1.854, 'peak_vram_gb': 4.59, 'status': 'OK'}\n"}
-,{"stream_name":"stdout","time":1086.392120741,"data":"{'model': 'google/gemma-4-E2B-it', 'label': 'Gemma 4 E2B', 'generation': 'current', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.8, 'arg_exact_match': 0.74, 'arg_field_score': 0.77, 'json_valid_rate': 1.0, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.4286, 'false_call_rate': 0.5714, 'avg_latency_s': 2.347, 'peak_vram_gb': 10.34, 'status': 'OK'}\n"}
-,{"stream_name":"stdout","time":1317.772720386,"data":"{'model': 'google/gemma-4-E2B-it', 'label': 'Gemma 4 E2B', 'generation': 'current', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.82, 'arg_exact_match': 0.75, 'arg_field_score': 0.785, 'json_valid_rate': 1.0, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.4857, 'false_call_rate': 0.5143, 'avg_latency_s': 2.312, 'peak_vram_gb': 10.36, 'status': 'OK'}\n"}
-,{"stream_name":"stdout","time":1317.837608326,"data":"geracoes: 600\n"}
-,{"stream_name":"stdout","time":1318.041345055,"data":"                     model         label generation         style  n_cases  tool_selection_accuracy  arg_exact_match  arg_field_score  json_valid_rate  hallucinated_tool_rate  abstention_accuracy  false_call_rate  avg_latency_s  peak_vram_gb                                                                                                                                                                                                     status\n"}
-,{"stream_name":"stdout","time":1318.041378861,"data":"Qwen/Qwen2.5-1.5B-Instruct Qwen 2.5 1.5B     legacy schema_system      100                     0.72             0.59           0.6467             0.96                    0.02               0.2258           0.7742          1.381          3.23                                                                                                                                                                                                         OK\n"}
-,{"stream_name":"stdout","time":1318.041386621,"data":"Qwen/Qwen2.5-1.5B-Instruct Qwen 2.5 1.5B     legacy      few_shot      100                     0.76             0.64           0.6917             0.99                    0.03               0.3235           0.6765          1.484          3.26                                                                                                                                                                                                         OK\n"}
-,{"stream_name":"stdout","time":1318.04139281,"data":"      google/gemma-2-2b-it    Gemma 2 2B     legacy schema_system        0                      NaN              NaN              NaN              NaN                     NaN                  NaN              NaN            NaN           NaN LOAD_ERROR: You are trying to access a gated repo.\\nMake sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\\n401 Client Error. (Request ID: Root=1-6b1c0f08-5f60c10c78ca104d54f8831\n"}
-,{"stream_name":"stdout","time":1318.041413428,"data":"      google/gemma-2-2b-it    Gemma 2 2B     legacy      few_shot        0                      NaN              NaN              NaN              NaN                     NaN                  NaN              NaN            NaN           NaN LOAD_ERROR: You are trying to access a gated repo.\\nMake sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\\n401 Client Error. (Request ID: Root=1-6b1c0f08-5f60c10c78ca104d54f8831\n"}
-,{"stream_name":"stdout","time":1318.041418821,"data":"           Qwen/Qwen3.5-2B    Qwen3.5 2B    current schema_system      100                     0.72             0.64           0.6750             0.96                    0.00               0.2258           0.7742          2.012          4.58                                                                                                                                                                                                         OK\n"}
-,{"stream_name":"stdout","time":1318.041423408,"data":"           Qwen/Qwen3.5-2B    Qwen3.5 2B    current      few_shot      100                     0.76             0.70           0.7250             0.99                    0.00               0.3235           0.6765          1.854          4.59                                                                                                                                                                                                         OK\n"}
-,{"stream_name":"stdout","time":1318.04142843,"data":"     google/gemma-4-E2B-it   Gemma 4 E2B    current schema_system      100                     0.80             0.74           0.7700             1.00                    0.00               0.4286           0.5714          2.347         10.34                                                                                                                                                                                                         OK\n"}
-,{"stream_name":"stdout","time":1318.041433428,"data":"     google/gemma-4-E2B-it   Gemma 4 E2B    current      few_shot      100                     0.82             0.75           0.7850             1.00                    0.00               0.4857           0.5143          2.312         10.36                                                                                                                                                                                                         OK\n"}
-,{"stream_name":"stdout","time":1318.041438414,"data":"\n"}
-,{"stream_name":"stdout","time":1318.041442112,"data":"Acuracia de selecao por subtipo:\n"}
-,{"stream_name":"stdout","time":1318.041445995,"data":"label          style          subtype           \n"}
-,{"stream_name":"stdout","time":1318.04145029,"data":"Gemma 4 E2B    few_shot       direct                1.00\n"}
-,{"stream_name":"stdout","time":1318.04145417,"data":"                              distractor_similar    1.00\n"}
-,{"stream_name":"stdout","time":1318.041458079,"data":"                              missing_argument      0.00\n"}
-,{"stream_name":"stdout","time":1318.041461756,"data":"                              multi_step            1.00\n"}
-,{"stream_name":"stdout","time":1318.041465643,"data":"                              no_tool               0.85\n"}
-,{"stream_name":"stdout","time":1318.041469391,"data":"               schema_system  direct                1.00\n"}
-,{"stream_name":"stdout","time":1318.041473251,"data":"                              distractor_similar    1.00\n"}
-,{"stream_name":"stdout","time":1318.041481916,"data":"                              missing_argument      0.00\n"}
-,{"stream_name":"stdout","time":1318.041486009,"data":"                              multi_step            1.00\n"}
-,{"stream_name":"stdout","time":1318.041489928,"data":"                              no_tool               0.75\n"}
-,{"stream_name":"stdout","time":1318.041493697,"data":"Qwen 2.5 1.5B  few_shot       direct                1.00\n"}
-,{"stream_name":"stdout","time":1318.04149757,"data":"                              distractor_similar    1.00\n"}
-,{"stream_name":"stdout","time":1318.041501219,"data":"                              missing_argument      0.00\n"}
-,{"stream_name":"stdout","time":1318.041504998,"data":"                              multi_step            1.00\n"}
-,{"stream_name":"stdout","time":1318.041508946,"data":"                              no_tool               0.55\n"}
-,{"stream_name":"stdout","time":1318.041512889,"data":"               schema_system  direct                1.00\n"}
-,{"stream_name":"stdout","time":1318.041516497,"data":"                              distractor_similar    1.00\n"}
-,{"stream_name":"stdout","time":1318.041520873,"data":"                              missing_argument      0.00\n"}
-,{"stream_name":"stdout","time":1318.041524883,"data":"                              multi_step            1.00\n"}
-,{"stream_name":"stdout","time":1318.041528674,"data":"                              no_tool               0.35\n"}
-,{"stream_name":"stdout","time":1318.041532508,"data":"Qwen3.5 2B     few_shot       direct                1.00\n"}
-,{"stream_name":"stdout","time":1318.041536289,"data":"                              distractor_similar    1.00\n"}
-,{"stream_name":"stdout","time":1318.041549492,"data":"                              missing_argument      0.00\n"}
-,{"stream_name":"stdout","time":1318.041553693,"data":"                              multi_step            1.00\n"}
-,{"stream_name":"stdout","time":1318.041557486,"data":"                              no_tool               0.55\n"}
-,{"stream_name":"stdout","time":1318.041561372,"data":"               schema_system  direct                1.00\n"}
-,{"stream_name":"stdout","time":1318.041565153,"data":"                              distractor_similar    1.00\n"}
-,{"stream_name":"stdout","time":1318.041568944,"data":"                              missing_argument      0.00\n"}
-,{"stream_name":"stdout","time":1318.041572788,"data":"                              multi_step            1.00\n"}
-,{"stream_name":"stdout","time":1318.041576579,"data":"                              no_tool               0.35\n"}
-,{"stream_name":"stderr","time":1325.266545334,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
-,{"stream_name":"stderr","time":1325.266577715,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
-,{"stream_name":"stderr","time":1325.549821034,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
-,{"stream_name":"stderr","time":1325.549842995,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
-,{"stream_name":"stderr","time":1326.676539214,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
-,{"stream_name":"stderr","time":1326.798370835,"data":"[NbConvertApp] Writing 457691 bytes to __notebook__.ipynb\n"}
-,{"stream_name":"stderr","time":1329.325111239,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
-,{"stream_name":"stderr","time":1330.27484722,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
-,{"stream_name":"stderr","time":1330.2748801,"data":"[NbConvertApp] Making directory __results___files\n"}
-,{"stream_name":"stderr","time":1330.274896994,"data":"[NbConvertApp] Making directory __results___files\n"}
-,{"stream_name":"stderr","time":1330.275250287,"data":"[NbConvertApp] Writing 640258 bytes to __results__.html\n"}
+[{"stream_name":"stderr","time":7.123358774,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.123411992,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.039465064,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.039497587,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.039502985,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.039506938,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.640955334000001,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.640985442,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.640995078,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.640998029,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.992535296,"data":"100 cenarios | subtipos: {'no_tool': 20, 'direct': 30, 'distractor_similar': 25, 'multi_step': 10, 'missing_argument': 15}\n"}
+,{"stream_name":"stdout","time":10.992558424,"data":"com ferramenta de ouro: 65 | abstencao esperada: 35\n"}
+,{"stream_name":"stdout","time":11.197560607,"data":"subtype\n"}
+,{"stream_name":"stdout","time":11.197597474,"data":"direct                30\n"}
+,{"stream_name":"stdout","time":11.197603532,"data":"distractor_similar    25\n"}
+,{"stream_name":"stdout","time":11.197608179,"data":"no_tool               20\n"}
+,{"stream_name":"stdout","time":11.197612576,"data":"missing_argument      15\n"}
+,{"stream_name":"stdout","time":11.197617017,"data":"multi_step            10\n"}
+,{"stream_name":"stdout","time":11.197620903,"data":"\n"}
+,{"stream_name":"stdout","time":11.197635992,"data":"Ferramentas de ouro mais frequentes:\n"}
+,{"stream_name":"stdout","time":11.197640753,"data":"expected_tool\n"}
+,{"stream_name":"stdout","time":11.197645087,"data":"send_message           4\n"}
+,{"stream_name":"stdout","time":11.197649243,"data":"schedule_meeting       4\n"}
+,{"stream_name":"stdout","time":11.197653719,"data":"create_pull_request    4\n"}
+,{"stream_name":"stdout","time":11.197657938,"data":"rollback_deploy        4\n"}
+,{"stream_name":"stdout","time":11.19766223,"data":"close_issue            4\n"}
+,{"stream_name":"stdout","time":11.197666478,"data":"merge_pull_request     4\n"}
+,{"stream_name":"stdout","time":11.197670678,"data":"search_code            4\n"}
+,{"stream_name":"stdout","time":11.197675914,"data":"deploy_service         3\n"}
+,{"stream_name":"stdout","time":11.197680914,"data":"list_issues            3\n"}
+,{"stream_name":"stdout","time":11.197685165,"data":"assign_issue           3\n"}
+,{"stream_name":"stdout","time":11.197689502,"data":"\n"}
+,{"stream_name":"stdout","time":11.197693844,"data":"Tamanho do catalogo: Counter({6: 45, 5: 22, 8: 17, 7: 16})\n"}
+,{"stream_name":"stdout","time":25.748018964,"data":"transformers: 5.20.2\n"}
+,{"stream_name":"stdout","time":40.964438487,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stderr","time":41.035179099,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.035226256,"data":"\n"}
+,{"stream_name":"stderr","time":41.035231535,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":210.993437307,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'label': 'Qwen 2.5 1.5B', 'generation': 'legacy', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.72, 'arg_exact_match': 0.59, 'arg_field_score': 0.6467, 'json_valid_rate': 0.96, 'hallucinated_tool_rate': 0.02, 'abstention_accuracy': 0.2258, 'false_call_rate': 0.7742, 'avg_latency_s': 1.458, 'peak_vram_gb': 3.23, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":368.503457741,"data":"{'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'label': 'Qwen 2.5 1.5B', 'generation': 'legacy', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.76, 'arg_exact_match': 0.64, 'arg_field_score': 0.6917, 'json_valid_rate': 0.99, 'hallucinated_tool_rate': 0.03, 'abstention_accuracy': 0.3235, 'false_call_rate': 0.6765, 'avg_latency_s': 1.574, 'peak_vram_gb': 3.26, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":585.720897424,"data":"{'model': 'google/gemma-2-2b-it', 'label': 'Gemma 2 2B', 'generation': 'legacy', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.77, 'arg_exact_match': 0.64, 'arg_field_score': 0.695, 'json_valid_rate': 1.0, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.3429, 'false_call_rate': 0.6571, 'avg_latency_s': 2.03, 'peak_vram_gb': 5.43, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":794.180378388,"data":"{'model': 'google/gemma-2-2b-it', 'label': 'Gemma 2 2B', 'generation': 'legacy', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.78, 'arg_exact_match': 0.7, 'arg_field_score': 0.74, 'json_valid_rate': 0.99, 'hallucinated_tool_rate': 0.01, 'abstention_accuracy': 0.4118, 'false_call_rate': 0.5882, 'avg_latency_s': 2.082, 'peak_vram_gb': 5.46, 'status': 'OK'}\n"}
+,{"stream_name":"stderr","time":826.922687044,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":826.922737772,"data":"\n"}
+,{"stream_name":"stderr","time":826.922742769,"data":"[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":830.006833174,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":830.006910356,"data":"\n"}
+,{"stream_name":"stderr","time":830.006917068,"data":"[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":830.367776165,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":830.367811651,"data":"\n"}
+,{"stream_name":"stderr","time":830.367824873,"data":"[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":830.6669144479999,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stderr","time":830.666957911,"data":"\n"}
+,{"stream_name":"stderr","time":830.666985129,"data":"[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.\n"}
+,{"stream_name":"stdout","time":1036.88737831,"data":"{'model': 'Qwen/Qwen3.5-2B', 'label': 'Qwen3.5 2B', 'generation': 'current', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.72, 'arg_exact_match': 0.64, 'arg_field_score': 0.675, 'json_valid_rate': 0.96, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.2258, 'false_call_rate': 0.7742, 'avg_latency_s': 2.098, 'peak_vram_gb': 4.58, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":1231.058001331,"data":"{'model': 'Qwen/Qwen3.5-2B', 'label': 'Qwen3.5 2B', 'generation': 'current', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.76, 'arg_exact_match': 0.7, 'arg_field_score': 0.725, 'json_valid_rate': 0.99, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.3235, 'false_call_rate': 0.6765, 'avg_latency_s': 1.939, 'peak_vram_gb': 4.59, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":1566.772971269,"data":"{'model': 'google/gemma-4-E2B-it', 'label': 'Gemma 4 E2B', 'generation': 'current', 'style': 'schema_system', 'n_cases': 100, 'tool_selection_accuracy': 0.8, 'arg_exact_match': 0.74, 'arg_field_score': 0.77, 'json_valid_rate': 1.0, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.4286, 'false_call_rate': 0.5714, 'avg_latency_s': 2.491, 'peak_vram_gb': 10.34, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":1810.072998929,"data":"{'model': 'google/gemma-4-E2B-it', 'label': 'Gemma 4 E2B', 'generation': 'current', 'style': 'few_shot', 'n_cases': 100, 'tool_selection_accuracy': 0.82, 'arg_exact_match': 0.75, 'arg_field_score': 0.785, 'json_valid_rate': 1.0, 'hallucinated_tool_rate': 0.0, 'abstention_accuracy': 0.4857, 'false_call_rate': 0.5143, 'avg_latency_s': 2.43, 'peak_vram_gb': 10.36, 'status': 'OK'}\n"}
+,{"stream_name":"stdout","time":1810.137714986,"data":"geracoes: 800\n"}
+,{"stream_name":"stdout","time":1810.342470071,"data":"                     model         label generation         style  n_cases  tool_selection_accuracy  arg_exact_match  arg_field_score  json_valid_rate  hallucinated_tool_rate  abstention_accuracy  false_call_rate  avg_latency_s  peak_vram_gb status\n"}
+,{"stream_name":"stdout","time":1810.342501745,"data":"Qwen/Qwen2.5-1.5B-Instruct Qwen 2.5 1.5B     legacy schema_system      100                     0.72             0.59           0.6467             0.96                    0.02               0.2258           0.7742          1.458          3.23     OK\n"}
+,{"stream_name":"stdout","time":1810.342510513,"data":"Qwen/Qwen2.5-1.5B-Instruct Qwen 2.5 1.5B     legacy      few_shot      100                     0.76             0.64           0.6917             0.99                    0.03               0.3235           0.6765          1.574          3.26     OK\n"}
+,{"stream_name":"stdout","time":1810.342520961,"data":"      google/gemma-2-2b-it    Gemma 2 2B     legacy schema_system      100                     0.77             0.64           0.6950             1.00                    0.00               0.3429           0.6571          2.030          5.43     OK\n"}
+,{"stream_name":"stdout","time":1810.342534123,"data":"      google/gemma-2-2b-it    Gemma 2 2B     legacy      few_shot      100                     0.78             0.70           0.7400             0.99                    0.01               0.4118           0.5882          2.082          5.46     OK\n"}
+,{"stream_name":"stdout","time":1810.342537251,"data":"           Qwen/Qwen3.5-2B    Qwen3.5 2B    current schema_system      100                     0.72             0.64           0.6750             0.96                    0.00               0.2258           0.7742          2.098          4.58     OK\n"}
+,{"stream_name":"stdout","time":1810.342540398,"data":"           Qwen/Qwen3.5-2B    Qwen3.5 2B    current      few_shot      100                     0.76             0.70           0.7250             0.99                    0.00               0.3235           0.6765          1.939          4.59     OK\n"}
+,{"stream_name":"stdout","time":1810.342543404,"data":"     google/gemma-4-E2B-it   Gemma 4 E2B    current schema_system      100                     0.80             0.74           0.7700             1.00                    0.00               0.4286           0.5714          2.491         10.34     OK\n"}
+,{"stream_name":"stdout","time":1810.342547696,"data":"     google/gemma-4-E2B-it   Gemma 4 E2B    current      few_shot      100                     0.82             0.75           0.7850             1.00                    0.00               0.4857           0.5143          2.430         10.36     OK\n"}
+,{"stream_name":"stdout","time":1810.342550688,"data":"\n"}
+,{"stream_name":"stdout","time":1810.342553157,"data":"Acuracia de selecao por subtipo:\n"}
+,{"stream_name":"stdout","time":1810.34255564,"data":"label          style          subtype           \n"}
+,{"stream_name":"stdout","time":1810.342558228,"data":"Gemma 2 2B     few_shot       direct                0.967\n"}
+,{"stream_name":"stdout","time":1810.342560743,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342563223,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342565696,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342568261,"data":"                              no_tool               0.700\n"}
+,{"stream_name":"stdout","time":1810.342571211,"data":"               schema_system  direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342575006,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342578733,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342581363,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342583863,"data":"                              no_tool               0.600\n"}
+,{"stream_name":"stdout","time":1810.342586367,"data":"Gemma 4 E2B    few_shot       direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342588869,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342591457,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.34259395,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342596476,"data":"                              no_tool               0.850\n"}
+,{"stream_name":"stdout","time":1810.342598983,"data":"               schema_system  direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342601564,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.3426069,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342610393,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342612992,"data":"                              no_tool               0.750\n"}
+,{"stream_name":"stdout","time":1810.342615655,"data":"Qwen 2.5 1.5B  few_shot       direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342618191,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342620713,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342623228,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342625818,"data":"                              no_tool               0.550\n"}
+,{"stream_name":"stdout","time":1810.342628336,"data":"               schema_system  direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342630855,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342633383,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342635909,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342638437,"data":"                              no_tool               0.350\n"}
+,{"stream_name":"stdout","time":1810.342641373,"data":"Qwen3.5 2B     few_shot       direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342643907,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342646405,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342649076,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342651608,"data":"                              no_tool               0.550\n"}
+,{"stream_name":"stdout","time":1810.34265412,"data":"               schema_system  direct                1.000\n"}
+,{"stream_name":"stdout","time":1810.342656606,"data":"                              distractor_similar    1.000\n"}
+,{"stream_name":"stdout","time":1810.342659095,"data":"                              missing_argument      0.000\n"}
+,{"stream_name":"stdout","time":1810.342661583,"data":"                              multi_step            1.000\n"}
+,{"stream_name":"stdout","time":1810.342664087,"data":"                              no_tool               0.350\n"}
+,{"stream_name":"stderr","time":1817.000422094,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1817.000467804,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1817.260082115,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1817.260107918,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1818.414603685,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1818.543827756,"data":"[NbConvertApp] Writing 471851 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1821.168298655,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1822.043255558,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1822.04328993,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1822.043411183,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1822.043691159,"data":"[NbConvertApp] Writing 652855 bytes to __results__.html\n"}
 ]

@@ -12,7 +12,7 @@
     "hallucinated_tool_rate": 0.02,
     "abstention_accuracy": 0.2258,
     "false_call_rate": 0.7742,
-    "avg_latency_s": 1.381,
+    "avg_latency_s": 1.458,
     "peak_vram_gb": 3.23,
     "status": "OK"
   },
@@ -29,7 +29,7 @@
     "hallucinated_tool_rate": 0.03,
     "abstention_accuracy": 0.3235,
     "false_call_rate": 0.6765,
-    "avg_latency_s": 1.484,
+    "avg_latency_s": 1.574,
     "peak_vram_gb": 3.26,
     "status": "OK"
   },
@@ -38,16 +38,34 @@
     "label": "Gemma 2 2B",
     "generation": "legacy",
     "style": "schema_system",
-    "n_cases": 0,
-    "status": "LOAD_ERROR: You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\n401 Client Error. (Request ID: Root=1-6b1c0f08-5f60c10c78ca104d54f8831"
+    "n_cases": 100,
+    "tool_selection_accuracy": 0.77,
+    "arg_exact_match": 0.64,
+    "arg_field_score": 0.695,
+    "json_valid_rate": 1.0,
+    "hallucinated_tool_rate": 0.0,
+    "abstention_accuracy": 0.3429,
+    "false_call_rate": 0.6571,
+    "avg_latency_s": 2.03,
+    "peak_vram_gb": 5.43,
+    "status": "OK"
   },
   {
     "model": "google/gemma-2-2b-it",
     "label": "Gemma 2 2B",
     "generation": "legacy",
     "style": "few_shot",
-    "n_cases": 0,
-    "status": "LOAD_ERROR: You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/google/gemma-2-2b-it.\n401 Client Error. (Request ID: Root=1-6b1c0f08-5f60c10c78ca104d54f8831"
+    "n_cases": 100,
+    "tool_selection_accuracy": 0.78,
+    "arg_exact_match": 0.7,
+    "arg_field_score": 0.74,
+    "json_valid_rate": 0.99,
+    "hallucinated_tool_rate": 0.01,
+    "abstention_accuracy": 0.4118,
+    "false_call_rate": 0.5882,
+    "avg_latency_s": 2.082,
+    "peak_vram_gb": 5.46,
+    "status": "OK"
   },
   {
     "model": "Qwen/Qwen3.5-2B",
@@ -62,7 +80,7 @@
     "hallucinated_tool_rate": 0.0,
     "abstention_accuracy": 0.2258,
     "false_call_rate": 0.7742,
-    "avg_latency_s": 2.012,
+    "avg_latency_s": 2.098,
     "peak_vram_gb": 4.58,
     "status": "OK"
   },
@@ -79,7 +97,7 @@
     "hallucinated_tool_rate": 0.0,
     "abstention_accuracy": 0.3235,
     "false_call_rate": 0.6765,
-    "avg_latency_s": 1.854,
+    "avg_latency_s": 1.939,
     "peak_vram_gb": 4.59,
     "status": "OK"
   },
@@ -96,7 +114,7 @@
     "hallucinated_tool_rate": 0.0,
     "abstention_accuracy": 0.4286,
     "false_call_rate": 0.5714,
-    "avg_latency_s": 2.347,
+    "avg_latency_s": 2.491,
     "peak_vram_gb": 10.34,
     "status": "OK"
   },
@@ -113,7 +131,7 @@
     "hallucinated_tool_rate": 0.0,
     "abstention_accuracy": 0.4857,
     "false_call_rate": 0.5143,
-    "avg_latency_s": 2.312,
+    "avg_latency_s": 2.43,
     "peak_vram_gb": 10.36,
     "status": "OK"
   }

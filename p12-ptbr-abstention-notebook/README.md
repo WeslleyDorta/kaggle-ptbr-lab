@@ -8,7 +8,7 @@ Contexto: no P9 o gerador se absteve demais (40–43% nas respondíveis); no P10
 
 - **Base:** Qwen/Qwen3.5-2B (Apache-2.0, sem gate, verificado no P11). Fallback automático para Qwen/Qwen2.5-1.5B-Instruct se a stack de treino quebrar no multimodal — o `summary.json` registra qual base rodou.
 - **Treino:** 3.000 cenários sintéticos PT-BR, 55% chamada correta (direct 900, distractor_similar 450, multi_step 300) / 45% abstenção (no_tool 600, missing_argument 450, ambiguous 300). Mesmo estilo de catálogo do P10 (4–6 ferramentas), disjuntos dos 100 cenários de teste do P10 (overlap conferido = 0 no builder). Zero PII.
-- **QLoRA:** 4-bit NF4, r=8, alpha=16, 2 épocas, batch efetivo 16, seq ≤ 512 (exemplos cuja resposta truncaria são descartados e contados), checkpoints por época.
+- **QLoRA:** 4-bit NF4, r=8, alpha=16, 2 épocas, batch efetivo 16, seq ≤ 1024 (a 512 só 821/3.000 cabiam e a rodada abortou no assert; exemplos cuja resposta truncaria são descartados e contados), checkpoints por época.
 - **Avaliação:** base vs ajustado nos 100 cenários do P10, dois estilos de prompt (schema_system, few_shot), métricas do P10: seleção, args exatos/field score, JSON válido, ferramenta alucinada, abstenção correta, chamada falsa, latência, VRAM.
 - **Estimativa honesta de runtime:** ~1–1,5h de T4 (400 gerações de avaliação + ~375 passos de treino + cargas). Cabe antes da renovação da cota às 21h BRT de 2026-12-11 se começar logo.
 
