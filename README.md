@@ -66,6 +66,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P6 (Baseline) | Baseline pareado de expressões temporais ambíguas no dataset P6 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-ambiguous-temporal-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-ambiguous-temporal-baseline) |
 | P7 (Dataset) | 20 cenários multi-sessão PT-BR de revisão de fato (piloto, Hindsight como referência) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-agent-memory-20](https://www.kaggle.com/datasets/wdservercentral/ptbr-agent-memory-20) |
 | P7 (Baseline) | Baseline de memória de agente no dataset P7 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Concluído (privado) | [ptbr-agent-memory-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-agent-memory-baseline) |
+| P7 completo (Dataset) | 200 cenários multi-sessão PT-BR de revisão de fato (versão completa, inclui o piloto) | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-agent-memory-200](https://www.kaggle.com/datasets/wdservercentral/ptbr-agent-memory-200) |
+| P7 completo (Baseline) | Memória de agente em 200 cenários, dense_rag com bge-m3 (Tesla T4) | `Qwen2.5-1.5B-Instruct`, `Gemma 2 2B IT` | Na fila (privado) | [ptbr-agent-memory-full](https://www.kaggle.com/code/wdservercentral/ptbr-agent-memory-full) |
 | P8 (Dataset) | 3.000 exemplos sintéticos PT-BR de resolução temporal + 200 held-out (treino QLoRA) | CSV, JSONL + gerador | Privado | [ptbr-temporal-qlora-3000](https://www.kaggle.com/datasets/wdservercentral/ptbr-temporal-qlora-3000) |
 | P8 (QLoRA) | QLoRA 4-bit r=8 do Qwen 2.5 1.5B para resolver datas PT-BR (Tesla T4) | Qwen2.5-1.5B-Instruct + adapter LoRA | Rodando (privado) | [ptbr-temporal-qlora-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-qlora-baseline) |
 | P9 (Dataset) | 30 runbooks de infra PT-BR + 120 perguntas, metade sem resposta no corpus | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-infra-rag-abstention](https://www.kaggle.com/datasets/wdservercentral/ptbr-infra-rag-abstention) |
@@ -197,6 +199,8 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p6-ptbr-ambiguous-notebook/ # Notebook baseline P6 (privado + outputs)
 ├── p7-ptbr-agent-memory-dataset/  # Dataset piloto P7 (20 cenários multi-sessão + validador)
 ├── p7-ptbr-agent-memory-notebook/ # Notebook baseline P7 (privado + outputs)
+├── p7-ptbr-agent-memory-full-dataset/  # Dataset completo P7 (200 cenários + validador)
+├── p7-ptbr-agent-memory-full-notebook/ # Notebook P7 completo (privado, dense_rag bge-m3)
 ├── p8-ptbr-temporal-qlora-dataset/  # Dataset P8 (3.000 treino + 200 held-out + gerador)
 ├── p8-ptbr-temporal-qlora-notebook/ # Notebook QLoRA P8 (privado)
 ├── p9-ptbr-infra-rag-dataset/  # Corpus P9 (30 runbooks + 120 perguntas + validador)
