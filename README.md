@@ -20,6 +20,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P7 — Memória de agente (piloto, 20 cenários):** no Qwen, estado consolidado gabarita o fato atual (1,00) e a lista add-only responde o fato velho em 30% dos casos; no Gemma, quem gabarita é o grafo temporal (1,00) e o contexto completo desaba (0,55).
 - **P8 — QLoRA para resolver datas (rodando):** fine-tuning QLoRA 4-bit do Qwen 2.5 1.5B em 3.000 exemplos sintéticos PT-BR para ensinar a resolução ISO que faltou no P6; avaliação base vs ajustado em held-out + teste externo do P6. Resultados ainda não medidos.
 - **P9 — RAG de infra com abstenção (rodando):** 30 runbooks PT-BR e 120 perguntas, metade sem resposta no corpus; BM25 vs bge-m3 vs híbrido+reranker com o Qwen 2.5 1.5B respondendo com citação ou se abstendo. Resultados ainda não medidos.
+- **P10 — Tool calling em PT-BR para desenvolvimento (pronto para subir):** 100 cenários em que um desenvolvedor pede uma ação em português e o modelo recebe um catálogo de 5–8 ferramentas com schemas JSON; 35 casos esperam abstenção (sem ferramenta que sirva ou faltando argumento obrigatório). Gemma 2 2B vs Qwen 2.5 1.5B, prompt schema vs few-shot. Aguardando slot de GPU no Kaggle; resultados ainda não medidos.
 
 ---
 
@@ -69,6 +70,8 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P8 (QLoRA) | QLoRA 4-bit r=8 do Qwen 2.5 1.5B para resolver datas PT-BR (Tesla T4) | Qwen2.5-1.5B-Instruct + adapter LoRA | Rodando (privado) | [ptbr-temporal-qlora-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-temporal-qlora-baseline) |
 | P9 (Dataset) | 30 runbooks de infra PT-BR + 120 perguntas, metade sem resposta no corpus | CSV, JSONL + script validador | Publicado (CC0-1.0) | [ptbr-infra-rag-abstention](https://www.kaggle.com/datasets/wdservercentral/ptbr-infra-rag-abstention) |
 | P9 (Baseline) | RAG com abstenção: BM25 vs bge-m3 vs híbrido+reranker (Tesla T4) | Qwen2.5-1.5B-Instruct, bge-m3, bge-reranker-base | Rodando (privado) | [ptbr-infra-rag-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-infra-rag-baseline) |
+| P10 (Dataset) | 100 cenários PT-BR de tool calling para dev, 35 de abstenção esperada | CSV, JSONL + script validador | Criado (CC0-1.0) | [ptbr-tool-calling-100](https://www.kaggle.com/datasets/wdservercentral/ptbr-tool-calling-100) |
+| P10 (Baseline) | Tool calling: seleção, argumentos e abstenção, schema vs few-shot (Tesla T4) | Qwen2.5-1.5B-Instruct, Gemma 2 2B IT | Pronto para subir (slots de GPU ocupados) | [ptbr-tool-calling-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-tool-calling-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -198,6 +201,8 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p8-ptbr-temporal-qlora-notebook/ # Notebook QLoRA P8 (privado)
 ├── p9-ptbr-infra-rag-dataset/  # Corpus P9 (30 runbooks + 120 perguntas + validador)
 ├── p9-ptbr-infra-rag-notebook/ # Notebook baseline P9 (privado)
+├── p10-ptbr-tool-calling-dataset/  # Dataset P10 (100 cenários de tool calling + validador)
+├── p10-ptbr-tool-calling-notebook/ # Notebook baseline P10 (privado, aguardando slot de GPU)
 ├── LICENSE
 └── README.md
 ```
