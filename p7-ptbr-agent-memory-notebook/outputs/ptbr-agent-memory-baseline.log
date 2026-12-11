@@ -1,0 +1,184 @@
+[{"stream_name":"stderr","time":7.739218946,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.739279108,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.739284695,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.739287304,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.345962347,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.345989943,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.34599452,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.345998172,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":36.900387765,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":36.900424691,"data":"ENVIRONMENT\n"}
+,{"stream_name":"stdout","time":36.900429321,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":36.900439594,"data":"torch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":36.900442349,"data":"cuda available: True\n"}
+,{"stream_name":"stdout","time":36.900444727,"data":"gpu: Tesla T4\n"}
+,{"stream_name":"stdout","time":36.900447045,"data":"gpu vram: 15.6 GB\n"}
+,{"stream_name":"stdout","time":36.993588549,"data":"Loaded 20 pilot scenarios from /kaggle/input/datasets/wdservercentral/ptbr-agent-memory-20/ptbr_agent_memory_20.csv\n"}
+,{"stream_name":"stdout","time":37.179714396,"data":"Distribuição por domain:\n"}
+,{"stream_name":"stdout","time":37.179741318,"data":"domain\n"}
+,{"stream_name":"stdout","time":37.179747144,"data":"agenda                4\n"}
+,{"stream_name":"stdout","time":37.179751531,"data":"financas_ficticias    4\n"}
+,{"stream_name":"stdout","time":37.179755546,"data":"compras               4\n"}
+,{"stream_name":"stdout","time":37.179759165,"data":"suporte_tecnico       4\n"}
+,{"stream_name":"stdout","time":37.179762687,"data":"logistica             4\n"}
+,{"stream_name":"stdout","time":37.179766234,"data":"\n"}
+,{"stream_name":"stdout","time":37.179769633,"data":"Distribuição por difficulty:\n"}
+,{"stream_name":"stdout","time":37.179773339,"data":"difficulty\n"}
+,{"stream_name":"stdout","time":37.179776833,"data":"medium    10\n"}
+,{"stream_name":"stdout","time":37.179782099,"data":"easy       5\n"}
+,{"stream_name":"stdout","time":37.179789957,"data":"hard       5\n"}
+,{"stream_name":"stdout","time":37.179792575,"data":"\n"}
+,{"stream_name":"stdout","time":37.179794854,"data":"Distribuição por phenomenon:\n"}
+,{"stream_name":"stdout","time":37.179797363,"data":"phenomenon\n"}
+,{"stream_name":"stdout","time":37.179799687,"data":"address_change        4\n"}
+,{"stream_name":"stdout","time":37.179802055,"data":"job_change            4\n"}
+,{"stream_name":"stdout","time":37.179804634999996,"data":"date_change           4\n"}
+,{"stream_name":"stdout","time":37.179807045,"data":"value_change          4\n"}
+,{"stream_name":"stdout","time":37.179809452,"data":"responsible_change    4\n"}
+,{"stream_name":"stdout","time":37.874754787,"data":"Helper self-checks passed.\n"}
+,{"stream_name":"stdout","time":37.874782853,"data":"P7 helper self-checks passed.\n"}
+,{"stream_name":"stdout","time":38.074934847,"data":"\n"}
+,{"stream_name":"stdout","time":38.074976854,"data":"[1/2] Running Qwen/Qwen2.5-1.5B-Instruct...\n"}
+,{"stream_name":"stdout","time":38.074982888,"data":"  -- approach: long_context --\n"}
+,{"stream_name":"stderr","time":38.169545786,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":38.169563345,"data":"\n"}
+,{"stream_name":"stderr","time":38.169567272,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":39.593592238,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":39.593619312,"data":"\n"}
+,{"stream_name":"stderr","time":39.593624139,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":97.262487546,"data":"[Qwen/Qwen2.5-1.5B-Instruct | long_context] 20/20 | avg_field_score=0.475 | last_dt=1.32s\n"}
+,{"stream_name":"stdout","time":97.462546875,"data":"  -- approach: dense_rag --\n"}
+,{"stream_name":"stdout","time":127.243978086,"data":"[Qwen/Qwen2.5-1.5B-Instruct | dense_rag] 20/20 | avg_field_score=0.450 | last_dt=0.80s\n"}
+,{"stream_name":"stdout","time":127.451177128,"data":"  -- approach: state_first_oracle --\n"}
+,{"stream_name":"stdout","time":156.816308081,"data":"[Qwen/Qwen2.5-1.5B-Instruct | state_first_oracle] 20/20 | avg_field_score=0.950 | last_dt=1.21s\n"}
+,{"stream_name":"stdout","time":157.019480351,"data":"  -- approach: mem0_style --\n"}
+,{"stream_name":"stdout","time":185.795333785,"data":"[Qwen/Qwen2.5-1.5B-Instruct | mem0_style] 20/20 | avg_field_score=0.775 | last_dt=1.21s\n"}
+,{"stream_name":"stdout","time":185.999005558,"data":"  -- approach: temporal_graph_oracle --\n"}
+,{"stream_name":"stdout","time":214.078024705,"data":"[Qwen/Qwen2.5-1.5B-Instruct | temporal_graph_oracle] 20/20 | avg_field_score=0.800 | last_dt=1.23s\n"}
+,{"stream_name":"stdout","time":214.290122644,"data":"Saved incremental artifacts to /kaggle/working/summary.json and /kaggle/working/results.csv\n"}
+,{"stream_name":"stdout","time":214.290148616,"data":"\n"}
+,{"stream_name":"stdout","time":214.290154455,"data":"[2/2] Running google/gemma-2-2b-it...\n"}
+,{"stream_name":"stdout","time":215.753231817,"data":"  -- approach: long_context --\n"}
+,{"stream_name":"stdout","time":256.868288174,"data":"[google/gemma-2-2b-it | long_context] 20/20 | avg_field_score=0.275 | last_dt=1.59s\n"}
+,{"stream_name":"stdout","time":257.312550059,"data":"  -- approach: dense_rag --\n"}
+,{"stream_name":"stdout","time":299.14022379,"data":"[google/gemma-2-2b-it | dense_rag] 20/20 | avg_field_score=0.425 | last_dt=1.66s\n"}
+,{"stream_name":"stdout","time":299.548843356,"data":"  -- approach: state_first_oracle --\n"}
+,{"stream_name":"stdout","time":335.100968992,"data":"[google/gemma-2-2b-it | state_first_oracle] 20/20 | avg_field_score=0.775 | last_dt=1.45s\n"}
+,{"stream_name":"stdout","time":335.496514541,"data":"  -- approach: mem0_style --\n"}
+,{"stream_name":"stdout","time":371.886932791,"data":"[google/gemma-2-2b-it | mem0_style] 20/20 | avg_field_score=0.550 | last_dt=1.61s\n"}
+,{"stream_name":"stdout","time":372.30490758,"data":"  -- approach: temporal_graph_oracle --\n"}
+,{"stream_name":"stdout","time":410.692767543,"data":"[google/gemma-2-2b-it | temporal_graph_oracle] 20/20 | avg_field_score=0.675 | last_dt=1.58s\n"}
+,{"stream_name":"stdout","time":410.69727866,"data":"Saved incremental artifacts to /kaggle/working/summary.json and /kaggle/working/results.csv\n"}
+,{"stream_name":"stdout","time":410.903237479,"data":"=== RESUMO GERAL (20 cenários x 5 abordagens por modelo) ===\n"}
+,{"stream_name":"stdout","time":410.903276102,"data":"                     model params   device  n_cases  json_valid_rate  avg_field_score  exact_key_match  avg_latency_s  peak_vram_gb status              approach  current_state_accuracy  superseded_rate  other_rate\n"}
+,{"stream_name":"stdout","time":410.903283179,"data":"Qwen/Qwen2.5-1.5B-Instruct   1.5B Tesla T4       20              1.0            0.475             1.00          1.650          2.00     OK          long_context                    0.95             0.05        0.00\n"}
+,{"stream_name":"stdout","time":410.903288757,"data":"Qwen/Qwen2.5-1.5B-Instruct   1.5B Tesla T4       20              1.0            0.450             1.00          1.369          2.00     OK             dense_rag                    0.90             0.10        0.00\n"}
+,{"stream_name":"stdout","time":410.903293659,"data":"Qwen/Qwen2.5-1.5B-Instruct   1.5B Tesla T4       20              1.0            0.950             1.00          1.349          1.99     OK    state_first_oracle                    1.00             0.00        0.00\n"}
+,{"stream_name":"stdout","time":410.903299169,"data":"Qwen/Qwen2.5-1.5B-Instruct   1.5B Tesla T4       20              1.0            0.775             1.00          1.324          1.99     OK            mem0_style                    0.65             0.30        0.05\n"}
+,{"stream_name":"stdout","time":410.903304396,"data":"Qwen/Qwen2.5-1.5B-Instruct   1.5B Tesla T4       20              1.0            0.800             1.00          1.288          1.99     OK temporal_graph_oracle                    0.85             0.00        0.15\n"}
+,{"stream_name":"stdout","time":410.903309336,"data":"      google/gemma-2-2b-it     2B Tesla T4       20              1.0            0.275             0.55          1.489          3.88     OK          long_context                    0.55             0.00        0.00\n"}
+,{"stream_name":"stdout","time":410.903313749,"data":"      google/gemma-2-2b-it     2B Tesla T4       20              1.0            0.425             0.95          1.894          3.87     OK             dense_rag                    0.85             0.05        0.05\n"}
+,{"stream_name":"stdout","time":410.90331793,"data":"      google/gemma-2-2b-it     2B Tesla T4       20              1.0            0.775             0.90          1.583          3.86     OK    state_first_oracle                    0.75             0.00        0.15\n"}
+,{"stream_name":"stdout","time":410.903323956,"data":"      google/gemma-2-2b-it     2B Tesla T4       20              1.0            0.550             0.80          1.628          3.87     OK            mem0_style                    0.80             0.00        0.00\n"}
+,{"stream_name":"stdout","time":410.903328519,"data":"      google/gemma-2-2b-it     2B Tesla T4       20              1.0            0.675             1.00          1.735          3.87     OK temporal_graph_oracle                    1.00             0.00        0.00\n"}
+,{"stream_name":"stdout","time":410.903332382,"data":"\n"}
+,{"stream_name":"stdout","time":410.903335811,"data":"=== BREAKDOWN POR ABORDAGEM (métrica principal: current_state_accuracy) ===\n"}
+,{"stream_name":"stdout","time":410.903339707,"data":"             approach                      model  current_state_accuracy  superseded_rate  other_rate  avg_field_score  exact_key_match  json_valid_rate  avg_latency_s\n"}
+,{"stream_name":"stdout","time":410.903343756,"data":"            dense_rag Qwen/Qwen2.5-1.5B-Instruct                    0.90             0.10        0.00            0.450             1.00              1.0         1.3690\n"}
+,{"stream_name":"stdout","time":410.903347661,"data":"            dense_rag       google/gemma-2-2b-it                    0.85             0.05        0.05            0.425             0.95              1.0         1.8941\n"}
+,{"stream_name":"stdout","time":410.903364732,"data":"         long_context Qwen/Qwen2.5-1.5B-Instruct                    0.95             0.05        0.00            0.475             1.00              1.0         1.6496\n"}
+,{"stream_name":"stdout","time":410.903368889,"data":"         long_context       google/gemma-2-2b-it                    0.55             0.00        0.00            0.275             0.55              1.0         1.4894\n"}
+,{"stream_name":"stdout","time":410.90337282,"data":"           mem0_style Qwen/Qwen2.5-1.5B-Instruct                    0.65             0.30        0.05            0.775             1.00              1.0         1.3240\n"}
+,{"stream_name":"stdout","time":410.903376961,"data":"           mem0_style       google/gemma-2-2b-it                    0.80             0.00        0.00            0.550             0.80              1.0         1.6284\n"}
+,{"stream_name":"stdout","time":410.903380851,"data":"   state_first_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00        0.00            0.950             1.00              1.0         1.3494\n"}
+,{"stream_name":"stdout","time":410.903384671,"data":"   state_first_oracle       google/gemma-2-2b-it                    0.75             0.00        0.15            0.775             0.90              1.0         1.5828\n"}
+,{"stream_name":"stdout","time":410.903389175,"data":"temporal_graph_oracle Qwen/Qwen2.5-1.5B-Instruct                    0.85             0.00        0.15            0.800             1.00              1.0         1.2880\n"}
+,{"stream_name":"stdout","time":410.9033931,"data":"temporal_graph_oracle       google/gemma-2-2b-it                    1.00             0.00        0.00            0.675             1.00              1.0         1.7354\n"}
+,{"stream_name":"stdout","time":410.90339712,"data":"\n"}
+,{"stream_name":"stdout","time":410.903400522,"data":"=== BREAKDOWN POR TIPO DE REVISÃO E ABORDAGEM ===\n"}
+,{"stream_name":"stdout","time":410.903404098,"data":"        phenomenon              approach                      model  current_state_accuracy  superseded_rate  avg_field_score  json_valid_rate  avg_latency_s\n"}
+,{"stream_name":"stdout","time":410.903408254,"data":"    address_change             dense_rag Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.6465\n"}
+,{"stream_name":"stdout","time":410.903411918,"data":"    address_change             dense_rag       google/gemma-2-2b-it                    0.75             0.00            0.375              1.0         1.8238\n"}
+,{"stream_name":"stdout","time":410.903415639,"data":"    address_change          long_context Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.9888\n"}
+,{"stream_name":"stdout","time":410.903419768,"data":"    address_change          long_context       google/gemma-2-2b-it                    0.25             0.00            0.125              1.0         1.4402\n"}
+,{"stream_name":"stdout","time":410.903423984,"data":"    address_change            mem0_style Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.25            0.875              1.0         1.4518\n"}
+,{"stream_name":"stdout","time":410.903428201,"data":"    address_change            mem0_style       google/gemma-2-2b-it                    0.25             0.00            0.250              1.0         1.6185\n"}
+,{"stream_name":"stdout","time":410.903432306,"data":"    address_change    state_first_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            1.000              1.0         1.4468\n"}
+,{"stream_name":"stdout","time":410.903436268,"data":"    address_change    state_first_oracle       google/gemma-2-2b-it                    0.50             0.00            0.500              1.0         1.5875\n"}
+,{"stream_name":"stdout","time":410.903444867,"data":"    address_change temporal_graph_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            1.000              1.0         1.4708\n"}
+,{"stream_name":"stdout","time":410.903448921,"data":"    address_change temporal_graph_oracle       google/gemma-2-2b-it                    1.00             0.00            0.750              1.0         1.9045\n"}
+,{"stream_name":"stdout","time":410.903453917,"data":"       date_change             dense_rag Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.25            0.375              1.0         1.1545\n"}
+,{"stream_name":"stdout","time":410.903477708,"data":"       date_change             dense_rag       google/gemma-2-2b-it                    0.50             0.25            0.250              1.0         2.3113\n"}
+,{"stream_name":"stdout","time":410.90348719,"data":"       date_change          long_context Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.25            0.375              1.0         1.6735\n"}
+,{"stream_name":"stdout","time":410.903491401,"data":"       date_change          long_context       google/gemma-2-2b-it                    0.25             0.00            0.125              1.0         1.4600\n"}
+,{"stream_name":"stdout","time":410.903495367,"data":"       date_change            mem0_style Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.25            0.875              1.0         1.3095\n"}
+,{"stream_name":"stdout","time":410.903499313,"data":"       date_change            mem0_style       google/gemma-2-2b-it                    0.75             0.00            0.375              1.0         1.6645\n"}
+,{"stream_name":"stdout","time":410.903503279,"data":"       date_change    state_first_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            1.000              1.0         1.3102\n"}
+,{"stream_name":"stdout","time":410.903506819,"data":"       date_change    state_first_oracle       google/gemma-2-2b-it                    0.50             0.00            0.750              1.0         1.7348\n"}
+,{"stream_name":"stdout","time":410.903510883,"data":"       date_change temporal_graph_oracle Qwen/Qwen2.5-1.5B-Instruct                    0.25             0.00            0.250              1.0         1.2702\n"}
+,{"stream_name":"stdout","time":410.903514856,"data":"       date_change temporal_graph_oracle       google/gemma-2-2b-it                    1.00             0.00            0.750              1.0         1.7500\n"}
+,{"stream_name":"stdout","time":410.903518912,"data":"        job_change             dense_rag Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.4628\n"}
+,{"stream_name":"stdout","time":410.903522946,"data":"        job_change             dense_rag       google/gemma-2-2b-it                    1.00             0.00            0.500              1.0         1.6135\n"}
+,{"stream_name":"stdout","time":410.90352693,"data":"        job_change          long_context Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.5543\n"}
+,{"stream_name":"stdout","time":410.903532081,"data":"        job_change          long_context       google/gemma-2-2b-it                    1.00             0.00            0.500              1.0         1.5655\n"}
+,{"stream_name":"stdout","time":410.903536136,"data":"        job_change            mem0_style Qwen/Qwen2.5-1.5B-Instruct                    0.25             0.75            0.500              1.0         1.2480\n"}
+,{"stream_name":"stdout","time":410.903539926,"data":"        job_change            mem0_style       google/gemma-2-2b-it                    1.00             0.00            0.625              1.0         1.5775\n"}
+,{"stream_name":"stdout","time":410.903549004,"data":"        job_change    state_first_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.875              1.0         1.3512\n"}
+,{"stream_name":"stdout","time":410.903553438,"data":"        job_change    state_first_oracle       google/gemma-2-2b-it                    1.00             0.00            0.875              1.0         1.5512\n"}
+,{"stream_name":"stdout","time":410.903557412,"data":"        job_change temporal_graph_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.875              1.0         1.1992\n"}
+,{"stream_name":"stdout","time":410.903561732,"data":"        job_change temporal_graph_oracle       google/gemma-2-2b-it                    1.00             0.00            0.500              1.0         1.6095\n"}
+,{"stream_name":"stdout","time":410.90356588,"data":"responsible_change             dense_rag Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.25            0.375              1.0         0.9778\n"}
+,{"stream_name":"stdout","time":410.903569854,"data":"responsible_change             dense_rag       google/gemma-2-2b-it                    1.00             0.00            0.500              1.0         1.6158\n"}
+,{"stream_name":"stdout","time":410.90357403,"data":"responsible_change          long_context Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.3642\n"}
+,{"stream_name":"stdout","time":410.903577805,"data":"responsible_change          long_context       google/gemma-2-2b-it                    1.00             0.00            0.500              1.0         1.5798\n"}
+,{"stream_name":"stdout","time":410.903581749,"data":"responsible_change            mem0_style Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.25            0.875              1.0         1.1945\n"}
+,{"stream_name":"stdout","time":410.903585615,"data":"responsible_change            mem0_style       google/gemma-2-2b-it                    1.00             0.00            0.625              1.0         1.5572\n"}
+,{"stream_name":"stdout","time":410.903590136,"data":"responsible_change    state_first_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            1.000              1.0         1.1602\n"}
+,{"stream_name":"stdout","time":410.903594132,"data":"responsible_change    state_first_oracle       google/gemma-2-2b-it                    1.00             0.00            1.000              1.0         1.4058\n"}
+,{"stream_name":"stdout","time":410.903598252,"data":"responsible_change temporal_graph_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            1.000              1.0         1.0710\n"}
+,{"stream_name":"stdout","time":410.903602401,"data":"responsible_change temporal_graph_oracle       google/gemma-2-2b-it                    1.00             0.00            0.625              1.0         1.5812\n"}
+,{"stream_name":"stdout","time":410.903606487,"data":"      value_change             dense_rag Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.6032\n"}
+,{"stream_name":"stdout","time":410.903610482,"data":"      value_change             dense_rag       google/gemma-2-2b-it                    1.00             0.00            0.500              1.0         2.1062\n"}
+,{"stream_name":"stdout","time":410.903614412,"data":"      value_change          long_context Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.500              1.0         1.6672\n"}
+,{"stream_name":"stdout","time":410.903618419,"data":"      value_change          long_context       google/gemma-2-2b-it                    0.25             0.00            0.125              1.0         1.4015\n"}
+,{"stream_name":"stdout","time":410.903626858,"data":"      value_change            mem0_style Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.00            0.750              1.0         1.4160\n"}
+,{"stream_name":"stdout","time":410.903631201,"data":"      value_change            mem0_style       google/gemma-2-2b-it                    1.00             0.00            0.875              1.0         1.7240\n"}
+,{"stream_name":"stdout","time":410.903635127,"data":"      value_change    state_first_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.875              1.0         1.4785\n"}
+,{"stream_name":"stdout","time":410.903639318,"data":"      value_change    state_first_oracle       google/gemma-2-2b-it                    0.75             0.00            0.750              1.0         1.6345\n"}
+,{"stream_name":"stdout","time":410.903644164,"data":"      value_change temporal_graph_oracle Qwen/Qwen2.5-1.5B-Instruct                    1.00             0.00            0.875              1.0         1.4290\n"}
+,{"stream_name":"stdout","time":410.903648357,"data":"      value_change temporal_graph_oracle       google/gemma-2-2b-it                    1.00             0.00            0.750              1.0         1.8318\n"}
+,{"stream_name":"stdout","time":410.903652386,"data":"\n"}
+,{"stream_name":"stdout","time":410.903656039,"data":"=== BREAKDOWN POR DOMÍNIO (abordagens agrupadas) ===\n"}
+,{"stream_name":"stdout","time":410.903660454,"data":"            domain                      model  current_state_accuracy  superseded_rate  json_valid_rate\n"}
+,{"stream_name":"stdout","time":410.903664486,"data":"            agenda Qwen/Qwen2.5-1.5B-Instruct                    0.85             0.10              1.0\n"}
+,{"stream_name":"stdout","time":410.903668219,"data":"            agenda       google/gemma-2-2b-it                    0.80             0.00              1.0\n"}
+,{"stream_name":"stdout","time":410.903672122,"data":"           compras Qwen/Qwen2.5-1.5B-Instruct                    0.95             0.05              1.0\n"}
+,{"stream_name":"stdout","time":410.90367596,"data":"           compras       google/gemma-2-2b-it                    0.85             0.00              1.0\n"}
+,{"stream_name":"stdout","time":410.903679919,"data":"financas_ficticias Qwen/Qwen2.5-1.5B-Instruct                    0.75             0.20              1.0\n"}
+,{"stream_name":"stdout","time":410.903683652,"data":"financas_ficticias       google/gemma-2-2b-it                    0.80             0.05              1.0\n"}
+,{"stream_name":"stdout","time":410.903687622,"data":"         logistica Qwen/Qwen2.5-1.5B-Instruct                    0.90             0.05              1.0\n"}
+,{"stream_name":"stdout","time":410.903691532,"data":"         logistica       google/gemma-2-2b-it                    0.85             0.00              1.0\n"}
+,{"stream_name":"stdout","time":410.903695312,"data":"   suporte_tecnico Qwen/Qwen2.5-1.5B-Instruct                    0.90             0.05              1.0\n"}
+,{"stream_name":"stdout","time":410.90369879,"data":"   suporte_tecnico       google/gemma-2-2b-it                    0.65             0.00              1.0\n"}
+,{"stream_name":"stdout","time":410.903702459,"data":"\n"}
+,{"stream_name":"stdout","time":410.903705839,"data":"=== BREAKDOWN POR DIFICULDADE (abordagens agrupadas) ===\n"}
+,{"stream_name":"stdout","time":410.903709197,"data":"difficulty                      model  current_state_accuracy  superseded_rate  json_valid_rate\n"}
+,{"stream_name":"stdout","time":410.903712986,"data":"      easy Qwen/Qwen2.5-1.5B-Instruct                    0.88             0.08              1.0\n"}
+,{"stream_name":"stdout","time":410.903720711,"data":"      easy       google/gemma-2-2b-it                    0.76             0.00              1.0\n"}
+,{"stream_name":"stdout","time":410.903724707,"data":"      hard Qwen/Qwen2.5-1.5B-Instruct                    0.92             0.08              1.0\n"}
+,{"stream_name":"stdout","time":410.903728497,"data":"      hard       google/gemma-2-2b-it                    0.88             0.00              1.0\n"}
+,{"stream_name":"stdout","time":410.903732606,"data":"    medium Qwen/Qwen2.5-1.5B-Instruct                    0.84             0.10              1.0\n"}
+,{"stream_name":"stdout","time":410.903738081,"data":"    medium       google/gemma-2-2b-it                    0.76             0.02              1.0\n"}
+,{"stream_name":"stderr","time":421.440234368,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":421.440266713,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":421.599586981,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":421.599612925,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":422.384647289,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":422.502491515,"data":"[NbConvertApp] Writing 609088 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":425.090105325,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":425.789678103,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":425.789711708,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":425.79002086,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":425.790288835,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":425.790624857,"data":"[NbConvertApp] Writing 625474 bytes to __results__.html\n"}
+]

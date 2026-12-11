@@ -1,0 +1,894 @@
+{
+  "models": [
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.475,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.65,
+      "peak_vram_gb": 2.0,
+      "status": "OK",
+      "approach": "long_context",
+      "current_state_accuracy": 0.95,
+      "superseded_rate": 0.05,
+      "other_rate": 0.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.45,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.369,
+      "peak_vram_gb": 2.0,
+      "status": "OK",
+      "approach": "dense_rag",
+      "current_state_accuracy": 0.9,
+      "superseded_rate": 0.1,
+      "other_rate": 0.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.95,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.349,
+      "peak_vram_gb": 1.99,
+      "status": "OK",
+      "approach": "state_first_oracle",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.775,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.324,
+      "peak_vram_gb": 1.99,
+      "status": "OK",
+      "approach": "mem0_style",
+      "current_state_accuracy": 0.65,
+      "superseded_rate": 0.3,
+      "other_rate": 0.05
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "params": "1.5B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.8,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.288,
+      "peak_vram_gb": 1.99,
+      "status": "OK",
+      "approach": "temporal_graph_oracle",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.0,
+      "other_rate": 0.15
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.275,
+      "exact_key_match": 0.55,
+      "avg_latency_s": 1.489,
+      "peak_vram_gb": 3.88,
+      "status": "OK",
+      "approach": "long_context",
+      "current_state_accuracy": 0.55,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.425,
+      "exact_key_match": 0.95,
+      "avg_latency_s": 1.894,
+      "peak_vram_gb": 3.87,
+      "status": "OK",
+      "approach": "dense_rag",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.05,
+      "other_rate": 0.05
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.775,
+      "exact_key_match": 0.9,
+      "avg_latency_s": 1.583,
+      "peak_vram_gb": 3.86,
+      "status": "OK",
+      "approach": "state_first_oracle",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.0,
+      "other_rate": 0.15
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.55,
+      "exact_key_match": 0.8,
+      "avg_latency_s": 1.628,
+      "peak_vram_gb": 3.87,
+      "status": "OK",
+      "approach": "mem0_style",
+      "current_state_accuracy": 0.8,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "params": "2B",
+      "device": "Tesla T4",
+      "n_cases": 20,
+      "json_valid_rate": 1.0,
+      "avg_field_score": 0.675,
+      "exact_key_match": 1.0,
+      "avg_latency_s": 1.735,
+      "peak_vram_gb": 3.87,
+      "status": "OK",
+      "approach": "temporal_graph_oracle",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0
+    }
+  ],
+  "by_approach": [
+    {
+      "approach": "dense_rag",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.9,
+      "superseded_rate": 0.1,
+      "other_rate": 0.0,
+      "avg_field_score": 0.45,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.369
+    },
+    {
+      "approach": "dense_rag",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.05,
+      "other_rate": 0.05,
+      "avg_field_score": 0.425,
+      "exact_key_match": 0.95,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8941
+    },
+    {
+      "approach": "long_context",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.95,
+      "superseded_rate": 0.05,
+      "other_rate": 0.0,
+      "avg_field_score": 0.475,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6496
+    },
+    {
+      "approach": "long_context",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.55,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0,
+      "avg_field_score": 0.275,
+      "exact_key_match": 0.55,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4894
+    },
+    {
+      "approach": "mem0_style",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.65,
+      "superseded_rate": 0.3,
+      "other_rate": 0.05,
+      "avg_field_score": 0.775,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.324
+    },
+    {
+      "approach": "mem0_style",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.8,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0,
+      "avg_field_score": 0.55,
+      "exact_key_match": 0.8,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6284
+    },
+    {
+      "approach": "state_first_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0,
+      "avg_field_score": 0.95,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.3494
+    },
+    {
+      "approach": "state_first_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.0,
+      "other_rate": 0.15,
+      "avg_field_score": 0.775,
+      "exact_key_match": 0.9,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5828
+    },
+    {
+      "approach": "temporal_graph_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.0,
+      "other_rate": 0.15,
+      "avg_field_score": 0.8,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.288
+    },
+    {
+      "approach": "temporal_graph_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "other_rate": 0.0,
+      "avg_field_score": 0.675,
+      "exact_key_match": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.7354
+    }
+  ],
+  "by_phenomenon": [
+    {
+      "phenomenon": "address_change",
+      "approach": "dense_rag",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6465
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "dense_rag",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.375,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8238
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "long_context",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.9888
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "long_context",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.25,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.125,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4402
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "mem0_style",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4518
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "mem0_style",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.25,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.25,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6185
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "state_first_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4468
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "state_first_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.5,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5875
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "temporal_graph_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4708
+    },
+    {
+      "phenomenon": "address_change",
+      "approach": "temporal_graph_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.75,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.9045
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "dense_rag",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.375,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.1545
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "dense_rag",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.5,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.25,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 2.3113
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "long_context",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.375,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6735
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "long_context",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.25,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.125,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.46
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "mem0_style",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.3095
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "mem0_style",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.375,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6645
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "state_first_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.3102
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "state_first_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.5,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.75,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.7348
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "temporal_graph_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.25,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.25,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.2702
+    },
+    {
+      "phenomenon": "date_change",
+      "approach": "temporal_graph_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.75,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.75
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "dense_rag",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4628
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "dense_rag",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6135
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "long_context",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5543
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "long_context",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5655
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "mem0_style",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.25,
+      "superseded_rate": 0.75,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.248
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "mem0_style",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.625,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5775
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "state_first_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.3512
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "state_first_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5512
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "temporal_graph_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.1992
+    },
+    {
+      "phenomenon": "job_change",
+      "approach": "temporal_graph_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6095
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "dense_rag",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.375,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 0.9778
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "dense_rag",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6158
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "long_context",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.3642
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "long_context",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5798
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "mem0_style",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.25,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.1945
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "mem0_style",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.625,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5572
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "state_first_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.1602
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "state_first_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4058
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "temporal_graph_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 1.0,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.071
+    },
+    {
+      "phenomenon": "responsible_change",
+      "approach": "temporal_graph_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.625,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.5812
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "dense_rag",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6032
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "dense_rag",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 2.1062
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "long_context",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.5,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6672
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "long_context",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.25,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.125,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4015
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "mem0_style",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.75,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.416
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "mem0_style",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.724
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "state_first_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.4785
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "state_first_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.75,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.6345
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "temporal_graph_oracle",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.875,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.429
+    },
+    {
+      "phenomenon": "value_change",
+      "approach": "temporal_graph_oracle",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 1.0,
+      "superseded_rate": 0.0,
+      "avg_field_score": 0.75,
+      "json_valid_rate": 1.0,
+      "avg_latency_s": 1.8318
+    }
+  ],
+  "by_domain": [
+    {
+      "domain": "agenda",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.1,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "agenda",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.8,
+      "superseded_rate": 0.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "compras",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.95,
+      "superseded_rate": 0.05,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "compras",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "financas_ficticias",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.75,
+      "superseded_rate": 0.2,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "financas_ficticias",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.8,
+      "superseded_rate": 0.05,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "logistica",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.9,
+      "superseded_rate": 0.05,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "logistica",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.85,
+      "superseded_rate": 0.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "suporte_tecnico",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.9,
+      "superseded_rate": 0.05,
+      "json_valid_rate": 1.0
+    },
+    {
+      "domain": "suporte_tecnico",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.65,
+      "superseded_rate": 0.0,
+      "json_valid_rate": 1.0
+    }
+  ],
+  "by_difficulty": [
+    {
+      "difficulty": "easy",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.88,
+      "superseded_rate": 0.08,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "easy",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.76,
+      "superseded_rate": 0.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "hard",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.92,
+      "superseded_rate": 0.08,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "hard",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.88,
+      "superseded_rate": 0.0,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "medium",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "current_state_accuracy": 0.84,
+      "superseded_rate": 0.1,
+      "json_valid_rate": 1.0
+    },
+    {
+      "difficulty": "medium",
+      "model": "google/gemma-2-2b-it",
+      "current_state_accuracy": 0.76,
+      "superseded_rate": 0.02,
+      "json_valid_rate": 1.0
+    }
+  ]
+}

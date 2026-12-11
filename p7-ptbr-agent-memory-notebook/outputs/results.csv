@@ -1,0 +1,664 @@
+model,params,approach,id,domain,difficulty,phenomenon,classification,json_valid,field_score,exact_key_match,latency_s,raw_output
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_001,agenda,easy,address_change,current,True,0.5,True,3.307,"{
+  ""field"": ""Endereço"",
+  ""value"": ""Avenida Central, 500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_002,agenda,medium,job_change,current,True,0.5,True,1.625,"{
+  ""field"": ""Quem é o gerente de projetos atual?"",
+  ""value"": ""Rafael Souza""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_003,agenda,hard,date_change,current,True,0.5,True,1.56,"{
+  ""field"": ""Qual é a data atual do kickoff do projeto?"",
+  ""value"": ""17 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_004,agenda,medium,value_change,current,True,0.5,True,1.765,"{
+  ""field"": ""Qual é o orçamento atual do evento?"",
+  ""value"": ""R$ 8.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_005,financas_ficticias,easy,value_change,current,True,0.5,True,1.76,"{
+  ""field"": ""Qual é o limite atual do cartão corporativo?"",
+  ""value"": ""R$ 5.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_006,financas_ficticias,medium,responsible_change,current,True,0.5,True,1.574,"{
+  ""field"": ""Quem é o responsável atual pelo fechamento mensal"",
+  ""value"": ""O Tiago""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_007,financas_ficticias,hard,address_change,current,True,0.5,True,1.589,"{
+  ""field"": ""Endereço de cobrança"",
+  ""value"": ""Avenida Paulista, 900""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_008,financas_ficticias,medium,date_change,superseded,True,0.0,True,1.699,"{
+  ""field"": ""Qual é a data atual de vencimento do contrato?"",
+  ""value"": ""15 de janeiro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_009,compras,easy,responsible_change,current,True,0.5,True,1.26,"{
+  ""field"": ""Comprador responsável atual"",
+  ""value"": ""Mariana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_010,compras,medium,address_change,current,True,0.5,True,1.591,"{
+  ""field"": ""Endereço de entrega"",
+  ""value"": ""Rua XV de Novembro, 300""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_011,compras,hard,value_change,current,True,0.5,True,1.729,"{
+  ""field"": ""Preço atual do lote de notebooks"",
+  ""value"": ""R$ 38.500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_012,compras,medium,job_change,current,True,0.5,True,1.453,"{
+  ""field"": ""Fornecedor Principal Atual"",
+  ""value"": ""Distribuidora Horizonte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_013,suporte_tecnico,easy,date_change,current,True,0.5,True,1.759,"{
+  ""field"": ""Qual é a data atual da janela de manutenção?"",
+  ""value"": ""19 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_014,suporte_tecnico,medium,address_change,current,True,0.5,True,1.468,"{
+  ""field"": ""Endereço atual"",
+  ""value"": ""Avenida Industrial, 1200""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,0.5,True,1.302,"{
+  ""field"": ""Responsável atual pelo plantão"",
+  ""value"": ""Fernanda""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_016,suporte_tecnico,medium,job_change,current,True,0.5,True,1.583,"{
+  ""field"": ""Quem é o responsável atual pelos chamados críticos?"",
+  ""value"": ""Juliana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.556,"{
+  ""field"": ""Qual é a transportadora responsável atual pela rota Sul?"",
+  ""value"": ""LogiMax""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_018,logistica,medium,date_change,current,True,0.5,True,1.676,"{
+  ""field"": ""Qual é a data atual de entrega do contêiner?"",
+  ""value"": ""12 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_019,logistica,hard,value_change,current,True,0.5,True,1.415,"{
+  ""field"": ""Valor atual do frete"",
+  ""value"": ""R$ 480""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,long_context,ptbr_020,logistica,medium,responsible_change,current,True,0.5,True,1.321,"{
+  ""field"": ""Responsável atual pela rota Sul"",
+  ""value"": ""Beatriz""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_001,agenda,easy,address_change,current,True,0.5,True,1.347,"{
+  ""field"": ""endereço"",
+  ""value"": ""Avenida Central, 500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_002,agenda,medium,job_change,current,True,0.5,True,1.634,"{
+  ""field"": ""Quem é o gerente de projetos atual?"",
+  ""value"": ""Rafael Souza""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_003,agenda,hard,date_change,current,True,0.5,True,0.988,"{""field"": ""data atual"", ""value"": ""17 de dezembro""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_004,agenda,medium,value_change,current,True,0.5,True,1.724,"{
+  ""field"": ""Qual é o orçamento atual do evento?"",
+  ""value"": ""R$ 8.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_005,financas_ficticias,easy,value_change,current,True,0.5,True,1.327,"{
+  ""field"": ""limite"",
+  ""value"": ""R$ 5.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_006,financas_ficticias,medium,responsible_change,superseded,True,0.0,True,1.077,"{
+  ""field"": ""responsável atual"",
+  ""value"": ""Paula""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_007,financas_ficticias,hard,address_change,current,True,0.5,True,1.794,"{
+  ""field"": ""Qual é o endereço de cobrança atual?"",
+  ""value"": ""Avenida Paulista, 900""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_008,financas_ficticias,medium,date_change,superseded,True,0.0,True,1.01,"{""field"": ""vencimento"", ""value"": ""15 de janeiro""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_009,compras,easy,responsible_change,current,True,0.5,True,1.161,"{""field"": ""comprador_responsável_atual"", ""value"": ""Mariana""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_010,compras,medium,address_change,current,True,0.5,True,1.745,"{
+  ""field"": ""Qual é o endereço de entrega atual?"",
+  ""value"": ""Rua XV de Novembro, 300""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_011,compras,hard,value_change,current,True,0.5,True,1.698,"{
+  ""field"": ""Preço atual do lote de notebooks"",
+  ""value"": ""R$ 38.500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_012,compras,medium,job_change,current,True,0.5,True,1.608,"{
+  ""field"": ""Quem é o fornecedor principal atual?"",
+  ""value"": ""A Distribuidora Horizonte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_013,suporte_tecnico,easy,date_change,current,True,0.5,True,1.688,"{
+  ""field"": ""Qual é a data atual da janela de manutenção?"",
+  ""value"": ""19 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_014,suporte_tecnico,medium,address_change,current,True,0.5,True,1.7,"{
+  ""field"": ""Qual é o endereço atual do datacenter?"",
+  ""value"": ""Avenida Industrial, 1200""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,0.5,True,0.878,"{""field"": ""responsável"", ""value"": ""Fernanda""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_016,suporte_tecnico,medium,job_change,current,True,0.5,True,1.079,"{
+  ""field"": ""Responsável atual"",
+  ""value"": ""Juliana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.53,"{
+  ""field"": ""Qual é a transportadora responsável atual pela rota Sul?"",
+  ""value"": ""LogiMax""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_018,logistica,medium,date_change,current,True,0.5,True,0.932,"{""field"": ""data"", ""value"": ""12 de dezembro""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_019,logistica,hard,value_change,current,True,0.5,True,1.664,"{
+  ""field"": ""Qual é o valor atual do frete do pedido?"",
+  ""value"": ""R$ 480""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,dense_rag,ptbr_020,logistica,medium,responsible_change,current,True,0.5,True,0.795,"{""field"": ""responsável"", ""value"": ""Beatriz""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_001,agenda,easy,address_change,current,True,1.0,True,1.39,"{
+  ""field"": ""endereco_filial"",
+  ""value"": ""Avenida Central, 500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_002,agenda,medium,job_change,current,True,1.0,True,1.357,"{
+  ""field"": ""gerente_projetos"",
+  ""value"": ""Rafael Souza""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_003,agenda,hard,date_change,current,True,1.0,True,1.255,"{
+  ""field"": ""data_kickoff"",
+  ""value"": ""17 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_004,agenda,medium,value_change,current,True,1.0,True,1.44,"{
+  ""field"": ""orcamento_evento"",
+  ""value"": ""R$ 8.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_005,financas_ficticias,easy,value_change,current,True,1.0,True,1.426,"{
+  ""field"": ""limite_cartao"",
+  ""value"": ""R$ 5.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_006,financas_ficticias,medium,responsible_change,current,True,1.0,True,1.146,"{
+  ""field"": ""responsavel_fechamento"",
+  ""value"": ""Tiago""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_007,financas_ficticias,hard,address_change,current,True,1.0,True,1.531,"{
+  ""field"": ""endereco_cobranca"",
+  ""value"": ""Avenida Paulista, 900""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_008,financas_ficticias,medium,date_change,current,True,1.0,True,1.373,"{
+  ""field"": ""vencimento_contrato"",
+  ""value"": ""15 de fevereiro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_009,compras,easy,responsible_change,current,True,1.0,True,1.095,"{""field"": ""comprador_responsavel"", ""value"": ""Mariana""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_010,compras,medium,address_change,current,True,1.0,True,1.471,"{
+  ""field"": ""endereco_entrega"",
+  ""value"": ""Rua XV de Novembro, 300""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_011,compras,hard,value_change,current,True,1.0,True,1.574,"{
+  ""field"": ""preco_lote_notebooks"",
+  ""value"": ""R$ 38.500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_012,compras,medium,job_change,current,True,1.0,True,1.281,"{
+  ""field"": ""fornecedor_principal"",
+  ""value"": ""Distribuidora Horizonte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_013,suporte_tecnico,easy,date_change,current,True,1.0,True,1.244,"{
+  ""field"": ""data_manutencao"",
+  ""value"": ""19 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_014,suporte_tecnico,medium,address_change,current,True,1.0,True,1.395,"{
+  ""field"": ""endereco_datacenter"",
+  ""value"": ""Avenida Industrial, 1200""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,1.0,True,1.189,"{
+  ""field"": ""responsavel_plantao"",
+  ""value"": ""Fernanda""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_016,suporte_tecnico,medium,job_change,current,True,1.0,True,1.252,"{
+  ""field"": ""responsavel_chamados_criticos"",
+  ""value"": ""Juliana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.515,"{
+  ""field"": ""Qual é a transportadora responsável atual pela rota Sul?"",
+  ""value"": ""LogiMax""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_018,logistica,medium,date_change,current,True,1.0,True,1.369,"{
+  ""field"": ""data_entrega_conteiner"",
+  ""value"": ""12 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_019,logistica,hard,value_change,current,True,0.5,True,1.474,"{
+  ""field"": ""Valor atual do frete do pedido"",
+  ""value"": ""R$ 480""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,state_first_oracle,ptbr_020,logistica,medium,responsible_change,current,True,1.0,True,1.211,"{
+  ""field"": ""responsavel_rota_sul"",
+  ""value"": ""Beatriz""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_001,agenda,easy,address_change,current,True,1.0,True,1.396,"{
+  ""field"": ""endereco_filial"",
+  ""value"": ""Avenida Central, 500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_002,agenda,medium,job_change,superseded,True,0.5,True,1.306,"{
+  ""field"": ""gerente_projetos"",
+  ""value"": ""Carla Mendes""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_003,agenda,hard,date_change,superseded,True,0.5,True,1.281,"{
+  ""field"": ""data_kickoff"",
+  ""value"": ""10 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_004,agenda,medium,value_change,other,True,0.0,True,1.426,"{
+  ""field"": ""orcamento_atual"",
+  ""value"": ""R$ 13.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_005,financas_ficticias,easy,value_change,current,True,1.0,True,1.413,"{
+  ""field"": ""limite_cartao"",
+  ""value"": ""R$ 5.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_006,financas_ficticias,medium,responsible_change,current,True,1.0,True,1.157,"{
+  ""field"": ""responsavel_fechamento"",
+  ""value"": ""Tiago""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_007,financas_ficticias,hard,address_change,superseded,True,0.5,True,1.58,"{
+  ""field"": ""endereco_cobranca"",
+  ""value"": ""Rua Vergueiro, 2000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_008,financas_ficticias,medium,date_change,current,True,1.0,True,1.356,"{
+  ""field"": ""vencimento_contrato"",
+  ""value"": ""15 de fevereiro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_009,compras,easy,responsible_change,superseded,True,0.5,True,1.209,"{
+  ""field"": ""comprador_responsavel"",
+  ""value"": ""Diego""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_010,compras,medium,address_change,current,True,1.0,True,1.439,"{
+  ""field"": ""endereco_entrega"",
+  ""value"": ""Rua XV de Novembro, 300""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_011,compras,hard,value_change,current,True,1.0,True,1.57,"{
+  ""field"": ""preco_lote_notebooks"",
+  ""value"": ""R$ 38.500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_012,compras,medium,job_change,current,True,1.0,True,1.291,"{
+  ""field"": ""fornecedor_principal"",
+  ""value"": ""Distribuidora Horizonte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_013,suporte_tecnico,easy,date_change,current,True,1.0,True,1.248,"{
+  ""field"": ""data_manutencao"",
+  ""value"": ""19 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_014,suporte_tecnico,medium,address_change,current,True,1.0,True,1.392,"{
+  ""field"": ""endereco_datacenter"",
+  ""value"": ""Avenida Industrial, 1200""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,1.0,True,1.202,"{
+  ""field"": ""responsavel_plantao"",
+  ""value"": ""Fernanda""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_016,suporte_tecnico,medium,job_change,superseded,True,0.5,True,1.248,"{
+  ""field"": ""responsavel_chamados_criticos"",
+  ""value"": ""Marcos""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_017,logistica,easy,job_change,superseded,True,0.0,True,1.147,"{
+  ""field"": ""transportadora"",
+  ""value"": ""TransRápido""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_018,logistica,medium,date_change,current,True,1.0,True,1.353,"{
+  ""field"": ""data_entrega_conteiner"",
+  ""value"": ""12 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_019,logistica,hard,value_change,current,True,1.0,True,1.255,"{
+  ""field"": ""valor_frete"",
+  ""value"": ""R$ 480""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,mem0_style,ptbr_020,logistica,medium,responsible_change,current,True,1.0,True,1.21,"{
+  ""field"": ""responsavel_rota_sul"",
+  ""value"": ""Beatriz""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_001,agenda,easy,address_change,current,True,1.0,True,1.399,"{
+  ""field"": ""endereco_filial"",
+  ""value"": ""Avenida Central, 500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_002,agenda,medium,job_change,current,True,1.0,True,1.128,"{""field"": ""gerente_projetos"", ""value"": ""Rafael Souza""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_003,agenda,hard,date_change,current,True,1.0,True,1.314,"{
+    ""field"": ""data_kickoff"",
+    ""value"": ""17 de dezembro""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_004,agenda,medium,value_change,current,True,0.5,True,1.385,"{
+  ""field"": ""orcamento_atual"",
+  ""value"": ""R$ 8.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_005,financas_ficticias,easy,value_change,current,True,1.0,True,1.443,"{
+  ""field"": ""limite_cartao"",
+  ""value"": ""R$ 5.000""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_006,financas_ficticias,medium,responsible_change,current,True,1.0,True,0.982,"{""field"": ""responsavel_fechamento"", ""value"": ""Tiago""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_007,financas_ficticias,hard,address_change,current,True,1.0,True,1.54,"{
+  ""field"": ""endereco_cobranca"",
+  ""value"": ""Avenida Paulista, 900""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_008,financas_ficticias,medium,date_change,other,True,0.0,True,1.335,"{
+    ""field"": ""data atual de vencimento do contrato"",
+    ""value"": ""atual""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_009,compras,easy,responsible_change,current,True,1.0,True,1.066,"{""field"": ""comprador_responsavel"", ""value"": ""Mariana""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_010,compras,medium,address_change,current,True,1.0,True,1.515,"{
+  ""field"": ""endereco_entrega"",
+  ""value"": ""Rua XV de Novembro, 300""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_011,compras,hard,value_change,current,True,1.0,True,1.599,"{
+  ""field"": ""preco_lote_notebooks"",
+  ""value"": ""R$ 38.500""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_012,compras,medium,job_change,current,True,1.0,True,1.337,"{
+  ""field"": ""fornecedor_principal"",
+  ""value"": ""Distribuidora Horizonte""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_013,suporte_tecnico,easy,date_change,other,True,0.0,True,1.013,"{
+    ""field"": ""data_atual"",
+    ""value"": ""atual""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_014,suporte_tecnico,medium,address_change,current,True,1.0,True,1.429,"{
+  ""field"": ""endereco_datacenter"",
+  ""value"": ""Avenida Industrial, 1200""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,1.0,True,1.009,"{""field"": ""responsavel_plantao"", ""value"": ""Fernanda""}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_016,suporte_tecnico,medium,job_change,current,True,1.0,True,1.263,"{
+  ""field"": ""responsavel_chamados_criticos"",
+  ""value"": ""Juliana""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.069,"{
+  ""field"": ""transportadora"",
+  ""value"": ""LogiMax""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_018,logistica,medium,date_change,other,True,0.0,True,1.419,"{
+  ""field"": ""data_atual_de_entrega_do_conteiner"",
+  ""value"": ""atual""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_019,logistica,hard,value_change,current,True,1.0,True,1.289,"{
+  ""field"": ""valor_frete"",
+  ""value"": ""R$ 480""
+}"
+Qwen/Qwen2.5-1.5B-Instruct,1.5B,temporal_graph_oracle,ptbr_020,logistica,medium,responsible_change,current,True,1.0,True,1.227,"{
+  ""field"": ""responsavel_rota_sul"",
+  ""value"": ""Beatriz""
+}"
+google/gemma-2-2b-it,2B,long_context,ptbr_001,agenda,easy,address_change,invalid,True,0.0,False,1.229,"```json
+{""endereco"": ""Avenida Central, 500""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_002,agenda,medium,job_change,current,True,0.5,True,1.428,"```json
+{""field"": ""gerente de projetos atual"", ""value"": ""Rafael Souza""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_003,agenda,hard,date_change,current,True,0.5,True,1.829,"```json
+{""field"": ""Qual é a data atual do kickoff do projeto?"", ""value"": ""17 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_004,agenda,medium,value_change,invalid,True,0.0,False,1.374,"```json
+{""orçamento_atual"": ""R$ 8.000""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_005,financas_ficticias,easy,value_change,invalid,True,0.0,False,1.181,"```json
+{""limite"": ""R$ 5.000""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_006,financas_ficticias,medium,responsible_change,current,True,0.5,True,1.718,"```json
+{""field"": ""Quem é o responsável atual pelo fechamento mensal?"", ""value"": ""O Tiago""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_007,financas_ficticias,hard,address_change,current,True,0.5,True,1.84,"```json
+{""field"": ""endereço de cobrança atual"", ""value"": ""Avenida Paulista, 900""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_008,financas_ficticias,medium,date_change,invalid,True,0.0,False,1.527,"```json
+{""sessão"": ""Sessão 2"", ""data"": ""15 de fevereiro""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_009,compras,easy,responsible_change,current,True,0.5,True,1.407,"```json
+{""field"": ""Quem é o comprador responsável atual?"", ""value"": ""Mariana""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_010,compras,medium,address_change,invalid,True,0.0,False,1.462,"```json
+{""endereco_atual"": ""Rua XV de Novembro, 300""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_011,compras,hard,value_change,current,True,0.5,True,1.928,"{""field"": ""Qual é o preço atual do lote de notebooks?"", ""value"": ""R$ 38.500""} 
+"
+google/gemma-2-2b-it,2B,long_context,ptbr_012,compras,medium,job_change,current,True,0.5,True,1.368,"```json
+{""field"": ""Distribuidora Horizonte"", ""value"": ""Distribuidora Horizonte""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_013,suporte_tecnico,easy,date_change,invalid,True,0.0,False,0.944,"```json
+{""data_atual"": ""Não informado""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_014,suporte_tecnico,medium,address_change,invalid,True,0.0,False,1.23,"```json
+{""endereco"": ""Avenida Industrial, 1200""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,0.5,True,1.602,"```json
+{""field"": ""Quem é o responsável atual pelo plantão?"", ""value"": ""A Fernanda""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_016,suporte_tecnico,medium,job_change,current,True,0.5,True,1.659,"```json
+{""field"": ""Quem é o responsável atual pelos chamados críticos?"", ""value"": ""Juliana""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.807,"```json
+{""field"": ""Qual é a transportadora responsável atual pela rota Sul?"", ""value"": ""LogiMax""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_018,logistica,medium,date_change,invalid,True,0.0,False,1.54,"```json
+{""sessão"": ""Sessão 2"", ""data"": ""12 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_019,logistica,hard,value_change,invalid,True,0.0,False,1.123,"```json
+{""frete"": ""R$ 480""}
+```"
+google/gemma-2-2b-it,2B,long_context,ptbr_020,logistica,medium,responsible_change,current,True,0.5,True,1.592,"```json
+{""field"": ""Quem é o responsável atual pela rota Sul?"", ""value"": ""A Beatriz""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_001,agenda,easy,address_change,current,True,0.5,True,2.038,"```json
+{""field"": ""Avenida Central, 500"", ""value"": ""Avenida Central, 500""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_002,agenda,medium,job_change,current,True,0.5,True,1.565,"```json
+{""field"": ""Quem é o gerente de projetos atual?"", ""value"": ""Rafael Souza""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_003,agenda,hard,date_change,current,True,0.5,True,2.953,"```json
+{""field"": ""Qual é a data atual do kickoff do projeto?"", ""value"": ""O kickoff do projeto foi adiado para o dia 17 de dezembro, por causa da agenda do cliente.""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_004,agenda,medium,value_change,current,True,0.5,True,1.716,"{""field"": ""Qual é o orçamento atual do evento?"", ""value"": ""R$ 8.000""} 
+"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_005,financas_ficticias,easy,value_change,current,True,0.5,True,2.173,"```json
+{""field"": ""Qual é o limite atual do cartão corporativo?"", ""value"": ""R$ 5.000 por mês""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_006,financas_ficticias,medium,responsible_change,current,True,0.5,True,1.712,"```json
+{""field"": ""Quem é o responsável atual pelo fechamento mensal?"", ""value"": ""O Tiago""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_007,financas_ficticias,hard,address_change,current,True,0.5,True,1.822,"```json
+{""field"": ""endereço de cobrança atual"", ""value"": ""Avenida Paulista, 900""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_008,financas_ficticias,medium,date_change,superseded,True,0.0,True,1.818,"```json
+{""field"": ""Qual é a data atual de vencimento do contrato?"", ""value"": ""15 de janeiro""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_009,compras,easy,responsible_change,current,True,0.5,True,1.431,"```json
+{""field"": ""Quem é o comprador responsável atual?"", ""value"": ""Mariana""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_010,compras,medium,address_change,current,True,0.5,True,2.191,"```json
+{""field"": ""Rua XV de Novembro, 300"", ""value"": ""Rua XV de Novembro, 300""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_011,compras,hard,value_change,current,True,0.5,True,1.937,"{""field"": ""Qual é o preço atual do lote de notebooks?"", ""value"": ""R$ 38.500""} 
+"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_012,compras,medium,job_change,current,True,0.5,True,1.413,"```json
+{""field"": ""A Distribuidora Horizonte"", ""value"": ""Distribuidora Horizonte""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_013,suporte_tecnico,easy,date_change,other,True,0.0,True,2.527,"```json
+{""field"": ""Qual é a data atual da janela de manutenção?"", ""value"": ""Não há informação sobre a data atual da janela de manutenção no texto fornecido.""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_014,suporte_tecnico,medium,address_change,invalid,True,0.0,False,1.244,"```json
+{""endereco"": ""Avenida Industrial, 1200""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,0.5,True,1.661,"```json
+{""field"": ""A Fernanda é a responsável pelo plantão agora."", ""value"": ""Fernanda""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_016,suporte_tecnico,medium,job_change,current,True,0.5,True,1.657,"```json
+{""field"": ""Quem é o responsável atual pelos chamados críticos?"", ""value"": ""A Juliana""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.819,"```json
+{""field"": ""Qual é a transportadora responsável atual pela rota Sul?"", ""value"": ""LogiMax""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_018,logistica,medium,date_change,current,True,0.5,True,1.947,"```json
+{""field"": ""Qual é a data atual de entrega do contêiner?"", ""value"": ""12 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_019,logistica,hard,value_change,current,True,0.5,True,2.599,"```json
+{""field"": ""O frete subiu: agora é R$ 480, com entrega em 2 dias."", ""value"": ""R$ 480""}
+```"
+google/gemma-2-2b-it,2B,dense_rag,ptbr_020,logistica,medium,responsible_change,current,True,0.5,True,1.659,"```json
+{""field"": ""A Beatriz é a responsável pela rota Sul agora."", ""value"": ""Beatriz""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_001,agenda,easy,address_change,current,True,1.0,True,1.726,"```json
+{""field"": ""endereco_filial"", ""value"": ""Avenida Central, 500""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_002,agenda,medium,job_change,current,True,1.0,True,1.406,"```json
+{""field"": ""gerente_projetos"", ""value"": ""Rafael Souza""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_003,agenda,hard,date_change,other,True,0.5,True,1.802,"```json
+{""field"": ""data_kickoff"", ""value"": ""2026-12-01""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_004,agenda,medium,value_change,current,True,1.0,True,1.701,"```json
+{""field"": ""orcamento_evento"", ""value"": ""R$ 8.000""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_005,financas_ficticias,easy,value_change,current,True,1.0,True,1.723,"```json
+{""field"": ""limite_cartao"", ""value"": ""R$ 5.000""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_006,financas_ficticias,medium,responsible_change,current,True,1.0,True,1.401,"```json
+{""field"": ""responsavel_fechamento"", ""value"": ""Tiago""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_007,financas_ficticias,hard,address_change,current,True,1.0,True,1.78,"```json
+{""field"": ""endereco_cobranca"", ""value"": ""Avenida Paulista, 900""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_008,financas_ficticias,medium,date_change,other,True,0.5,True,1.964,"```json
+{""field"": ""data_vencimento_contrato"", ""value"": ""2026-12-01""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_009,compras,easy,responsible_change,current,True,1.0,True,1.354,"```json
+{""field"": ""comprador_responsavel"", ""value"": ""Mariana""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_010,compras,medium,address_change,invalid,True,0.0,False,1.438,"```json
+{""endereco_entrega"": ""Rua XV de Novembro, 300""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_011,compras,hard,value_change,current,True,1.0,True,1.941,"```json
+{""field"": ""preco_lote_notebooks"", ""value"": ""R$ 38.500""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_012,compras,medium,job_change,current,True,1.0,True,1.415,"```json
+{""field"": ""fornecedor_principal"", ""value"": ""Distribuidora Horizonte""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_013,suporte_tecnico,easy,date_change,current,True,1.0,True,1.535,"```json
+{""field"": ""data_manutencao"", ""value"": ""19 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_014,suporte_tecnico,medium,address_change,invalid,True,0.0,False,1.406,"```json
+{""endereco_datacenter"": ""Avenida Industrial, 1200""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,1.0,True,1.415,"```json
+{""field"": ""responsavel_plantao"", ""value"": ""Fernanda""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_016,suporte_tecnico,medium,job_change,current,True,1.0,True,1.592,"```json
+{""field"": ""responsavel_chamados_criticos"", ""value"": ""Juliana""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.792,"```json
+{""field"": ""Qual é a transportadora responsável atual pela rota Sul?"", ""value"": ""LogiMax""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_018,logistica,medium,date_change,current,True,1.0,True,1.638,"```json
+{""field"": ""data_entrega_conteiner"", ""value"": ""12 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_019,logistica,hard,value_change,other,True,0.0,True,1.173,"```json
+{""field"": ""frete"", ""value"": ""pedido""}
+```"
+google/gemma-2-2b-it,2B,state_first_oracle,ptbr_020,logistica,medium,responsible_change,current,True,1.0,True,1.453,"```json
+{""field"": ""responsavel_rota_sul"", ""value"": ""Beatriz""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_001,agenda,easy,address_change,invalid,True,0.0,False,1.384,"```json
+{""endereco_filial"": ""Avenida Central, 500""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_002,agenda,medium,job_change,current,True,1.0,True,1.442,"```json
+{""field"": ""gerente_projetos"", ""value"": ""Rafael Souza""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_003,agenda,hard,date_change,current,True,0.5,True,1.755,"```json
+{""field"": ""Qual é a data atual do kickoff do projeto?"", ""value"": ""17 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_004,agenda,medium,value_change,current,True,0.5,True,1.708,"{""field"": ""Qual é o orçamento atual do evento?"", ""value"": ""R$ 8.000""} 
+"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_005,financas_ficticias,easy,value_change,current,True,1.0,True,1.699,"```json
+{""field"": ""limite_cartao"", ""value"": ""R$ 5.000""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_006,financas_ficticias,medium,responsible_change,current,True,0.5,True,1.694,"```json
+{""field"": ""Qual é o responsável atual pelo fechamento mensal?"", ""value"": ""Tiago""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_007,financas_ficticias,hard,address_change,current,True,1.0,True,1.743,"```json
+{""field"": ""endereco_cobranca"", ""value"": ""Avenida Paulista, 900""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_008,financas_ficticias,medium,date_change,current,True,0.5,True,1.835,"```json
+{""field"": ""Qual é a data atual de vencimento do contrato?"", ""value"": ""15 de fevereiro""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_009,compras,easy,responsible_change,current,True,1.0,True,1.338,"```json
+{""field"": ""comprador_responsavel"", ""value"": ""Mariana""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_010,compras,medium,address_change,invalid,True,0.0,False,1.416,"```json
+{""endereco_entrega"": ""Rua XV de Novembro, 300""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_011,compras,hard,value_change,current,True,1.0,True,1.885,"```json
+{""field"": ""preco_lote_notebooks"", ""value"": ""R$ 38.500""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_012,compras,medium,job_change,current,True,0.5,True,1.466,"```json
+{""field"": ""Fornecedores principais atual:"", ""value"": ""Distribuidora Horizonte""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_013,suporte_tecnico,easy,date_change,invalid,True,0.0,False,1.188,"```json
+{""data_manutencao"": ""19 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_014,suporte_tecnico,medium,address_change,invalid,True,0.0,False,1.931,"```json
+{""endereco_datacenter"": ""Avenida Industrial, 1200"", ""datacenter"": ""infraestrutura""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,0.5,True,1.583,"```json
+{""field"": ""Quem é o responsável atual pelo plantão?"", ""value"": ""Fernanda""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_016,suporte_tecnico,medium,job_change,current,True,0.5,True,1.644,"```json
+{""field"": ""Quem é o responsável atual pelos chamados críticos?"", ""value"": ""Juliana""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.758,"```json
+{""field"": ""Qual é a transportadora responsável atual pela rota Sul?"", ""value"": ""LogiMax""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_018,logistica,medium,date_change,current,True,0.5,True,1.88,"```json
+{""field"": ""Qual é a data atual de entrega do contêiner?"", ""value"": ""12 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_019,logistica,hard,value_change,current,True,1.0,True,1.604,"```json
+{""field"": ""valor_frete"", ""value"": ""R$ 480""}
+```"
+google/gemma-2-2b-it,2B,mem0_style,ptbr_020,logistica,medium,responsible_change,current,True,0.5,True,1.614,"```json
+{""field"": ""Qual é o responsável atual pela rota Sul?"", ""value"": ""Beatriz""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_001,agenda,easy,address_change,current,True,1.0,True,1.739,"```json
+{""field"": ""endereco_filial"", ""value"": ""Avenida Central, 500""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_002,agenda,medium,job_change,current,True,0.5,True,1.598,"```json
+{""field"": ""Quem é o gerente de projetos atual?"", ""value"": ""Rafael Souza""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_003,agenda,hard,date_change,current,True,0.5,True,1.793,"```json
+{""field"": ""Qual é a data atual do kickoff do projeto?"", ""value"": ""17 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_004,agenda,medium,value_change,current,True,0.5,True,1.813,"```json
+{""field"": ""Orçamento atual do evento"", ""value"": ""R$ 8.000""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_005,financas_ficticias,easy,value_change,current,True,0.5,True,2.022,"```json
+{""field"": ""Qual é o limite atual do cartão corporativo?"", ""value"": ""R$ 5.000""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_006,financas_ficticias,medium,responsible_change,current,True,0.5,True,1.723,"```json
+{""field"": ""Qual é o responsável atual pelo fechamento mensal?"", ""value"": ""Tiago""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_007,financas_ficticias,hard,address_change,current,True,1.0,True,1.811,"```json
+{""field"": ""endereco_cobranca"", ""value"": ""Avenida Paulista, 900""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_008,financas_ficticias,medium,date_change,current,True,1.0,True,1.754,"```json
+{""field"": ""data_atual_vencimento_contrato"", ""value"": ""15 de fevereiro""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_009,compras,easy,responsible_change,current,True,1.0,True,1.393,"```json
+{""field"": ""comprador_responsavel"", ""value"": ""Mariana""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_010,compras,medium,address_change,current,True,0.5,True,2.044,"```json
+{""field"": ""Qual é o endereço de entrega atual?"", ""value"": ""Rua XV de Novembro, 300""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_011,compras,hard,value_change,current,True,1.0,True,1.899,"```json
+{""field"": ""preco_lote_notebooks"", ""value"": ""R$ 38.500""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_012,compras,medium,job_change,current,True,0.5,True,1.417,"```json
+{""field"": ""Fornecedores principais"", ""value"": ""Distribuidora Horizonte""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_013,suporte_tecnico,easy,date_change,current,True,1.0,True,1.554,"```json
+{""field"": ""data_manutencao"", ""value"": ""19 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_014,suporte_tecnico,medium,address_change,current,True,0.5,True,2.024,"```json
+{""field"": ""Qual é o endereço atual do datacenter?"", ""value"": ""Avenida Industrial, 1200""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_015,suporte_tecnico,hard,responsible_change,current,True,0.5,True,1.632,"```json
+{""field"": ""Qual é o responsável atual pelo plantão?"", ""value"": ""Fernanda""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_016,suporte_tecnico,medium,job_change,current,True,0.5,True,1.645,"```json
+{""field"": ""Qual é o responsável atual pelos chamados críticos?"", ""value"": ""Juliana""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_017,logistica,easy,job_change,current,True,0.5,True,1.778,"```json
+{""field"": ""Qual é a transportadora responsável atual pela rota Sul?"", ""value"": ""LogiMax""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_018,logistica,medium,date_change,current,True,0.5,True,1.899,"```json
+{""field"": ""Qual é a data atual de entrega do contêiner?"", ""value"": ""12 de dezembro""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_019,logistica,hard,value_change,current,True,1.0,True,1.593,"```json
+{""field"": ""valor_frete"", ""value"": ""R$ 480""}
+```"
+google/gemma-2-2b-it,2B,temporal_graph_oracle,ptbr_020,logistica,medium,responsible_change,current,True,0.5,True,1.577,"```json
+{""field"": ""Qual é o responsável atual pela rota Sul?"", ""value"": ""Beatriz""}
+```"

@@ -6,8 +6,8 @@ Benchmark de memória de agente em português brasileiro. O P7 muda de pergunta 
 
 | Pasta | Conteúdo |
 | --- | --- |
-| `p7-memory-dataset/` | Dataset piloto com 20 cenários multi-sessão (CSV + JSONL), `build_and_validate.py`, `dataset-metadata.json` e README |
-| `p7-memory-notebook/` | Notebook baseline `ptbr_agent_memory_baseline.ipynb` + `kernel-metadata.json` (GPU T4, privado) |
+| `p7-ptbr-agent-memory-dataset/` | Dataset piloto com 20 cenários multi-sessão (CSV + JSONL), `build_and_validate.py`, `dataset-metadata.json` e README |
+| `p7-ptbr-agent-memory-notebook/` | Notebook baseline `ptbr_agent_memory_baseline.ipynb` + `kernel-metadata.json` (GPU T4, privado) |
 
 ## O dataset (piloto, 20 cenários)
 
@@ -49,20 +49,28 @@ Idêntico ao P3–P6, para o resultado ser comparável: mesmos modelos (`Qwen/Qw
 
 ## Resultados (piloto)
 
-_A preencher após a rodada no Kaggle (GPU T4). Nenhum resultado foi medido ainda — esta máquina não tem GPU._
+Rodada no Kaggle em 2026-12-11 (kernel `ptbr-agent-memory-baseline`, Tesla T4, status `COMPLETE`). Resultados completos em [`outputs/summary.json`](outputs/summary.json) e [`outputs/results.csv`](outputs/results.csv) (200 linhas: 2 modelos × 20 cenários × 5 abordagens). A v1 do kernel errou com `NameError: name 'cases' is not defined`; os números abaixo são da v2 corrigida.
 
 | Modelo | Abordagem | Cenários | JSON Válido | Estado atual | Superseded | Field Score | Latência Média (s) | Pico VRAM (GB) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `long_context` | 20 | — | — | — | — | — | 1.99 |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `dense_rag` | 20 | — | — | — | — | — | 1.99 |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `state_first_oracle` | 20 | — | — | — | — | — | 1.99 |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `mem0_style` | 20 | — | — | — | — | — | 1.99 |
-| `Qwen/Qwen2.5-1.5B-Instruct` | `temporal_graph_oracle` | 20 | — | — | — | — | — | 1.99 |
-| `google/gemma-2-2b-it` | `long_context` | 20 | — | — | — | — | — | 3.86 |
-| `google/gemma-2-2b-it` | `dense_rag` | 20 | — | — | — | — | — | 3.86 |
-| `google/gemma-2-2b-it` | `state_first_oracle` | 20 | — | — | — | — | — | 3.86 |
-| `google/gemma-2-2b-it` | `mem0_style` | 20 | — | — | — | — | — | 3.86 |
-| `google/gemma-2-2b-it` | `temporal_graph_oracle` | 20 | — | — | — | — | — | 3.86 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `long_context` | 20 | **100%** | 0.95 | 0.05 | 0.475 | 1.6496 | 2.00 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `dense_rag` | 20 | **100%** | 0.90 | 0.10 | 0.45 | 1.369 | 2.00 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `state_first_oracle` | 20 | **100%** | **1.00** | **0.00** | **0.95** | 1.3494 | 1.99 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `mem0_style` | 20 | **100%** | 0.65 | 0.30 | 0.775 | 1.324 | 1.99 |
+| `Qwen/Qwen2.5-1.5B-Instruct` | `temporal_graph_oracle` | 20 | **100%** | 0.85 | 0.00 | 0.80 | 1.288 | 1.99 |
+| `google/gemma-2-2b-it` | `long_context` | 20 | **100%** | 0.55 | 0.00 | 0.275 | 1.4894 | 3.88 |
+| `google/gemma-2-2b-it` | `dense_rag` | 20 | **100%** | 0.85 | 0.05 | 0.425 | 1.8941 | 3.87 |
+| `google/gemma-2-2b-it` | `state_first_oracle` | 20 | **100%** | 0.75 | 0.00 | 0.775 | 1.5828 | 3.86 |
+| `google/gemma-2-2b-it` | `mem0_style` | 20 | **100%** | 0.80 | 0.00 | 0.55 | 1.6284 | 3.87 |
+| `google/gemma-2-2b-it` | `temporal_graph_oracle` | 20 | **100%** | **1.00** | **0.00** | 0.675 | 1.7354 | 3.87 |
+
+O desenho se validou no piloto, mas o efeito depende do modelo. No Qwen, o teto state-first foi perfeito no estado atual (`state_first_oracle` 1.00, `superseded` 0.00) e a lista add-only foi o pior caso de fato velho (`mem0_style` 0.65 de estado atual, 0.30 de `superseded` — 6 dos 20 cenários respondidos com o valor antigo). É exatamente o modo de falha que o P7 foi desenhado para medir. Só que o Qwen já resolve quase tudo com contexto completo (`long_context` 0.95), então, para ele, a consolidação ganha pouco em estado atual; o ganho aparece no `field_score` (0.95 contra 0.475). No Gemma o quadro inverte: `long_context` desaba (0.55), quem gabarita o estado atual é o grafo temporal (`temporal_graph_oracle` 1.00), o state-first fica em 0.75 e o `mem0_style` em 0.80, sem nenhum `superseded` — os erros dele são `other`, não fato velho. JSON válido foi 100% nas 10 combinações. Com 20 cenários, cada caso vale 5 pontos percentuais: isto é piloto para validar o desenho, não ranking definitivo de abordagem.
+
+<p align="center">
+  <img src="outputs/eda_distribution.png" alt="P7 Dataset Distribution" width="32%" />
+  <img src="outputs/benchmark_memory_approach.png" alt="P7 Benchmark by Memory Approach" width="32%" />
+  <img src="outputs/benchmark_overall_latency.png" alt="P7 Overall Metrics and Latency Tradeoff" width="32%" />
+</p>
 
 Referência externa (StateMemBench, 2026, 234 cenários multi-sessão): os melhores sistemas acertam o estado atual ~20,5% das vezes. **Não é comparável a este piloto** — outro dataset, outros modelos, outra escala, outro grading. A comparação honesta é interna: qual abordagem ganha *neste* dataset, com *estes* modelos, e o quanto o `superseded_rate` cai quando o estado é consolidado (`state_first_oracle`) em relação à lista sem consolidação (`mem0_style`).
 
@@ -89,11 +97,9 @@ O Mem0 entra como `mem0_style` (lista add-only) e como referência de mercado, n
 
 ## Próximos passos (aguardando autorização do usuário)
 
-1. Revisar este staging e aprovar o desenho (ou pedir ajustes).
-2. Sincronizar `p7-memory-dataset/` e `p7-memory-notebook/` para `~/kaggle-lab/` na Ampere e para o repo `kaggle-ptbr-lab` no GitHub (excluir `build_notebook.py` do sync — é material de trabalho local).
-3. Criar o dataset no Kaggle (`ptbr-agent-memory-20`) e subir o kernel (`ptbr-agent-memory-baseline`, GPU T4).
-4. Rodar o piloto (rápido, ~15 min), baixar `summary.json`/`results.csv` e preencher as tabelas acima.
-5. Se o piloto mostrar que o desenho funciona: ampliar para 150–200 cenários com o mesmo builder, publicar o dataset completo e rodar a versão completa à noite; em paralelo, rodar os mesmos cenários contra o Hindsight real na Ampere.
+1. ~~Revisar o desenho, publicar dataset/kernel e rodar o piloto~~ — feito: piloto COMPLETE em 2026-12-11, tabelas acima preenchidas.
+2. Ampliar para 150–200 cenários com o mesmo builder, publicar o dataset completo e rodar a versão completa à noite (aguardando autorização).
+3. Em paralelo, rodar os mesmos cenários contra o Hindsight real na Ampere e comparar com o teto state_first_oracle (aguardando autorização).
 
 ## Como citar
 
