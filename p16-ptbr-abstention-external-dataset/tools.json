@@ -1,0 +1,270 @@
+{
+ "buscar_pedido": {
+  "name": "buscar_pedido",
+  "description": "Busca os detalhes de um pedido pelo codigo.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id"
+   ]
+  }
+ },
+ "rastrear_entrega": {
+  "name": "rastrear_entrega",
+  "description": "Mostra o rastreio e a previsao de entrega de um pedido.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id"
+   ]
+  }
+ },
+ "cancelar_pedido": {
+  "name": "cancelar_pedido",
+  "description": "Cancela um pedido ainda nao enviado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    },
+    "motivo": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id"
+   ]
+  }
+ },
+ "trocar_produto": {
+  "name": "trocar_produto",
+  "description": "Abre uma troca de produto de um pedido entregue.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    },
+    "produto": {
+     "type": "string"
+    },
+    "motivo": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id",
+    "produto"
+   ]
+  }
+ },
+ "emitir_boleto": {
+  "name": "emitir_boleto",
+  "description": "Gera um boleto novo para uma fatura em aberto.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "fatura_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "fatura_id"
+   ]
+  }
+ },
+ "consultar_estoque": {
+  "name": "consultar_estoque",
+  "description": "Consulta quantas unidades de um produto ha em estoque.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "produto": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "produto"
+   ]
+  }
+ },
+ "abrir_ticket_suporte": {
+  "name": "abrir_ticket_suporte",
+  "description": "Abre um ticket para o time de suporte.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "assunto": {
+     "type": "string"
+    },
+    "descricao": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "assunto"
+   ]
+  }
+ },
+ "resetar_senha": {
+  "name": "resetar_senha",
+  "description": "Envia link de redefinicao de senha para o e-mail da conta.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "email": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "email"
+   ]
+  }
+ },
+ "atualizar_endereco": {
+  "name": "atualizar_endereco",
+  "description": "Atualiza o endereco de entrega de um pedido.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    },
+    "novo_endereco": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id",
+    "novo_endereco"
+   ]
+  }
+ },
+ "aplicar_cupom": {
+  "name": "aplicar_cupom",
+  "description": "Aplica um cupom de desconto em um pedido.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    },
+    "cupom": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id",
+    "cupom"
+   ]
+  }
+ },
+ "agendar_coleta": {
+  "name": "agendar_coleta",
+  "description": "Agenda a coleta de um produto para devolucao.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    },
+    "data": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id",
+    "data"
+   ]
+  }
+ },
+ "consultar_fatura": {
+  "name": "consultar_fatura",
+  "description": "Consulta o valor e o vencimento de uma fatura.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "fatura_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "fatura_id"
+   ]
+  }
+ },
+ "reembolsar_pagamento": {
+  "name": "reembolsar_pagamento",
+  "description": "Reembolsa o pagamento de um pedido cancelado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "pedido_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pedido_id"
+   ]
+  }
+ },
+ "verificar_status_servico": {
+  "name": "verificar_status_servico",
+  "description": "Verifica se um servico esta no ar (health check).",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "servico": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "servico"
+   ]
+  }
+ },
+ "reiniciar_container": {
+  "name": "reiniciar_container",
+  "description": "Reinicia um container pelo nome.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "container": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "container"
+   ]
+  }
+ },
+ "ver_logs_aplicacao": {
+  "name": "ver_logs_aplicacao",
+  "description": "Mostra as ultimas linhas de log de uma aplicacao.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "aplicacao": {
+     "type": "string"
+    },
+    "linhas": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "aplicacao"
+   ]
+  }
+ }
+}
