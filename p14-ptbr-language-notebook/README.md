@@ -48,14 +48,40 @@ parte da resposta.
 
 ## Resultados
 
-_Preencher após a execução, com os números medidos. Nenhum número inventado._
+Execução de 2026-12-12 (Tesla T4, 1.600 gerações, JSON válido 1,00 em
+todas as condições). A célula final de deltas quebrou com subtração de
+booleanos no pandas depois de salvar `results.csv`/`summary.json`; os
+deltas abaixo foram recalculados dos mesmos dados e o notebook foi
+corrigido (`.astype(float)`), sem rerodar a GPU.
 
 | Modelo | Tarefa | A PT/PT | B EN/EN | C EN/PT | D PT/EN | Tokens entrada A | Tokens entrada B |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Qwen3.5 2B | memória | — | — | — | — | — | — |
-| Qwen3.5 2B | tool | — | — | — | — | — | — |
-| Gemma 4 E2B | memória | — | — | — | — | — | — |
-| Gemma 4 E2B | tool | — | — | — | — | — | — |
+| Qwen3.5 2B | memória | 0,98 | 0,33 | 0,97 | 0,41 | 206,9 | 185,0 |
+| Qwen3.5 2B | tool | 0,75 | 0,67 | 0,71 | 0,70 | 206,9 | 185,0 |
+| Gemma 4 E2B | memória | 1,00 | 1,00 | 0,99 | 1,00 | 209,6 | 188,2 |
+| Gemma 4 E2B | tool | 0,84 | 0,83 | 0,85 | 0,85 | 209,6 | 188,2 |
+
+Deltas pareados de acurácia (n=100 pares por linha):
+
+| Modelo | Tarefa | B−A | C−A | C−B | D−A |
+|---|---|---:|---:|---:|---:|
+| Qwen3.5 2B | memória | −0,65 (1W/66L) | −0,01 (2W/3L) | +0,64 (65W/1L) | −0,57 (0W/57L) |
+| Qwen3.5 2B | tool | −0,08 (2W/10L) | −0,04 (2W/6L) | +0,04 (7W/3L) | −0,05 (2W/7L) |
+| Gemma 4 E2B | memória | 0,00 | −0,01 | −0,01 | 0,00 |
+| Gemma 4 E2B | tool | −0,01 | +0,01 | +0,02 | +0,01 |
+
+Leitura: no Qwen3.5-2B, o que derruba a memória não é o idioma do
+contexto, é o da **pergunta** — contexto em inglês com pergunta em PT-BR
+(C, 0,97) empata com tudo em PT-BR (A, 0,98), enquanto pergunta em
+inglês desaba mesmo com contexto em PT-BR (D, 0,41; B, 0,33; erro
+dominante `other`, 0,59–0,67, não fato superado). Traduzir a memória
+para inglês não perde nada aqui; traduzir a interface, sim. No Gemma 4
+E2B o idioma é irrelevante nas duas tarefas (deltas ≤0,02). Em tool
+calling o Qwen também prefere PT-BR (A 0,75 contra B 0,67), com
+abstenção baixa em todas as condições (0,175–0,375), como no P10/P11.
+Custo em tokens: entrada em PT-BR custa ~11% mais tokens que em inglês
+nos dois modelos (206,9 vs 185,0 no Qwen; 209,6 vs 188,2 no Gemma) —
+a camada PT-BR cobra em tokens, não em acurácia.
 
 ## Limitações honestas
 

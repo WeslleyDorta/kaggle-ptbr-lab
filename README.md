@@ -26,7 +26,7 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P13 — Structured outputs para desenvolvimento (concluído):** 120 textos de dev para JSON com schema fixo, 63 com campo null esperado. JSON válido saturou (~1,00); a geração atual extrai mais completo (field score 0,936–0,940, exact 0,77–0,80) que o legado Qwen 2.5 (0,900–0,913; 0,52–0,58), mas inventa o campo ausente: alucinação de null de 0,042–0,125 nos atuais contra 0,0139 do legado, que também lidera em schema válido (0,817–0,825). Completo vs conservador — o gargalo de abstenção em forma de null.
 - **P16 — Teste externo do P12 (rodando, privado):** 150 cenários de outra família de templates (WhatsApp informal, catálogo novo e-commerce/suporte+dev, overlap 0 com P10/P12) avaliando base vs adapter QLoRA do P12 sem retreino, para medir quanto da abstenção de 0,97–1,00 transfere fora da distribuição.
 - **P15 — Seleção de ferramentas MCP (rodando/na fila):** catálogo de 60 ferramentas estilo MCP e 120 pedidos PT-BR comparando tudo no prompt contra recuperação estilo ToolSearch (top-5/top-10 por embeddings, reimplementação honesta): seleção, abstenção, chamada falsa e tokens de prompt.
-- **P14 — Ablação de idioma (rodando, privado):** quanto custa a camada PT-BR e traduzir a memória para inglês perde algo? 200 cenários pareados (100 memória com revisão + 100 tool calling), mesmo gerador emitindo PT e EN, 4 condições: A tudo PT-BR, B tudo EN, C contexto EN + pergunta PT-BR (memória traduzida), D inverso. Qwen3.5-2B e Gemma 4 E2B, deltas pareados B−A/C−A/C−B e custo em tokens. Sem números até concluir.
+- **P14 — Ablação de idioma (concluído):** 200 cenários pareados (100 memória + 100 tool), 4 condições A PT/PT, B EN/EN, C contexto EN + pergunta PT-BR, D inverso. No Qwen3.5-2B, traduzir a memória não perde nada (C 0,97 ≈ A 0,98 em memória), mas pergunta em inglês desaba (B 0,33, D 0,41) — o gargalo é o idioma da interface, não do contexto. Gemma 4 E2B é indiferente ao idioma (deltas ≤0,02). PT-BR custa ~11% mais tokens de entrada nos dois modelos: a camada cobra em tokens, não em acurácia.
 
 ---
 
@@ -90,7 +90,7 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P15 (Dataset) | Catálogo de 60 ferramentas MCP + 120 pedidos PT-BR, 45 de abstenção esperada | CSV, JSONL, catálogo JSON + gerador | Criado (privado) | [ptbr-mcp-tool-selection-120](https://www.kaggle.com/datasets/wdservercentral/ptbr-mcp-tool-selection-120) |
 | P15 (Baseline) | Seleção MCP: tudo no prompt vs ToolSearch top-5/top-10, tokens de prompt (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B | Rodando/na fila (privado) | [ptbr-mcp-tool-selection](https://www.kaggle.com/code/wdservercentral/ptbr-mcp-tool-selection) |
 | P14 (Dataset) | 200 cenários pareados PT-BR/EN: 100 memória com revisão + 100 tool calling, tradução de template | CSV, JSONL + gerador | Criado (CC0-1.0) | [ptbr-language-ablation](https://www.kaggle.com/datasets/wdservercentral/ptbr-language-ablation) |
-| P14 (Baseline) | Ablação de idioma A PT/PT, B EN/EN, C contexto EN + pergunta PT, D inverso; deltas pareados e tokens (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B | Rodando (privado) | [ptbr-language-ablation-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-language-ablation-baseline) |
+| P14 (Baseline) | Ablação de idioma A PT/PT, B EN/EN, C contexto EN + pergunta PT, D inverso; deltas pareados e tokens (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B | Concluído (privado) | [ptbr-language-ablation-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-language-ablation-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -234,7 +234,7 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p15-ptbr-mcp-dataset/         # Dataset P15 (60 ferramentas MCP + 120 pedidos + gerador)
 ├── p15-ptbr-mcp-notebook/        # Notebook baseline P15 (privado, rodando/na fila)
 ├── p14-ptbr-language-dataset/  # Dataset P14 (200 cenários pareados PT/EN + gerador)
-├── p14-ptbr-language-notebook/ # Notebook baseline P14 (privado, rodando)
+├── p14-ptbr-language-notebook/ # Notebook baseline P14 (privado, concluído)
 ├── LICENSE
 └── README.md
 ```
