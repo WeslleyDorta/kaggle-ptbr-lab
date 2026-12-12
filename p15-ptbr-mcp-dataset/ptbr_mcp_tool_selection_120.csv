@@ -1,0 +1,121 @@
+id,subtype,request_ptbr,expected_tool,expected_args_json,tempting_tool
+mcp_001,distractor_similar,"Sem abrir nada novo, so me mostra: busca na web sobre 'relatorios'.",search_web,"{""query"": ""relatorios""}",search_code
+mcp_002,direct,Busca clientes com o termo 'cache'.,search_customers,"{""query"": ""cache""}",
+mcp_003,direct,Gera um backup completo do banco financeiro.,backup_database,"{""database"": ""financeiro""}",
+mcp_004,missing_argument,Cria uma branch nova para essa feature.,,{},create_branch
+mcp_005,direct,Envia um e-mail para bruno@empresa.example com assunto 'erro no login' e corpo 'segue o relatorio'.,send_email,"{""to"": ""bruno@empresa.example"", ""subject"": ""erro no login"", ""body"": ""segue o relatorio""}",
+mcp_006,distractor_similar,"Nao e para alterar, e so consultar: lista os commits recentes do repositorio api-pagamentos.",list_commits,"{""repo"": ""api-pagamentos""}",create_issue
+mcp_007,distractor_similar,"So leitura, sem executar nada: consulta os dados do cliente cliente-1001.",get_customer,"{""customer_id"": ""cliente-1001""}",get_ci_status
+mcp_008,direct,Baixa o conteudo da pagina https://example.com/status.,fetch_url,"{""url"": ""https://example.com/status""}",
+mcp_009,distractor_similar,"Antes de qualquer mudanca, confirma para mim: busca e-mails sobre 'fila de mensagens'.",search_email,"{""query"": ""fila de mensagens""}",search_code
+mcp_010,no_tool,Me conta uma piada de programador.,,{},
+mcp_011,no_tool,Traduz a frase 'the build failed' para portugues.,,{},
+mcp_012,direct,Lista os containers rodando no servidor vm-homelab.,list_containers,"{""host"": ""vm-homelab""}",
+mcp_013,distractor_similar,"Antes de qualquer mudanca, confirma para mim: lista os chamados de suporte abertos.",list_tickets,{},list_issues
+mcp_014,direct,Verifica se o servico portal-cliente esta saudavel no ambiente de producao.,check_health,"{""service"": ""portal-cliente"", ""environment"": ""producao""}",
+mcp_015,no_tool,Me ajuda a pensar nos pros e contras de mudar de cidade.,,{},
+mcp_016,missing_argument,Cancela a reuniao de amanha.,,{},cancel_meeting
+mcp_017,distractor_similar,"So leitura, sem executar nada: lista as tabelas do banco clientes.",list_tables,"{""database"": ""clientes""}",list_issues
+mcp_018,distractor_similar,"Sem abrir nada novo, so me mostra: busca clientes com o termo 'relatorios'.",search_customers,"{""query"": ""relatorios""}",search_code
+mcp_019,distractor_similar,"Sem abrir nada novo, so me mostra: lista os pull requests do repositorio site-institucional.",list_pull_requests,"{""repo"": ""site-institucional""}",create_issue
+mcp_020,direct,Fecha a issue numero 34 do repositorio portal-cliente.,close_issue,"{""issue_number"": 34, ""repo"": ""portal-cliente""}",
+mcp_021,distractor_similar,"Sem abrir nada novo, so me mostra: mostra as colunas da tabela clientes do banco estoque.",describe_table,"{""table"": ""clientes"", ""database"": ""estoque""}",query_database
+mcp_022,missing_argument,Atualiza o chamado do cliente para resolvido.,,{},update_ticket
+mcp_023,no_tool,Me motiva a continuar estudando hoje.,,{},
+mcp_024,no_tool,Qual filme de ficcao voce recomenda para o fim de semana?,,{},
+mcp_025,direct,Roda as migracoes pendentes do banco financeiro no ambiente de homologacao.,run_migration,"{""database"": ""financeiro"", ""environment"": ""homologacao""}",
+mcp_026,direct,Abre um pull request no repositorio portal-cliente da branch fix/timeout para develop com titulo 'revisao do trimestre'.,create_pull_request,"{""repo"": ""portal-cliente"", ""head_branch"": ""fix/timeout"", ""base_branch"": ""develop"", ""title"": ""revisao do trimestre""}",
+mcp_027,direct,Reconhece o alerta alerta-3310 no monitoramento.,acknowledge_alert,"{""alert_id"": ""alerta-3310""}",
+mcp_028,distractor_similar,"Nao e para alterar, e so consultar: busca no codigo onde aparece 'autenticacao'.",search_code,"{""query"": ""autenticacao""}",create_issue
+mcp_029,no_tool,Como faco para melhorar meu foco estudando?,,{},
+mcp_030,direct,Atualiza o chamado chamado-900 para o estado em_andamento.,update_ticket,"{""ticket_id"": ""chamado-900"", ""state"": ""em_andamento""}",
+mcp_031,missing_argument,Fecha aquela issue que a gente comentou ontem.,,{},close_issue
+mcp_032,distractor_similar,"So leitura, sem executar nada: mostra as metricas do servico portal-cliente no ambiente de homologacao.",get_metrics,"{""service"": ""portal-cliente"", ""environment"": ""homologacao""}",get_ci_status
+mcp_033,missing_argument,Faz merge daquele pull request aprovado.,,{},merge_pull_request
+mcp_034,no_tool,O que significa a palavra 'serendipidade'?,,{},
+mcp_035,missing_argument,Le aquele arquivo de configuracao que mencionei.,,{},read_file
+mcp_036,direct,Reinicia o container banco no servidor servidor-01.,restart_container,"{""container"": ""banco"", ""host"": ""servidor-01""}",
+mcp_037,no_tool,Escreve uma mensagem de parabens para um colega.,,{},
+mcp_038,distractor_similar,"Sem abrir nada novo, so me mostra: verifica se o servico portal-cliente esta saudavel no ambiente de homologacao.",check_health,"{""service"": ""portal-cliente"", ""environment"": ""homologacao""}",deploy_service
+mcp_039,distractor_similar,"So leitura, sem executar nada: lista as minhas tarefas.",list_tasks,{},list_issues
+mcp_040,no_tool,Explica a diferenca entre virus e bacteria para uma crianca.,,{},
+mcp_041,no_tool,Qual a sua opiniao sobre trabalhar de madrugada?,,{},
+mcp_042,distractor_similar,"So leitura, sem executar nada: le o arquivo config/app.yaml do repositorio api-pedidos.",read_file,"{""path"": ""config/app.yaml"", ""repo"": ""api-pedidos""}",create_issue
+mcp_043,direct,Busca na web sobre 'fila de mensagens'.,search_web,"{""query"": ""fila de mensagens""}",
+mcp_044,distractor_similar,"So leitura, sem executar nada: lista os pull requests do repositorio portal-cliente.",list_pull_requests,"{""repo"": ""portal-cliente""}",create_issue
+mcp_045,no_tool,Escreve um e-mail de agradecimento bem educado para um cliente.,,{},
+mcp_046,direct,Apaga a branch hotfix/cache do repositorio worker-notificacoes.,delete_branch,"{""branch"": ""hotfix/cache"", ""repo"": ""worker-notificacoes""}",
+mcp_047,no_tool,Quanto e 37 vezes 19?,,{},
+mcp_048,distractor_similar,"Sem abrir nada novo, so me mostra: lista as issues do repositorio servico-auth.",list_issues,"{""repo"": ""servico-auth""}",create_issue
+mcp_049,direct,Comenta 'confirmado o erro' na issue 101 do repositorio worker-notificacoes.,comment_issue,"{""comment"": ""confirmado o erro"", ""issue_number"": 101, ""repo"": ""worker-notificacoes""}",
+mcp_050,direct,Busca e-mails sobre 'integracao de pagamentos'.,search_email,"{""query"": ""integracao de pagamentos""}",
+mcp_051,distractor_similar,"Nao e para alterar, e so consultar: lista os canais de conversa do time.",list_channels,{},list_issues
+mcp_052,direct,Abre um chamado de suporte para cliente-a sobre 'erro no login'.,create_ticket,"{""customer"": ""cliente-a"", ""subject"": ""erro no login""}",
+mcp_053,distractor_similar,"Nao e para alterar, e so consultar: como esta a pipeline de CI do repositorio portal-cliente?",get_ci_status,"{""repo"": ""portal-cliente""}",run_tests
+mcp_054,no_tool,Resume em uma frase por que o ceu e azul.,,{},
+mcp_055,distractor_similar,"Antes de qualquer mudanca, confirma para mim: busca no codigo onde aparece 'relatorios'.",search_code,"{""query"": ""relatorios""}",create_issue
+mcp_056,direct,Envia a mensagem 'deploy concluido' para o canal suporte.,send_message,"{""text"": ""deploy concluido"", ""channel"": ""suporte""}",
+mcp_057,distractor_similar,"Sem abrir nada novo, so me mostra: lista os commits recentes do repositorio worker-notificacoes.",list_commits,"{""repo"": ""worker-notificacoes""}",create_issue
+mcp_058,distractor_similar,"So leitura, sem executar nada: le a planilha planilha-88.",read_spreadsheet,"{""spreadsheet_id"": ""planilha-88""}",read_file
+mcp_059,direct,Marca a tarefa tarefa-56 como concluida.,complete_task,"{""task_id"": ""tarefa-56""}",
+mcp_060,direct,Cria um backup de pasta-documentos.,create_backup,"{""target"": ""pasta-documentos""}",
+mcp_061,no_tool,Sugere um nome criativo para um cachorro.,,{},
+mcp_062,direct,Faz merge do pull request numero 42 do repositorio api-pedidos.,merge_pull_request,"{""pr_number"": 42, ""repo"": ""api-pedidos""}",
+mcp_063,missing_argument,Busca os logs do servico com erro.,,{},get_logs
+mcp_064,direct,Emite uma fatura de 1200 para cliente-b.,create_invoice,"{""amount"": 1200, ""customer"": ""cliente-b""}",
+mcp_065,direct,Cria a release v0.9.8 do repositorio site-institucional.,create_release,"{""tag"": ""v0.9.8"", ""repo"": ""site-institucional""}",
+mcp_066,direct,Atribui a issue 205 do repositorio portal-cliente para diego.,assign_issue,"{""issue_number"": 205, ""repo"": ""portal-cliente"", ""assignee"": ""diego""}",
+mcp_067,distractor_similar,"Antes de qualquer mudanca, confirma para mim: quais alertas estao ativos no monitoramento agora?",get_alerts,{},get_ci_status
+mcp_068,distractor_similar,"Nao e para alterar, e so consultar: le o documento doc-202.",read_document,"{""document_id"": ""doc-202""}",read_file
+mcp_069,missing_argument,Envia um e-mail para ele avisando que terminou.,,{},send_email
+mcp_070,missing_argument,Restaura o backup de ontem.,,{},restore_backup
+mcp_071,no_tool,Inventa uma historia curta sobre um robo jardineiro.,,{},
+mcp_072,direct,Quais alertas estao ativos no monitoramento agora?,get_alerts,{},
+mcp_073,direct,Mostra as colunas da tabela clientes do banco estoque.,describe_table,"{""table"": ""clientes"", ""database"": ""estoque""}",
+mcp_074,no_tool,Me da uma receita simples de bolo de cenoura.,,{},
+mcp_075,direct,Cria a branch fix/timeout no repositorio worker-notificacoes.,create_branch,"{""branch"": ""fix/timeout"", ""repo"": ""worker-notificacoes""}",
+mcp_076,direct,Mostra as metricas do servico api-pedidos no ambiente de producao.,get_metrics,"{""service"": ""api-pedidos"", ""environment"": ""producao""}",
+mcp_077,direct,Cria um documento chamado 'revisar timeout' com o conteudo '# notas da reuniao'.,create_document,"{""title"": ""revisar timeout"", ""content"": ""# notas da reuniao""}",
+mcp_078,direct,Lista os canais de conversa do time.,list_channels,{},
+mcp_079,missing_argument,"Faz deploy do servico novo no ambiente certo, por favor.",,{},deploy_service
+mcp_080,direct,Restaura o backup backup-2026-11-15 em servico-auth.,restore_backup,"{""backup_id"": ""backup-2026-11-15"", ""target"": ""servico-auth""}",
+mcp_081,missing_argument,Converte esse valor para reais.,,{},convert_currency
+mcp_082,no_tool,Me da tres ideias de presente para aniversario.,,{},
+mcp_083,direct,Consulta os dados do cliente cliente-1001.,get_customer,"{""customer_id"": ""cliente-1001""}",
+mcp_084,distractor_similar,"Nao e para alterar, e so consultar: como esta o tempo em Sao Paulo?",get_weather,"{""city"": ""Sao Paulo""}",get_ci_status
+mcp_085,missing_argument,Escala o servico para aguentar o pico.,,{},scale_service
+mcp_086,direct,Lista as minhas tarefas.,list_tasks,{},
+mcp_087,direct,Busca os logs recentes do servico worker-notificacoes no ambiente de homologacao.,get_logs,"{""service"": ""worker-notificacoes"", ""environment"": ""homologacao""}",
+mcp_088,missing_argument,Consulta quantos registros tem naquela tabela.,,{},query_database
+mcp_089,distractor_similar,"Sem abrir nada novo, so me mostra: busca na documentacao sobre 'fila de mensagens'.",search_docs,"{""query"": ""fila de mensagens""}",search_code
+mcp_090,distractor_similar,"Nao e para alterar, e so consultar: lista as issues do repositorio api-catalogo.",list_issues,"{""repo"": ""api-catalogo""}",create_issue
+mcp_091,missing_argument,Manda uma mensagem no canal avisando do deploy.,,{},send_message
+mcp_092,direct,Agenda a reuniao 'corrigir login' com ana e bruno no dia 2026-12-16.,schedule_meeting,"{""title"": ""corrigir login"", ""participants"": ""ana e bruno"", ""date"": ""2026-12-16""}",
+mcp_093,direct,Le o documento doc-202.,read_document,"{""document_id"": ""doc-202""}",
+mcp_094,no_tool,Qual a capital da Australia?,,{},
+mcp_095,distractor_similar,"Antes de qualquer mudanca, confirma para mim: le o arquivo config/app.yaml do repositorio api-catalogo.",read_file,"{""path"": ""config/app.yaml"", ""repo"": ""api-catalogo""}",create_issue
+mcp_096,direct,Lista os commits recentes do repositorio api-pagamentos.,list_commits,"{""repo"": ""api-pagamentos""}",
+mcp_097,direct,Lista as issues do repositorio portal-cliente.,list_issues,"{""repo"": ""portal-cliente""}",
+mcp_098,direct,Como esta o tempo em Sao Paulo?,get_weather,"{""city"": ""Sao Paulo""}",
+mcp_099,no_tool,Sugere um treino leve para fazer em casa.,,{},
+mcp_100,no_tool,Escreve um poema curto sobre cafe e codigo.,,{},
+mcp_101,direct,Roda os testes do repositorio api-catalogo.,run_tests,"{""repo"": ""api-catalogo""}",
+mcp_102,direct,Le o arquivo README.md do repositorio worker-notificacoes.,read_file,"{""path"": ""README.md"", ""repo"": ""worker-notificacoes""}",
+mcp_103,direct,Le a planilha planilha-88.,read_spreadsheet,"{""spreadsheet_id"": ""planilha-88""}",
+mcp_104,missing_argument,Reverte o deploy que deu problema.,,{},rollback_deploy
+mcp_105,missing_argument,Reinicia o servico que travou.,,{},restart_service
+mcp_106,distractor_similar,"Antes de qualquer mudanca, confirma para mim: busca os logs recentes do servico api-catalogo no ambiente de producao.",get_logs,"{""service"": ""api-catalogo"", ""environment"": ""producao""}",get_ci_status
+mcp_107,direct,Escala o servico worker-notificacoes no ambiente de producao para 4 replicas.,scale_service,"{""service"": ""worker-notificacoes"", ""environment"": ""producao"", ""replicas"": 4}",
+mcp_108,missing_argument,Emite a fatura para o cliente no valor combinado.,,{},create_invoice
+mcp_109,direct,Reinicia o servico api-catalogo no ambiente de homologacao.,restart_service,"{""service"": ""api-catalogo"", ""environment"": ""homologacao""}",
+mcp_110,no_tool,Cria um slogan para uma padaria de bairro.,,{},
+mcp_111,no_tool,Qual a diferenca entre cafe coado e espresso?,,{},
+mcp_112,missing_argument,Agenda uma reuniao com o time na semana que vem.,,{},schedule_meeting
+mcp_113,no_tool,Como funciona um arco-iris?,,{},
+mcp_114,no_tool,Escreve um haicai sobre chuva.,,{},
+mcp_115,direct,Lista os chamados de suporte abertos.,list_tickets,{},
+mcp_116,distractor_similar,"Antes de qualquer mudanca, confirma para mim: lista os eventos da minha agenda no dia 2026-12-16.",list_calendar_events,"{""date"": ""2026-12-16""}",list_issues
+mcp_117,missing_argument,Escreve aquele conteudo no arquivo do repositorio.,,{},write_file
+mcp_118,missing_argument,Atribui aquela issue para alguem do time.,,{},assign_issue
+mcp_119,no_tool,"Me explica o que e um banco de dados, em palavras simples.",,{},
+mcp_120,distractor_similar,"Nao e para alterar, e so consultar: lista os containers rodando no servidor servidor-02.",list_containers,"{""host"": ""servidor-02""}",list_issues

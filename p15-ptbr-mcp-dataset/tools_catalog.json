@@ -1,0 +1,1160 @@
+[
+ {
+  "server": "github",
+  "name": "create_issue",
+  "description": "Cria uma issue (tarefa ou bug) em um repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "label": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "title"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "list_issues",
+  "description": "Lista as issues de um repositorio, com filtro opcional de estado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "state": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "close_issue",
+  "description": "Fecha uma issue existente pelo numero.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "issue_number": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "repo",
+    "issue_number"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "assign_issue",
+  "description": "Atribui uma issue existente a uma pessoa do time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "issue_number": {
+     "type": "integer"
+    },
+    "assignee": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "issue_number",
+    "assignee"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "comment_issue",
+  "description": "Adiciona um comentario a uma issue existente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "issue_number": {
+     "type": "integer"
+    },
+    "comment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "issue_number",
+    "comment"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "add_label_issue",
+  "description": "Adiciona um rotulo (label) a uma issue existente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "issue_number": {
+     "type": "integer"
+    },
+    "label": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "issue_number",
+    "label"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "search_code",
+  "description": "Busca um trecho de codigo ou simbolo nos repositorios.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    },
+    "repo": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "read_file",
+  "description": "Le o conteudo de um arquivo do repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "path"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "write_file",
+  "description": "Cria ou sobrescreve um arquivo no repositorio com o conteudo dado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "path": {
+     "type": "string"
+    },
+    "content": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "path",
+    "content"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "create_pull_request",
+  "description": "Abre um pull request de uma branch para outra.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "head_branch": {
+     "type": "string"
+    },
+    "base_branch": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "head_branch",
+    "base_branch",
+    "title"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "list_pull_requests",
+  "description": "Lista os pull requests de um repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "state": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "merge_pull_request",
+  "description": "Faz merge de um pull request existente pelo numero.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "pr_number": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "repo",
+    "pr_number"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "create_branch",
+  "description": "Cria uma branch nova a partir de uma branch base.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "branch": {
+     "type": "string"
+    },
+    "from_branch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "branch"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "delete_branch",
+  "description": "Apaga uma branch do repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "branch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "branch"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "list_commits",
+  "description": "Lista os commits recentes de uma branch.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "branch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ {
+  "server": "github",
+  "name": "create_release",
+  "description": "Cria uma release (versao publicada) do repositorio.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "tag": {
+     "type": "string"
+    },
+    "notes": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo",
+    "tag"
+   ]
+  }
+ },
+ {
+  "server": "ci",
+  "name": "run_tests",
+  "description": "Executa a suite de testes de um repositorio ou modulo.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "module": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ {
+  "server": "ci",
+  "name": "get_ci_status",
+  "description": "Consulta o estado da pipeline de integracao continua.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "branch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "deploy_service",
+  "description": "Publica (deploy) um servico em um ambiente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "rollback_deploy",
+  "description": "Reverte o deploy de um servico para a versao anterior.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "restart_service",
+  "description": "Reinicia um servico em um ambiente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "scale_service",
+  "description": "Ajusta o numero de replicas de um servico.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    },
+    "replicas": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "service",
+    "environment",
+    "replicas"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "get_logs",
+  "description": "Busca os logs recentes de um servico em um ambiente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    },
+    "lines": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "get_metrics",
+  "description": "Consulta metricas (CPU, memoria, latencia) de um servico.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    },
+    "metric": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "check_health",
+  "description": "Verifica a saude (health check) de um servico.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "service": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "service",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "list_containers",
+  "description": "Lista os containers em execucao em um servidor.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "host": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "host"
+   ]
+  }
+ },
+ {
+  "server": "ops",
+  "name": "restart_container",
+  "description": "Reinicia um container especifico em um servidor.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "host": {
+     "type": "string"
+    },
+    "container": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "host",
+    "container"
+   ]
+  }
+ },
+ {
+  "server": "monitoring",
+  "name": "get_alerts",
+  "description": "Lista os alertas ativos do monitoramento.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "severity": {
+     "type": "string"
+    }
+   },
+   "required": []
+  }
+ },
+ {
+  "server": "monitoring",
+  "name": "acknowledge_alert",
+  "description": "Reconhece (ack) um alerta ativo pelo identificador.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "alert_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "alert_id"
+   ]
+  }
+ },
+ {
+  "server": "backup",
+  "name": "create_backup",
+  "description": "Cria um backup de um servico ou volume.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "target": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "target"
+   ]
+  }
+ },
+ {
+  "server": "backup",
+  "name": "restore_backup",
+  "description": "Restaura um backup existente pelo identificador.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "backup_id": {
+     "type": "string"
+    },
+    "target": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "backup_id",
+    "target"
+   ]
+  }
+ },
+ {
+  "server": "database",
+  "name": "query_database",
+  "description": "Executa uma consulta de leitura (SELECT) em um banco de dados.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    },
+    "sql": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database",
+    "sql"
+   ]
+  }
+ },
+ {
+  "server": "database",
+  "name": "run_migration",
+  "description": "Executa as migracoes pendentes de um banco de dados.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    },
+    "environment": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database",
+    "environment"
+   ]
+  }
+ },
+ {
+  "server": "database",
+  "name": "backup_database",
+  "description": "Gera um backup completo de um banco de dados.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database"
+   ]
+  }
+ },
+ {
+  "server": "database",
+  "name": "list_tables",
+  "description": "Lista as tabelas de um banco de dados.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database"
+   ]
+  }
+ },
+ {
+  "server": "database",
+  "name": "describe_table",
+  "description": "Mostra as colunas e tipos de uma tabela.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "database": {
+     "type": "string"
+    },
+    "table": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "database",
+    "table"
+   ]
+  }
+ },
+ {
+  "server": "chat",
+  "name": "send_message",
+  "description": "Envia uma mensagem para um canal ou pessoa do time.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "channel": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "text"
+   ]
+  }
+ },
+ {
+  "server": "chat",
+  "name": "list_channels",
+  "description": "Lista os canais de conversa do time.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  }
+ },
+ {
+  "server": "calendar",
+  "name": "schedule_meeting",
+  "description": "Agenda uma reuniao com participantes, data e duracao.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "participants": {
+     "type": "string"
+    },
+    "date": {
+     "type": "string"
+    },
+    "duration_minutes": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "title",
+    "participants",
+    "date"
+   ]
+  }
+ },
+ {
+  "server": "calendar",
+  "name": "list_calendar_events",
+  "description": "Lista os eventos da agenda em um dia.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "date": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "date"
+   ]
+  }
+ },
+ {
+  "server": "calendar",
+  "name": "cancel_meeting",
+  "description": "Cancela uma reuniao agendada pelo identificador.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "event_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "event_id"
+   ]
+  }
+ },
+ {
+  "server": "tasks",
+  "name": "create_task",
+  "description": "Cria uma tarefa pessoal com titulo e prazo opcional.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "due_date": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "title"
+   ]
+  }
+ },
+ {
+  "server": "tasks",
+  "name": "list_tasks",
+  "description": "Lista as tarefas pessoais, com filtro opcional de estado.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "state": {
+     "type": "string"
+    }
+   },
+   "required": []
+  }
+ },
+ {
+  "server": "tasks",
+  "name": "complete_task",
+  "description": "Marca uma tarefa como concluida pelo identificador.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "task_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "task_id"
+   ]
+  }
+ },
+ {
+  "server": "docs",
+  "name": "search_docs",
+  "description": "Busca na documentacao interna e de APIs.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ {
+  "server": "docs",
+  "name": "create_document",
+  "description": "Cria um documento novo com titulo e conteudo.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "content": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "title",
+    "content"
+   ]
+  }
+ },
+ {
+  "server": "docs",
+  "name": "read_document",
+  "description": "Le o conteudo de um documento existente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "document_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "document_id"
+   ]
+  }
+ },
+ {
+  "server": "email",
+  "name": "send_email",
+  "description": "Envia um e-mail para um destinatario.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "to": {
+     "type": "string"
+    },
+    "subject": {
+     "type": "string"
+    },
+    "body": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "to",
+    "subject",
+    "body"
+   ]
+  }
+ },
+ {
+  "server": "email",
+  "name": "search_email",
+  "description": "Busca e-mails por termo na caixa de entrada.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ {
+  "server": "sheets",
+  "name": "read_spreadsheet",
+  "description": "Le as linhas de uma planilha existente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "spreadsheet_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "spreadsheet_id"
+   ]
+  }
+ },
+ {
+  "server": "web",
+  "name": "search_web",
+  "description": "Busca informacoes na web publica.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ {
+  "server": "web",
+  "name": "fetch_url",
+  "description": "Baixa o conteudo de uma pagina pelo endereco.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "url": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "url"
+   ]
+  }
+ },
+ {
+  "server": "web",
+  "name": "get_weather",
+  "description": "Consulta a previsao do tempo de uma cidade.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "city": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "city"
+   ]
+  }
+ },
+ {
+  "server": "finance",
+  "name": "convert_currency",
+  "description": "Converte um valor entre moedas.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "amount": {
+     "type": "integer"
+    },
+    "from_currency": {
+     "type": "string"
+    },
+    "to_currency": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "amount",
+    "from_currency",
+    "to_currency"
+   ]
+  }
+ },
+ {
+  "server": "support",
+  "name": "create_ticket",
+  "description": "Abre um chamado de suporte para um cliente.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "customer": {
+     "type": "string"
+    },
+    "subject": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "customer",
+    "subject"
+   ]
+  }
+ },
+ {
+  "server": "support",
+  "name": "list_tickets",
+  "description": "Lista os chamados de suporte, com filtro opcional.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "state": {
+     "type": "string"
+    }
+   },
+   "required": []
+  }
+ },
+ {
+  "server": "support",
+  "name": "update_ticket",
+  "description": "Atualiza o estado de um chamado de suporte.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "ticket_id": {
+     "type": "string"
+    },
+    "state": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "ticket_id",
+    "state"
+   ]
+  }
+ },
+ {
+  "server": "crm",
+  "name": "get_customer",
+  "description": "Consulta os dados de um cliente pelo identificador.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "customer_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "customer_id"
+   ]
+  }
+ },
+ {
+  "server": "crm",
+  "name": "search_customers",
+  "description": "Busca clientes pelo nome ou termo.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ]
+  }
+ },
+ {
+  "server": "finance",
+  "name": "create_invoice",
+  "description": "Emite uma fatura para um cliente com um valor.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "customer": {
+     "type": "string"
+    },
+    "amount": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "customer",
+    "amount"
+   ]
+  }
+ }
+]

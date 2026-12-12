@@ -24,6 +24,8 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 - **P11 — Atualização de modelos (concluído, completo):** mesmo protocolo do P10 na geração atual, 4 modelos. Gemma 4 E2B é o melhor em tudo (seleção 0,80–0,82, abstenção 0,43–0,49), Gemma 2 legado em segundo (0,77–0,78; abstenção 0,34–0,41, via Kaggle Models após 401 gated no HF), e os dois Qwen empatam em seleção e abstenção (0,72–0,76; 0,23–0,32). O achado transfere: modelo novo melhora a chamada, não resolve o "não chamar" — todos chamam em mais da metade dos casos de abstenção esperada.
 - **P12 — Calibração de abstenção (concluído, v3):** QLoRA r=8 no Qwen3.5-2B com 3.000 cenários balanceados (55% chamada / 45% abstenção) resolveu o gargalo neste protocolo: abstenção correta de 0,10–0,28 no base para 0,97–1,00 no ajustado, chamada falsa de 0,72–0,90 para 0,00–0,03 e seleção de 0,68–0,74 para 0,99–1,00, nos 100 cenários do P10. Ressalva: treino e teste da mesma família de templates — falta teste externo para medir transferência.
 - **P13 — Structured outputs para desenvolvimento (concluído):** 120 textos de dev para JSON com schema fixo, 63 com campo null esperado. JSON válido saturou (~1,00); a geração atual extrai mais completo (field score 0,936–0,940, exact 0,77–0,80) que o legado Qwen 2.5 (0,900–0,913; 0,52–0,58), mas inventa o campo ausente: alucinação de null de 0,042–0,125 nos atuais contra 0,0139 do legado, que também lidera em schema válido (0,817–0,825). Completo vs conservador — o gargalo de abstenção em forma de null.
+- **P15 — Seleção de ferramentas MCP (rodando/na fila):** catálogo de 60 ferramentas estilo MCP e 120 pedidos PT-BR comparando tudo no prompt contra recuperação estilo ToolSearch (top-5/top-10 por embeddings, reimplementação honesta): seleção, abstenção, chamada falsa e tokens de prompt.
+- **P14 — Ablação de idioma (rodando, privado):** quanto custa a camada PT-BR e traduzir a memória para inglês perde algo? 200 cenários pareados (100 memória com revisão + 100 tool calling), mesmo gerador emitindo PT e EN, 4 condições: A tudo PT-BR, B tudo EN, C contexto EN + pergunta PT-BR (memória traduzida), D inverso. Qwen3.5-2B e Gemma 4 E2B, deltas pareados B−A/C−A/C−B e custo em tokens. Sem números até concluir.
 
 ---
 
@@ -82,6 +84,10 @@ Na recuperação semântica (P2), o desafio é achar a memória certa no meio de
 | P12 (QLoRA) | Calibração de abstenção: QLoRA r=8, base vs ajustado no teste P10 (Tesla T4) | Qwen3.5-2B + adapter LoRA (fallback Qwen2.5-1.5B) | Concluído v3 (privado) | [ptbr-abstention-calibration](https://www.kaggle.com/code/wdservercentral/ptbr-abstention-calibration) |
 | P13 (Dataset) | 120 cenários PT-BR de extração estruturada dev, 63 com campo null esperado | CSV, JSONL + script validador | Criado (CC0-1.0) | [ptbr-structured-dev-120](https://www.kaggle.com/datasets/wdservercentral/ptbr-structured-dev-120) |
 | P13 (Baseline) | Structured outputs: JSON/schema válido, field score e campo alucinado, schema-only vs few-shot (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B, Qwen2.5-1.5B | Concluído (privado) | [ptbr-structured-outputs-dev](https://www.kaggle.com/code/wdservercentral/ptbr-structured-outputs-dev) |
+| P15 (Dataset) | Catálogo de 60 ferramentas MCP + 120 pedidos PT-BR, 45 de abstenção esperada | CSV, JSONL, catálogo JSON + gerador | Criado (privado) | [ptbr-mcp-tool-selection-120](https://www.kaggle.com/datasets/wdservercentral/ptbr-mcp-tool-selection-120) |
+| P15 (Baseline) | Seleção MCP: tudo no prompt vs ToolSearch top-5/top-10, tokens de prompt (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B | Rodando/na fila (privado) | [ptbr-mcp-tool-selection](https://www.kaggle.com/code/wdservercentral/ptbr-mcp-tool-selection) |
+| P14 (Dataset) | 200 cenários pareados PT-BR/EN: 100 memória com revisão + 100 tool calling, tradução de template | CSV, JSONL + gerador | Criado (CC0-1.0) | [ptbr-language-ablation](https://www.kaggle.com/datasets/wdservercentral/ptbr-language-ablation) |
+| P14 (Baseline) | Ablação de idioma A PT/PT, B EN/EN, C contexto EN + pergunta PT, D inverso; deltas pareados e tokens (Tesla T4) | Qwen3.5-2B, Gemma 4 E2B | Rodando (privado) | [ptbr-language-ablation-baseline](https://www.kaggle.com/code/wdservercentral/ptbr-language-ablation-baseline) |
 | C1 | Baseline clássico Titanic (warmup de pipeline) | `train_baseline.py` | Local | - |
 
 ---
@@ -220,6 +226,10 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p12-ptbr-abstention-notebook/ # Notebook P12 QLoRA calibracao (privado, concluído v3)
 ├── p13-ptbr-structured-dataset/  # Dataset P13 (120 cenários de extração + validador)
 ├── p13-ptbr-structured-notebook/ # Notebook baseline P13 (privado, concluído)
+├── p15-ptbr-mcp-dataset/         # Dataset P15 (60 ferramentas MCP + 120 pedidos + gerador)
+├── p15-ptbr-mcp-notebook/        # Notebook baseline P15 (privado, rodando/na fila)
+├── p14-ptbr-language-dataset/  # Dataset P14 (200 cenários pareados PT/EN + gerador)
+├── p14-ptbr-language-notebook/ # Notebook baseline P14 (privado, rodando)
 ├── LICENSE
 └── README.md
 ```

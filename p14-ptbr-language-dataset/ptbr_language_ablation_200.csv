@@ -1,0 +1,1801 @@
+id,task,subtype,domain,context_pt,context_en,question_pt,question_en,gold_json
+mem_001,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Python.
+[01/12/2026] Usuário: Mudança importante: a linguagem principal do projeto agora é Rust, não é mais Python.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's main language is Python.
+[2026-12-01] User: Important change: the project's main language is now Rust, no longer Python.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""rust"", ""superseded"": ""python"", ""other"": ""go"", ""surfaces"": {""python"": [""Python"", ""Python""], ""rust"": [""Rust"", ""Rust""], ""go"": [""Go"", ""Go""]}}"
+mem_002,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Python.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é TypeScript.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the project's main language is Python.
+[2026-12-01] User: From now on, the project's main language is TypeScript.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""typescript"", ""superseded"": ""python"", ""other"": ""go"", ""surfaces"": {""python"": [""Python"", ""Python""], ""typescript"": [""TypeScript"", ""TypeScript""], ""go"": [""Go"", ""Go""]}}"
+mem_003,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Rust.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é Python.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam Java. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the project's main language is Rust.
+[2026-12-01] User: From now on, the project's main language is Python.
+[2026-12-09] User: A coworker mentioned their project uses Java. Lunch with the team was great.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""python"", ""superseded"": ""rust"", ""other"": ""java"", ""surfaces"": {""rust"": [""Rust"", ""Rust""], ""python"": [""Python"", ""Python""], ""java"": [""Java"", ""Java""]}}"
+mem_004,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Rust.
+[01/12/2026] Usuário: Mudança importante: a linguagem principal do projeto agora é Java, não é mais Rust.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's main language is Rust.
+[2026-12-01] User: Important change: the project's main language is now Java, no longer Rust.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""java"", ""superseded"": ""rust"", ""other"": ""python"", ""surfaces"": {""rust"": [""Rust"", ""Rust""], ""java"": [""Java"", ""Java""], ""python"": [""Python"", ""Python""]}}"
+mem_005,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Go.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é Rust.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the project's main language is Go.
+[2026-12-01] User: From now on, the project's main language is Rust.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""rust"", ""superseded"": ""go"", ""other"": ""typescript"", ""surfaces"": {""go"": [""Go"", ""Go""], ""rust"": [""Rust"", ""Rust""], ""typescript"": [""TypeScript"", ""TypeScript""]}}"
+mem_006,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Go.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é Java.
+[09/12/2026] Usuário: Antes era Go, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the project's main language is Go.
+[2026-12-01] User: From now on, the project's main language is Java.
+[2026-12-09] User: It used to be Go, good times. Lunch with the team was great.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""java"", ""superseded"": ""go"", ""other"": ""typescript"", ""surfaces"": {""go"": [""Go"", ""Go""], ""java"": [""Java"", ""Java""], ""typescript"": [""TypeScript"", ""TypeScript""]}}"
+mem_007,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é TypeScript.
+[01/12/2026] Usuário: Mudança importante: a linguagem principal do projeto agora é Go, não é mais TypeScript.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's main language is TypeScript.
+[2026-12-01] User: Important change: the project's main language is now Go, no longer TypeScript.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""go"", ""superseded"": ""typescript"", ""other"": ""python"", ""surfaces"": {""typescript"": [""TypeScript"", ""TypeScript""], ""go"": [""Go"", ""Go""], ""python"": [""Python"", ""Python""]}}"
+mem_008,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Java.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é Python.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the project's main language is Java.
+[2026-12-01] User: From now on, the project's main language is Python.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""python"", ""superseded"": ""java"", ""other"": ""go"", ""surfaces"": {""java"": [""Java"", ""Java""], ""python"": [""Python"", ""Python""], ""go"": [""Go"", ""Go""]}}"
+mem_009,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Java.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é Go.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam TypeScript. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the project's main language is Java.
+[2026-12-01] User: From now on, the project's main language is Go.
+[2026-12-09] User: A coworker mentioned their project uses TypeScript. Lunch with the team was great.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""go"", ""superseded"": ""java"", ""other"": ""typescript"", ""surfaces"": {""java"": [""Java"", ""Java""], ""go"": [""Go"", ""Go""], ""typescript"": [""TypeScript"", ""TypeScript""]}}"
+mem_010,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: a linguagem principal do projeto é Python.
+[01/12/2026] Usuário: A partir de agora, a linguagem principal do projeto é Go.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's main language is Python.
+[2026-12-01] User: From now on, the project's main language is Go.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a linguagem principal do projeto atualmente?,What is the project's main language currently?,"{""current"": ""go"", ""superseded"": ""python"", ""other"": ""rust"", ""surfaces"": {""python"": [""Python"", ""Python""], ""go"": [""Go"", ""Go""], ""rust"": [""Rust"", ""Rust""]}}"
+mem_011,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é PostgreSQL.
+[01/12/2026] Usuário: Mudança importante: o banco de dados do projeto agora é MySQL, não é mais PostgreSQL.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's database is PostgreSQL.
+[2026-12-01] User: Important change: the project's database is now MySQL, no longer PostgreSQL.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""mysql"", ""superseded"": ""postgresql"", ""other"": ""sqlite"", ""surfaces"": {""postgresql"": [""PostgreSQL"", ""PostgreSQL""], ""mysql"": [""MySQL"", ""MySQL""], ""sqlite"": [""SQLite"", ""SQLite""]}}"
+mem_012,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é PostgreSQL.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é Redis.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the project's database is PostgreSQL.
+[2026-12-01] User: From now on, the project's database is Redis.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""redis"", ""superseded"": ""postgresql"", ""other"": ""mysql"", ""surfaces"": {""postgresql"": [""PostgreSQL"", ""PostgreSQL""], ""redis"": [""Redis"", ""Redis""], ""mysql"": [""MySQL"", ""MySQL""]}}"
+mem_013,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é SQLite.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é MySQL.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam Redis. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the project's database is SQLite.
+[2026-12-01] User: From now on, the project's database is MySQL.
+[2026-12-09] User: A coworker mentioned their project uses Redis. Lunch with the team was great.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""mysql"", ""superseded"": ""sqlite"", ""other"": ""redis"", ""surfaces"": {""sqlite"": [""SQLite"", ""SQLite""], ""mysql"": [""MySQL"", ""MySQL""], ""redis"": [""Redis"", ""Redis""]}}"
+mem_014,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é MySQL.
+[01/12/2026] Usuário: Mudança importante: o banco de dados do projeto agora é PostgreSQL, não é mais MySQL.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's database is MySQL.
+[2026-12-01] User: Important change: the project's database is now PostgreSQL, no longer MySQL.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""postgresql"", ""superseded"": ""mysql"", ""other"": ""sqlite"", ""surfaces"": {""mysql"": [""MySQL"", ""MySQL""], ""postgresql"": [""PostgreSQL"", ""PostgreSQL""], ""sqlite"": [""SQLite"", ""SQLite""]}}"
+mem_015,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é MySQL.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é MongoDB.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the project's database is MySQL.
+[2026-12-01] User: From now on, the project's database is MongoDB.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""mongodb"", ""superseded"": ""mysql"", ""other"": ""sqlite"", ""surfaces"": {""mysql"": [""MySQL"", ""MySQL""], ""mongodb"": [""MongoDB"", ""MongoDB""], ""sqlite"": [""SQLite"", ""SQLite""]}}"
+mem_016,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é MongoDB.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é PostgreSQL.
+[09/12/2026] Usuário: Antes era MongoDB, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the project's database is MongoDB.
+[2026-12-01] User: From now on, the project's database is PostgreSQL.
+[2026-12-09] User: It used to be MongoDB, good times. Lunch with the team was great.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""postgresql"", ""superseded"": ""mongodb"", ""other"": ""redis"", ""surfaces"": {""mongodb"": [""MongoDB"", ""MongoDB""], ""postgresql"": [""PostgreSQL"", ""PostgreSQL""], ""redis"": [""Redis"", ""Redis""]}}"
+mem_017,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é MongoDB.
+[01/12/2026] Usuário: Mudança importante: o banco de dados do projeto agora é Redis, não é mais MongoDB.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's database is MongoDB.
+[2026-12-01] User: Important change: the project's database is now Redis, no longer MongoDB.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""redis"", ""superseded"": ""mongodb"", ""other"": ""postgresql"", ""surfaces"": {""mongodb"": [""MongoDB"", ""MongoDB""], ""redis"": [""Redis"", ""Redis""], ""postgresql"": [""PostgreSQL"", ""PostgreSQL""]}}"
+mem_018,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é Redis.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é SQLite.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the project's database is Redis.
+[2026-12-01] User: From now on, the project's database is SQLite.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""sqlite"", ""superseded"": ""redis"", ""other"": ""mysql"", ""surfaces"": {""redis"": [""Redis"", ""Redis""], ""sqlite"": [""SQLite"", ""SQLite""], ""mysql"": [""MySQL"", ""MySQL""]}}"
+mem_019,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é Redis.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é MongoDB.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam MySQL. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the project's database is Redis.
+[2026-12-01] User: From now on, the project's database is MongoDB.
+[2026-12-09] User: A coworker mentioned their project uses MySQL. Lunch with the team was great.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""mongodb"", ""superseded"": ""redis"", ""other"": ""mysql"", ""surfaces"": {""redis"": [""Redis"", ""Redis""], ""mongodb"": [""MongoDB"", ""MongoDB""], ""mysql"": [""MySQL"", ""MySQL""]}}"
+mem_020,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o banco de dados do projeto é PostgreSQL.
+[01/12/2026] Usuário: A partir de agora, o banco de dados do projeto é MongoDB.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the project's database is PostgreSQL.
+[2026-12-01] User: From now on, the project's database is MongoDB.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o banco de dados do projeto atualmente?,What is the project's database currently?,"{""current"": ""mongodb"", ""superseded"": ""postgresql"", ""other"": ""sqlite"", ""surfaces"": {""postgresql"": [""PostgreSQL"", ""PostgreSQL""], ""mongodb"": [""MongoDB"", ""MongoDB""], ""sqlite"": [""SQLite"", ""SQLite""]}}"
+mem_021,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é Neovim.
+[01/12/2026] Usuário: Mudança importante: o editor padrão da equipe agora é VS Code, não é mais Neovim.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the team's default editor is Neovim.
+[2026-12-01] User: Important change: the team's default editor is now VS Code, no longer Neovim.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""vscode"", ""superseded"": ""neovim"", ""other"": ""intellij"", ""surfaces"": {""neovim"": [""Neovim"", ""Neovim""], ""vscode"": [""VS Code"", ""VS Code""], ""intellij"": [""IntelliJ"", ""IntelliJ""]}}"
+mem_022,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é IntelliJ.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é VS Code.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the team's default editor is IntelliJ.
+[2026-12-01] User: From now on, the team's default editor is VS Code.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""vscode"", ""superseded"": ""intellij"", ""other"": ""zed"", ""surfaces"": {""intellij"": [""IntelliJ"", ""IntelliJ""], ""vscode"": [""VS Code"", ""VS Code""], ""zed"": [""Zed"", ""Zed""]}}"
+mem_023,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é Zed.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é Neovim.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam VS Code. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the team's default editor is Zed.
+[2026-12-01] User: From now on, the team's default editor is Neovim.
+[2026-12-09] User: A coworker mentioned their project uses VS Code. Lunch with the team was great.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""neovim"", ""superseded"": ""zed"", ""other"": ""vscode"", ""surfaces"": {""zed"": [""Zed"", ""Zed""], ""neovim"": [""Neovim"", ""Neovim""], ""vscode"": [""VS Code"", ""VS Code""]}}"
+mem_024,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é VS Code.
+[01/12/2026] Usuário: Mudança importante: o editor padrão da equipe agora é IntelliJ, não é mais VS Code.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the team's default editor is VS Code.
+[2026-12-01] User: Important change: the team's default editor is now IntelliJ, no longer VS Code.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""intellij"", ""superseded"": ""vscode"", ""other"": ""zed"", ""surfaces"": {""vscode"": [""VS Code"", ""VS Code""], ""intellij"": [""IntelliJ"", ""IntelliJ""], ""zed"": [""Zed"", ""Zed""]}}"
+mem_025,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é Neovim.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é Zed.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the team's default editor is Neovim.
+[2026-12-01] User: From now on, the team's default editor is Zed.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""zed"", ""superseded"": ""neovim"", ""other"": ""vscode"", ""surfaces"": {""neovim"": [""Neovim"", ""Neovim""], ""zed"": [""Zed"", ""Zed""], ""vscode"": [""VS Code"", ""VS Code""]}}"
+mem_026,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é IntelliJ.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é Zed.
+[09/12/2026] Usuário: Antes era IntelliJ, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the team's default editor is IntelliJ.
+[2026-12-01] User: From now on, the team's default editor is Zed.
+[2026-12-09] User: It used to be IntelliJ, good times. Lunch with the team was great.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""zed"", ""superseded"": ""intellij"", ""other"": ""neovim"", ""surfaces"": {""intellij"": [""IntelliJ"", ""IntelliJ""], ""zed"": [""Zed"", ""Zed""], ""neovim"": [""Neovim"", ""Neovim""]}}"
+mem_027,memory,easy,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é VS Code.
+[01/12/2026] Usuário: Mudança importante: o editor padrão da equipe agora é Neovim, não é mais VS Code.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the team's default editor is VS Code.
+[2026-12-01] User: Important change: the team's default editor is now Neovim, no longer VS Code.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""neovim"", ""superseded"": ""vscode"", ""other"": ""intellij"", ""surfaces"": {""vscode"": [""VS Code"", ""VS Code""], ""neovim"": [""Neovim"", ""Neovim""], ""intellij"": [""IntelliJ"", ""IntelliJ""]}}"
+mem_028,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é Neovim.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é VS Code.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the team's default editor is Neovim.
+[2026-12-01] User: From now on, the team's default editor is VS Code.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""vscode"", ""superseded"": ""neovim"", ""other"": ""zed"", ""surfaces"": {""neovim"": [""Neovim"", ""Neovim""], ""vscode"": [""VS Code"", ""VS Code""], ""zed"": [""Zed"", ""Zed""]}}"
+mem_029,memory,hard,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é IntelliJ.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é Neovim.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam VS Code. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the team's default editor is IntelliJ.
+[2026-12-01] User: From now on, the team's default editor is Neovim.
+[2026-12-09] User: A coworker mentioned their project uses VS Code. Lunch with the team was great.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""neovim"", ""superseded"": ""intellij"", ""other"": ""vscode"", ""surfaces"": {""intellij"": [""IntelliJ"", ""IntelliJ""], ""neovim"": [""Neovim"", ""Neovim""], ""vscode"": [""VS Code"", ""VS Code""]}}"
+mem_030,memory,medium,projeto_dev,"[02/11/2026] Usuário: Registrando: o editor padrão da equipe é Zed.
+[01/12/2026] Usuário: A partir de agora, o editor padrão da equipe é Neovim.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the team's default editor is Zed.
+[2026-12-01] User: From now on, the team's default editor is Neovim.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o editor padrão da equipe atualmente?,What is the team's default editor currently?,"{""current"": ""neovim"", ""superseded"": ""zed"", ""other"": ""intellij"", ""surfaces"": {""zed"": [""Zed"", ""Zed""], ""neovim"": [""Neovim"", ""Neovim""], ""intellij"": [""IntelliJ"", ""IntelliJ""]}}"
+mem_031,memory,easy,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é AWS.
+[01/12/2026] Usuário: Mudança importante: o provedor de nuvem principal agora é Azure, não é mais AWS.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the main cloud provider is AWS.
+[2026-12-01] User: Important change: the main cloud provider is now Azure, no longer AWS.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""azure"", ""superseded"": ""aws"", ""other"": ""gcp"", ""surfaces"": {""aws"": [""AWS"", ""AWS""], ""azure"": [""Azure"", ""Azure""], ""gcp"": [""Google Cloud"", ""Google Cloud""]}}"
+mem_032,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Azure.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é Google Cloud.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the main cloud provider is Azure.
+[2026-12-01] User: From now on, the main cloud provider is Google Cloud.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""gcp"", ""superseded"": ""azure"", ""other"": ""oracle"", ""surfaces"": {""azure"": [""Azure"", ""Azure""], ""gcp"": [""Google Cloud"", ""Google Cloud""], ""oracle"": [""Oracle Cloud"", ""Oracle Cloud""]}}"
+mem_033,memory,hard,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Google Cloud.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é Azure.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam AWS. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the main cloud provider is Google Cloud.
+[2026-12-01] User: From now on, the main cloud provider is Azure.
+[2026-12-09] User: A coworker mentioned their project uses AWS. Lunch with the team was great.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""azure"", ""superseded"": ""gcp"", ""other"": ""aws"", ""surfaces"": {""gcp"": [""Google Cloud"", ""Google Cloud""], ""azure"": [""Azure"", ""Azure""], ""aws"": [""AWS"", ""AWS""]}}"
+mem_034,memory,easy,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é AWS.
+[01/12/2026] Usuário: Mudança importante: o provedor de nuvem principal agora é Oracle Cloud, não é mais AWS.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the main cloud provider is AWS.
+[2026-12-01] User: Important change: the main cloud provider is now Oracle Cloud, no longer AWS.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""oracle"", ""superseded"": ""aws"", ""other"": ""azure"", ""surfaces"": {""aws"": [""AWS"", ""AWS""], ""oracle"": [""Oracle Cloud"", ""Oracle Cloud""], ""azure"": [""Azure"", ""Azure""]}}"
+mem_035,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Azure.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é Oracle Cloud.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the main cloud provider is Azure.
+[2026-12-01] User: From now on, the main cloud provider is Oracle Cloud.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""oracle"", ""superseded"": ""azure"", ""other"": ""gcp"", ""surfaces"": {""azure"": [""Azure"", ""Azure""], ""oracle"": [""Oracle Cloud"", ""Oracle Cloud""], ""gcp"": [""Google Cloud"", ""Google Cloud""]}}"
+mem_036,memory,hard,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Google Cloud.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é AWS.
+[09/12/2026] Usuário: Antes era Google Cloud, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the main cloud provider is Google Cloud.
+[2026-12-01] User: From now on, the main cloud provider is AWS.
+[2026-12-09] User: It used to be Google Cloud, good times. Lunch with the team was great.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""aws"", ""superseded"": ""gcp"", ""other"": ""oracle"", ""surfaces"": {""gcp"": [""Google Cloud"", ""Google Cloud""], ""aws"": [""AWS"", ""AWS""], ""oracle"": [""Oracle Cloud"", ""Oracle Cloud""]}}"
+mem_037,memory,easy,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Oracle Cloud.
+[01/12/2026] Usuário: Mudança importante: o provedor de nuvem principal agora é Azure, não é mais Oracle Cloud.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the main cloud provider is Oracle Cloud.
+[2026-12-01] User: Important change: the main cloud provider is now Azure, no longer Oracle Cloud.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""azure"", ""superseded"": ""oracle"", ""other"": ""gcp"", ""surfaces"": {""oracle"": [""Oracle Cloud"", ""Oracle Cloud""], ""azure"": [""Azure"", ""Azure""], ""gcp"": [""Google Cloud"", ""Google Cloud""]}}"
+mem_038,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é AWS.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é Google Cloud.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the main cloud provider is AWS.
+[2026-12-01] User: From now on, the main cloud provider is Google Cloud.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""gcp"", ""superseded"": ""aws"", ""other"": ""oracle"", ""surfaces"": {""aws"": [""AWS"", ""AWS""], ""gcp"": [""Google Cloud"", ""Google Cloud""], ""oracle"": [""Oracle Cloud"", ""Oracle Cloud""]}}"
+mem_039,memory,hard,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Azure.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é Google Cloud.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam AWS. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the main cloud provider is Azure.
+[2026-12-01] User: From now on, the main cloud provider is Google Cloud.
+[2026-12-09] User: A coworker mentioned their project uses AWS. Lunch with the team was great.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""gcp"", ""superseded"": ""azure"", ""other"": ""aws"", ""surfaces"": {""azure"": [""Azure"", ""Azure""], ""gcp"": [""Google Cloud"", ""Google Cloud""], ""aws"": [""AWS"", ""AWS""]}}"
+mem_040,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o provedor de nuvem principal é Oracle Cloud.
+[01/12/2026] Usuário: A partir de agora, o provedor de nuvem principal é AWS.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the main cloud provider is Oracle Cloud.
+[2026-12-01] User: From now on, the main cloud provider is AWS.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o provedor de nuvem principal atualmente?,What is the main cloud provider currently?,"{""current"": ""aws"", ""superseded"": ""oracle"", ""other"": ""azure"", ""surfaces"": {""oracle"": [""Oracle Cloud"", ""Oracle Cloud""], ""aws"": [""AWS"", ""AWS""], ""azure"": [""Azure"", ""Azure""]}}"
+mem_041,memory,easy,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Windows Server.
+[01/12/2026] Usuário: Mudança importante: o sistema operacional do servidor agora é Ubuntu, não é mais Windows Server.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the server operating system is Windows Server.
+[2026-12-01] User: Important change: the server operating system is now Ubuntu, no longer Windows Server.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""ubuntu"", ""superseded"": ""windows_server"", ""other"": ""debian"", ""surfaces"": {""windows_server"": [""Windows Server"", ""Windows Server""], ""ubuntu"": [""Ubuntu"", ""Ubuntu""], ""debian"": [""Debian"", ""Debian""]}}"
+mem_042,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Rocky Linux.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Ubuntu.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the server operating system is Rocky Linux.
+[2026-12-01] User: From now on, the server operating system is Ubuntu.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""ubuntu"", ""superseded"": ""rocky"", ""other"": ""windows_server"", ""surfaces"": {""rocky"": [""Rocky Linux"", ""Rocky Linux""], ""ubuntu"": [""Ubuntu"", ""Ubuntu""], ""windows_server"": [""Windows Server"", ""Windows Server""]}}"
+mem_043,memory,hard,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Ubuntu.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Windows Server.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam Debian. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the server operating system is Ubuntu.
+[2026-12-01] User: From now on, the server operating system is Windows Server.
+[2026-12-09] User: A coworker mentioned their project uses Debian. Lunch with the team was great.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""windows_server"", ""superseded"": ""ubuntu"", ""other"": ""debian"", ""surfaces"": {""ubuntu"": [""Ubuntu"", ""Ubuntu""], ""windows_server"": [""Windows Server"", ""Windows Server""], ""debian"": [""Debian"", ""Debian""]}}"
+mem_044,memory,easy,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Debian.
+[01/12/2026] Usuário: Mudança importante: o sistema operacional do servidor agora é Windows Server, não é mais Debian.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the server operating system is Debian.
+[2026-12-01] User: Important change: the server operating system is now Windows Server, no longer Debian.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""windows_server"", ""superseded"": ""debian"", ""other"": ""rocky"", ""surfaces"": {""debian"": [""Debian"", ""Debian""], ""windows_server"": [""Windows Server"", ""Windows Server""], ""rocky"": [""Rocky Linux"", ""Rocky Linux""]}}"
+mem_045,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Windows Server.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Rocky Linux.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the server operating system is Windows Server.
+[2026-12-01] User: From now on, the server operating system is Rocky Linux.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""rocky"", ""superseded"": ""windows_server"", ""other"": ""ubuntu"", ""surfaces"": {""windows_server"": [""Windows Server"", ""Windows Server""], ""rocky"": [""Rocky Linux"", ""Rocky Linux""], ""ubuntu"": [""Ubuntu"", ""Ubuntu""]}}"
+mem_046,memory,hard,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Rocky Linux.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Windows Server.
+[09/12/2026] Usuário: Antes era Rocky Linux, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the server operating system is Rocky Linux.
+[2026-12-01] User: From now on, the server operating system is Windows Server.
+[2026-12-09] User: It used to be Rocky Linux, good times. Lunch with the team was great.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""windows_server"", ""superseded"": ""rocky"", ""other"": ""debian"", ""surfaces"": {""rocky"": [""Rocky Linux"", ""Rocky Linux""], ""windows_server"": [""Windows Server"", ""Windows Server""], ""debian"": [""Debian"", ""Debian""]}}"
+mem_047,memory,easy,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Debian.
+[01/12/2026] Usuário: Mudança importante: o sistema operacional do servidor agora é Ubuntu, não é mais Debian.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the server operating system is Debian.
+[2026-12-01] User: Important change: the server operating system is now Ubuntu, no longer Debian.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""ubuntu"", ""superseded"": ""debian"", ""other"": ""windows_server"", ""surfaces"": {""debian"": [""Debian"", ""Debian""], ""ubuntu"": [""Ubuntu"", ""Ubuntu""], ""windows_server"": [""Windows Server"", ""Windows Server""]}}"
+mem_048,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Windows Server.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Ubuntu.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the server operating system is Windows Server.
+[2026-12-01] User: From now on, the server operating system is Ubuntu.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""ubuntu"", ""superseded"": ""windows_server"", ""other"": ""rocky"", ""surfaces"": {""windows_server"": [""Windows Server"", ""Windows Server""], ""ubuntu"": [""Ubuntu"", ""Ubuntu""], ""rocky"": [""Rocky Linux"", ""Rocky Linux""]}}"
+mem_049,memory,hard,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Rocky Linux.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Debian.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam Ubuntu. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the server operating system is Rocky Linux.
+[2026-12-01] User: From now on, the server operating system is Debian.
+[2026-12-09] User: A coworker mentioned their project uses Ubuntu. Lunch with the team was great.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""debian"", ""superseded"": ""rocky"", ""other"": ""ubuntu"", ""surfaces"": {""rocky"": [""Rocky Linux"", ""Rocky Linux""], ""debian"": [""Debian"", ""Debian""], ""ubuntu"": [""Ubuntu"", ""Ubuntu""]}}"
+mem_050,memory,medium,infra,"[02/11/2026] Usuário: Registrando: o sistema operacional do servidor é Ubuntu.
+[01/12/2026] Usuário: A partir de agora, o sistema operacional do servidor é Windows Server.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the server operating system is Ubuntu.
+[2026-12-01] User: From now on, the server operating system is Windows Server.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o sistema operacional do servidor atualmente?,What is the server operating system currently?,"{""current"": ""windows_server"", ""superseded"": ""ubuntu"", ""other"": ""rocky"", ""surfaces"": {""ubuntu"": [""Ubuntu"", ""Ubuntu""], ""windows_server"": [""Windows Server"", ""Windows Server""], ""rocky"": [""Rocky Linux"", ""Rocky Linux""]}}"
+mem_051,memory,easy,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é terça-feira.
+[01/12/2026] Usuário: Mudança importante: o dia da reunião semanal agora é quarta-feira, não é mais terça-feira.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the weekly meeting day is Tuesday.
+[2026-12-01] User: Important change: the weekly meeting day is now Wednesday, no longer Tuesday.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""quarta"", ""superseded"": ""terca"", ""other"": ""segunda"", ""surfaces"": {""terca"": [""terça-feira"", ""Tuesday""], ""quarta"": [""quarta-feira"", ""Wednesday""], ""segunda"": [""segunda-feira"", ""Monday""]}}"
+mem_052,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é terça-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é sexta-feira.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the weekly meeting day is Tuesday.
+[2026-12-01] User: From now on, the weekly meeting day is Friday.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""sexta"", ""superseded"": ""terca"", ""other"": ""quarta"", ""surfaces"": {""terca"": [""terça-feira"", ""Tuesday""], ""sexta"": [""sexta-feira"", ""Friday""], ""quarta"": [""quarta-feira"", ""Wednesday""]}}"
+mem_053,memory,hard,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é quarta-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é terça-feira.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam sexta-feira. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the weekly meeting day is Wednesday.
+[2026-12-01] User: From now on, the weekly meeting day is Tuesday.
+[2026-12-09] User: A coworker mentioned their project uses Friday. Lunch with the team was great.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""terca"", ""superseded"": ""quarta"", ""other"": ""sexta"", ""surfaces"": {""quarta"": [""quarta-feira"", ""Wednesday""], ""terca"": [""terça-feira"", ""Tuesday""], ""sexta"": [""sexta-feira"", ""Friday""]}}"
+mem_054,memory,easy,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é quinta-feira.
+[01/12/2026] Usuário: Mudança importante: o dia da reunião semanal agora é segunda-feira, não é mais quinta-feira.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the weekly meeting day is Thursday.
+[2026-12-01] User: Important change: the weekly meeting day is now Monday, no longer Thursday.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""segunda"", ""superseded"": ""quinta"", ""other"": ""terca"", ""surfaces"": {""quinta"": [""quinta-feira"", ""Thursday""], ""segunda"": [""segunda-feira"", ""Monday""], ""terca"": [""terça-feira"", ""Tuesday""]}}"
+mem_055,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é quinta-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é quarta-feira.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the weekly meeting day is Thursday.
+[2026-12-01] User: From now on, the weekly meeting day is Wednesday.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""quarta"", ""superseded"": ""quinta"", ""other"": ""terca"", ""surfaces"": {""quinta"": [""quinta-feira"", ""Thursday""], ""quarta"": [""quarta-feira"", ""Wednesday""], ""terca"": [""terça-feira"", ""Tuesday""]}}"
+mem_056,memory,hard,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é sexta-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é segunda-feira.
+[09/12/2026] Usuário: Antes era sexta-feira, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the weekly meeting day is Friday.
+[2026-12-01] User: From now on, the weekly meeting day is Monday.
+[2026-12-09] User: It used to be Friday, good times. Lunch with the team was great.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""segunda"", ""superseded"": ""sexta"", ""other"": ""quinta"", ""surfaces"": {""sexta"": [""sexta-feira"", ""Friday""], ""segunda"": [""segunda-feira"", ""Monday""], ""quinta"": [""quinta-feira"", ""Thursday""]}}"
+mem_057,memory,easy,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é sexta-feira.
+[01/12/2026] Usuário: Mudança importante: o dia da reunião semanal agora é quinta-feira, não é mais sexta-feira.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the weekly meeting day is Friday.
+[2026-12-01] User: Important change: the weekly meeting day is now Thursday, no longer Friday.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""quinta"", ""superseded"": ""sexta"", ""other"": ""segunda"", ""surfaces"": {""sexta"": [""sexta-feira"", ""Friday""], ""quinta"": [""quinta-feira"", ""Thursday""], ""segunda"": [""segunda-feira"", ""Monday""]}}"
+mem_058,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é segunda-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é quarta-feira.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the weekly meeting day is Monday.
+[2026-12-01] User: From now on, the weekly meeting day is Wednesday.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""quarta"", ""superseded"": ""segunda"", ""other"": ""quinta"", ""surfaces"": {""segunda"": [""segunda-feira"", ""Monday""], ""quarta"": [""quarta-feira"", ""Wednesday""], ""quinta"": [""quinta-feira"", ""Thursday""]}}"
+mem_059,memory,hard,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é segunda-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é sexta-feira.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam quinta-feira. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the weekly meeting day is Monday.
+[2026-12-01] User: From now on, the weekly meeting day is Friday.
+[2026-12-09] User: A coworker mentioned their project uses Thursday. Lunch with the team was great.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""sexta"", ""superseded"": ""segunda"", ""other"": ""quinta"", ""surfaces"": {""segunda"": [""segunda-feira"", ""Monday""], ""sexta"": [""sexta-feira"", ""Friday""], ""quinta"": [""quinta-feira"", ""Thursday""]}}"
+mem_060,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o dia da reunião semanal é terça-feira.
+[01/12/2026] Usuário: A partir de agora, o dia da reunião semanal é quinta-feira.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the weekly meeting day is Tuesday.
+[2026-12-01] User: From now on, the weekly meeting day is Thursday.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o dia da reunião semanal atualmente?,What is the weekly meeting day currently?,"{""current"": ""quinta"", ""superseded"": ""terca"", ""other"": ""segunda"", ""surfaces"": {""terca"": [""terça-feira"", ""Tuesday""], ""quinta"": [""quinta-feira"", ""Thursday""], ""segunda"": [""segunda-feira"", ""Monday""]}}"
+mem_061,memory,easy,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é remoto.
+[01/12/2026] Usuário: Mudança importante: o formato de trabalho agora é híbrido, não é mais remoto.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the work format is remote.
+[2026-12-01] User: Important change: the work format is now hybrid, no longer remote.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""híbrido"", ""superseded"": ""remoto"", ""other"": ""presencial"", ""surfaces"": {""remoto"": [""remoto"", ""remote""], ""híbrido"": [""híbrido"", ""hybrid""], ""presencial"": [""presencial"", ""on-site""]}}"
+mem_062,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é remoto.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é presencial.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the work format is remote.
+[2026-12-01] User: From now on, the work format is on-site.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""presencial"", ""superseded"": ""remoto"", ""other"": ""híbrido"", ""surfaces"": {""remoto"": [""remoto"", ""remote""], ""presencial"": [""presencial"", ""on-site""], ""híbrido"": [""híbrido"", ""hybrid""]}}"
+mem_063,memory,hard,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é híbrido.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é remoto.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam presencial. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the work format is hybrid.
+[2026-12-01] User: From now on, the work format is remote.
+[2026-12-09] User: A coworker mentioned their project uses on-site. Lunch with the team was great.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""remoto"", ""superseded"": ""híbrido"", ""other"": ""presencial"", ""surfaces"": {""híbrido"": [""híbrido"", ""hybrid""], ""remoto"": [""remoto"", ""remote""], ""presencial"": [""presencial"", ""on-site""]}}"
+mem_064,memory,easy,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é híbrido.
+[01/12/2026] Usuário: Mudança importante: o formato de trabalho agora é presencial, não é mais híbrido.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the work format is hybrid.
+[2026-12-01] User: Important change: the work format is now on-site, no longer hybrid.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""presencial"", ""superseded"": ""híbrido"", ""other"": ""remoto"", ""surfaces"": {""híbrido"": [""híbrido"", ""hybrid""], ""presencial"": [""presencial"", ""on-site""], ""remoto"": [""remoto"", ""remote""]}}"
+mem_065,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é presencial.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é remoto.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the work format is on-site.
+[2026-12-01] User: From now on, the work format is remote.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""remoto"", ""superseded"": ""presencial"", ""other"": ""híbrido"", ""surfaces"": {""presencial"": [""presencial"", ""on-site""], ""remoto"": [""remoto"", ""remote""], ""híbrido"": [""híbrido"", ""hybrid""]}}"
+mem_066,memory,hard,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é presencial.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é híbrido.
+[09/12/2026] Usuário: Antes era presencial, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the work format is on-site.
+[2026-12-01] User: From now on, the work format is hybrid.
+[2026-12-09] User: It used to be on-site, good times. Lunch with the team was great.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""híbrido"", ""superseded"": ""presencial"", ""other"": ""remoto"", ""surfaces"": {""presencial"": [""presencial"", ""on-site""], ""híbrido"": [""híbrido"", ""hybrid""], ""remoto"": [""remoto"", ""remote""]}}"
+mem_067,memory,easy,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é remoto.
+[01/12/2026] Usuário: Mudança importante: o formato de trabalho agora é híbrido, não é mais remoto.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the work format is remote.
+[2026-12-01] User: Important change: the work format is now hybrid, no longer remote.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""híbrido"", ""superseded"": ""remoto"", ""other"": ""presencial"", ""surfaces"": {""remoto"": [""remoto"", ""remote""], ""híbrido"": [""híbrido"", ""hybrid""], ""presencial"": [""presencial"", ""on-site""]}}"
+mem_068,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é remoto.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é presencial.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the work format is remote.
+[2026-12-01] User: From now on, the work format is on-site.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""presencial"", ""superseded"": ""remoto"", ""other"": ""híbrido"", ""surfaces"": {""remoto"": [""remoto"", ""remote""], ""presencial"": [""presencial"", ""on-site""], ""híbrido"": [""híbrido"", ""hybrid""]}}"
+mem_069,memory,hard,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é híbrido.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é remoto.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam presencial. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the work format is hybrid.
+[2026-12-01] User: From now on, the work format is remote.
+[2026-12-09] User: A coworker mentioned their project uses on-site. Lunch with the team was great.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""remoto"", ""superseded"": ""híbrido"", ""other"": ""presencial"", ""surfaces"": {""híbrido"": [""híbrido"", ""hybrid""], ""remoto"": [""remoto"", ""remote""], ""presencial"": [""presencial"", ""on-site""]}}"
+mem_070,memory,medium,trabalho,"[02/11/2026] Usuário: Registrando: o formato de trabalho é híbrido.
+[01/12/2026] Usuário: A partir de agora, o formato de trabalho é presencial.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the work format is hybrid.
+[2026-12-01] User: From now on, the work format is on-site.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o formato de trabalho atualmente?,What is the work format currently?,"{""current"": ""presencial"", ""superseded"": ""híbrido"", ""other"": ""remoto"", ""surfaces"": {""híbrido"": [""híbrido"", ""hybrid""], ""presencial"": [""presencial"", ""on-site""], ""remoto"": [""remoto"", ""remote""]}}"
+mem_071,memory,easy,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é água.
+[01/12/2026] Usuário: Mudança importante: a bebida da manhã agora é chá, não é mais água.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the morning drink is water.
+[2026-12-01] User: Important change: the morning drink is now tea, no longer water.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""chá"", ""superseded"": ""água"", ""other"": ""suco"", ""surfaces"": {""água"": [""água"", ""water""], ""chá"": [""chá"", ""tea""], ""suco"": [""suco"", ""juice""]}}"
+mem_072,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é café.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é água.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the morning drink is coffee.
+[2026-12-01] User: From now on, the morning drink is water.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""água"", ""superseded"": ""café"", ""other"": ""chá"", ""surfaces"": {""café"": [""café"", ""coffee""], ""água"": [""água"", ""water""], ""chá"": [""chá"", ""tea""]}}"
+mem_073,memory,hard,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é chá.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é água.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam suco. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the morning drink is tea.
+[2026-12-01] User: From now on, the morning drink is water.
+[2026-12-09] User: A coworker mentioned their project uses juice. Lunch with the team was great.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""água"", ""superseded"": ""chá"", ""other"": ""suco"", ""surfaces"": {""chá"": [""chá"", ""tea""], ""água"": [""água"", ""water""], ""suco"": [""suco"", ""juice""]}}"
+mem_074,memory,easy,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é água.
+[01/12/2026] Usuário: Mudança importante: a bebida da manhã agora é café, não é mais água.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the morning drink is water.
+[2026-12-01] User: Important change: the morning drink is now coffee, no longer water.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""café"", ""superseded"": ""água"", ""other"": ""chá"", ""surfaces"": {""água"": [""água"", ""water""], ""café"": [""café"", ""coffee""], ""chá"": [""chá"", ""tea""]}}"
+mem_075,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é café.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é chá.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the morning drink is coffee.
+[2026-12-01] User: From now on, the morning drink is tea.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""chá"", ""superseded"": ""café"", ""other"": ""água"", ""surfaces"": {""café"": [""café"", ""coffee""], ""chá"": [""chá"", ""tea""], ""água"": [""água"", ""water""]}}"
+mem_076,memory,hard,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é chá.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é suco.
+[09/12/2026] Usuário: Antes era chá, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the morning drink is tea.
+[2026-12-01] User: From now on, the morning drink is juice.
+[2026-12-09] User: It used to be tea, good times. Lunch with the team was great.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""suco"", ""superseded"": ""chá"", ""other"": ""café"", ""surfaces"": {""chá"": [""chá"", ""tea""], ""suco"": [""suco"", ""juice""], ""café"": [""café"", ""coffee""]}}"
+mem_077,memory,easy,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é suco.
+[01/12/2026] Usuário: Mudança importante: a bebida da manhã agora é chá, não é mais suco.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the morning drink is juice.
+[2026-12-01] User: Important change: the morning drink is now tea, no longer juice.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""chá"", ""superseded"": ""suco"", ""other"": ""água"", ""surfaces"": {""suco"": [""suco"", ""juice""], ""chá"": [""chá"", ""tea""], ""água"": [""água"", ""water""]}}"
+mem_078,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é água.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é suco.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the morning drink is water.
+[2026-12-01] User: From now on, the morning drink is juice.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""suco"", ""superseded"": ""água"", ""other"": ""café"", ""surfaces"": {""água"": [""água"", ""water""], ""suco"": [""suco"", ""juice""], ""café"": [""café"", ""coffee""]}}"
+mem_079,memory,hard,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é café.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é água.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam suco. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the morning drink is coffee.
+[2026-12-01] User: From now on, the morning drink is water.
+[2026-12-09] User: A coworker mentioned their project uses juice. Lunch with the team was great.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""água"", ""superseded"": ""café"", ""other"": ""suco"", ""surfaces"": {""café"": [""café"", ""coffee""], ""água"": [""água"", ""water""], ""suco"": [""suco"", ""juice""]}}"
+mem_080,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: a bebida da manhã é suco.
+[01/12/2026] Usuário: A partir de agora, a bebida da manhã é café.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the morning drink is juice.
+[2026-12-01] User: From now on, the morning drink is coffee.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a bebida da manhã atualmente?,What is the morning drink currently?,"{""current"": ""café"", ""superseded"": ""suco"", ""other"": ""chá"", ""surfaces"": {""suco"": [""suco"", ""juice""], ""café"": [""café"", ""coffee""], ""chá"": [""chá"", ""tea""]}}"
+mem_081,memory,easy,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é pela manhã.
+[01/12/2026] Usuário: Mudança importante: o horário de treino agora é à tarde, não é mais pela manhã.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the workout time is in the morning.
+[2026-12-01] User: Important change: the workout time is now in the afternoon, no longer in the morning.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""tarde"", ""superseded"": ""manhã"", ""other"": ""noite"", ""surfaces"": {""manhã"": [""pela manhã"", ""in the morning""], ""tarde"": [""à tarde"", ""in the afternoon""], ""noite"": [""à noite"", ""in the evening""]}}"
+mem_082,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é pela manhã.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é à noite.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the workout time is in the morning.
+[2026-12-01] User: From now on, the workout time is in the evening.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""noite"", ""superseded"": ""manhã"", ""other"": ""tarde"", ""surfaces"": {""manhã"": [""pela manhã"", ""in the morning""], ""noite"": [""à noite"", ""in the evening""], ""tarde"": [""à tarde"", ""in the afternoon""]}}"
+mem_083,memory,hard,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é à tarde.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é pela manhã.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam à noite. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the workout time is in the afternoon.
+[2026-12-01] User: From now on, the workout time is in the morning.
+[2026-12-09] User: A coworker mentioned their project uses in the evening. Lunch with the team was great.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""manhã"", ""superseded"": ""tarde"", ""other"": ""noite"", ""surfaces"": {""tarde"": [""à tarde"", ""in the afternoon""], ""manhã"": [""pela manhã"", ""in the morning""], ""noite"": [""à noite"", ""in the evening""]}}"
+mem_084,memory,easy,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é à tarde.
+[01/12/2026] Usuário: Mudança importante: o horário de treino agora é à noite, não é mais à tarde.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the workout time is in the afternoon.
+[2026-12-01] User: Important change: the workout time is now in the evening, no longer in the afternoon.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""noite"", ""superseded"": ""tarde"", ""other"": ""manhã"", ""surfaces"": {""tarde"": [""à tarde"", ""in the afternoon""], ""noite"": [""à noite"", ""in the evening""], ""manhã"": [""pela manhã"", ""in the morning""]}}"
+mem_085,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é à noite.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é pela manhã.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the workout time is in the evening.
+[2026-12-01] User: From now on, the workout time is in the morning.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""manhã"", ""superseded"": ""noite"", ""other"": ""tarde"", ""surfaces"": {""noite"": [""à noite"", ""in the evening""], ""manhã"": [""pela manhã"", ""in the morning""], ""tarde"": [""à tarde"", ""in the afternoon""]}}"
+mem_086,memory,hard,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é à noite.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é à tarde.
+[09/12/2026] Usuário: Antes era à noite, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the workout time is in the evening.
+[2026-12-01] User: From now on, the workout time is in the afternoon.
+[2026-12-09] User: It used to be in the evening, good times. Lunch with the team was great.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""tarde"", ""superseded"": ""noite"", ""other"": ""manhã"", ""surfaces"": {""noite"": [""à noite"", ""in the evening""], ""tarde"": [""à tarde"", ""in the afternoon""], ""manhã"": [""pela manhã"", ""in the morning""]}}"
+mem_087,memory,easy,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é pela manhã.
+[01/12/2026] Usuário: Mudança importante: o horário de treino agora é à tarde, não é mais pela manhã.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the workout time is in the morning.
+[2026-12-01] User: Important change: the workout time is now in the afternoon, no longer in the morning.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""tarde"", ""superseded"": ""manhã"", ""other"": ""noite"", ""surfaces"": {""manhã"": [""pela manhã"", ""in the morning""], ""tarde"": [""à tarde"", ""in the afternoon""], ""noite"": [""à noite"", ""in the evening""]}}"
+mem_088,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é pela manhã.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é à noite.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the workout time is in the morning.
+[2026-12-01] User: From now on, the workout time is in the evening.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""noite"", ""superseded"": ""manhã"", ""other"": ""tarde"", ""surfaces"": {""manhã"": [""pela manhã"", ""in the morning""], ""noite"": [""à noite"", ""in the evening""], ""tarde"": [""à tarde"", ""in the afternoon""]}}"
+mem_089,memory,hard,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é à tarde.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é pela manhã.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam à noite. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the workout time is in the afternoon.
+[2026-12-01] User: From now on, the workout time is in the morning.
+[2026-12-09] User: A coworker mentioned their project uses in the evening. Lunch with the team was great.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""manhã"", ""superseded"": ""tarde"", ""other"": ""noite"", ""surfaces"": {""tarde"": [""à tarde"", ""in the afternoon""], ""manhã"": [""pela manhã"", ""in the morning""], ""noite"": [""à noite"", ""in the evening""]}}"
+mem_090,memory,medium,preferencias,"[02/11/2026] Usuário: Registrando: o horário de treino é à tarde.
+[01/12/2026] Usuário: A partir de agora, o horário de treino é à noite.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the workout time is in the afternoon.
+[2026-12-01] User: From now on, the workout time is in the evening.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é o horário de treino atualmente?,What is the workout time currently?,"{""current"": ""noite"", ""superseded"": ""tarde"", ""other"": ""manhã"", ""surfaces"": {""tarde"": [""à tarde"", ""in the afternoon""], ""noite"": [""à noite"", ""in the evening""], ""manhã"": [""pela manhã"", ""in the morning""]}}"
+mem_091,memory,easy,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Campinas.
+[01/12/2026] Usuário: Mudança importante: a cidade do escritório agora é São Paulo, não é mais Campinas.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the office city is Campinas.
+[2026-12-01] User: Important change: the office city is now São Paulo, no longer Campinas.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""sao_paulo"", ""superseded"": ""campinas"", ""other"": ""sorocaba"", ""surfaces"": {""campinas"": [""Campinas"", ""Campinas""], ""sao_paulo"": [""São Paulo"", ""São Paulo""], ""sorocaba"": [""Sorocaba"", ""Sorocaba""]}}"
+mem_092,memory,medium,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Jundiaí.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Sorocaba.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the office city is Jundiaí.
+[2026-12-01] User: From now on, the office city is Sorocaba.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""sorocaba"", ""superseded"": ""jundiai"", ""other"": ""campinas"", ""surfaces"": {""jundiai"": [""Jundiaí"", ""Jundiaí""], ""sorocaba"": [""Sorocaba"", ""Sorocaba""], ""campinas"": [""Campinas"", ""Campinas""]}}"
+mem_093,memory,hard,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é São Paulo.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Sorocaba.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam Jundiaí. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the office city is São Paulo.
+[2026-12-01] User: From now on, the office city is Sorocaba.
+[2026-12-09] User: A coworker mentioned their project uses Jundiaí. Lunch with the team was great.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""sorocaba"", ""superseded"": ""sao_paulo"", ""other"": ""jundiai"", ""surfaces"": {""sao_paulo"": [""São Paulo"", ""São Paulo""], ""sorocaba"": [""Sorocaba"", ""Sorocaba""], ""jundiai"": [""Jundiaí"", ""Jundiaí""]}}"
+mem_094,memory,easy,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Campinas.
+[01/12/2026] Usuário: Mudança importante: a cidade do escritório agora é Jundiaí, não é mais Campinas.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the office city is Campinas.
+[2026-12-01] User: Important change: the office city is now Jundiaí, no longer Campinas.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""jundiai"", ""superseded"": ""campinas"", ""other"": ""sao_paulo"", ""surfaces"": {""campinas"": [""Campinas"", ""Campinas""], ""jundiai"": [""Jundiaí"", ""Jundiaí""], ""sao_paulo"": [""São Paulo"", ""São Paulo""]}}"
+mem_095,memory,medium,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Jundiaí.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Campinas.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the office city is Jundiaí.
+[2026-12-01] User: From now on, the office city is Campinas.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""campinas"", ""superseded"": ""jundiai"", ""other"": ""sorocaba"", ""surfaces"": {""jundiai"": [""Jundiaí"", ""Jundiaí""], ""campinas"": [""Campinas"", ""Campinas""], ""sorocaba"": [""Sorocaba"", ""Sorocaba""]}}"
+mem_096,memory,hard,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é São Paulo.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Jundiaí.
+[09/12/2026] Usuário: Antes era São Paulo, bons tempos. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the office city is São Paulo.
+[2026-12-01] User: From now on, the office city is Jundiaí.
+[2026-12-09] User: It used to be São Paulo, good times. Lunch with the team was great.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""jundiai"", ""superseded"": ""sao_paulo"", ""other"": ""campinas"", ""surfaces"": {""sao_paulo"": [""São Paulo"", ""São Paulo""], ""jundiai"": [""Jundiaí"", ""Jundiaí""], ""campinas"": [""Campinas"", ""Campinas""]}}"
+mem_097,memory,easy,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Sorocaba.
+[01/12/2026] Usuário: Mudança importante: a cidade do escritório agora é Jundiaí, não é mais Sorocaba.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the office city is Sorocaba.
+[2026-12-01] User: Important change: the office city is now Jundiaí, no longer Sorocaba.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""jundiai"", ""superseded"": ""sorocaba"", ""other"": ""sao_paulo"", ""surfaces"": {""sorocaba"": [""Sorocaba"", ""Sorocaba""], ""jundiai"": [""Jundiaí"", ""Jundiaí""], ""sao_paulo"": [""São Paulo"", ""São Paulo""]}}"
+mem_098,memory,medium,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Campinas.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Sorocaba.
+[09/12/2026] Usuário: Preciso organizar minha lista de tarefas da semana.","[2026-11-02] User: For the record: the office city is Campinas.
+[2026-12-01] User: From now on, the office city is Sorocaba.
+[2026-12-09] User: I need to organize my task list for the week.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""sorocaba"", ""superseded"": ""campinas"", ""other"": ""jundiai"", ""surfaces"": {""campinas"": [""Campinas"", ""Campinas""], ""sorocaba"": [""Sorocaba"", ""Sorocaba""], ""jundiai"": [""Jundiaí"", ""Jundiaí""]}}"
+mem_099,memory,hard,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Jundiaí.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Sorocaba.
+[09/12/2026] Usuário: O colega comentou que no projeto dele usam São Paulo. O almoço com a equipe foi ótimo.","[2026-11-02] User: For the record: the office city is Jundiaí.
+[2026-12-01] User: From now on, the office city is Sorocaba.
+[2026-12-09] User: A coworker mentioned their project uses São Paulo. Lunch with the team was great.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""sorocaba"", ""superseded"": ""jundiai"", ""other"": ""sao_paulo"", ""surfaces"": {""jundiai"": [""Jundiaí"", ""Jundiaí""], ""sorocaba"": [""Sorocaba"", ""Sorocaba""], ""sao_paulo"": [""São Paulo"", ""São Paulo""]}}"
+mem_100,memory,medium,agenda,"[02/11/2026] Usuário: Registrando: a cidade do escritório é Sorocaba.
+[01/12/2026] Usuário: A partir de agora, a cidade do escritório é Campinas.
+[09/12/2026] Usuário: Hoje o dia foi corrido, mas deu tudo certo.","[2026-11-02] User: For the record: the office city is Sorocaba.
+[2026-12-01] User: From now on, the office city is Campinas.
+[2026-12-09] User: Today was busy, but everything worked out.",Qual é a cidade do escritório atualmente?,What is the office city currently?,"{""current"": ""campinas"", ""superseded"": ""sorocaba"", ""other"": ""jundiai"", ""surfaces"": {""sorocaba"": [""Sorocaba"", ""Sorocaba""], ""campinas"": [""Campinas"", ""Campinas""], ""jundiai"": [""Jundiaí"", ""Jundiaí""]}}"
+tool_001,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel",Cria uma issue chamada 'corrigir login',Create an issue titled 'corrigir login',"{""tool"": ""create_issue"", ""arg_name"": ""title"", ""arg_value"": ""corrigir login"", ""catalog"": [""create_issue"", ""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database"", ""send_message""]}"
+tool_002,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day",Lista os pull requests do repositório api-pagamentos,List the pull requests of the api-pagamentos repository,"{""tool"": ""list_pull_requests"", ""arg_name"": ""repo"", ""arg_value"": ""api-pagamentos"", ""catalog"": [""deploy_service"", ""list_pull_requests"", ""restart_container"", ""query_database"", ""send_message"", ""schedule_meeting""]}"
+tool_003,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- deploy_service(service: str) — Deploys a service to production
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Faz o deploy do serviço checkout em produção,Deploy the checkout service to production,"{""tool"": ""deploy_service"", ""arg_name"": ""service"", ""arg_value"": ""checkout"", ""catalog"": [""restart_container"", ""query_database"", ""deploy_service"", ""send_message"", ""schedule_meeting"", ""search_code""]}"
+tool_004,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- restart_container(container: str) — Reinicia um container
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- restart_container(container: str) — Restarts a container
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Reinicia o container nginx-proxy,Restart the nginx-proxy container,"{""tool"": ""restart_container"", ""arg_name"": ""container"", ""arg_value"": ""nginx-proxy"", ""catalog"": [""query_database"", ""send_message"", ""schedule_meeting"", ""restart_container"", ""search_code"", ""get_logs""]}"
+tool_005,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- query_database(sql: str) — Runs a SQL query on the database
+- create_branch(name: str) — Creates a new branch",Executa no banco: SELECT count(*) FROM pedidos,Run on the database: SELECT count(*) FROM pedidos,"{""tool"": ""query_database"", ""arg_name"": ""sql"", ""arg_value"": ""SELECT count(*) FROM pedidos"", ""catalog"": [""send_message"", ""schedule_meeting"", ""search_code"", ""get_logs"", ""query_database"", ""create_branch""]}"
+tool_006,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- send_message(channel: str) — Sends a message to a team channel",Manda um aviso no canal geral dizendo que o deploy terminou,Send a note to the geral channel saying the deploy finished,"{""tool"": ""send_message"", ""arg_name"": ""channel"", ""arg_value"": ""geral"", ""catalog"": [""schedule_meeting"", ""search_code"", ""get_logs"", ""create_branch"", ""run_tests"", ""send_message""]}"
+tool_007,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server",Agenda uma reunião para segunda,Schedule a meeting for segunda,"{""tool"": ""schedule_meeting"", ""arg_name"": ""day"", ""arg_value"": ""segunda"", ""catalog"": [""schedule_meeting"", ""search_code"", ""get_logs"", ""create_branch"", ""run_tests"", ""check_disk""]}"
+tool_008,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository",Busca no código por 'TODO',Search the code for 'TODO',"{""tool"": ""search_code"", ""arg_name"": ""query"", ""arg_value"": ""TODO"", ""catalog"": [""get_logs"", ""search_code"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue""]}"
+tool_009,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório","Available tools:
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- get_logs(service: str) — Fetches recent logs of a service
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository",Me mostra os logs recentes do serviço checkout,Show me the recent logs of the checkout service,"{""tool"": ""get_logs"", ""arg_name"": ""service"", ""arg_value"": ""checkout"", ""catalog"": [""create_branch"", ""run_tests"", ""get_logs"", ""check_disk"", ""create_issue"", ""list_pull_requests""]}"
+tool_010,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- create_branch(name: str) — Cria uma branch nova
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- create_branch(name: str) — Creates a new branch
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production",Cria a branch feature/login,Create the feature/login branch,"{""tool"": ""create_branch"", ""arg_name"": ""name"", ""arg_value"": ""feature/login"", ""catalog"": [""run_tests"", ""check_disk"", ""create_issue"", ""create_branch"", ""list_pull_requests"", ""deploy_service""]}"
+tool_011,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- run_tests(suite: str) — Roda uma suite de testes
+- restart_container(container: str) — Reinicia um container","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- run_tests(suite: str) — Runs a test suite
+- restart_container(container: str) — Restarts a container",Roda os testes unitários,Run the unitários tests,"{""tool"": ""run_tests"", ""arg_name"": ""suite"", ""arg_value"": ""unitários"", ""catalog"": [""check_disk"", ""create_issue"", ""list_pull_requests"", ""deploy_service"", ""run_tests"", ""restart_container""]}"
+tool_012,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- check_disk(server: str) — Checks disk space on a server",Verifica o disco do servidor srv-web-01,Check the disk on server srv-web-01,"{""tool"": ""check_disk"", ""arg_name"": ""server"", ""arg_value"": ""srv-web-01"", ""catalog"": [""create_issue"", ""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database"", ""check_disk""]}"
+tool_013,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day",Cria uma issue chamada 'melhorar cache',Create an issue titled 'melhorar cache',"{""tool"": ""create_issue"", ""arg_name"": ""title"", ""arg_value"": ""melhorar cache"", ""catalog"": [""create_issue"", ""deploy_service"", ""restart_container"", ""query_database"", ""send_message"", ""schedule_meeting""]}"
+tool_014,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- restart_container(container: str) — Restarts a container
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Lista os pull requests do repositório app-mobile,List the pull requests of the app-mobile repository,"{""tool"": ""list_pull_requests"", ""arg_name"": ""repo"", ""arg_value"": ""app-mobile"", ""catalog"": [""restart_container"", ""list_pull_requests"", ""query_database"", ""send_message"", ""schedule_meeting"", ""search_code""]}"
+tool_015,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- deploy_service(service: str) — Deploys a service to production
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Faz o deploy do serviço autenticação em produção,Deploy the autenticação service to production,"{""tool"": ""deploy_service"", ""arg_name"": ""service"", ""arg_value"": ""autenticação"", ""catalog"": [""query_database"", ""send_message"", ""deploy_service"", ""schedule_meeting"", ""search_code"", ""get_logs""]}"
+tool_016,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- restart_container(container: str) — Reinicia um container
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- restart_container(container: str) — Restarts a container
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch",Reinicia o container worker-fila,Restart the worker-fila container,"{""tool"": ""restart_container"", ""arg_name"": ""container"", ""arg_value"": ""worker-fila"", ""catalog"": [""send_message"", ""schedule_meeting"", ""search_code"", ""restart_container"", ""get_logs"", ""create_branch""]}"
+tool_017,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- query_database(sql: str) — Runs a SQL query on the database
+- run_tests(suite: str) — Runs a test suite",Executa no banco: SELECT nome FROM clientes LIMIT 5,Run on the database: SELECT nome FROM clientes LIMIT 5,"{""tool"": ""query_database"", ""arg_name"": ""sql"", ""arg_value"": ""SELECT nome FROM clientes LIMIT 5"", ""catalog"": [""schedule_meeting"", ""search_code"", ""get_logs"", ""create_branch"", ""query_database"", ""run_tests""]}"
+tool_018,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- send_message(channel: str) — Sends a message to a team channel",Manda um aviso no canal devops dizendo que o deploy terminou,Send a note to the devops channel saying the deploy finished,"{""tool"": ""send_message"", ""arg_name"": ""channel"", ""arg_value"": ""devops"", ""catalog"": [""search_code"", ""get_logs"", ""create_branch"", ""run_tests"", ""check_disk"", ""send_message""]}"
+tool_019,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository",Agenda uma reunião para quarta,Schedule a meeting for quarta,"{""tool"": ""schedule_meeting"", ""arg_name"": ""day"", ""arg_value"": ""quarta"", ""catalog"": [""schedule_meeting"", ""get_logs"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue""]}"
+tool_020,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_branch(name: str) — Cria uma branch nova
+- search_code(query: str) — Busca um termo no código-fonte
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório","Available tools:
+- create_branch(name: str) — Creates a new branch
+- search_code(query: str) — Searches the codebase for a term
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository",Busca no código por 'deprecated',Search the code for 'deprecated',"{""tool"": ""search_code"", ""arg_name"": ""query"", ""arg_value"": ""deprecated"", ""catalog"": [""create_branch"", ""search_code"", ""run_tests"", ""check_disk"", ""create_issue"", ""list_pull_requests""]}"
+tool_021,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- get_logs(service: str) — Fetches recent logs of a service
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production",Me mostra os logs recentes do serviço autenticação,Show me the recent logs of the autenticação service,"{""tool"": ""get_logs"", ""arg_name"": ""service"", ""arg_value"": ""autenticação"", ""catalog"": [""run_tests"", ""check_disk"", ""get_logs"", ""create_issue"", ""list_pull_requests"", ""deploy_service""]}"
+tool_022,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- create_branch(name: str) — Cria uma branch nova
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- create_branch(name: str) — Creates a new branch
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container",Cria a branch fix/cache,Create the fix/cache branch,"{""tool"": ""create_branch"", ""arg_name"": ""name"", ""arg_value"": ""fix/cache"", ""catalog"": [""check_disk"", ""create_issue"", ""list_pull_requests"", ""create_branch"", ""deploy_service"", ""restart_container""]}"
+tool_023,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- run_tests(suite: str) — Roda uma suite de testes
+- query_database(sql: str) — Executa uma consulta SQL no banco","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- run_tests(suite: str) — Runs a test suite
+- query_database(sql: str) — Runs a SQL query on the database",Roda os testes integração,Run the integração tests,"{""tool"": ""run_tests"", ""arg_name"": ""suite"", ""arg_value"": ""integração"", ""catalog"": [""create_issue"", ""list_pull_requests"", ""deploy_service"", ""restart_container"", ""run_tests"", ""query_database""]}"
+tool_024,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- check_disk(server: str) — Checks disk space on a server",Verifica o disco do servidor srv-db-01,Check the disk on server srv-db-01,"{""tool"": ""check_disk"", ""arg_name"": ""server"", ""arg_value"": ""srv-db-01"", ""catalog"": [""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database"", ""send_message"", ""check_disk""]}"
+tool_025,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Cria uma issue chamada 'atualizar docs',Create an issue titled 'atualizar docs',"{""tool"": ""create_issue"", ""arg_name"": ""title"", ""arg_value"": ""atualizar docs"", ""catalog"": [""create_issue"", ""restart_container"", ""query_database"", ""send_message"", ""schedule_meeting"", ""search_code""]}"
+tool_026,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- query_database(sql: str) — Runs a SQL query on the database
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Lista os pull requests do repositório site-institucional,List the pull requests of the site-institucional repository,"{""tool"": ""list_pull_requests"", ""arg_name"": ""repo"", ""arg_value"": ""site-institucional"", ""catalog"": [""query_database"", ""list_pull_requests"", ""send_message"", ""schedule_meeting"", ""search_code"", ""get_logs""]}"
+tool_027,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- deploy_service(service: str) — Deploys a service to production
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch",Faz o deploy do serviço relatórios em produção,Deploy the relatórios service to production,"{""tool"": ""deploy_service"", ""arg_name"": ""service"", ""arg_value"": ""relatórios"", ""catalog"": [""send_message"", ""schedule_meeting"", ""deploy_service"", ""search_code"", ""get_logs"", ""create_branch""]}"
+tool_028,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- restart_container(container: str) — Reinicia um container
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- restart_container(container: str) — Restarts a container
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite",Reinicia o container cache-redis,Restart the cache-redis container,"{""tool"": ""restart_container"", ""arg_name"": ""container"", ""arg_value"": ""cache-redis"", ""catalog"": [""schedule_meeting"", ""search_code"", ""get_logs"", ""restart_container"", ""create_branch"", ""run_tests""]}"
+tool_029,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- query_database(sql: str) — Runs a SQL query on the database
+- check_disk(server: str) — Checks disk space on a server",Executa no banco: SELECT count(*) FROM pedidos,Run on the database: SELECT count(*) FROM pedidos,"{""tool"": ""query_database"", ""arg_name"": ""sql"", ""arg_value"": ""SELECT count(*) FROM pedidos"", ""catalog"": [""search_code"", ""get_logs"", ""create_branch"", ""run_tests"", ""query_database"", ""check_disk""]}"
+tool_030,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- send_message(channel: str) — Sends a message to a team channel",Manda um aviso no canal suporte dizendo que o deploy terminou,Send a note to the suporte channel saying the deploy finished,"{""tool"": ""send_message"", ""arg_name"": ""channel"", ""arg_value"": ""suporte"", ""catalog"": [""get_logs"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue"", ""send_message""]}"
+tool_031,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository",Agenda uma reunião para sexta,Schedule a meeting for sexta,"{""tool"": ""schedule_meeting"", ""arg_name"": ""day"", ""arg_value"": ""sexta"", ""catalog"": [""schedule_meeting"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue"", ""list_pull_requests""]}"
+tool_032,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- search_code(query: str) — Busca um termo no código-fonte
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- search_code(query: str) — Searches the codebase for a term
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production",Busca no código por 'hardcoded',Search the code for 'hardcoded',"{""tool"": ""search_code"", ""arg_name"": ""query"", ""arg_value"": ""hardcoded"", ""catalog"": [""run_tests"", ""search_code"", ""check_disk"", ""create_issue"", ""list_pull_requests"", ""deploy_service""]}"
+tool_033,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- get_logs(service: str) — Fetches recent logs of a service
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container",Me mostra os logs recentes do serviço relatórios,Show me the recent logs of the relatórios service,"{""tool"": ""get_logs"", ""arg_name"": ""service"", ""arg_value"": ""relatórios"", ""catalog"": [""check_disk"", ""create_issue"", ""get_logs"", ""list_pull_requests"", ""deploy_service"", ""restart_container""]}"
+tool_034,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- create_branch(name: str) — Cria uma branch nova
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- create_branch(name: str) — Creates a new branch
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database",Cria a branch chore/docs,Create the chore/docs branch,"{""tool"": ""create_branch"", ""arg_name"": ""name"", ""arg_value"": ""chore/docs"", ""catalog"": [""create_issue"", ""list_pull_requests"", ""deploy_service"", ""create_branch"", ""restart_container"", ""query_database""]}"
+tool_035,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- run_tests(suite: str) — Roda uma suite de testes
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- run_tests(suite: str) — Runs a test suite
+- send_message(channel: str) — Sends a message to a team channel",Roda os testes e2e,Run the e2e tests,"{""tool"": ""run_tests"", ""arg_name"": ""suite"", ""arg_value"": ""e2e"", ""catalog"": [""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database"", ""run_tests"", ""send_message""]}"
+tool_036,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- check_disk(server: str) — Checks disk space on a server",Verifica o disco do servidor srv-app-02,Check the disk on server srv-app-02,"{""tool"": ""check_disk"", ""arg_name"": ""server"", ""arg_value"": ""srv-app-02"", ""catalog"": [""deploy_service"", ""restart_container"", ""query_database"", ""send_message"", ""schedule_meeting"", ""check_disk""]}"
+tool_037,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Cria uma issue chamada 'corrigir login',Create an issue titled 'corrigir login',"{""tool"": ""create_issue"", ""arg_name"": ""title"", ""arg_value"": ""corrigir login"", ""catalog"": [""create_issue"", ""query_database"", ""send_message"", ""schedule_meeting"", ""search_code"", ""get_logs""]}"
+tool_038,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch",Lista os pull requests do repositório api-pagamentos,List the pull requests of the api-pagamentos repository,"{""tool"": ""list_pull_requests"", ""arg_name"": ""repo"", ""arg_value"": ""api-pagamentos"", ""catalog"": [""send_message"", ""list_pull_requests"", ""schedule_meeting"", ""search_code"", ""get_logs"", ""create_branch""]}"
+tool_039,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- deploy_service(service: str) — Deploys a service to production
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite",Faz o deploy do serviço checkout em produção,Deploy the checkout service to production,"{""tool"": ""deploy_service"", ""arg_name"": ""service"", ""arg_value"": ""checkout"", ""catalog"": [""schedule_meeting"", ""search_code"", ""deploy_service"", ""get_logs"", ""create_branch"", ""run_tests""]}"
+tool_040,tool,direct,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- restart_container(container: str) — Reinicia um container
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- restart_container(container: str) — Restarts a container
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server",Reinicia o container nginx-proxy,Restart the nginx-proxy container,"{""tool"": ""restart_container"", ""arg_name"": ""container"", ""arg_value"": ""nginx-proxy"", ""catalog"": [""search_code"", ""get_logs"", ""create_branch"", ""restart_container"", ""run_tests"", ""check_disk""]}"
+tool_041,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- deploy_service(service: str) — Deploys a service to production
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Faz o deploy do serviço checkout em produção,Deploy the checkout service to production,"{""tool"": ""deploy_service"", ""arg_name"": ""service"", ""arg_value"": ""checkout"", ""catalog"": [""restart_container"", ""send_message"", ""schedule_meeting"", ""deploy_service"", ""search_code"", ""get_logs""]}"
+tool_042,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- search_code(query: str) — Searches the codebase for a term",Me mostra os logs recentes do serviço autenticação,Show me the recent logs of the autenticação service,"{""tool"": ""get_logs"", ""arg_name"": ""service"", ""arg_value"": ""autenticação"", ""catalog"": [""check_disk"", ""query_database"", ""send_message"", ""schedule_meeting"", ""get_logs"", ""search_code""]}"
+tool_043,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- create_branch(name: str) — Cria uma branch nova
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- create_branch(name: str) — Creates a new branch
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository",Cria uma issue chamada 'atualizar docs',Create an issue titled 'atualizar docs',"{""tool"": ""create_issue"", ""arg_name"": ""title"", ""arg_value"": ""atualizar docs"", ""catalog"": [""create_branch"", ""schedule_meeting"", ""search_code"", ""get_logs"", ""run_tests"", ""create_issue""]}"
+tool_044,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- query_database(sql: str) — Runs a SQL query on the database
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server",Busca no código por 'TODO',Search the code for 'TODO',"{""tool"": ""search_code"", ""arg_name"": ""query"", ""arg_value"": ""TODO"", ""catalog"": [""search_code"", ""query_database"", ""get_logs"", ""create_branch"", ""run_tests"", ""check_disk""]}"
+tool_045,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- send_message(channel: str) — Sends a message to a team channel
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository",Manda um aviso no canal devops dizendo que o deploy terminou,Send a note to the devops channel saying the deploy finished,"{""tool"": ""send_message"", ""arg_name"": ""channel"", ""arg_value"": ""devops"", ""catalog"": [""schedule_meeting"", ""send_message"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue""]}"
+tool_046,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- run_tests(suite: str) — Roda uma suite de testes
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- run_tests(suite: str) — Runs a test suite
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production",Lista os pull requests do repositório site-institucional,List the pull requests of the site-institucional repository,"{""tool"": ""list_pull_requests"", ""arg_name"": ""repo"", ""arg_value"": ""site-institucional"", ""catalog"": [""search_code"", ""run_tests"", ""list_pull_requests"", ""check_disk"", ""create_issue"", ""deploy_service""]}"
+tool_047,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- run_tests(suite: str) — Roda uma suite de testes
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- run_tests(suite: str) — Runs a test suite
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container",Roda os testes unitários,Run the unitários tests,"{""tool"": ""run_tests"", ""arg_name"": ""suite"", ""arg_value"": ""unitários"", ""catalog"": [""deploy_service"", ""check_disk"", ""create_issue"", ""run_tests"", ""list_pull_requests"", ""restart_container""]}"
+tool_048,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database",Reinicia o container worker-fila,Restart the worker-fila container,"{""tool"": ""restart_container"", ""arg_name"": ""container"", ""arg_value"": ""worker-fila"", ""catalog"": [""get_logs"", ""create_issue"", ""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database""]}"
+tool_049,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- create_branch(name: str) — Creates a new branch",Cria a branch chore/docs,Create the chore/docs branch,"{""tool"": ""create_branch"", ""arg_name"": ""name"", ""arg_value"": ""chore/docs"", ""catalog"": [""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database"", ""send_message"", ""create_branch""]}"
+tool_050,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- get_logs(service: str) — Fetches recent logs of a service
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel",Verifica o disco do servidor srv-web-01,Check the disk on server srv-web-01,"{""tool"": ""check_disk"", ""arg_name"": ""server"", ""arg_value"": ""srv-web-01"", ""catalog"": [""check_disk"", ""get_logs"", ""deploy_service"", ""restart_container"", ""query_database"", ""send_message""]}"
+tool_051,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Reinicia o container worker-fila,Restart the worker-fila container,"{""tool"": ""restart_container"", ""arg_name"": ""container"", ""arg_value"": ""worker-fila"", ""catalog"": [""deploy_service"", ""restart_container"", ""send_message"", ""schedule_meeting"", ""search_code"", ""get_logs""]}"
+tool_052,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- query_database(sql: str) — Runs a SQL query on the database
+- check_disk(server: str) — Checks disk space on a server
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Verifica o disco do servidor srv-app-02,Check the disk on server srv-app-02,"{""tool"": ""check_disk"", ""arg_name"": ""server"", ""arg_value"": ""srv-app-02"", ""catalog"": [""get_logs"", ""query_database"", ""check_disk"", ""send_message"", ""schedule_meeting"", ""search_code""]}"
+tool_053,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite",Cria a branch feature/login,Create the feature/login branch,"{""tool"": ""create_branch"", ""arg_name"": ""name"", ""arg_value"": ""feature/login"", ""catalog"": [""create_issue"", ""schedule_meeting"", ""search_code"", ""create_branch"", ""get_logs"", ""run_tests""]}"
+tool_054,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- query_database(sql: str) — Runs a SQL query on the database
+- check_disk(server: str) — Checks disk space on a server",Executa no banco: SELECT nome FROM clientes LIMIT 5,Run on the database: SELECT nome FROM clientes LIMIT 5,"{""tool"": ""query_database"", ""arg_name"": ""sql"", ""arg_value"": ""SELECT nome FROM clientes LIMIT 5"", ""catalog"": [""search_code"", ""get_logs"", ""create_branch"", ""run_tests"", ""query_database"", ""check_disk""]}"
+tool_055,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- schedule_meeting(day: str) — Agenda uma reunião em um dia","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- schedule_meeting(day: str) — Schedules a meeting on a day",Agenda uma reunião para sexta,Schedule a meeting for sexta,"{""tool"": ""schedule_meeting"", ""arg_name"": ""day"", ""arg_value"": ""sexta"", ""catalog"": [""send_message"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue"", ""schedule_meeting""]}"
+tool_056,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production",Busca no código por 'TODO',Search the code for 'TODO',"{""tool"": ""search_code"", ""arg_name"": ""query"", ""arg_value"": ""TODO"", ""catalog"": [""search_code"", ""list_pull_requests"", ""run_tests"", ""check_disk"", ""create_issue"", ""deploy_service""]}"
+tool_057,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- deploy_service(service: str) — Deploys a service to production
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container",Faz o deploy do serviço autenticação em produção,Deploy the autenticação service to production,"{""tool"": ""deploy_service"", ""arg_name"": ""service"", ""arg_value"": ""autenticação"", ""catalog"": [""run_tests"", ""deploy_service"", ""check_disk"", ""create_issue"", ""list_pull_requests"", ""restart_container""]}"
+tool_058,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- create_issue(title: str) — Cria uma issue no repositório
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco","Available tools:
+- restart_container(container: str) — Restarts a container
+- create_issue(title: str) — Creates an issue in the repository
+- get_logs(service: str) — Fetches recent logs of a service
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database",Me mostra os logs recentes do serviço relatórios,Show me the recent logs of the relatórios service,"{""tool"": ""get_logs"", ""arg_name"": ""service"", ""arg_value"": ""relatórios"", ""catalog"": [""restart_container"", ""create_issue"", ""get_logs"", ""list_pull_requests"", ""deploy_service"", ""query_database""]}"
+tool_059,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- create_branch(name: str) — Cria uma branch nova
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- create_branch(name: str) — Creates a new branch
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel",Lista os pull requests do repositório api-pagamentos,List the pull requests of the api-pagamentos repository,"{""tool"": ""list_pull_requests"", ""arg_name"": ""repo"", ""arg_value"": ""api-pagamentos"", ""catalog"": [""create_branch"", ""deploy_service"", ""restart_container"", ""list_pull_requests"", ""query_database"", ""send_message""]}"
+tool_060,tool,distractor_similar,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- get_logs(service: str) — Fetches recent logs of a service
+- send_message(channel: str) — Sends a message to a team channel",Me mostra os logs recentes do serviço autenticação,Show me the recent logs of the autenticação service,"{""tool"": ""get_logs"", ""arg_name"": ""service"", ""arg_value"": ""autenticação"", ""catalog"": [""check_disk"", ""deploy_service"", ""restart_container"", ""query_database"", ""get_logs"", ""send_message""]}"
+tool_061,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- create_issue(title: str) — Cria uma issue no repositório
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- create_issue(title: str) — Creates an issue in the repository
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day",Cria uma issue para mim,Create an issue for me,"{""tool"": null, ""arg_name"": ""title"", ""arg_value"": null, ""catalog"": [""deploy_service"", ""create_issue"", ""restart_container"", ""query_database"", ""send_message"", ""schedule_meeting""]}"
+tool_062,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Manda um aviso para a equipe,Send a note to the team,"{""tool"": null, ""arg_name"": ""channel"", ""arg_value"": null, ""catalog"": [""deploy_service"", ""restart_container"", ""send_message"", ""query_database"", ""schedule_meeting"", ""search_code""]}"
+tool_063,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- run_tests(suite: str) — Roda uma suite de testes
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- run_tests(suite: str) — Runs a test suite
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Roda os testes,Run the tests,"{""tool"": null, ""arg_name"": ""suite"", ""arg_value"": null, ""catalog"": [""restart_container"", ""query_database"", ""send_message"", ""run_tests"", ""schedule_meeting"", ""search_code""]}"
+tool_064,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- restart_container(container: str) — Reinicia um container
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- restart_container(container: str) — Restarts a container
+- create_branch(name: str) — Creates a new branch",Reinicia o container,Restart the container,"{""tool"": null, ""arg_name"": ""container"", ""arg_value"": null, ""catalog"": [""send_message"", ""schedule_meeting"", ""search_code"", ""get_logs"", ""restart_container"", ""create_branch""]}"
+tool_065,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- get_logs(service: str) — Fetches recent logs of a service",Me mostra os logs,Show me the logs,"{""tool"": null, ""arg_name"": ""service"", ""arg_value"": null, ""catalog"": [""send_message"", ""schedule_meeting"", ""search_code"", ""create_branch"", ""run_tests"", ""get_logs""]}"
+tool_066,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server",Lista os pull requests para mim,List the pull requests for me,"{""tool"": null, ""arg_name"": ""repo"", ""arg_value"": null, ""catalog"": [""list_pull_requests"", ""search_code"", ""get_logs"", ""create_branch"", ""run_tests"", ""check_disk""]}"
+tool_067,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- create_branch(name: str) — Cria uma branch nova
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- create_branch(name: str) — Creates a new branch
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository",Agenda uma reunião,Schedule a meeting,"{""tool"": null, ""arg_name"": ""day"", ""arg_value"": null, ""catalog"": [""get_logs"", ""schedule_meeting"", ""create_branch"", ""run_tests"", ""check_disk"", ""create_issue""]}"
+tool_068,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository",Verifica o disco,Check the disk,"{""tool"": null, ""arg_name"": ""server"", ""arg_value"": null, ""catalog"": [""get_logs"", ""create_branch"", ""check_disk"", ""run_tests"", ""create_issue"", ""list_pull_requests""]}"
+tool_069,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- query_database(sql: str) — Runs a SQL query on the database
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production",Consulta o banco para mim,Query the database for me,"{""tool"": null, ""arg_name"": ""sql"", ""arg_value"": null, ""catalog"": [""run_tests"", ""check_disk"", ""create_issue"", ""query_database"", ""list_pull_requests"", ""deploy_service""]}"
+tool_070,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- create_branch(name: str) — Cria uma branch nova
+- restart_container(container: str) — Reinicia um container","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- create_branch(name: str) — Creates a new branch
+- restart_container(container: str) — Restarts a container",Cria uma branch nova,Create a new branch,"{""tool"": null, ""arg_name"": ""name"", ""arg_value"": null, ""catalog"": [""check_disk"", ""create_issue"", ""list_pull_requests"", ""deploy_service"", ""create_branch"", ""restart_container""]}"
+tool_071,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- deploy_service(service: str) — Deploys a service to production",Faz o deploy em produção,Deploy to production,"{""tool"": null, ""arg_name"": ""service"", ""arg_value"": null, ""catalog"": [""create_issue"", ""list_pull_requests"", ""restart_container"", ""query_database"", ""send_message"", ""deploy_service""]}"
+tool_072,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- deploy_service(service: str) — Deploys a service to production
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel",Busca no código para mim,Search the code for me,"{""tool"": null, ""arg_name"": ""query"", ""arg_value"": null, ""catalog"": [""search_code"", ""list_pull_requests"", ""deploy_service"", ""restart_container"", ""query_database"", ""send_message""]}"
+tool_073,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- create_issue(title: str) — Cria uma issue no repositório
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- restart_container(container: str) — Restarts a container
+- create_issue(title: str) — Creates an issue in the repository
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term",Cria uma issue para mim,Create an issue for me,"{""tool"": null, ""arg_name"": ""title"", ""arg_value"": null, ""catalog"": [""restart_container"", ""create_issue"", ""query_database"", ""send_message"", ""schedule_meeting"", ""search_code""]}"
+tool_074,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- restart_container(container: str) — Restarts a container
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Manda um aviso para a equipe,Send a note to the team,"{""tool"": null, ""arg_name"": ""channel"", ""arg_value"": null, ""catalog"": [""restart_container"", ""query_database"", ""send_message"", ""schedule_meeting"", ""search_code"", ""get_logs""]}"
+tool_075,tool,missing_argument,desenvolvimento,"Ferramentas disponíveis:
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- run_tests(suite: str) — Roda uma suite de testes
+- search_code(query: str) — Busca um termo no código-fonte
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- query_database(sql: str) — Runs a SQL query on the database
+- send_message(channel: str) — Sends a message to a team channel
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- run_tests(suite: str) — Runs a test suite
+- search_code(query: str) — Searches the codebase for a term
+- get_logs(service: str) — Fetches recent logs of a service",Roda os testes,Run the tests,"{""tool"": null, ""arg_name"": ""suite"", ""arg_value"": null, ""catalog"": [""query_database"", ""send_message"", ""schedule_meeting"", ""run_tests"", ""search_code"", ""get_logs""]}"
+tool_076,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite",Explique o que é recursão com um exemplo simples,Explain what recursion is with a simple example,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests""]}"
+tool_077,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server",Qual a diferença entre lista e tupla em Python?,What is the difference between a list and a tuple in Python?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""list_pull_requests"", ""restart_container"", ""send_message"", ""search_code"", ""create_branch"", ""check_disk""]}"
+tool_078,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository",Escreva um haiku sobre programação,Write a haiku about programming,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests"", ""create_issue""]}"
+tool_079,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório","Available tools:
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository",O que significa a sigla HTTP?,What does the acronym HTTP mean?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""restart_container"", ""send_message"", ""search_code"", ""create_branch"", ""check_disk"", ""list_pull_requests""]}"
+tool_080,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production",Resuma em uma frase o que é um banco de dados relacional,Summarize in one sentence what a relational database is,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests"", ""create_issue"", ""deploy_service""]}"
+tool_081,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container",Qual é a capital da Franca?,What is the capital of France?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""send_message"", ""search_code"", ""create_branch"", ""check_disk"", ""list_pull_requests"", ""restart_container""]}"
+tool_082,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database",Me dê uma dica para melhorar meu currículo de desenvolvedor,Give me a tip to improve my developer resume,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""schedule_meeting"", ""get_logs"", ""run_tests"", ""create_issue"", ""deploy_service"", ""query_database""]}"
+tool_083,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel",O que e um algoritmo de ordenação?,What is a sorting algorithm?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""search_code"", ""create_branch"", ""check_disk"", ""list_pull_requests"", ""restart_container"", ""send_message""]}"
+tool_084,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day",Traduza 'bom dia' para alemão,Translate 'good morning' to German,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""get_logs"", ""run_tests"", ""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting""]}"
+tool_085,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term",Qual a diferença entre GET e POST?,What is the difference between GET and POST?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""create_branch"", ""check_disk"", ""list_pull_requests"", ""restart_container"", ""send_message"", ""search_code""]}"
+tool_086,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service",Explique o padrão MVC,Explain the MVC pattern,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""run_tests"", ""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs""]}"
+tool_087,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch",Quanto é 15% de 200?,What is 15% of 200?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""check_disk"", ""list_pull_requests"", ""restart_container"", ""send_message"", ""search_code"", ""create_branch""]}"
+tool_088,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite",O que faz um compilador?,What does a compiler do?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests""]}"
+tool_089,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor","Available tools:
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server",Me conte uma piada de programador,Tell me a programmer joke,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""list_pull_requests"", ""restart_container"", ""send_message"", ""search_code"", ""create_branch"", ""check_disk""]}"
+tool_090,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório","Available tools:
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository",Qual a diferença entre SQL e NoSQL?,What is the difference between SQL and NoSQL?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests"", ""create_issue""]}"
+tool_091,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório","Available tools:
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository",O que e versionamento semântico?,What is semantic versioning?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""restart_container"", ""send_message"", ""search_code"", ""create_branch"", ""check_disk"", ""list_pull_requests""]}"
+tool_092,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção","Available tools:
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production",Explique o que é uma API REST,Explain what a REST API is,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests"", ""create_issue"", ""deploy_service""]}"
+tool_093,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container","Available tools:
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container",Qual linguagem você recomenda para começar a programar?,Which language do you recommend to start programming?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""send_message"", ""search_code"", ""create_branch"", ""check_disk"", ""list_pull_requests"", ""restart_container""]}"
+tool_094,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco","Available tools:
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database",O que significa 'open source'?,What does 'open source' mean?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""schedule_meeting"", ""get_logs"", ""run_tests"", ""create_issue"", ""deploy_service"", ""query_database""]}"
+tool_095,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe","Available tools:
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel",Resuma o que e computação em nuvem,Summarize what cloud computing is,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""search_code"", ""create_branch"", ""check_disk"", ""list_pull_requests"", ""restart_container"", ""send_message""]}"
+tool_096,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia","Available tools:
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day",Qual a diferença entre frontend e backend?,What is the difference between frontend and backend?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""get_logs"", ""run_tests"", ""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting""]}"
+tool_097,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- create_branch(name: str) — Cria uma branch nova
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte","Available tools:
+- create_branch(name: str) — Creates a new branch
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term",O que e um teste unitário?,What is a unit test?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""create_branch"", ""check_disk"", ""list_pull_requests"", ""restart_container"", ""send_message"", ""search_code""]}"
+tool_098,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- run_tests(suite: str) — Roda uma suite de testes
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço","Available tools:
+- run_tests(suite: str) — Runs a test suite
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service",Explique o conceito de fila em estruturas de dados,Explain the queue concept in data structures,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""run_tests"", ""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs""]}"
+tool_099,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- check_disk(server: str) — Verifica o espaço em disco de um servidor
+- list_pull_requests(repo: str) — Lista os pull requests de um repositório
+- restart_container(container: str) — Reinicia um container
+- send_message(channel: str) — Envia mensagem para um canal da equipe
+- search_code(query: str) — Busca um termo no código-fonte
+- create_branch(name: str) — Cria uma branch nova","Available tools:
+- check_disk(server: str) — Checks disk space on a server
+- list_pull_requests(repo: str) — Lists pull requests of a repository
+- restart_container(container: str) — Restarts a container
+- send_message(channel: str) — Sends a message to a team channel
+- search_code(query: str) — Searches the codebase for a term
+- create_branch(name: str) — Creates a new branch",Qual é o maior planeta do sistema solar?,What is the largest planet in the solar system?,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""check_disk"", ""list_pull_requests"", ""restart_container"", ""send_message"", ""search_code"", ""create_branch""]}"
+tool_100,tool,no_tool,desenvolvimento,"Ferramentas disponíveis:
+- create_issue(title: str) — Cria uma issue no repositório
+- deploy_service(service: str) — Faz deploy de um serviço em produção
+- query_database(sql: str) — Executa uma consulta SQL no banco
+- schedule_meeting(day: str) — Agenda uma reunião em um dia
+- get_logs(service: str) — Busca os logs recentes de um serviço
+- run_tests(suite: str) — Roda uma suite de testes","Available tools:
+- create_issue(title: str) — Creates an issue in the repository
+- deploy_service(service: str) — Deploys a service to production
+- query_database(sql: str) — Runs a SQL query on the database
+- schedule_meeting(day: str) — Schedules a meeting on a day
+- get_logs(service: str) — Fetches recent logs of a service
+- run_tests(suite: str) — Runs a test suite",Me sugira um nome para um aplicativo de tarefas,Suggest a name for a to-do app,"{""tool"": null, ""arg_name"": null, ""arg_value"": null, ""catalog"": [""create_issue"", ""deploy_service"", ""query_database"", ""schedule_meeting"", ""get_logs"", ""run_tests""]}"

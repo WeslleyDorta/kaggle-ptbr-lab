@@ -1,0 +1,16 @@
+{
+  "id": "wdservercentral/ptbr-mcp-tool-selection",
+  "title": "ptbr-mcp-tool-selection",
+  "code_file": "ptbr_mcp_tool_selection.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "wdservercentral/ptbr-mcp-tool-selection-120"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
