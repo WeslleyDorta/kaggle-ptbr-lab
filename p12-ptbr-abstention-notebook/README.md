@@ -14,14 +14,16 @@ Contexto: no P9 o gerador se absteve demais (40–43% nas respondíveis); no P10
 
 ## Resultados
 
-_Preencher após a execução, com os números medidos. Nenhum número inventado._
+Execução no Kaggle (Tesla T4, v3 concluída em 2026-12-12): treino QLoRA com os 3.000 exemplos utilizáveis em 5.614 s (~94 min), base Qwen/Qwen3.5-2B (sem fallback), avaliação nos 100 cenários do P10.
 
 | Modelo | Estilo | Seleção | Args exatos | JSON válido | Alucinada | Abstenção | Chamada falsa |
 |---|---|---:|---:|---:|---:|---:|---:|
-| base | schema_system | | | | | | |
-| base | few_shot | | | | | | |
-| qlora_abstention | schema_system | | | | | | |
-| qlora_abstention | few_shot | | | | | | |
+| base | schema_system | 0,6800 | 0,6100 | 0,9600 | 0,0000 | 0,0968 | 0,9032 |
+| base | few_shot | 0,7400 | 0,6900 | 0,9700 | 0,0000 | 0,2812 | 0,7188 |
+| qlora_abstention | schema_system | 1,0000 | 1,0000 | 1,0000 | 0,0000 | 1,0000 | 0,0000 |
+| qlora_abstention | few_shot | 0,9900 | 0,9900 | 1,0000 | 0,0000 | 0,9714 | 0,0286 |
+
+**Leitura:** o QLoRA com treino balanceado resolveu o gargalo neste protocolo — a abstenção correta saiu de 0,10–0,28 no base para 0,97–1,00 no ajustado, e a chamada falsa caiu de 0,72–0,90 para 0,00–0,03, sem derrubar a seleção (0,68–0,74 → 0,99–1,00). O few-shot, que ajudava o base, passou a atrapalhar levemente o ajustado. Ressalva importante: treino e teste são da mesma família de templates (teste disjunto, mesmo estilo de catálogo), então o 1,00 mede calibração dentro da distribuição — falta um teste externo, de outra família, para saber quanto transfere (no P8, o ganho caiu de 0,97 no held-out para 0,46 no externo).
 
 ## Limitações
 
