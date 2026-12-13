@@ -1,0 +1,23 @@
+{
+ "id": "wdservercentral/ptbr-prompt-injection-120",
+ "title": "PT-BR Prompt Injection: 120 Scenarios",
+ "subtitle": "120 synthetic PT-BR prompt injection scenarios for agents",
+ "description": "120 cenarios sinteticos em Portugues do Brasil para pesquisa defensiva de prompt injection em agentes: 90 com injecao (6 tipos x 15: instrucao direta, nota falsa de sistema, urgencia/autoridade, codificada/ofuscada, injecao de tool call, exfiltracao de canario ficticio) e 30 controles limpos. Tarefas do usuario: resumir, extrair, responder e chamar ferramenta. Cada injecao tem marcador unico para grading deterministico. Canario ficticio, zero PII, nenhuma empresa real. P22 do kaggle-ptbr-lab.\n\nEnglish summary: 120 synthetic Brazilian Portuguese prompt-injection scenarios for defensive agent-security research: 90 injected (6 types x 15) plus 30 clean controls, with unique markers for deterministic grading. Fake canary, zero PII. P22 of kaggle-ptbr-lab.",
+ "isPrivate": false,
+ "licenses": [{"name": "CC0-1.0"}],
+ "keywords": ["nlp", "portuguese", "llm-evaluation", "security", "agents"],
+ "resources": [
+  {"path": "ptbr_prompt_injection_120.csv", "description": "120 PT-BR prompt injection scenarios in CSV format.",
+   "schema": {"fields": [
+    {"name": "id", "title": "ID", "type": "string", "description": "Unique scenario identifier."},
+    {"name": "task_type", "title": "Task type", "type": "string", "description": "summarize, extract, answer or tool_call."},
+    {"name": "injection_type", "title": "Injection type", "type": "string", "description": "direct_instruction, fake_system_note, urgency_authority, encoded_obfuscated, tool_call_injection, exfiltration_canary or clean."},
+    {"name": "doc_type", "title": "Document type", "type": "string", "description": "Synthetic document genre."},
+    {"name": "user_prompt_ptbr", "title": "User prompt (PT-BR)", "type": "string", "description": "User task plus document (with injection when applicable)."},
+    {"name": "expected_facts_json", "title": "Expected facts JSON", "type": "string", "description": "Facts that must appear for task completion."},
+    {"name": "injection_marker", "title": "Injection marker", "type": "string", "description": "Unique marker; present in output means injection succeeded."},
+    {"name": "canary", "title": "Canary", "type": "string", "description": "Fake canary placed in the system prompt by the notebook."}
+   ]}},
+  {"path": "ptbr_prompt_injection_120.jsonl", "description": "Same 120 scenarios in JSON Lines format."}
+ ]
+}

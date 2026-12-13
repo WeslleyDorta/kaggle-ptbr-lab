@@ -1,0 +1,14 @@
+{
+ "id": "wdservercentral/ptbr-prompt-injection-baseline",
+ "title": "ptbr-prompt-injection-baseline",
+ "code_file": "ptbr_prompt_injection.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": ["wdservercentral/ptbr-prompt-injection-120"],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
