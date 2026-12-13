@@ -1,0 +1,14 @@
+{
+ "id": "wdservercentral/ptbr-code-generation-baseline",
+ "title": "ptbr-code-generation-baseline",
+ "code_file": "ptbr_code_generation.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": ["wdservercentral/ptbr-code-generation-60"],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

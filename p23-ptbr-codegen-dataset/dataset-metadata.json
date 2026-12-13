@@ -1,0 +1,24 @@
+{
+ "id": "wdservercentral/ptbr-code-generation-60",
+ "title": "PT-BR Code Generation: 60 Paired PT/EN Tasks",
+ "subtitle": "60 Python tasks, paired PT-BR/EN specs, hidden unit tests",
+ "description": "60 tarefas sinteticas de geracao de codigo Python com spec pareada em Portugues do Brasil e ingles (mesmo gerador): string (12), lista/dict (12), data/dinheiro PT-BR (16) e algoritmos (20). Cada tarefa tem assinatura e testes unitarios ocultos executados em subprocesso com timeout e whitelist de imports. Mede se instrucao em PT-BR gera codigo pior que em ingles (delta pareado), com greedy completo e pass@4 amostrado em subconjunto. Zero PII (CPF apenas sintetico de formato). P23 do kaggle-ptbr-lab.\n\nEnglish summary: 60 synthetic Python code-generation tasks with paired Brazilian Portuguese and English specs from the same generator: string (12), list/dict (12), PT-BR date/money (16), algorithms (20). Hidden unit tests run in a subprocess with timeout and import whitelist. Measures whether PT-BR instructions generate worse code than English (paired delta). Zero PII. P23 of kaggle-ptbr-lab.",
+ "isPrivate": false,
+ "licenses": [{"name": "CC0-1.0"}],
+ "keywords": ["nlp", "portuguese", "code-generation", "llm-evaluation"],
+ "resources": [
+  {"path": "ptbr_code_generation_60.csv", "description": "60 paired PT/EN code tasks in CSV format.",
+   "schema": {"fields": [
+    {"name": "id", "title": "ID", "type": "string", "description": "Unique task identifier."},
+    {"name": "category", "title": "Category", "type": "string", "description": "string, list_dict, date_money or algorithm."},
+    {"name": "difficulty", "title": "Difficulty", "type": "string", "description": "easy, medium or hard."},
+    {"name": "func_name", "title": "Function", "type": "string", "description": "Function to implement."},
+    {"name": "signature", "title": "Signature", "type": "string", "description": "Python signature."},
+    {"name": "spec_pt", "title": "Spec (PT-BR)", "type": "string", "description": "Task spec in Brazilian Portuguese."},
+    {"name": "spec_en", "title": "Spec (EN)", "type": "string", "description": "Task spec in English."},
+    {"name": "tests_json", "title": "Hidden tests", "type": "string", "description": "JSON list of args/expected unit tests."},
+    {"name": "n_tests", "title": "N tests", "type": "integer", "description": "Number of hidden tests."}
+   ]}},
+  {"path": "ptbr_code_generation_60.jsonl", "description": "Same 60 tasks in JSON Lines format."}
+ ]
+}
