@@ -37,14 +37,44 @@ Assinaturas de falha: `invalid_json`, `false_call`, `missed_call`,
 
 ## Status
 
-Rodando/na fila (privado) no Kaggle. Dataset:
+Concluído (privado) no Kaggle; resultados baixados em 2026-12-13. Dataset:
 https://www.kaggle.com/datasets/wdservercentral/ptbr-dev-consistency-pass4
 Kernel:
 https://www.kaggle.com/code/wdservercentral/ptbr-dev-consistency-pass4-baseline
 
 ## Resultados
 
-Preencher após a execução, com os números medidos. Sem números inventados.
+Resultados da execução privada no Kaggle (Tesla T4), 300 gerações
+(240 amostradas + 60 greedy), baixados em 2026-12-13.
+
+| Modelo | pass@1 médio | pass^4 | pass@4 | greedy | variância | instáveis | JSON válido | latência (s) | VRAM (GB) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Qwen3.5-2B | 0,7500 | 0,6000 | 0,9333 | 0,7333 | 0,1208 | 10 | 1,0000 | 1,202 | 4,50 |
+| Gemma 4 E2B | 0,8750 | 0,8333 | 0,9333 | 0,9000 | 0,0865 | 3 | 0,9467 | 2,097 | 10,26 |
+
+pass@1 médio / pass^4 por tipo de tarefa:
+
+| Tipo | n | Qwen3.5-2B | Gemma 4 E2B |
+|---|---:|---|---|
+| api_usage_choice | 6 | 1,0000 / 1,0000 | 1,0000 / 1,0000 |
+| code_fix_choice | 6 | 0,5417 / 0,0000 | 0,8333 / 0,8333 |
+| structured_extraction | 8 | 0,8438 / 0,7500 | 1,0000 / 1,0000 |
+| tool_calling | 10 | 0,6500 / 0,6000 | 0,7250 / 0,6000 |
+
+Falha dominante: `false_call` no Qwen (0,4667 das falhas) e
+`invalid_json` no Gemma (0,4667 das falhas; JSON válido de só 0,84 em
+tool_calling). Quando um modelo falha 2+ vezes na mesma tarefa, falha do
+mesmo jeito nos dois (estabilidade do modo de falha 1,00).
+
+Leitura: acerto médio esconde instabilidade, como o desenho previa. Os
+dois empatam em pass@4 (0,9333 — com retry ou seleção, quase tudo passa
+alguma vez), mas em pass^4 o Gemma faz 0,83 contra 0,60 do Qwen: o Qwen
+tem 10 tarefas instáveis de 30, o Gemma tem 3. O caso extremo é
+code_fix_choice no Qwen: pass@4 de 1,00 e pass^4 de 0,00 — toda tarefa
+passa alguma vez, nenhuma passa sempre. Uso de API é perfeito nos dois;
+tool calling é o gargalo dos dois (pass^4 0,60), cada um pelo seu motivo:
+o Qwen chama quando devia se abster, o Gemma quebra o JSON. Para agente,
+pass@1 sozinho superestima os dois; é o pass^4 que separa.
 
 ## Limitações honestas
 

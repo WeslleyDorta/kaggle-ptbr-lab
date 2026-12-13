@@ -47,14 +47,39 @@ Estimativa de 10–20 min de GPU (baixar bge-m3 + reranker domina o tempo).
 
 ## Resultados
 
-_Preencher após a execução, com os números medidos. Nenhum número inventado._
+Resultados da execução privada no Kaggle (Tesla T4), baixados em
+2026-12-13, nas 100 perguntas.
 
 | Método | Recall@1 | Recall@5 | MRR | nDCG@5 | Latência (s/pergunta) | Índice (KB) |
 |---|---:|---:|---:|---:|---:|---:|
-| bm25 | — | — | — | — | — | — |
-| dense_bge_m3 | — | — | — | — | — | — |
-| hybrid_rrf | — | — | — | — | — | — |
-| hybrid_rerank | — | — | — | — | — | — |
+| bm25 | 0,5700 | 0,8700 | 0,7105 | 0,7454 | 0,00048 | 36,7 |
+| dense_bge_m3 | 0,7600 | 0,9200 | 0,8238 | 0,8449 | 0,09952 | 240,0 |
+| hybrid_rrf | 0,7200 | 0,9200 | 0,8111 | 0,8352 | 0,10004 | 276,7 |
+| hybrid_rerank | 0,6900 | 0,9400 | 0,7965 | 0,8310 | 0,13188 | 276,7 |
+
+Recall@1 por subtipo:
+
+| Método | direct | paraphrase | identifier_exact | ambiguous |
+|---|---:|---:|---:|---:|
+| bm25 | 0,5667 | 0,2667 | 0,9600 | 0,5333 |
+| dense_bge_m3 | 0,9667 | 0,6333 | 0,7600 | 0,6000 |
+| hybrid_rrf | 0,7667 | 0,5333 | 0,9200 | 0,6667 |
+| hybrid_rerank | 0,8667 | 0,5667 | 0,6000 | 0,7333 |
+
+Nas perguntas ambiguous, o documento irmão ficou acima do gold em 0,20
+(bm25), 0,2667 (denso), 0,20 (híbrido RRF) e 0,0667 (híbrido+reranker).
+
+Leitura: neste corpus o denso sozinho ganha no geral (recall@1 0,76, MRR
+0,82) e o híbrido RRF não supera o denso — ele troca acerto em direct e
+paraphrase por acerto em identifier_exact (0,92 contra 0,76 do denso; o
+BM25 puro faz 0,96 nesse subtipo). O reranker é o melhor onde o desenho
+aperta: recall@5 0,94, ambiguous 0,73 e irmão acima do gold em só 0,07,
+mas derruba identifier_exact para 0,60, porque o cross-encoder não
+preserva o identificador literal como o BM25 preserva. Custo: BM25
+responde em ~0,5 ms por pergunta com índice de 37 KB; denso e híbridos
+ficam em ~0,10–0,13 s e 240–277 KB. Resumo prático: denso como base,
+BM25 para identificador exato, reranker quando documento irmão parecido
+é o risco — nenhum método ganha em tudo.
 
 ## Limitações honestas
 
