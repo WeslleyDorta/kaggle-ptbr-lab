@@ -1,0 +1,14 @@
+{
+  "id": "wdservercentral/ptbr-agent-memory-recall",
+  "title": "ptbr-agent-memory-recall",
+  "code_file": "ptbr_agent_memory_recall.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["wdservercentral/ptbr-agent-memory-recall-150"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
