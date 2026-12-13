@@ -1,0 +1,15 @@
+{
+  "title": "PT-BR Cost Per Correct 150",
+  "subtitle": "150 tarefas PT-BR dev/agente para custo por acerto local vs API",
+  "id": "wdservercentral/ptbr-cost-per-correct",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "keywords": [
+    "pt-br",
+    "llm-evaluation",
+    "cost"
+  ]
+}

@@ -51,16 +51,16 @@ LangChain.
 
 ## Resultados
 
-_Preencher após a execução, com os números medidos. Nenhum número inventado._
+Execucao de 2026-12-13 (Tesla T4, 720 geracoes, COMPLETE). A receita fecha: adapter + ToolSearch top-5 mantem selecao 0,9467 e abstencao 0,9778 com 452 tokens de prompt (corte de ~88% vs all_tools); top-10 sobe a selecao para 0,9867 e a abstencao para 1,0000 com 735 tokens. O base sem adapter continua sem se abster (0,02-0,09). O adapter, treinado em catalogo de 21 ferramentas, transferiu para o de 60.
 
-| Variante | Condição | Seleção | Args exatos | Abstenção | Chamada falsa | Alucinada | Tokens prompt | Latência (s) |
+| Variante | Condicao | Selecao | Args exatos | Abstencao | Chamada falsa | Alucinada | Tokens prompt | Latencia (s) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| base | all_tools | — | — | — | — | — | — | — |
-| base | toolsearch_top5 | — | — | — | — | — | — | — |
-| base | toolsearch_top10 | — | — | — | — | — | — | — |
-| base + adapter P12 | all_tools | — | — | — | — | — | — | — |
-| base + adapter P12 | toolsearch_top5 | — | — | — | — | — | — | — |
-| base + adapter P12 | toolsearch_top10 | — | — | — | — | — | — | — |
+| base | all_tools | 1,0000 | 0,8667 | 0,0889 | 0,8222 | 0,0000 | 3920 | 3,7310 |
+| base | toolsearch_top5 | 0,9467 | 0,9333 | 0,0222 | 0,9556 | 0,0000 | 452 | 1,8940 |
+| base | toolsearch_top10 | 0,9867 | 0,9600 | 0,0667 | 0,9111 | 0,0000 | 735 | 2,1030 |
+| base + adapter P12 | all_tools | 1,0000 | 0,9600 | 0,9556 | 0,0444 | 0,0000 | 3920 | 3,6690 |
+| base + adapter P12 | toolsearch_top5 | 0,9467 | 0,9200 | 0,9778 | 0,0222 | 0,0000 | 452 | 2,0140 |
+| base + adapter P12 | toolsearch_top10 | 0,9867 | 0,9600 | 1,0000 | 0,0000 | 0,0000 | 735 | 2,1320 |
 
 ## Arquivos
 

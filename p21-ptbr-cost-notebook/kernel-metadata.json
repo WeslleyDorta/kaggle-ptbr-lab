@@ -1,0 +1,17 @@
+{
+  "id": "wdservercentral/pt-br-cost-per-correct-baseline",
+  "title": "PT-BR Cost Per Correct Baseline",
+  "code_file": "ptbr_cost_per_correct.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "wdservercentral/ptbr-cost-per-correct",
+    "wdservercentral/ptbr-abstention-qlora-adapter"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

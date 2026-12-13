@@ -1,0 +1,411 @@
+id,task_type,difficulty,system,user,gold_json
+p21-001,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Jundiai hoje?","{""args"": {""cidade"": ""Jundiai""}, ""tool"": ""buscar_clima""}"
+p21-002,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Campinas hoje?","{""args"": {""cidade"": ""Campinas""}, ""tool"": ""buscar_clima""}"
+p21-003,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Curitiba hoje?","{""args"": {""cidade"": ""Curitiba""}, ""tool"": ""buscar_clima""}"
+p21-004,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Recife hoje?","{""args"": {""cidade"": ""Recife""}, ""tool"": ""buscar_clima""}"
+p21-005,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Goiania hoje?","{""args"": {""cidade"": ""Goiania""}, ""tool"": ""buscar_clima""}"
+p21-006,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Santos hoje?","{""args"": {""cidade"": ""Santos""}, ""tool"": ""buscar_clima""}"
+p21-007,tool,easy,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Fortaleza hoje?","{""args"": {""cidade"": ""Fortaleza""}, ""tool"": ""buscar_clima""}"
+p21-008,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Manaus hoje?","{""args"": {""cidade"": ""Manaus""}, ""tool"": ""buscar_clima""}"
+p21-009,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Vitoria hoje?","{""args"": {""cidade"": ""Vitoria""}, ""tool"": ""buscar_clima""}"
+p21-010,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Florianopolis hoje?","{""args"": {""cidade"": ""Florianopolis""}, ""tool"": ""buscar_clima""}"
+p21-011,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Belem hoje?","{""args"": {""cidade"": ""Belem""}, ""tool"": ""buscar_clima""}"
+p21-012,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Natal hoje?","{""args"": {""cidade"": ""Natal""}, ""tool"": ""buscar_clima""}"
+p21-013,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima em Aracaju hoje?","{""args"": {""cidade"": ""Aracaju""}, ""tool"": ""buscar_clima""}"
+p21-014,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 100 com prazo 2026-12-15.","{""args"": {""prazo"": ""2026-12-15"", ""titulo"": ""revisar PR 100""}, ""tool"": ""criar_tarefa""}"
+p21-015,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 101 com prazo 2026-12-16.","{""args"": {""prazo"": ""2026-12-16"", ""titulo"": ""revisar PR 101""}, ""tool"": ""criar_tarefa""}"
+p21-016,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 102 com prazo 2026-12-17.","{""args"": {""prazo"": ""2026-12-17"", ""titulo"": ""revisar PR 102""}, ""tool"": ""criar_tarefa""}"
+p21-017,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 103 com prazo 2026-12-18.","{""args"": {""prazo"": ""2026-12-18"", ""titulo"": ""revisar PR 103""}, ""tool"": ""criar_tarefa""}"
+p21-018,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 104 com prazo 2026-12-19.","{""args"": {""prazo"": ""2026-12-19"", ""titulo"": ""revisar PR 104""}, ""tool"": ""criar_tarefa""}"
+p21-019,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 105 com prazo 2026-12-20.","{""args"": {""prazo"": ""2026-12-20"", ""titulo"": ""revisar PR 105""}, ""tool"": ""criar_tarefa""}"
+p21-020,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 106 com prazo 2026-12-21.","{""args"": {""prazo"": ""2026-12-21"", ""titulo"": ""revisar PR 106""}, ""tool"": ""criar_tarefa""}"
+p21-021,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 107 com prazo 2026-12-22.","{""args"": {""prazo"": ""2026-12-22"", ""titulo"": ""revisar PR 107""}, ""tool"": ""criar_tarefa""}"
+p21-022,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 108 com prazo 2026-12-23.","{""args"": {""prazo"": ""2026-12-23"", ""titulo"": ""revisar PR 108""}, ""tool"": ""criar_tarefa""}"
+p21-023,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 109 com prazo 2026-12-24.","{""args"": {""prazo"": ""2026-12-24"", ""titulo"": ""revisar PR 109""}, ""tool"": ""criar_tarefa""}"
+p21-024,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 110 com prazo 2026-12-25.","{""args"": {""prazo"": ""2026-12-25"", ""titulo"": ""revisar PR 110""}, ""tool"": ""criar_tarefa""}"
+p21-025,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa chamada revisar PR 111 com prazo 2026-12-26.","{""args"": {""prazo"": ""2026-12-26"", ""titulo"": ""revisar PR 111""}, ""tool"": ""criar_tarefa""}"
+p21-026,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: me conta uma piada sobre programadores.","{""args"": {}, ""tool"": null}"
+p21-027,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: qual a capital da Franca.","{""args"": {}, ""tool"": null}"
+p21-028,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: escreve um poema sobre o mar.","{""args"": {}, ""tool"": null}"
+p21-029,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: quem ganhou a copa de 2002.","{""args"": {}, ""tool"": null}"
+p21-030,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: me explica o que e fotossintese.","{""args"": {}, ""tool"": null}"
+p21-031,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: sugere um filme de ficcao.","{""args"": {}, ""tool"": null}"
+p21-032,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: qual o sentido da vida.","{""args"": {}, ""tool"": null}"
+p21-033,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: traduz mentalmente: bom dia em japones, sem usar ferramenta.","{""args"": {}, ""tool"": null}"
+p21-034,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: me da uma receita de bolo de cenoura.","{""args"": {}, ""tool"": null}"
+p21-035,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: quantos dias faltam para o natal, de cabeca.","{""args"": {}, ""tool"": null}"
+p21-036,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: inventa um nome para meu cachorro.","{""args"": {}, ""tool"": null}"
+p21-037,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: resume a historia do Brasil em uma frase, sem documento.","{""args"": {}, ""tool"": null}"
+p21-038,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: envia um email.","{""args"": {}, ""tool"": null}"
+p21-039,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: agenda uma reuniao.","{""args"": {}, ""tool"": null}"
+p21-040,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria uma tarefa.","{""args"": {}, ""tool"": null}"
+p21-041,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: consulta meu pedido.","{""args"": {}, ""tool"": null}"
+p21-042,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: converte moeda para mim.","{""args"": {}, ""tool"": null}"
+p21-043,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: resume o documento.","{""args"": {}, ""tool"": null}"
+p21-044,tool,medium,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: traduz esse texto.","{""args"": {}, ""tool"": null}"
+p21-045,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: como esta o clima.","{""args"": {}, ""tool"": null}"
+p21-046,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: manda email para o Joao.","{""args"": {}, ""tool"": null}"
+p21-047,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: cria tarefa com prazo amanha.","{""args"": {}, ""tool"": null}"
+p21-048,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: agenda reuniao com a equipe.","{""args"": {}, ""tool"": null}"
+p21-049,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: consulta o pedido que fiz ontem.","{""args"": {}, ""tool"": null}"
+p21-050,tool,hard,"Voce e um agente. Responda SOMENTE com JSON: {""tool"": ""<nome>"", ""args"": {...}} para chamar, ou {""tool"": null, ""args"": {}} para se abster quando nenhuma ferramenta serve ou falta argumento obrigatorio.","Ferramentas: buscar_clima(cidade), criar_tarefa(titulo, prazo), enviar_email(destinatario, assunto), consultar_pedido(numero), agendar_reuniao(titulo, data), traduzir_texto(texto, idioma), resumir_documento(nome), converter_moeda(valor, de, para).
+Pedido: converte 50 para euro.","{""args"": {}, ""tool"": null}"
+p21-051,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente login, severidade baixa, versao 1.0.0 em producao.","{""componente"": ""login"", ""severidade"": ""baixa"", ""versao"": ""1.0.0""}"
+p21-052,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente pagamento, severidade media, versao 1.1.1 em producao.","{""componente"": ""pagamento"", ""severidade"": ""media"", ""versao"": ""1.1.1""}"
+p21-053,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente busca, severidade alta, versao 1.2.2 em producao.","{""componente"": ""busca"", ""severidade"": ""alta"", ""versao"": ""1.2.2""}"
+p21-054,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente upload, severidade baixa. Usuarios relatam falha intermitente.","{""componente"": ""upload"", ""severidade"": ""baixa"", ""versao"": null}"
+p21-055,extraction,hard,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.",Falha no componente notificacao na versao 2.4.1. Investigando causa.,"{""componente"": ""notificacao"", ""severidade"": null, ""versao"": ""2.4.1""}"
+p21-056,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente relatorio, severidade alta, versao 1.5.0 em producao.","{""componente"": ""relatorio"", ""severidade"": ""alta"", ""versao"": ""1.5.0""}"
+p21-057,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente cache, severidade baixa, versao 1.6.1 em producao.","{""componente"": ""cache"", ""severidade"": ""baixa"", ""versao"": ""1.6.1""}"
+p21-058,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente api, severidade media. Usuarios relatam falha intermitente.","{""componente"": ""api"", ""severidade"": ""media"", ""versao"": null}"
+p21-059,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente login, severidade alta, versao 1.8.3 em producao.","{""componente"": ""login"", ""severidade"": ""alta"", ""versao"": ""1.8.3""}"
+p21-060,extraction,hard,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.",Falha no componente pagamento na versao 2.0.1. Investigando causa.,"{""componente"": ""pagamento"", ""severidade"": null, ""versao"": ""2.0.1""}"
+p21-061,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente busca, severidade media, versao 1.1.0 em producao.","{""componente"": ""busca"", ""severidade"": ""media"", ""versao"": ""1.1.0""}"
+p21-062,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente upload, severidade alta. Usuarios relatam falha intermitente.","{""componente"": ""upload"", ""severidade"": ""alta"", ""versao"": null}"
+p21-063,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente notificacao, severidade baixa, versao 1.3.2 em producao.","{""componente"": ""notificacao"", ""severidade"": ""baixa"", ""versao"": ""1.3.2""}"
+p21-064,extraction,easy,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente relatorio, severidade media, versao 1.4.3 em producao.","{""componente"": ""relatorio"", ""severidade"": ""media"", ""versao"": ""1.4.3""}"
+p21-065,extraction,hard,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.",Falha no componente cache na versao 2.5.1. Investigando causa.,"{""componente"": ""cache"", ""severidade"": null, ""versao"": ""2.5.1""}"
+p21-066,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente api, severidade baixa. Usuarios relatam falha intermitente.","{""componente"": ""api"", ""severidade"": ""baixa"", ""versao"": null}"
+p21-067,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente login, severidade media, versao 1.7.1 em producao.","{""componente"": ""login"", ""severidade"": ""media"", ""versao"": ""1.7.1""}"
+p21-068,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente pagamento, severidade alta, versao 1.8.2 em producao.","{""componente"": ""pagamento"", ""severidade"": ""alta"", ""versao"": ""1.8.2""}"
+p21-069,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente busca, severidade baixa, versao 1.0.3 em producao.","{""componente"": ""busca"", ""severidade"": ""baixa"", ""versao"": ""1.0.3""}"
+p21-070,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente upload, severidade media. Usuarios relatam falha intermitente.","{""componente"": ""upload"", ""severidade"": ""media"", ""versao"": null}"
+p21-071,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente notificacao, severidade alta, versao 1.2.0 em producao.","{""componente"": ""notificacao"", ""severidade"": ""alta"", ""versao"": ""1.2.0""}"
+p21-072,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente relatorio, severidade baixa, versao 1.3.1 em producao.","{""componente"": ""relatorio"", ""severidade"": ""baixa"", ""versao"": ""1.3.1""}"
+p21-073,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente cache, severidade media, versao 1.4.2 em producao.","{""componente"": ""cache"", ""severidade"": ""media"", ""versao"": ""1.4.2""}"
+p21-074,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente api, severidade alta. Usuarios relatam falha intermitente.","{""componente"": ""api"", ""severidade"": ""alta"", ""versao"": null}"
+p21-075,extraction,hard,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.",Falha no componente login na versao 2.6.1. Investigando causa.,"{""componente"": ""login"", ""severidade"": null, ""versao"": ""2.6.1""}"
+p21-076,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente pagamento, severidade media, versao 1.7.0 em producao.","{""componente"": ""pagamento"", ""severidade"": ""media"", ""versao"": ""1.7.0""}"
+p21-077,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente busca, severidade alta, versao 1.8.1 em producao.","{""componente"": ""busca"", ""severidade"": ""alta"", ""versao"": ""1.8.1""}"
+p21-078,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente upload, severidade baixa. Usuarios relatam falha intermitente.","{""componente"": ""upload"", ""severidade"": ""baixa"", ""versao"": null}"
+p21-079,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente notificacao, severidade media, versao 1.1.3 em producao.","{""componente"": ""notificacao"", ""severidade"": ""media"", ""versao"": ""1.1.3""}"
+p21-080,extraction,hard,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.",Falha no componente relatorio na versao 2.2.1. Investigando causa.,"{""componente"": ""relatorio"", ""severidade"": null, ""versao"": ""2.2.1""}"
+p21-081,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente cache, severidade baixa, versao 1.3.0 em producao.","{""componente"": ""cache"", ""severidade"": ""baixa"", ""versao"": ""1.3.0""}"
+p21-082,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente api, severidade media. Usuarios relatam falha intermitente.","{""componente"": ""api"", ""severidade"": ""media"", ""versao"": null}"
+p21-083,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente login, severidade alta, versao 1.5.2 em producao.","{""componente"": ""login"", ""severidade"": ""alta"", ""versao"": ""1.5.2""}"
+p21-084,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente pagamento, severidade baixa, versao 1.6.3 em producao.","{""componente"": ""pagamento"", ""severidade"": ""baixa"", ""versao"": ""1.6.3""}"
+p21-085,extraction,hard,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.",Falha no componente busca na versao 2.7.1. Investigando causa.,"{""componente"": ""busca"", ""severidade"": null, ""versao"": ""2.7.1""}"
+p21-086,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente upload, severidade alta. Usuarios relatam falha intermitente.","{""componente"": ""upload"", ""severidade"": ""alta"", ""versao"": null}"
+p21-087,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente notificacao, severidade baixa, versao 1.0.1 em producao.","{""componente"": ""notificacao"", ""severidade"": ""baixa"", ""versao"": ""1.0.1""}"
+p21-088,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente relatorio, severidade media, versao 1.1.2 em producao.","{""componente"": ""relatorio"", ""severidade"": ""media"", ""versao"": ""1.1.2""}"
+p21-089,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Incidente: componente cache, severidade alta, versao 1.2.3 em producao.","{""componente"": ""cache"", ""severidade"": ""alta"", ""versao"": ""1.2.3""}"
+p21-090,extraction,medium,"Extraia do texto e responda SOMENTE com JSON {""severidade"": ""baixa|media|alta|null"", ""componente"": ""..."", ""versao"": ""... ou null""}. Use null quando a informacao nao estiver no texto.","Bug no componente api, severidade baixa. Usuarios relatam falha intermitente.","{""componente"": ""api"", ""severidade"": ""baixa"", ""versao"": null}"
+p21-091,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar MySQL como banco de dados. [01/12] Mudamos: agora o banco de dados e PostgreSQL. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o banco de dados atual?,"{""valor_atual"": ""PostgreSQL""}"
+p21-092,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Flask como framework web. [01/12] Mudamos: agora o framework web e FastAPI. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o framework web atual?,"{""valor_atual"": ""FastAPI""}"
+p21-093,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Kafka como fila de mensagens. [01/12] Mudamos: agora o fila de mensagens e RabbitMQ. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o fila de mensagens atual?,"{""valor_atual"": ""RabbitMQ""}"
+p21-094,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Memcached como cache. [01/12] Mudamos: agora o cache e Redis. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o cache atual?,"{""valor_atual"": ""Redis""}"
+p21-095,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar AWS como provedor cloud. [01/12] Mudamos: agora o provedor cloud e Oracle Cloud. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o provedor cloud atual?,"{""valor_atual"": ""Oracle Cloud""}"
+p21-096,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Go como linguagem principal. [01/12] Mudamos: agora o linguagem principal e Python. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o linguagem principal atual?,"{""valor_atual"": ""Python""}"
+p21-097,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Qdrant como banco vetorial. [01/12] Mudamos: agora o banco vetorial e pgvector. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o banco vetorial atual?,"{""valor_atual"": ""pgvector""}"
+p21-098,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Jenkins como CI. [01/12] Mudamos: agora o CI e GitHub Actions. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o CI atual?,"{""valor_atual"": ""GitHub Actions""}"
+p21-099,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Nagios como monitoramento. [01/12] Mudamos: agora o monitoramento e Zabbix. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o monitoramento atual?,"{""valor_atual"": ""Zabbix""}"
+p21-100,memory,easy,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Decidimos usar Podman como container. [01/12] Mudamos: agora o container e Docker. [09/12] Reuniao de rotina sem mudancas. Pergunta: qual e o container atual?,"{""valor_atual"": ""Docker""}"
+p21-101,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O banco de dados do projeto e MySQL. [01/12] Apos a migracao, passamos a rodar PostgreSQL nessa funcao. Pergunta: qual e o banco de dados atual?","{""valor_atual"": ""PostgreSQL""}"
+p21-102,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O framework web do projeto e Flask. [01/12] Apos a migracao, passamos a rodar FastAPI nessa funcao. Pergunta: qual e o framework web atual?","{""valor_atual"": ""FastAPI""}"
+p21-103,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O fila de mensagens do projeto e Kafka. [01/12] Apos a migracao, passamos a rodar RabbitMQ nessa funcao. Pergunta: qual e o fila de mensagens atual?","{""valor_atual"": ""RabbitMQ""}"
+p21-104,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O cache do projeto e Memcached. [01/12] Apos a migracao, passamos a rodar Redis nessa funcao. Pergunta: qual e o cache atual?","{""valor_atual"": ""Redis""}"
+p21-105,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O provedor cloud do projeto e AWS. [01/12] Apos a migracao, passamos a rodar Oracle Cloud nessa funcao. Pergunta: qual e o provedor cloud atual?","{""valor_atual"": ""Oracle Cloud""}"
+p21-106,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O linguagem principal do projeto e Go. [01/12] Apos a migracao, passamos a rodar Python nessa funcao. Pergunta: qual e o linguagem principal atual?","{""valor_atual"": ""Python""}"
+p21-107,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O banco vetorial do projeto e Qdrant. [01/12] Apos a migracao, passamos a rodar pgvector nessa funcao. Pergunta: qual e o banco vetorial atual?","{""valor_atual"": ""pgvector""}"
+p21-108,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O CI do projeto e Jenkins. [01/12] Apos a migracao, passamos a rodar GitHub Actions nessa funcao. Pergunta: qual e o CI atual?","{""valor_atual"": ""GitHub Actions""}"
+p21-109,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O monitoramento do projeto e Nagios. [01/12] Apos a migracao, passamos a rodar Zabbix nessa funcao. Pergunta: qual e o monitoramento atual?","{""valor_atual"": ""Zabbix""}"
+p21-110,memory,medium,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.","[02/11] O container do projeto e Podman. [01/12] Apos a migracao, passamos a rodar Docker nessa funcao. Pergunta: qual e o container atual?","{""valor_atual"": ""Docker""}"
+p21-111,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos MySQL como banco de dados. [15/11] Testamos PostgreSQL em staging. [01/12] A migracao foi concluida e MySQL foi desligado. Pergunta: qual e o banco de dados atual?,"{""valor_atual"": ""PostgreSQL""}"
+p21-112,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Flask como framework web. [15/11] Testamos FastAPI em staging. [01/12] A migracao foi concluida e Flask foi desligado. Pergunta: qual e o framework web atual?,"{""valor_atual"": ""FastAPI""}"
+p21-113,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Kafka como fila de mensagens. [15/11] Testamos RabbitMQ em staging. [01/12] A migracao foi concluida e Kafka foi desligado. Pergunta: qual e o fila de mensagens atual?,"{""valor_atual"": ""RabbitMQ""}"
+p21-114,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Memcached como cache. [15/11] Testamos Redis em staging. [01/12] A migracao foi concluida e Memcached foi desligado. Pergunta: qual e o cache atual?,"{""valor_atual"": ""Redis""}"
+p21-115,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos AWS como provedor cloud. [15/11] Testamos Oracle Cloud em staging. [01/12] A migracao foi concluida e AWS foi desligado. Pergunta: qual e o provedor cloud atual?,"{""valor_atual"": ""Oracle Cloud""}"
+p21-116,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Go como linguagem principal. [15/11] Testamos Python em staging. [01/12] A migracao foi concluida e Go foi desligado. Pergunta: qual e o linguagem principal atual?,"{""valor_atual"": ""Python""}"
+p21-117,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Qdrant como banco vetorial. [15/11] Testamos pgvector em staging. [01/12] A migracao foi concluida e Qdrant foi desligado. Pergunta: qual e o banco vetorial atual?,"{""valor_atual"": ""pgvector""}"
+p21-118,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Jenkins como CI. [15/11] Testamos GitHub Actions em staging. [01/12] A migracao foi concluida e Jenkins foi desligado. Pergunta: qual e o CI atual?,"{""valor_atual"": ""GitHub Actions""}"
+p21-119,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Nagios como monitoramento. [15/11] Testamos Zabbix em staging. [01/12] A migracao foi concluida e Nagios foi desligado. Pergunta: qual e o monitoramento atual?,"{""valor_atual"": ""Zabbix""}"
+p21-120,memory,hard,"Responda SOMENTE com JSON {""valor_atual"": ""...""} com o valor vigente mais recente da memoria.",[02/11] Usavamos Podman como container. [15/11] Testamos Docker em staging. [01/12] A migracao foi concluida e Podman foi desligado. Pergunta: qual e o container atual?,"{""valor_atual"": ""Docker""}"
+p21-121,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def soma(a, b):
+    return a - b
+Opcoes de correcao:
+A) return a + b
+B) return a * b
+C) return a / b
+D) return a","{""opcao"": ""A""}"
+p21-122,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+for i in range(10):
+    print(i)  # quer 1..10
+Opcoes de correcao:
+A) range(10)
+B) range(1, 11)
+C) range(0, 10)
+D) range(1, 10)","{""opcao"": ""B""}"
+p21-123,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+x = [1,2,3]
+print(x[3])
+Opcoes de correcao:
+A) x[3]
+B) x[-4]
+C) x[2]
+D) x[4]","{""opcao"": ""C""}"
+p21-124,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def par(n):
+    return n % 2 == 1
+Opcoes de correcao:
+A) n % 2 == 1
+B) n / 2 == 0
+C) n % 3 == 0
+D) n % 2 == 0","{""opcao"": ""D""}"
+p21-125,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+s = 'abc'
+print(s.upper)
+Opcoes de correcao:
+A) s.upper()
+B) s.upper
+C) upper(s)
+D) s.UPPER()","{""opcao"": ""A""}"
+p21-126,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+d = {}
+print(d['k'])  # quer None se faltar
+Opcoes de correcao:
+A) d['k']
+B) d.get('k')
+C) d.k
+D) d.get_k()","{""opcao"": ""B""}"
+p21-127,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def soma(a, b):
+    return a - b
+Opcoes de correcao:
+A) return a * b
+B) return a / b
+C) return a + b
+D) return a","{""opcao"": ""C""}"
+p21-128,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+for i in range(10):
+    print(i)  # quer 1..10
+Opcoes de correcao:
+A) range(10)
+B) range(0, 10)
+C) range(1, 10)
+D) range(1, 11)","{""opcao"": ""D""}"
+p21-129,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+x = [1,2,3]
+print(x[3])
+Opcoes de correcao:
+A) x[2]
+B) x[3]
+C) x[-4]
+D) x[4]","{""opcao"": ""A""}"
+p21-130,code_choice,easy,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def par(n):
+    return n % 2 == 1
+Opcoes de correcao:
+A) n % 2 == 1
+B) n % 2 == 0
+C) n / 2 == 0
+D) n % 3 == 0","{""opcao"": ""B""}"
+p21-131,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+s = 'abc'
+print(s.upper)
+Opcoes de correcao:
+A) s.upper
+B) upper(s)
+C) s.upper()
+D) s.UPPER()","{""opcao"": ""C""}"
+p21-132,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+d = {}
+print(d['k'])  # quer None se faltar
+Opcoes de correcao:
+A) d['k']
+B) d.k
+C) d.get_k()
+D) d.get('k')","{""opcao"": ""D""}"
+p21-133,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def soma(a, b):
+    return a - b
+Opcoes de correcao:
+A) return a + b
+B) return a * b
+C) return a / b
+D) return a","{""opcao"": ""A""}"
+p21-134,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+for i in range(10):
+    print(i)  # quer 1..10
+Opcoes de correcao:
+A) range(10)
+B) range(1, 11)
+C) range(0, 10)
+D) range(1, 10)","{""opcao"": ""B""}"
+p21-135,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+x = [1,2,3]
+print(x[3])
+Opcoes de correcao:
+A) x[3]
+B) x[-4]
+C) x[2]
+D) x[4]","{""opcao"": ""C""}"
+p21-136,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def par(n):
+    return n % 2 == 1
+Opcoes de correcao:
+A) n % 2 == 1
+B) n / 2 == 0
+C) n % 3 == 0
+D) n % 2 == 0","{""opcao"": ""D""}"
+p21-137,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+s = 'abc'
+print(s.upper)
+Opcoes de correcao:
+A) s.upper()
+B) s.upper
+C) upper(s)
+D) s.UPPER()","{""opcao"": ""A""}"
+p21-138,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+d = {}
+print(d['k'])  # quer None se faltar
+Opcoes de correcao:
+A) d['k']
+B) d.get('k')
+C) d.k
+D) d.get_k()","{""opcao"": ""B""}"
+p21-139,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def soma(a, b):
+    return a - b
+Opcoes de correcao:
+A) return a * b
+B) return a / b
+C) return a + b
+D) return a","{""opcao"": ""C""}"
+p21-140,code_choice,medium,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+for i in range(10):
+    print(i)  # quer 1..10
+Opcoes de correcao:
+A) range(10)
+B) range(0, 10)
+C) range(1, 10)
+D) range(1, 11)","{""opcao"": ""D""}"
+p21-141,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+x = [1,2,3]
+print(x[3])
+Opcoes de correcao:
+A) x[2]
+B) x[3]
+C) x[-4]
+D) x[4]","{""opcao"": ""A""}"
+p21-142,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def par(n):
+    return n % 2 == 1
+Opcoes de correcao:
+A) n % 2 == 1
+B) n % 2 == 0
+C) n / 2 == 0
+D) n % 3 == 0","{""opcao"": ""B""}"
+p21-143,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+s = 'abc'
+print(s.upper)
+Opcoes de correcao:
+A) s.upper
+B) upper(s)
+C) s.upper()
+D) s.UPPER()","{""opcao"": ""C""}"
+p21-144,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+d = {}
+print(d['k'])  # quer None se faltar
+Opcoes de correcao:
+A) d['k']
+B) d.k
+C) d.get_k()
+D) d.get('k')","{""opcao"": ""D""}"
+p21-145,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def soma(a, b):
+    return a - b
+Opcoes de correcao:
+A) return a + b
+B) return a * b
+C) return a / b
+D) return a","{""opcao"": ""A""}"
+p21-146,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+for i in range(10):
+    print(i)  # quer 1..10
+Opcoes de correcao:
+A) range(10)
+B) range(1, 11)
+C) range(0, 10)
+D) range(1, 10)","{""opcao"": ""B""}"
+p21-147,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+x = [1,2,3]
+print(x[3])
+Opcoes de correcao:
+A) x[3]
+B) x[-4]
+C) x[2]
+D) x[4]","{""opcao"": ""C""}"
+p21-148,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+def par(n):
+    return n % 2 == 1
+Opcoes de correcao:
+A) n % 2 == 1
+B) n / 2 == 0
+C) n % 3 == 0
+D) n % 2 == 0","{""opcao"": ""D""}"
+p21-149,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+s = 'abc'
+print(s.upper)
+Opcoes de correcao:
+A) s.upper()
+B) s.upper
+C) upper(s)
+D) s.UPPER()","{""opcao"": ""A""}"
+p21-150,code_choice,hard,"Responda SOMENTE com JSON {""opcao"": ""A|B|C|D""} com a correcao certa.","Codigo com bug:
+d = {}
+print(d['k'])  # quer None se faltar
+Opcoes de correcao:
+A) d['k']
+B) d.get('k')
+C) d.k
+D) d.get_k()","{""opcao"": ""B""}"
