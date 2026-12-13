@@ -1,0 +1,117 @@
+{
+ "id": "wdservercentral/ptbr-code-docs-hybrid-search",
+ "title": "PT-BR Code Docs Hybrid Search: 60 Docs, 100 Q",
+ "subtitle": "100 PT-BR questions over 60 synthetic API/SDK doc chunks",
+ "description": "60 chunks sinteticos em Portugues do Brasil de documentacao de uma API ficticia (LojaAPI) e seu SDK: endpoints REST, funcoes de SDK, configuracao e erros, em 6 areas, com documentos irmaos parecidos de proposito. 100 perguntas PT-BR: direct 30, paraphrase 30, identifier_exact 25 e ambiguous 15. Feito para comparar BM25, denso bge-m3, hibrido RRF e hibrido+reranker: recall@1/@5, MRR, nDCG@5, latencia e tamanho do indice. Zero PII, nenhuma empresa real. P18 do kaggle-ptbr-lab.\n\nEnglish summary: 60 synthetic Brazilian Portuguese documentation chunks for a fictional API (LojaAPI) and its SDK: REST endpoints, SDK functions, configuration and errors across 6 areas, with deliberately similar sibling documents. 100 PT-BR questions: direct 30, paraphrase 30, identifier_exact 25, ambiguous 15. Built to compare BM25, dense bge-m3, hybrid RRF and hybrid+reranker retrieval. Zero PII. P18 of kaggle-ptbr-lab.",
+ "isPrivate": false,
+ "licenses": [
+  {
+   "name": "CC0-1.0"
+  }
+ ],
+ "keywords": [
+  "nlp",
+  "portuguese",
+  "information-retrieval",
+  "rag",
+  "documentation"
+ ],
+ "resources": [
+  {
+   "path": "ptbr_code_docs_corpus_60.csv",
+   "description": "60 PT-BR API/SDK documentation chunks in CSV format.",
+   "schema": {
+    "fields": [
+     {
+      "name": "doc_id",
+      "title": "Doc ID",
+      "type": "string",
+      "description": "Unique chunk identifier (doc_001 to doc_060)."
+     },
+     {
+      "name": "area",
+      "title": "Area",
+      "type": "string",
+      "description": "autenticacao, pedidos, pagamentos, estoque, notificacoes or configuracao."
+     },
+     {
+      "name": "kind",
+      "title": "Kind",
+      "type": "string",
+      "description": "endpoint, sdk, config or error."
+     },
+     {
+      "name": "identifier",
+      "title": "Identifier",
+      "type": "string",
+      "description": "Endpoint path, SDK function, config key or error code."
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "type": "string",
+      "description": "Chunk title in PT-BR."
+     },
+     {
+      "name": "text",
+      "title": "Text",
+      "type": "string",
+      "description": "Documentation chunk text in PT-BR."
+     }
+    ]
+   }
+  },
+  {
+   "path": "ptbr_code_docs_corpus_60.jsonl",
+   "description": "Same 60 chunks in JSON Lines format."
+  },
+  {
+   "path": "ptbr_code_docs_questions_100.csv",
+   "description": "100 PT-BR questions with gold chunk in CSV format.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "title": "ID",
+      "type": "string",
+      "description": "Unique question identifier (q_001 to q_100)."
+     },
+     {
+      "name": "subtype",
+      "title": "Subtype",
+      "type": "string",
+      "description": "direct, paraphrase, identifier_exact or ambiguous."
+     },
+     {
+      "name": "area",
+      "title": "Area",
+      "type": "string",
+      "description": "Area of the gold chunk."
+     },
+     {
+      "name": "question",
+      "title": "Question (PT-BR)",
+      "type": "string",
+      "description": "Question in Brazilian Portuguese."
+     },
+     {
+      "name": "gold_doc_id",
+      "title": "Gold doc ID",
+      "type": "string",
+      "description": "Chunk that answers the question."
+     },
+     {
+      "name": "sibling_doc_id",
+      "title": "Sibling doc ID",
+      "type": "string",
+      "description": "Plausible sibling chunk for ambiguous questions; empty otherwise."
+     }
+    ]
+   }
+  },
+  {
+   "path": "ptbr_code_docs_questions_100.jsonl",
+   "description": "Same 100 questions in JSON Lines format."
+  }
+ ]
+}

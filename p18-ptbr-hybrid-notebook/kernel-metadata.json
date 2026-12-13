@@ -1,0 +1,16 @@
+{
+ "id": "wdservercentral/ptbr-code-docs-hybrid-search-baseline",
+ "title": "ptbr-code-docs-hybrid-search-baseline",
+ "code_file": "ptbr_code_docs_hybrid_search.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "wdservercentral/ptbr-code-docs-hybrid-search"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
