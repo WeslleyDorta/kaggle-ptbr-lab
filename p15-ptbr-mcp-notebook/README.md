@@ -50,16 +50,26 @@ desligado). Tesla T4, float16, `max_new_tokens=160`, `do_sample=False`.
 
 ## Resultados
 
-_Preencher após a execução, com os números medidos. Nenhum número inventado._
+Execução de 2026-12-12 (Tesla T4, 720 gerações, recuperação por embeddings
+`intfloat/multilingual-e5-small`, recall@5 da ferramenta gold 0,96 e
+recall@10 1,00 nos dois modelos).
 
 | Modelo | Condição | Seleção | Args exatos | Abstenção | Chamada falsa | Alucinada | Tokens prompt | Latência (s) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Qwen3.5 2B | all_tools | — | — | — | — | — | — | — |
-| Qwen3.5 2B | toolsearch_top5 | — | — | — | — | — | — | — |
-| Qwen3.5 2B | toolsearch_top10 | — | — | — | — | — | — | — |
-| Gemma 4 E2B | all_tools | — | — | — | — | — | — | — |
-| Gemma 4 E2B | toolsearch_top5 | — | — | — | — | — | — | — |
-| Gemma 4 E2B | toolsearch_top10 | — | — | — | — | — | — | — |
+| Qwen3.5 2B | all_tools | 0,9867 | 0,9467 | 0,1111 | 0,8222 | 0,0000 | 3896,6 | 3,25 |
+| Qwen3.5 2B | toolsearch_top5 | 0,9600 | 0,9333 | 0,0222 | 0,9556 | 0,0000 | 428,3 | 1,60 |
+| Qwen3.5 2B | toolsearch_top10 | 1,0000 | 0,9600 | 0,0667 | 0,8889 | 0,0000 | 711,1 | 1,80 |
+| Gemma 4 E2B | all_tools | 1,0000 | 0,9733 | 0,0222 | 0,9556 | 0,0000 | 3976,5 | 3,88 |
+| Gemma 4 E2B | toolsearch_top5 | 0,9600 | 0,9467 | 0,1556 | 0,8444 | 0,0000 | 436,2 | 2,25 |
+| Gemma 4 E2B | toolsearch_top10 | 1,0000 | 0,9867 | 0,1333 | 0,8667 | 0,0000 | 725,3 | 2,24 |
+
+Leitura: a recuperação estilo ToolSearch corta ~89% dos tokens de prompt
+(~3.900 para ~430 no top-5, ~715 no top-10) e metade da latência, sem
+perder seleção — top-10 chega a 1,00 nos dois modelos, acima do
+tudo-no-prompt do Qwen (0,9867). O gargalo continua sendo abstenção:
+0,02–0,16 em todas as condições, chamada falsa de 0,82–0,96. ToolSearch
+resolve custo, não calibração — para isso o P12/P16 mostram o caminho
+do fine-tuning balanceado.
 
 ## Limitações honestas
 
