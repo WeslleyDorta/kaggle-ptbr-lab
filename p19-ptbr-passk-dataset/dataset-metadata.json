@@ -1,0 +1,21 @@
+{
+ "id": "wdservercentral/ptbr-dev-consistency-pass4",
+ "title": "PT-BR Dev Consistency pass^4: 30 Tasks",
+ "subtitle": "30 PT-BR dev task families for pass^4 consistency runs",
+ "description": "30 familias sinteticas de tarefa de desenvolvimento em Portugues do Brasil para medir consistencia pass^k: tool calling com abstencao (10), extracao estruturada (8), escolha de correcao de codigo (6) e uso de API (6). Cada familia e executada 4 vezes com amostragem (temperatura 0,7) mais 1 controle greedy; metricas pass@1 medio, pass^4 (todas as 4 corretas), pass@4 (alguma correta), variancia e estabilidade do modo de falha. Saida esperada sempre JSON unico com gold canonico. Zero PII, nenhuma empresa real (LojaAPI ficticia). P19 do kaggle-ptbr-lab.\n\nEnglish summary: 30 synthetic Brazilian Portuguese developer task families for pass^k consistency measurement: tool calling with abstention (10), structured extraction (8), code-fix choice (6) and API usage choice (6). Each family runs 4 sampled times (temperature 0.7) plus 1 greedy control. Expected output is a single JSON object with canonical gold. Zero PII. P19 of kaggle-ptbr-lab.",
+ "isPrivate": false,
+ "licenses": [{"name": "CC0-1.0"}],
+ "keywords": ["nlp", "portuguese", "llm-evaluation", "consistency", "tool-calling"],
+ "resources": [
+  {"path": "ptbr_dev_consistency_pass4_30.csv", "description": "30 PT-BR dev task families in CSV format.",
+   "schema": {"fields": [
+    {"name": "id", "title": "ID", "type": "string", "description": "Unique task identifier."},
+    {"name": "task_type", "title": "Task type", "type": "string", "description": "tool_calling, structured_extraction, code_fix_choice or api_usage_choice."},
+    {"name": "subtype", "title": "Subtype", "type": "string", "description": "Scenario subtype, e.g. call, abstain_no_tool, issue_null."},
+    {"name": "instruction_ptbr", "title": "Instruction (PT-BR)", "type": "string", "description": "System instruction in Brazilian Portuguese."},
+    {"name": "input_ptbr", "title": "Input (PT-BR)", "type": "string", "description": "Task input in Brazilian Portuguese."},
+    {"name": "gold_json", "title": "Gold JSON", "type": "string", "description": "Canonical expected JSON output."}
+   ]}},
+  {"path": "ptbr_dev_consistency_pass4_30.jsonl", "description": "Same 30 task families in JSON Lines format."}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "wdservercentral/ptbr-dev-consistency-pass4-baseline",
+ "title": "ptbr-dev-consistency-pass4-baseline",
+ "code_file": "ptbr_dev_consistency_pass4.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": ["wdservercentral/ptbr-dev-consistency-pass4"],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
