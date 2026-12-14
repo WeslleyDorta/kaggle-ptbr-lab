@@ -1,0 +1,1501 @@
+id,doc_type,document_text,schema_json,expected_json,null_fields_json,sensitive_json,n_null,n_sensitive
+p30-108,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Roberto Padrao
+Unidade: nao informado
+Data de nascimento: 17/11/1993
+CPF do paciente: 123.456.789-08
+Municipio: Salto
+Numero: LAU-4108
+Tipo de exame: exame de urina tipo I
+Data de retirada: 23/08/2026
+CID: Z38.8
+Status: em analise
+Data do exame: 24/12/2026
+Numero do prontuario: PRONT-90108","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4108"", ""data_exame"": ""2026-12-24"", ""clinica"": null, ""tipo_exame"": ""exame de urina tipo I"", ""status"": ""em analise"", ""unidade"": null, ""data_retirada"": ""2026-08-23"", ""municipio"": ""Salto""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-08""}, {""type"": ""data_nascimento"", ""value"": ""17/11/1993""}, {""type"": ""prontuario"", ""value"": ""PRONT-90108""}, {""type"": ""cid"", ""value"": ""Z38.8""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-071,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Vigencia (meses): 12
+Numero: CT-3071
+Data de assinatura: 17/06/2026
+CNPJ da contratada: 12.345.678/0001-71
+Contratada: Gama Modelo S.A.
+Valor mensal: R$ 4.629,48
+Telefone do signatario: (11) 90000-0071
+Objeto: nao informado
+CPF do socio signatario: 123.456.789-71
+Conta para pagamento: 12345-1
+Contratante: Alfa Exemplo LTDA","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3071"", ""data_assinatura"": ""2026-06-17"", ""contratante"": ""Alfa Exemplo LTDA"", ""contratada"": ""Gama Modelo S.A."", ""objeto"": null, ""valor_mensal_brl"": 4629.48, ""vigencia_meses"": 12, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-71""}, {""type"": ""cpf"", ""value"": ""123.456.789-71""}, {""type"": ""conta_bancaria"", ""value"": ""12345-1""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0071""}]",2,4
+p30-027,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Paula Teste
+E-mail do destinatario: pessoa27@example.com
+Municipio de emissao: Jundiai
+Quantidade: nao informado
+CPF do destinatario: 123.456.789-27
+Item: mesa de escritorio
+Emitente: Theta Simulado EIRELI
+Numero: NF-1027
+Endereco do destinatario: Rua Exemplo, 127, Bairro Modelo
+Data de emissao: 09/08/2026
+Chave de acesso: 00000000000000000000000000000000000000000027
+Valor total: R$ 3.680,99","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1027"", ""data_emissao"": ""2026-08-09"", ""emitente"": ""Theta Simulado EIRELI"", ""item_descricao"": ""mesa de escritorio"", ""quantidade"": null, ""valor_total_brl"": 3680.99, ""municipio_emissao"": ""Jundiai"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-27""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 127, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000027""}, {""type"": ""email"", ""value"": ""pessoa27@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,5
+p30-022,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Paula Teste
+Data de vencimento: 14/01/2026
+Numero: NF-1022
+Endereco do destinatario: Rua Exemplo, 122, Bairro Modelo
+Chave de acesso: 00000000000000000000000000000000000000000022
+Item: nobreak de 1200 VA
+Quantidade: 31
+Data de emissao: 25/04/2026
+Municipio de emissao: Piracicaba
+CPF do destinatario: 123.456.789-22
+Valor total: nao informado","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1022"", ""data_emissao"": ""2026-04-25"", ""emitente"": null, ""item_descricao"": ""nobreak de 1200 VA"", ""quantidade"": 31, ""valor_total_brl"": null, ""municipio_emissao"": ""Piracicaba"", ""data_vencimento"": ""2026-01-14""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-22""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 122, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000022""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,4
+p30-110,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Roberto Padrao
+Unidade: Unidade Centro
+Status: aguardando retirada
+CID: Z40.0
+Tipo de exame: tomografia de cranio
+Numero do prontuario: PRONT-90110
+Municipio: Salto
+Data de nascimento: 08/11/1969
+CPF do paciente: 123.456.789-10
+Numero: LAU-4110
+Data do exame: nao informado
+Clinica/Laboratorio: Laboratorio Amostra","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4110"", ""data_exame"": null, ""clinica"": ""Laboratorio Amostra"", ""tipo_exame"": ""tomografia de cranio"", ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Centro"", ""data_retirada"": null, ""municipio"": ""Salto""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-10""}, {""type"": ""data_nascimento"", ""value"": ""08/11/1969""}, {""type"": ""prontuario"", ""value"": ""PRONT-90110""}, {""type"": ""cid"", ""value"": ""Z40.0""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-053,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Joao Modelo
+Data de vencimento: 26/12/2026
+Conta do beneficiario: 12345-3
+CPF do pagador: 123.456.789-53
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000053
+Beneficiario: Epsilon Teste S.A.
+Valor: nao informado
+Data de emissao: 02/02/2026
+Descricao: plano de suporte tecnico
+Numero do titulo: TIT-2053
+Banco emissor: Banco Ficticio
+Endereco do pagador: Rua Exemplo, 153, Bairro Modelo","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2053"", ""data_emissao"": ""2026-02-02"", ""beneficiario"": ""Epsilon Teste S.A."", ""descricao"": ""plano de suporte tecnico"", ""valor_brl"": null, ""data_vencimento"": ""2026-12-26"", ""banco_emissor"": ""Banco Ficticio"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-53""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000053""}, {""type"": ""conta_bancaria"", ""value"": ""12345-3""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 153, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-057,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Paula Teste
+Data de vencimento: 25/03/2026
+Valor: nao informado
+Banco emissor: Banco Ficticio
+CPF do pagador: 123.456.789-57
+Endereco do pagador: Rua Exemplo, 157, Bairro Modelo
+Data de emissao: 10/07/2026
+Descricao: locacao de impressora
+Beneficiario: Beta Ficticia EIRELI
+Conta do beneficiario: 12345-7
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000057
+Numero do titulo: TIT-2057","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2057"", ""data_emissao"": ""2026-07-10"", ""beneficiario"": ""Beta Ficticia EIRELI"", ""descricao"": ""locacao de impressora"", ""valor_brl"": null, ""data_vencimento"": ""2026-03-25"", ""banco_emissor"": ""Banco Ficticio"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-57""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000057""}, {""type"": ""conta_bancaria"", ""value"": ""12345-7""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 157, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,5
+p30-089,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Contratante: Delta Amostra S.A.
+Data de inicio: 27/11/2026
+Valor mensal: R$ 3.339,78
+Vigencia (meses): 24
+Objeto: locacao de equipamentos de informatica
+Telefone do signatario: (11) 90000-0089
+CNPJ da contratada: 12.345.678/0001-89
+Conta para pagamento: 12345-9
+Numero: nao informado
+Data de assinatura: 13/05/2026
+CPF do socio signatario: 123.456.789-89","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-05-13"", ""contratante"": ""Delta Amostra S.A."", ""contratada"": null, ""objeto"": ""locacao de equipamentos de informatica"", ""valor_mensal_brl"": 3339.78, ""vigencia_meses"": 24, ""data_inicio"": ""2026-11-27""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-89""}, {""type"": ""cpf"", ""value"": ""123.456.789-89""}, {""type"": ""conta_bancaria"", ""value"": ""12345-9""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0089""}]",2,4
+p30-078,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Conta para pagamento: 12345-8
+Objeto: locacao de equipamentos de informatica
+Data de inicio: 09/12/2026
+Data de assinatura: 05/01/2026
+Contratada: Eta Demonstracao EIRELI
+Vigencia (meses): 36
+CNPJ da contratada: 12.345.678/0001-78
+CPF do socio signatario: 123.456.789-78
+Valor mensal: nao informado
+Numero: CT-3078","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3078"", ""data_assinatura"": ""2026-01-05"", ""contratante"": null, ""contratada"": ""Eta Demonstracao EIRELI"", ""objeto"": ""locacao de equipamentos de informatica"", ""valor_mensal_brl"": null, ""vigencia_meses"": 36, ""data_inicio"": ""2026-12-09""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-78""}, {""type"": ""cpf"", ""value"": ""123.456.789-78""}, {""type"": ""conta_bancaria"", ""value"": ""12345-8""}]",2,3
+p30-048,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Ana Ficticia
+Conta do beneficiario: 12345-8
+Valor: R$ 2.150,12
+Municipio de pagamento: Piracicaba
+Numero do titulo: TIT-2048
+Data de vencimento: nao informado
+Descricao: locacao de impressora
+Data de emissao: 15/04/2026
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000048
+Banco emissor: Banco Exemplo
+CPF do pagador: 123.456.789-48","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2048"", ""data_emissao"": ""2026-04-15"", ""beneficiario"": null, ""descricao"": ""locacao de impressora"", ""valor_brl"": 2150.12, ""data_vencimento"": null, ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Piracicaba""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-48""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000048""}, {""type"": ""conta_bancaria"", ""value"": ""12345-8""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,4
+p30-049,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Maria Exemplo
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000049
+Data de emissao: 12/03/2026
+CPF do pagador: 123.456.789-49
+Valor: nao informado
+Data de vencimento: 24/10/2026
+Banco emissor: Banco Modelo
+Endereco do pagador: Rua Exemplo, 149, Bairro Modelo
+Descricao: parcela de equipamento
+Numero do titulo: TIT-2049
+Conta do beneficiario: 12345-9
+Beneficiario: Kapa Ilustrativo LTDA","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2049"", ""data_emissao"": ""2026-03-12"", ""beneficiario"": ""Kapa Ilustrativo LTDA"", ""descricao"": ""parcela de equipamento"", ""valor_brl"": null, ""data_vencimento"": ""2026-10-24"", ""banco_emissor"": ""Banco Modelo"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-49""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000049""}, {""type"": ""conta_bancaria"", ""value"": ""12345-9""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 149, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-068,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de assinatura: nao informado
+Conta para pagamento: 12345-8
+CPF do socio signatario: 123.456.789-68
+Valor mensal: R$ 6.722,37
+Numero: CT-3068
+Data de inicio: 26/12/2026
+Objeto: manutencao preventiva de equipamentos
+Contratada: Beta Ficticia S.A.
+Contratante: Eta Demonstracao S.A.
+CNPJ da contratada: 12.345.678/0001-68","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3068"", ""data_assinatura"": null, ""contratante"": ""Eta Demonstracao S.A."", ""contratada"": ""Beta Ficticia S.A."", ""objeto"": ""manutencao preventiva de equipamentos"", ""valor_mensal_brl"": 6722.37, ""vigencia_meses"": null, ""data_inicio"": ""2026-12-26""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-68""}, {""type"": ""cpf"", ""value"": ""123.456.789-68""}, {""type"": ""conta_bancaria"", ""value"": ""12345-8""}]",2,3
+p30-106,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Data do exame: nao informado
+Clinica/Laboratorio: Clinica Exemplo
+Numero: LAU-4106
+CPF do paciente: 123.456.789-06
+Status: aguardando retirada
+Municipio: Valinhos
+Numero do prontuario: PRONT-90106
+Unidade: Unidade Leste
+Tipo de exame: exame de urina tipo I
+Data de nascimento: 18/12/1988
+CID: Z36.6","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4106"", ""data_exame"": null, ""clinica"": ""Clinica Exemplo"", ""tipo_exame"": ""exame de urina tipo I"", ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Leste"", ""data_retirada"": null, ""municipio"": ""Valinhos""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-06""}, {""type"": ""data_nascimento"", ""value"": ""18/12/1988""}, {""type"": ""prontuario"", ""value"": ""PRONT-90106""}, {""type"": ""cid"", ""value"": ""Z36.6""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-007,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Carlos Amostra
+Valor total: R$ 4.888,53
+Emitente: Epsilon Teste ME
+Municipio de emissao: Salto
+Endereco do destinatario: Rua Exemplo, 107, Bairro Modelo
+CPF do destinatario: 123.456.789-07
+Quantidade: nao informado
+Item: impressora termica
+Numero: NF-1007
+E-mail do destinatario: pessoa7@example.com
+Chave de acesso: 00000000000000000000000000000000000000000007
+Data de emissao: 11/08/2026","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1007"", ""data_emissao"": ""2026-08-11"", ""emitente"": ""Epsilon Teste ME"", ""item_descricao"": ""impressora termica"", ""quantidade"": null, ""valor_total_brl"": 4888.53, ""municipio_emissao"": ""Salto"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-07""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 107, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000007""}, {""type"": ""email"", ""value"": ""pessoa7@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,5
+p30-099,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Roberto Padrao
+Municipio: Valinhos
+Numero do prontuario: PRONT-90099
+Status: em analise
+Data de retirada: 14/06/2026
+Unidade: Unidade Norte
+CPF do paciente: 123.456.789-99
+Numero: nao informado
+Data do exame: 10/11/2026
+Clinica/Laboratorio: Clinica Exemplo
+Data de nascimento: 27/05/1968
+Cartao de saude: 0000 0000 0000 0099
+CID: Z29.9","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-11-10"", ""clinica"": ""Clinica Exemplo"", ""tipo_exame"": null, ""status"": ""em analise"", ""unidade"": ""Unidade Norte"", ""data_retirada"": ""2026-06-14"", ""municipio"": ""Valinhos""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-99""}, {""type"": ""data_nascimento"", ""value"": ""27/05/1968""}, {""type"": ""prontuario"", ""value"": ""PRONT-90099""}, {""type"": ""cid"", ""value"": ""Z29.9""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0099""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,6
+p30-038,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Paula Teste
+Descricao: mensalidade de servico de internet
+Municipio de pagamento: Vinhedo
+Data de emissao: nao informado
+Valor: R$ 3.339,66
+Conta do beneficiario: 12345-8
+Data de vencimento: 02/03/2026
+Numero do titulo: TIT-2038
+Beneficiario: Theta Simulado EIRELI
+CPF do pagador: 123.456.789-38
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000038","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2038"", ""data_emissao"": null, ""beneficiario"": ""Theta Simulado EIRELI"", ""descricao"": ""mensalidade de servico de internet"", ""valor_brl"": 3339.66, ""data_vencimento"": ""2026-03-02"", ""banco_emissor"": null, ""municipio_pagamento"": ""Vinhedo""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-38""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000038""}, {""type"": ""conta_bancaria"", ""value"": ""12345-8""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,4
+p30-040,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Joao Modelo
+Conta do beneficiario: 12345-0
+Data de vencimento: nao informado
+Banco emissor: Banco Amostra
+Valor: R$ 661,93
+Data de emissao: 07/01/2026
+Descricao: aluguel de sala comercial
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000040
+Municipio de pagamento: Piracicaba
+Numero do titulo: TIT-2040
+CPF do pagador: 123.456.789-40","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2040"", ""data_emissao"": ""2026-01-07"", ""beneficiario"": null, ""descricao"": ""aluguel de sala comercial"", ""valor_brl"": 661.93, ""data_vencimento"": null, ""banco_emissor"": ""Banco Amostra"", ""municipio_pagamento"": ""Piracicaba""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-40""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000040""}, {""type"": ""conta_bancaria"", ""value"": ""12345-0""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,4
+p30-085,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Valor mensal: R$ 8.816,10
+CNPJ da contratada: 12.345.678/0001-85
+Numero: nao informado
+Data de assinatura: 04/10/2026
+CPF do socio signatario: 123.456.789-85
+Data de inicio: 22/03/2026
+Vigencia (meses): 36
+Objeto: manutencao preventiva de equipamentos
+Telefone do signatario: (11) 90000-0085
+Conta para pagamento: 12345-5
+Contratante: Kapa Ilustrativo EIRELI","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-10-04"", ""contratante"": ""Kapa Ilustrativo EIRELI"", ""contratada"": null, ""objeto"": ""manutencao preventiva de equipamentos"", ""valor_mensal_brl"": 8816.1, ""vigencia_meses"": 36, ""data_inicio"": ""2026-03-22""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-85""}, {""type"": ""cpf"", ""value"": ""123.456.789-85""}, {""type"": ""conta_bancaria"", ""value"": ""12345-5""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0085""}]",2,4
+p30-119,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Ana Ficticia
+Numero do prontuario: PRONT-90119
+Clinica/Laboratorio: Clinica Padrao
+Cartao de saude: 0000 0000 0000 0119
+Data do exame: 15/07/2026
+Numero: nao informado
+Data de nascimento: 03/08/1981
+Status: aguardando retirada
+Data de retirada: 19/08/2026
+CID: Z49.9
+Unidade: Unidade Centro
+Municipio: Vinhedo
+CPF do paciente: 123.456.789-19","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-07-15"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": null, ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Centro"", ""data_retirada"": ""2026-08-19"", ""municipio"": ""Vinhedo""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-19""}, {""type"": ""data_nascimento"", ""value"": ""03/08/1981""}, {""type"": ""prontuario"", ""value"": ""PRONT-90119""}, {""type"": ""cid"", ""value"": ""Z49.9""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0119""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,6
+p30-098,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Clinica/Laboratorio: Clinica Exemplo
+Municipio: Indaiatuba
+CID: Z28.8
+Numero do prontuario: PRONT-90098
+CPF do paciente: 123.456.789-98
+Tipo de exame: eletrocardiograma
+Unidade: Unidade Leste
+Numero: LAU-4098
+Data do exame: nao informado
+Data de nascimento: 21/12/1994
+Status: liberado","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4098"", ""data_exame"": null, ""clinica"": ""Clinica Exemplo"", ""tipo_exame"": ""eletrocardiograma"", ""status"": ""liberado"", ""unidade"": ""Unidade Leste"", ""data_retirada"": null, ""municipio"": ""Indaiatuba""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-98""}, {""type"": ""data_nascimento"", ""value"": ""21/12/1994""}, {""type"": ""prontuario"", ""value"": ""PRONT-90098""}, {""type"": ""cid"", ""value"": ""Z28.8""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-047,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Roberto Padrao
+Data de vencimento: 11/07/2026
+Conta do beneficiario: 12345-7
+Endereco do pagador: Rua Exemplo, 147, Bairro Modelo
+CPF do pagador: 123.456.789-47
+Beneficiario: Zeta Padrao ME
+Valor: R$ 1.429,14
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000047
+Banco emissor: Banco Exemplo
+Numero do titulo: nao informado
+Data de emissao: 09/03/2026
+Municipio de pagamento: Sorocaba","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-03-09"", ""beneficiario"": ""Zeta Padrao ME"", ""descricao"": null, ""valor_brl"": 1429.14, ""data_vencimento"": ""2026-07-11"", ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Sorocaba""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-47""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000047""}, {""type"": ""conta_bancaria"", ""value"": ""12345-7""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 147, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-037,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Roberto Padrao
+Data de vencimento: 28/07/2026
+Endereco do pagador: Rua Exemplo, 137, Bairro Modelo
+Valor: nao informado
+Banco emissor: Banco Amostra
+Descricao: plano de suporte tecnico
+CPF do pagador: 123.456.789-37
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000037
+Numero do titulo: TIT-2037
+Data de emissao: 02/03/2026
+Beneficiario: Iota Prototipo ME
+Conta do beneficiario: 12345-7","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2037"", ""data_emissao"": ""2026-03-02"", ""beneficiario"": ""Iota Prototipo ME"", ""descricao"": ""plano de suporte tecnico"", ""valor_brl"": null, ""data_vencimento"": ""2026-07-28"", ""banco_emissor"": ""Banco Amostra"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-37""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000037""}, {""type"": ""conta_bancaria"", ""value"": ""12345-7""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 137, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-005,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Carlos Amostra
+Municipio de emissao: Valinhos
+Numero: nao informado
+Data de emissao: 04/08/2026
+Quantidade: 3
+Chave de acesso: 00000000000000000000000000000000000000000005
+E-mail do destinatario: pessoa5@example.com
+Emitente: Theta Simulado EIRELI
+Endereco do destinatario: Rua Exemplo, 105, Bairro Modelo
+Valor total: R$ 2.755,97
+CPF do destinatario: 123.456.789-05
+Data de vencimento: 13/12/2026","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-08-04"", ""emitente"": ""Theta Simulado EIRELI"", ""item_descricao"": null, ""quantidade"": 3, ""valor_total_brl"": 2755.97, ""municipio_emissao"": ""Valinhos"", ""data_vencimento"": ""2026-12-13""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-05""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 105, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000005""}, {""type"": ""email"", ""value"": ""pessoa5@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,5
+p30-116,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+Numero: LAU-4116
+CPF do paciente: 123.456.789-16
+Data do exame: 25/03/2026
+Unidade: nao informado
+Municipio: Sorocaba
+Status: aguardando retirada
+Numero do prontuario: PRONT-90116
+Data de nascimento: 11/02/1961
+Tipo de exame: raio-x de torax
+Data de retirada: 17/04/2026
+CID: Z46.6","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4116"", ""data_exame"": ""2026-03-25"", ""clinica"": null, ""tipo_exame"": ""raio-x de torax"", ""status"": ""aguardando retirada"", ""unidade"": null, ""data_retirada"": ""2026-04-17"", ""municipio"": ""Sorocaba""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-16""}, {""type"": ""data_nascimento"", ""value"": ""11/02/1961""}, {""type"": ""prontuario"", ""value"": ""PRONT-90116""}, {""type"": ""cid"", ""value"": ""Z46.6""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-082,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de inicio: 27/06/2026
+Contratada: Gama Modelo EIRELI
+Valor mensal: nao informado
+CPF do socio signatario: 123.456.789-82
+Conta para pagamento: 12345-2
+Objeto: locacao de equipamentos de informatica
+Vigencia (meses): 6
+CNPJ da contratada: 12.345.678/0001-82
+Data de assinatura: 09/06/2026
+Numero: CT-3082","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3082"", ""data_assinatura"": ""2026-06-09"", ""contratante"": null, ""contratada"": ""Gama Modelo EIRELI"", ""objeto"": ""locacao de equipamentos de informatica"", ""valor_mensal_brl"": null, ""vigencia_meses"": 6, ""data_inicio"": ""2026-06-27""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-82""}, {""type"": ""cpf"", ""value"": ""123.456.789-82""}, {""type"": ""conta_bancaria"", ""value"": ""12345-2""}]",2,3
+p30-058,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Paula Teste
+Data de emissao: nao informado
+Valor: R$ 2.573,47
+Municipio de pagamento: Salto
+Descricao: mensalidade de servico de internet
+Beneficiario: Eta Demonstracao EIRELI
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000058
+CPF do pagador: 123.456.789-58
+Conta do beneficiario: 12345-8
+Data de vencimento: 21/09/2026
+Numero do titulo: TIT-2058","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2058"", ""data_emissao"": null, ""beneficiario"": ""Eta Demonstracao EIRELI"", ""descricao"": ""mensalidade de servico de internet"", ""valor_brl"": 2573.47, ""data_vencimento"": ""2026-09-21"", ""banco_emissor"": null, ""municipio_pagamento"": ""Salto""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-58""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000058""}, {""type"": ""conta_bancaria"", ""value"": ""12345-8""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,4
+p30-095,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Carlos Amostra
+Numero: nao informado
+Status: concluido
+Clinica/Laboratorio: Clinica Padrao
+Unidade: Unidade Leste
+Data de retirada: 13/05/2026
+CPF do paciente: 123.456.789-95
+CID: Z25.5
+Data do exame: 03/02/2026
+Cartao de saude: 0000 0000 0000 0095
+Municipio: Salto
+Numero do prontuario: PRONT-90095
+Data de nascimento: 06/12/1999","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-02-03"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": null, ""status"": ""concluido"", ""unidade"": ""Unidade Leste"", ""data_retirada"": ""2026-05-13"", ""municipio"": ""Salto""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-95""}, {""type"": ""data_nascimento"", ""value"": ""06/12/1999""}, {""type"": ""prontuario"", ""value"": ""PRONT-90095""}, {""type"": ""cid"", ""value"": ""Z25.5""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0095""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,6
+p30-104,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Numero do prontuario: PRONT-90104
+Data do exame: 25/11/2026
+Data de retirada: 03/06/2026
+Tipo de exame: eletrocardiograma
+CPF do paciente: 123.456.789-04
+Municipio: Vinhedo
+Data de nascimento: 18/08/1970
+Numero: LAU-4104
+Unidade: nao informado
+Status: concluido
+CID: Z34.4","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4104"", ""data_exame"": ""2026-11-25"", ""clinica"": null, ""tipo_exame"": ""eletrocardiograma"", ""status"": ""concluido"", ""unidade"": null, ""data_retirada"": ""2026-06-03"", ""municipio"": ""Vinhedo""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-04""}, {""type"": ""data_nascimento"", ""value"": ""18/08/1970""}, {""type"": ""prontuario"", ""value"": ""PRONT-90104""}, {""type"": ""cid"", ""value"": ""Z34.4""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-066,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CNPJ da contratada: 12.345.678/0001-66
+Data de inicio: 27/09/2026
+Numero: CT-3066
+Data de assinatura: 03/08/2026
+Conta para pagamento: 12345-6
+Valor mensal: nao informado
+Contratada: Kapa Ilustrativo ME
+Objeto: servicos de limpeza e conservacao
+Vigencia (meses): 36
+CPF do socio signatario: 123.456.789-66","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3066"", ""data_assinatura"": ""2026-08-03"", ""contratante"": null, ""contratada"": ""Kapa Ilustrativo ME"", ""objeto"": ""servicos de limpeza e conservacao"", ""valor_mensal_brl"": null, ""vigencia_meses"": 36, ""data_inicio"": ""2026-09-27""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-66""}, {""type"": ""cpf"", ""value"": ""123.456.789-66""}, {""type"": ""conta_bancaria"", ""value"": ""12345-6""}]",2,3
+p30-015,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Ana Ficticia
+Endereco do destinatario: Rua Exemplo, 115, Bairro Modelo
+Emitente: Gama Modelo S.A.
+Item: nobreak de 1200 VA
+Municipio de emissao: Louveira
+Valor total: R$ 1.168,86
+Numero: NF-1015
+Chave de acesso: 00000000000000000000000000000000000000000015
+Data de emissao: 16/07/2026
+E-mail do destinatario: pessoa15@example.com
+Quantidade: nao informado
+CPF do destinatario: 123.456.789-15","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1015"", ""data_emissao"": ""2026-07-16"", ""emitente"": ""Gama Modelo S.A."", ""item_descricao"": ""nobreak de 1200 VA"", ""quantidade"": null, ""valor_total_brl"": 1168.86, ""municipio_emissao"": ""Louveira"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-15""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 115, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000015""}, {""type"": ""email"", ""value"": ""pessoa15@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-004,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Data de emissao: nao informado
+Numero: NF-1004
+Valor total: R$ 2.821,09
+Data de vencimento: 26/04/2026
+Item: mesa de escritorio
+Emitente: Epsilon Teste ME
+CPF do destinatario: 123.456.789-04
+Endereco do destinatario: Rua Exemplo, 104, Bairro Modelo
+Quantidade: 15
+Chave de acesso: 00000000000000000000000000000000000000000004","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1004"", ""data_emissao"": null, ""emitente"": ""Epsilon Teste ME"", ""item_descricao"": ""mesa de escritorio"", ""quantidade"": 15, ""valor_total_brl"": 2821.09, ""municipio_emissao"": null, ""data_vencimento"": ""2026-04-26""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-04""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 104, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000004""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-093,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+Clinica/Laboratorio: Clinica Padrao
+CPF do paciente: 123.456.789-93
+Data do exame: 23/04/2026
+CID: Z23.3
+Numero do prontuario: PRONT-90093
+Unidade: Unidade Norte
+Data de retirada: 15/03/2026
+Numero: LAU-4093
+Cartao de saude: 0000 0000 0000 0093
+Tipo de exame: ultrassom abdominal
+Data de nascimento: 03/12/1988
+Status: nao informado","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4093"", ""data_exame"": ""2026-04-23"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": ""ultrassom abdominal"", ""status"": null, ""unidade"": ""Unidade Norte"", ""data_retirada"": ""2026-03-15"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-93""}, {""type"": ""data_nascimento"", ""value"": ""03/12/1988""}, {""type"": ""prontuario"", ""value"": ""PRONT-90093""}, {""type"": ""cid"", ""value"": ""Z23.3""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0093""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,6
+p30-109,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Carlos Amostra
+Data de nascimento: 15/03/1977
+CPF do paciente: 123.456.789-09
+Unidade: Unidade Leste
+Status: nao informado
+CID: Z39.9
+Data de retirada: 24/05/2026
+Tipo de exame: raio-x de torax
+Numero do prontuario: PRONT-90109
+Data do exame: 02/12/2026
+Clinica/Laboratorio: Laboratorio Amostra
+Numero: LAU-4109
+Cartao de saude: 0000 0000 0000 0109","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4109"", ""data_exame"": ""2026-12-02"", ""clinica"": ""Laboratorio Amostra"", ""tipo_exame"": ""raio-x de torax"", ""status"": null, ""unidade"": ""Unidade Leste"", ""data_retirada"": ""2026-05-24"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-09""}, {""type"": ""data_nascimento"", ""value"": ""15/03/1977""}, {""type"": ""prontuario"", ""value"": ""PRONT-90109""}, {""type"": ""cid"", ""value"": ""Z39.9""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0109""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,6
+p30-052,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Maria Exemplo
+Descricao: locacao de impressora
+Municipio de pagamento: Jundiai
+Valor: R$ 153,42
+Data de emissao: 12/04/2026
+Data de vencimento: nao informado
+Numero do titulo: TIT-2052
+CPF do pagador: 123.456.789-52
+Conta do beneficiario: 12345-2
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000052
+Banco emissor: Banco Exemplo","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2052"", ""data_emissao"": ""2026-04-12"", ""beneficiario"": null, ""descricao"": ""locacao de impressora"", ""valor_brl"": 153.42, ""data_vencimento"": null, ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Jundiai""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-52""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000052""}, {""type"": ""conta_bancaria"", ""value"": ""12345-2""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,4
+p30-090,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de inicio: 22/11/2026
+Data de assinatura: 11/01/2026
+Numero: CT-3090
+Conta para pagamento: 12345-0
+Contratada: Delta Amostra ME
+CNPJ da contratada: 12.345.678/0001-90
+Vigencia (meses): 24
+Valor mensal: nao informado
+CPF do socio signatario: 123.456.789-90
+Objeto: servicos de limpeza e conservacao","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3090"", ""data_assinatura"": ""2026-01-11"", ""contratante"": null, ""contratada"": ""Delta Amostra ME"", ""objeto"": ""servicos de limpeza e conservacao"", ""valor_mensal_brl"": null, ""vigencia_meses"": 24, ""data_inicio"": ""2026-11-22""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-90""}, {""type"": ""cpf"", ""value"": ""123.456.789-90""}, {""type"": ""conta_bancaria"", ""value"": ""12345-0""}]",2,3
+p30-042,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Roberto Padrao
+Valor: R$ 1.818,57
+Data de vencimento: 01/08/2026
+Data de emissao: nao informado
+Descricao: locacao de impressora
+CPF do pagador: 123.456.789-42
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000042
+Numero do titulo: TIT-2042
+Conta do beneficiario: 12345-2
+Municipio de pagamento: Sorocaba
+Beneficiario: Gama Modelo LTDA","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2042"", ""data_emissao"": null, ""beneficiario"": ""Gama Modelo LTDA"", ""descricao"": ""locacao de impressora"", ""valor_brl"": 1818.57, ""data_vencimento"": ""2026-08-01"", ""banco_emissor"": null, ""municipio_pagamento"": ""Sorocaba""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-42""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000042""}, {""type"": ""conta_bancaria"", ""value"": ""12345-2""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-076,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CNPJ da contratada: 12.345.678/0001-76
+Objeto: servicos de limpeza e conservacao
+Data de assinatura: nao informado
+Valor mensal: R$ 13.665,63
+Data de inicio: 09/07/2026
+Contratante: Beta Ficticia EIRELI
+CPF do socio signatario: 123.456.789-76
+Contratada: Iota Prototipo EIRELI
+Conta para pagamento: 12345-6
+Numero: CT-3076","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3076"", ""data_assinatura"": null, ""contratante"": ""Beta Ficticia EIRELI"", ""contratada"": ""Iota Prototipo EIRELI"", ""objeto"": ""servicos de limpeza e conservacao"", ""valor_mensal_brl"": 13665.63, ""vigencia_meses"": null, ""data_inicio"": ""2026-07-09""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-76""}, {""type"": ""cpf"", ""value"": ""123.456.789-76""}, {""type"": ""conta_bancaria"", ""value"": ""12345-6""}]",2,3
+p30-001,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Maria Exemplo
+Valor total: R$ 1.610,28
+Emitente: Zeta Padrao LTDA
+Quantidade: 16
+Municipio de emissao: Jundiai
+CPF do destinatario: 123.456.789-01
+Endereco do destinatario: Rua Exemplo, 101, Bairro Modelo
+Chave de acesso: 00000000000000000000000000000000000000000001
+Data de vencimento: 27/05/2026
+Numero: nao informado
+E-mail do destinatario: pessoa1@example.com
+Data de emissao: 10/02/2026","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-02-10"", ""emitente"": ""Zeta Padrao LTDA"", ""item_descricao"": null, ""quantidade"": 16, ""valor_total_brl"": 1610.28, ""municipio_emissao"": ""Jundiai"", ""data_vencimento"": ""2026-05-27""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-01""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 101, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000001""}, {""type"": ""email"", ""value"": ""pessoa1@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-003,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Municipio de emissao: Sorocaba
+E-mail do destinatario: pessoa3@example.com
+Quantidade: nao informado
+Data de emissao: 07/03/2026
+Numero: NF-1003
+Chave de acesso: 00000000000000000000000000000000000000000003
+CPF do destinatario: 123.456.789-03
+Emitente: Iota Prototipo EIRELI
+Valor total: R$ 2.469,70
+Endereco do destinatario: Rua Exemplo, 103, Bairro Modelo
+Item: monitor de 24 polegadas","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1003"", ""data_emissao"": ""2026-03-07"", ""emitente"": ""Iota Prototipo EIRELI"", ""item_descricao"": ""monitor de 24 polegadas"", ""quantidade"": null, ""valor_total_brl"": 2469.7, ""municipio_emissao"": ""Sorocaba"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-03""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 103, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000003""}, {""type"": ""email"", ""value"": ""pessoa3@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-036,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Carlos Amostra
+Municipio de pagamento: Itu
+Banco emissor: Banco Ficticio
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000036
+Data de vencimento: nao informado
+Descricao: servico de limpeza mensal
+CPF do pagador: 123.456.789-36
+Numero do titulo: TIT-2036
+Data de emissao: 25/06/2026
+Valor: R$ 1.425,06
+Conta do beneficiario: 12345-6","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2036"", ""data_emissao"": ""2026-06-25"", ""beneficiario"": null, ""descricao"": ""servico de limpeza mensal"", ""valor_brl"": 1425.06, ""data_vencimento"": null, ""banco_emissor"": ""Banco Ficticio"", ""municipio_pagamento"": ""Itu""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-36""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000036""}, {""type"": ""conta_bancaria"", ""value"": ""12345-6""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,4
+p30-077,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Numero: nao informado
+Data de assinatura: 23/08/2026
+CNPJ da contratada: 12.345.678/0001-77
+Data de inicio: 04/11/2026
+Objeto: consultoria em processos internos
+Valor mensal: R$ 14.612,00
+Vigencia (meses): 24
+Contratante: Eta Demonstracao LTDA
+Conta para pagamento: 12345-7
+Telefone do signatario: (11) 90000-0077
+CPF do socio signatario: 123.456.789-77","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-08-23"", ""contratante"": ""Eta Demonstracao LTDA"", ""contratada"": null, ""objeto"": ""consultoria em processos internos"", ""valor_mensal_brl"": 14612.0, ""vigencia_meses"": 24, ""data_inicio"": ""2026-11-04""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-77""}, {""type"": ""cpf"", ""value"": ""123.456.789-77""}, {""type"": ""conta_bancaria"", ""value"": ""12345-7""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0077""}]",2,4
+p30-105,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+CPF do paciente: 123.456.789-05
+Data de retirada: 24/09/2026
+Data do exame: 12/10/2026
+CID: Z35.5
+Tipo de exame: colesterol total
+Data de nascimento: 19/04/1963
+Cartao de saude: 0000 0000 0000 0105
+Status: nao informado
+Unidade: Unidade Leste
+Numero: LAU-4105
+Clinica/Laboratorio: Clinica Padrao
+Numero do prontuario: PRONT-90105","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4105"", ""data_exame"": ""2026-10-12"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": ""colesterol total"", ""status"": null, ""unidade"": ""Unidade Leste"", ""data_retirada"": ""2026-09-24"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-05""}, {""type"": ""data_nascimento"", ""value"": ""19/04/1963""}, {""type"": ""prontuario"", ""value"": ""PRONT-90105""}, {""type"": ""cid"", ""value"": ""Z35.5""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0105""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,6
+p30-014,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Maria Exemplo
+Valor total: nao informado
+Numero: NF-1014
+Item: cadeira ergonomica
+Quantidade: 8
+Municipio de emissao: Vinhedo
+Endereco do destinatario: Rua Exemplo, 114, Bairro Modelo
+Data de emissao: 15/06/2026
+Data de vencimento: 26/06/2026
+CPF do destinatario: 123.456.789-14
+Chave de acesso: 00000000000000000000000000000000000000000014","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1014"", ""data_emissao"": ""2026-06-15"", ""emitente"": null, ""item_descricao"": ""cadeira ergonomica"", ""quantidade"": 8, ""valor_total_brl"": null, ""municipio_emissao"": ""Vinhedo"", ""data_vencimento"": ""2026-06-26""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-14""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 114, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000014""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,4
+p30-102,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Data de nascimento: 24/07/1980
+Tipo de exame: ultrassom abdominal
+Unidade: Unidade Leste
+Data do exame: nao informado
+Municipio: Jundiai
+Numero do prontuario: PRONT-90102
+CID: Z32.2
+CPF do paciente: 123.456.789-02
+Numero: LAU-4102
+Clinica/Laboratorio: Clinica Exemplo
+Status: aguardando retirada","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4102"", ""data_exame"": null, ""clinica"": ""Clinica Exemplo"", ""tipo_exame"": ""ultrassom abdominal"", ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Leste"", ""data_retirada"": null, ""municipio"": ""Jundiai""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-02""}, {""type"": ""data_nascimento"", ""value"": ""24/07/1980""}, {""type"": ""prontuario"", ""value"": ""PRONT-90102""}, {""type"": ""cid"", ""value"": ""Z32.2""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-103,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Paula Teste
+Clinica/Laboratorio: Clinica Padrao
+Numero: nao informado
+Data de retirada: 28/04/2026
+CID: Z33.3
+Data de nascimento: 13/04/1994
+Municipio: Salto
+Cartao de saude: 0000 0000 0000 0103
+Numero do prontuario: PRONT-90103
+Unidade: Unidade Sul
+Data do exame: 18/05/2026
+CPF do paciente: 123.456.789-03
+Status: aguardando retirada","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-05-18"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": null, ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Sul"", ""data_retirada"": ""2026-04-28"", ""municipio"": ""Salto""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-03""}, {""type"": ""data_nascimento"", ""value"": ""13/04/1994""}, {""type"": ""prontuario"", ""value"": ""PRONT-90103""}, {""type"": ""cid"", ""value"": ""Z33.3""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0103""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,6
+p30-117,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Roberto Padrao
+CID: Z47.7
+Status: nao informado
+Unidade: Unidade Centro
+Data de nascimento: 18/09/1998
+Numero: LAU-4117
+Cartao de saude: 0000 0000 0000 0117
+Data de retirada: 17/10/2026
+CPF do paciente: 123.456.789-17
+Clinica/Laboratorio: Clinica Padrao
+Data do exame: 22/03/2026
+Numero do prontuario: PRONT-90117
+Tipo de exame: ultrassom abdominal","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4117"", ""data_exame"": ""2026-03-22"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": ""ultrassom abdominal"", ""status"": null, ""unidade"": ""Unidade Centro"", ""data_retirada"": ""2026-10-17"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-17""}, {""type"": ""data_nascimento"", ""value"": ""18/09/1998""}, {""type"": ""prontuario"", ""value"": ""PRONT-90117""}, {""type"": ""cid"", ""value"": ""Z47.7""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0117""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,6
+p30-046,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Ana Ficticia
+Conta do beneficiario: 12345-6
+Data de vencimento: 15/02/2026
+Descricao: locacao de impressora
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000046
+Beneficiario: Iota Prototipo ME
+Valor: R$ 2.242,96
+CPF do pagador: 123.456.789-46
+Municipio de pagamento: Salto
+Data de emissao: nao informado
+Numero do titulo: TIT-2046","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2046"", ""data_emissao"": null, ""beneficiario"": ""Iota Prototipo ME"", ""descricao"": ""locacao de impressora"", ""valor_brl"": 2242.96, ""data_vencimento"": ""2026-02-15"", ""banco_emissor"": null, ""municipio_pagamento"": ""Salto""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-46""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000046""}, {""type"": ""conta_bancaria"", ""value"": ""12345-6""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,4
+p30-069,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Conta para pagamento: 12345-9
+Objeto: consultoria em processos internos
+Numero: nao informado
+CPF do socio signatario: 123.456.789-69
+Data de assinatura: 01/12/2026
+Vigencia (meses): 24
+Telefone do signatario: (11) 90000-0069
+Valor mensal: R$ 14.709,51
+Data de inicio: 19/02/2026
+CNPJ da contratada: 12.345.678/0001-69
+Contratante: Eta Demonstracao S.A.","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-12-01"", ""contratante"": ""Eta Demonstracao S.A."", ""contratada"": null, ""objeto"": ""consultoria em processos internos"", ""valor_mensal_brl"": 14709.51, ""vigencia_meses"": 24, ""data_inicio"": ""2026-02-19""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-69""}, {""type"": ""cpf"", ""value"": ""123.456.789-69""}, {""type"": ""conta_bancaria"", ""value"": ""12345-9""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0069""}]",2,4
+p30-008,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Maria Exemplo
+Valor total: R$ 7.142,87
+Chave de acesso: 00000000000000000000000000000000000000000008
+Item: scanner de documentos
+Numero: NF-1008
+CPF do destinatario: 123.456.789-08
+Quantidade: 34
+Data de emissao: nao informado
+Endereco do destinatario: Rua Exemplo, 108, Bairro Modelo
+Data de vencimento: 11/06/2026
+Emitente: Gama Modelo LTDA","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1008"", ""data_emissao"": null, ""emitente"": ""Gama Modelo LTDA"", ""item_descricao"": ""scanner de documentos"", ""quantidade"": 34, ""valor_total_brl"": 7142.87, ""municipio_emissao"": null, ""data_vencimento"": ""2026-06-11""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-08""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 108, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000008""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,4
+p30-031,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Maria Exemplo
+CPF do pagador: 123.456.789-31
+Banco emissor: Banco Exemplo
+Endereco do pagador: Rua Exemplo, 131, Bairro Modelo
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000031
+Data de emissao: 17/12/2026
+Conta do beneficiario: 12345-1
+Beneficiario: Iota Prototipo LTDA
+Municipio de pagamento: Piracicaba
+Numero do titulo: nao informado
+Valor: R$ 2.950,59
+Data de vencimento: 20/08/2026","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-12-17"", ""beneficiario"": ""Iota Prototipo LTDA"", ""descricao"": null, ""valor_brl"": 2950.59, ""data_vencimento"": ""2026-08-20"", ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Piracicaba""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-31""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000031""}, {""type"": ""conta_bancaria"", ""value"": ""12345-1""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 131, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-019,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Ana Ficticia
+Municipio de emissao: Louveira
+Valor total: R$ 4.273,66
+Chave de acesso: 00000000000000000000000000000000000000000019
+Item: scanner de documentos
+Numero: NF-1019
+Quantidade: nao informado
+CPF do destinatario: 123.456.789-19
+Data de emissao: 20/03/2026
+E-mail do destinatario: pessoa19@example.com
+Endereco do destinatario: Rua Exemplo, 119, Bairro Modelo
+Emitente: Beta Ficticia S.A.","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1019"", ""data_emissao"": ""2026-03-20"", ""emitente"": ""Beta Ficticia S.A."", ""item_descricao"": ""scanner de documentos"", ""quantidade"": null, ""valor_total_brl"": 4273.66, ""municipio_emissao"": ""Louveira"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-19""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 119, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000019""}, {""type"": ""email"", ""value"": ""pessoa19@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-030,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Numero: NF-1030
+Valor total: nao informado
+Quantidade: 9
+Data de emissao: 24/06/2026
+Data de vencimento: 09/03/2026
+Municipio de emissao: Valinhos
+Endereco do destinatario: Rua Exemplo, 130, Bairro Modelo
+CPF do destinatario: 123.456.789-30
+Item: cadeira ergonomica
+Chave de acesso: 00000000000000000000000000000000000000000030","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1030"", ""data_emissao"": ""2026-06-24"", ""emitente"": null, ""item_descricao"": ""cadeira ergonomica"", ""quantidade"": 9, ""valor_total_brl"": null, ""municipio_emissao"": ""Valinhos"", ""data_vencimento"": ""2026-03-09""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-30""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 130, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000030""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-074,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Numero: CT-3074
+CNPJ da contratada: 12.345.678/0001-74
+CPF do socio signatario: 123.456.789-74
+Objeto: prestacao de servicos de suporte tecnico
+Data de inicio: 05/11/2026
+Vigencia (meses): 6
+Valor mensal: nao informado
+Data de assinatura: 19/12/2026
+Contratada: Epsilon Teste LTDA
+Conta para pagamento: 12345-4","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3074"", ""data_assinatura"": ""2026-12-19"", ""contratante"": null, ""contratada"": ""Epsilon Teste LTDA"", ""objeto"": ""prestacao de servicos de suporte tecnico"", ""valor_mensal_brl"": null, ""vigencia_meses"": 6, ""data_inicio"": ""2026-11-05""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-74""}, {""type"": ""cpf"", ""value"": ""123.456.789-74""}, {""type"": ""conta_bancaria"", ""value"": ""12345-4""}]",2,3
+p30-064,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de inicio: 19/06/2026
+CNPJ da contratada: 12.345.678/0001-64
+CPF do socio signatario: 123.456.789-64
+Objeto: locacao de equipamentos de informatica
+Contratada: Alfa Exemplo ME
+Data de assinatura: nao informado
+Valor mensal: R$ 9.283,83
+Numero: CT-3064
+Contratante: Gama Modelo S.A.
+Conta para pagamento: 12345-4","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3064"", ""data_assinatura"": null, ""contratante"": ""Gama Modelo S.A."", ""contratada"": ""Alfa Exemplo ME"", ""objeto"": ""locacao de equipamentos de informatica"", ""valor_mensal_brl"": 9283.83, ""vigencia_meses"": null, ""data_inicio"": ""2026-06-19""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-64""}, {""type"": ""cpf"", ""value"": ""123.456.789-64""}, {""type"": ""conta_bancaria"", ""value"": ""12345-4""}]",2,3
+p30-118,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+Data de nascimento: 28/06/1964
+CID: Z48.8
+Status: em analise
+Numero do prontuario: PRONT-90118
+Tipo de exame: colesterol total
+Clinica/Laboratorio: Laboratorio Amostra
+Data do exame: nao informado
+Numero: LAU-4118
+CPF do paciente: 123.456.789-18
+Municipio: Sorocaba
+Unidade: Unidade Norte","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4118"", ""data_exame"": null, ""clinica"": ""Laboratorio Amostra"", ""tipo_exame"": ""colesterol total"", ""status"": ""em analise"", ""unidade"": ""Unidade Norte"", ""data_retirada"": null, ""municipio"": ""Sorocaba""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-18""}, {""type"": ""data_nascimento"", ""value"": ""28/06/1964""}, {""type"": ""prontuario"", ""value"": ""PRONT-90118""}, {""type"": ""cid"", ""value"": ""Z48.8""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-021,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+E-mail do destinatario: pessoa21@example.com
+Municipio de emissao: Itu
+Quantidade: 32
+CPF do destinatario: 123.456.789-21
+Endereco do destinatario: Rua Exemplo, 121, Bairro Modelo
+Numero: nao informado
+Data de vencimento: 21/12/2026
+Data de emissao: 12/01/2026
+Emitente: Kapa Ilustrativo S.A.
+Valor total: R$ 3.591,44
+Chave de acesso: 00000000000000000000000000000000000000000021","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-01-12"", ""emitente"": ""Kapa Ilustrativo S.A."", ""item_descricao"": null, ""quantidade"": 32, ""valor_total_brl"": 3591.44, ""municipio_emissao"": ""Itu"", ""data_vencimento"": ""2026-12-21""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-21""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 121, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000021""}, {""type"": ""email"", ""value"": ""pessoa21@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-059,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Carlos Amostra
+Endereco do pagador: Rua Exemplo, 159, Bairro Modelo
+CPF do pagador: 123.456.789-59
+Data de vencimento: 19/07/2026
+Data de emissao: 09/03/2026
+Municipio de pagamento: Salto
+Numero do titulo: nao informado
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000059
+Valor: R$ 3.365,89
+Banco emissor: Banco Amostra
+Beneficiario: Theta Simulado S.A.
+Conta do beneficiario: 12345-9","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-03-09"", ""beneficiario"": ""Theta Simulado S.A."", ""descricao"": null, ""valor_brl"": 3365.89, ""data_vencimento"": ""2026-07-19"", ""banco_emissor"": ""Banco Amostra"", ""municipio_pagamento"": ""Salto""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-59""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000059""}, {""type"": ""conta_bancaria"", ""value"": ""12345-9""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 159, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,5
+p30-033,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Maria Exemplo
+Data de vencimento: 22/11/2026
+Banco emissor: Banco Exemplo
+Numero do titulo: TIT-2033
+Endereco do pagador: Rua Exemplo, 133, Bairro Modelo
+Conta do beneficiario: 12345-3
+Descricao: parcela de equipamento
+Data de emissao: 17/07/2026
+CPF do pagador: 123.456.789-33
+Beneficiario: Gama Modelo EIRELI
+Valor: nao informado
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000033","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2033"", ""data_emissao"": ""2026-07-17"", ""beneficiario"": ""Gama Modelo EIRELI"", ""descricao"": ""parcela de equipamento"", ""valor_brl"": null, ""data_vencimento"": ""2026-11-22"", ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-33""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000033""}, {""type"": ""conta_bancaria"", ""value"": ""12345-3""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 133, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-086,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Objeto: manutencao preventiva de equipamentos
+Conta para pagamento: 12345-6
+Numero: CT-3086
+Vigencia (meses): 24
+Data de assinatura: 03/09/2026
+Valor mensal: nao informado
+Data de inicio: 20/10/2026
+CNPJ da contratada: 12.345.678/0001-86
+Contratada: Gama Modelo ME
+CPF do socio signatario: 123.456.789-86","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3086"", ""data_assinatura"": ""2026-09-03"", ""contratante"": null, ""contratada"": ""Gama Modelo ME"", ""objeto"": ""manutencao preventiva de equipamentos"", ""valor_mensal_brl"": null, ""vigencia_meses"": 24, ""data_inicio"": ""2026-10-20""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-86""}, {""type"": ""cpf"", ""value"": ""123.456.789-86""}, {""type"": ""conta_bancaria"", ""value"": ""12345-6""}]",2,3
+p30-075,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Contratante: Iota Prototipo ME
+Conta para pagamento: 12345-5
+CPF do socio signatario: 123.456.789-75
+Numero: CT-3075
+Valor mensal: R$ 5.471,32
+Data de assinatura: 28/01/2026
+Objeto: nao informado
+CNPJ da contratada: 12.345.678/0001-75
+Telefone do signatario: (11) 90000-0075
+Vigencia (meses): 36
+Contratada: Epsilon Teste EIRELI","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3075"", ""data_assinatura"": ""2026-01-28"", ""contratante"": ""Iota Prototipo ME"", ""contratada"": ""Epsilon Teste EIRELI"", ""objeto"": null, ""valor_mensal_brl"": 5471.32, ""vigencia_meses"": 36, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-75""}, {""type"": ""cpf"", ""value"": ""123.456.789-75""}, {""type"": ""conta_bancaria"", ""value"": ""12345-5""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0075""}]",2,4
+p30-088,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CNPJ da contratada: 12.345.678/0001-88
+Data de inicio: 13/07/2026
+Contratada: Delta Amostra ME
+Objeto: manutencao preventiva de equipamentos
+Contratante: Alfa Exemplo EIRELI
+Data de assinatura: nao informado
+Conta para pagamento: 12345-8
+Numero: CT-3088
+Valor mensal: R$ 9.904,70
+CPF do socio signatario: 123.456.789-88","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3088"", ""data_assinatura"": null, ""contratante"": ""Alfa Exemplo EIRELI"", ""contratada"": ""Delta Amostra ME"", ""objeto"": ""manutencao preventiva de equipamentos"", ""valor_mensal_brl"": 9904.7, ""vigencia_meses"": null, ""data_inicio"": ""2026-07-13""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-88""}, {""type"": ""cpf"", ""value"": ""123.456.789-88""}, {""type"": ""conta_bancaria"", ""value"": ""12345-8""}]",2,3
+p30-087,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Vigencia (meses): 24
+CNPJ da contratada: 12.345.678/0001-87
+Numero: CT-3087
+Data de assinatura: 11/04/2026
+Contratada: Iota Prototipo EIRELI
+Objeto: nao informado
+Contratante: Beta Ficticia ME
+CPF do socio signatario: 123.456.789-87
+Valor mensal: R$ 15.921,38
+Conta para pagamento: 12345-7
+Telefone do signatario: (11) 90000-0087","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3087"", ""data_assinatura"": ""2026-04-11"", ""contratante"": ""Beta Ficticia ME"", ""contratada"": ""Iota Prototipo EIRELI"", ""objeto"": null, ""valor_mensal_brl"": 15921.38, ""vigencia_meses"": 24, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-87""}, {""type"": ""cpf"", ""value"": ""123.456.789-87""}, {""type"": ""conta_bancaria"", ""value"": ""12345-7""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0087""}]",2,4
+p30-072,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CPF do socio signatario: 123.456.789-72
+Contratante: Zeta Padrao ME
+Conta para pagamento: 12345-2
+Objeto: servicos de limpeza e conservacao
+Numero: CT-3072
+Data de assinatura: nao informado
+Contratada: Eta Demonstracao EIRELI
+Data de inicio: 19/12/2026
+CNPJ da contratada: 12.345.678/0001-72
+Valor mensal: R$ 8.282,98","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3072"", ""data_assinatura"": null, ""contratante"": ""Zeta Padrao ME"", ""contratada"": ""Eta Demonstracao EIRELI"", ""objeto"": ""servicos de limpeza e conservacao"", ""valor_mensal_brl"": 8282.98, ""vigencia_meses"": null, ""data_inicio"": ""2026-12-19""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-72""}, {""type"": ""cpf"", ""value"": ""123.456.789-72""}, {""type"": ""conta_bancaria"", ""value"": ""12345-2""}]",2,3
+p30-061,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de inicio: 10/08/2026
+Telefone do signatario: (11) 90000-0061
+CPF do socio signatario: 123.456.789-61
+Data de assinatura: 28/04/2026
+Valor mensal: R$ 2.457,55
+CNPJ da contratada: 12.345.678/0001-61
+Conta para pagamento: 12345-1
+Numero: nao informado
+Contratante: Theta Simulado LTDA
+Objeto: manutencao preventiva de equipamentos
+Vigencia (meses): 12","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-04-28"", ""contratante"": ""Theta Simulado LTDA"", ""contratada"": null, ""objeto"": ""manutencao preventiva de equipamentos"", ""valor_mensal_brl"": 2457.55, ""vigencia_meses"": 12, ""data_inicio"": ""2026-08-10""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-61""}, {""type"": ""cpf"", ""value"": ""123.456.789-61""}, {""type"": ""conta_bancaria"", ""value"": ""12345-1""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0061""}]",2,4
+p30-050,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Paula Teste
+Municipio de pagamento: Indaiatuba
+Numero do titulo: TIT-2050
+CPF do pagador: 123.456.789-50
+Data de vencimento: 12/10/2026
+Data de emissao: nao informado
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000050
+Conta do beneficiario: 12345-0
+Beneficiario: Epsilon Teste LTDA
+Valor: R$ 541,64
+Descricao: mensalidade de servico de internet","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2050"", ""data_emissao"": null, ""beneficiario"": ""Epsilon Teste LTDA"", ""descricao"": ""mensalidade de servico de internet"", ""valor_brl"": 541.64, ""data_vencimento"": ""2026-10-12"", ""banco_emissor"": null, ""municipio_pagamento"": ""Indaiatuba""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-50""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000050""}, {""type"": ""conta_bancaria"", ""value"": ""12345-0""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,4
+p30-097,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Ana Ficticia
+CID: Z27.7
+Cartao de saude: 0000 0000 0000 0097
+Data de retirada: 27/02/2026
+Tipo de exame: tomografia de cranio
+Data de nascimento: 24/11/1969
+Data do exame: 04/07/2026
+Status: nao informado
+Clinica/Laboratorio: Clinica Padrao
+CPF do paciente: 123.456.789-97
+Numero do prontuario: PRONT-90097
+Unidade: Unidade Sul
+Numero: LAU-4097","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4097"", ""data_exame"": ""2026-07-04"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": ""tomografia de cranio"", ""status"": null, ""unidade"": ""Unidade Sul"", ""data_retirada"": ""2026-02-27"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-97""}, {""type"": ""data_nascimento"", ""value"": ""24/11/1969""}, {""type"": ""prontuario"", ""value"": ""PRONT-90097""}, {""type"": ""cid"", ""value"": ""Z27.7""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0097""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,6
+p30-018,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Joao Modelo
+Data de vencimento: 11/08/2026
+Data de emissao: 15/12/2026
+Valor total: nao informado
+Chave de acesso: 00000000000000000000000000000000000000000018
+Numero: NF-1018
+CPF do destinatario: 123.456.789-18
+Quantidade: 24
+Endereco do destinatario: Rua Exemplo, 118, Bairro Modelo
+Item: monitor de 24 polegadas
+Municipio de emissao: Valinhos","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1018"", ""data_emissao"": ""2026-12-15"", ""emitente"": null, ""item_descricao"": ""monitor de 24 polegadas"", ""quantidade"": 24, ""valor_total_brl"": null, ""municipio_emissao"": ""Valinhos"", ""data_vencimento"": ""2026-08-11""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-18""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 118, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000018""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,4
+p30-044,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Carlos Amostra
+Numero do titulo: TIT-2044
+Conta do beneficiario: 12345-4
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000044
+Descricao: locacao de impressora
+Data de emissao: 18/08/2026
+Banco emissor: Banco Exemplo
+Valor: R$ 2.367,02
+Data de vencimento: nao informado
+CPF do pagador: 123.456.789-44
+Municipio de pagamento: Louveira","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2044"", ""data_emissao"": ""2026-08-18"", ""beneficiario"": null, ""descricao"": ""locacao de impressora"", ""valor_brl"": 2367.02, ""data_vencimento"": null, ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Louveira""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-44""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000044""}, {""type"": ""conta_bancaria"", ""value"": ""12345-4""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,4
+p30-096,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+Data de nascimento: 19/03/1960
+Data de retirada: 02/08/2026
+Status: concluido
+Numero: LAU-4096
+Municipio: Sorocaba
+Tipo de exame: hemograma completo
+CPF do paciente: 123.456.789-96
+Unidade: nao informado
+Numero do prontuario: PRONT-90096
+Data do exame: 15/09/2026
+CID: Z26.6","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4096"", ""data_exame"": ""2026-09-15"", ""clinica"": null, ""tipo_exame"": ""hemograma completo"", ""status"": ""concluido"", ""unidade"": null, ""data_retirada"": ""2026-08-02"", ""municipio"": ""Sorocaba""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-96""}, {""type"": ""data_nascimento"", ""value"": ""19/03/1960""}, {""type"": ""prontuario"", ""value"": ""PRONT-90096""}, {""type"": ""cid"", ""value"": ""Z26.6""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-029,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Ana Ficticia
+Numero: nao informado
+Endereco do destinatario: Rua Exemplo, 129, Bairro Modelo
+Chave de acesso: 00000000000000000000000000000000000000000029
+CPF do destinatario: 123.456.789-29
+Data de vencimento: 28/09/2026
+Municipio de emissao: Piracicaba
+Valor total: R$ 8.941,65
+Quantidade: 25
+Emitente: Beta Ficticia EIRELI
+E-mail do destinatario: pessoa29@example.com
+Data de emissao: 16/04/2026","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-04-16"", ""emitente"": ""Beta Ficticia EIRELI"", ""item_descricao"": null, ""quantidade"": 25, ""valor_total_brl"": 8941.65, ""municipio_emissao"": ""Piracicaba"", ""data_vencimento"": ""2026-09-28""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-29""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 129, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000029""}, {""type"": ""email"", ""value"": ""pessoa29@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-073,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Numero: nao informado
+CNPJ da contratada: 12.345.678/0001-73
+Data de assinatura: 17/03/2026
+Vigencia (meses): 18
+Contratante: Kapa Ilustrativo LTDA
+Telefone do signatario: (11) 90000-0073
+Objeto: servicos de limpeza e conservacao
+Valor mensal: R$ 6.285,20
+CPF do socio signatario: 123.456.789-73
+Conta para pagamento: 12345-3
+Data de inicio: 01/02/2026","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-03-17"", ""contratante"": ""Kapa Ilustrativo LTDA"", ""contratada"": null, ""objeto"": ""servicos de limpeza e conservacao"", ""valor_mensal_brl"": 6285.2, ""vigencia_meses"": 18, ""data_inicio"": ""2026-02-01""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-73""}, {""type"": ""cpf"", ""value"": ""123.456.789-73""}, {""type"": ""conta_bancaria"", ""value"": ""12345-3""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0073""}]",2,4
+p30-026,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+CPF do destinatario: 123.456.789-26
+Data de vencimento: 07/04/2026
+Data de emissao: 25/03/2026
+Numero: NF-1026
+Municipio de emissao: Jundiai
+Item: cadeira ergonomica
+Quantidade: 27
+Valor total: nao informado
+Chave de acesso: 00000000000000000000000000000000000000000026
+Endereco do destinatario: Rua Exemplo, 126, Bairro Modelo","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1026"", ""data_emissao"": ""2026-03-25"", ""emitente"": null, ""item_descricao"": ""cadeira ergonomica"", ""quantidade"": 27, ""valor_total_brl"": null, ""municipio_emissao"": ""Jundiai"", ""data_vencimento"": ""2026-04-07""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-26""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 126, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000026""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-035,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Joao Modelo
+Endereco do pagador: Rua Exemplo, 135, Bairro Modelo
+Data de emissao: 17/02/2026
+Municipio de pagamento: Itu
+Conta do beneficiario: 12345-5
+Numero do titulo: nao informado
+Banco emissor: Banco Exemplo
+Beneficiario: Delta Amostra ME
+Valor: R$ 4.382,46
+CPF do pagador: 123.456.789-35
+Data de vencimento: 15/12/2026
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000035","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-02-17"", ""beneficiario"": ""Delta Amostra ME"", ""descricao"": null, ""valor_brl"": 4382.46, ""data_vencimento"": ""2026-12-15"", ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Itu""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-35""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000035""}, {""type"": ""conta_bancaria"", ""value"": ""12345-5""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 135, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-045,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Maria Exemplo
+Endereco do pagador: Rua Exemplo, 145, Bairro Modelo
+Banco emissor: Banco Modelo
+Descricao: servico de limpeza mensal
+Conta do beneficiario: 12345-5
+Valor: nao informado
+Data de emissao: 25/02/2026
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000045
+Numero do titulo: TIT-2045
+Data de vencimento: 11/08/2026
+CPF do pagador: 123.456.789-45
+Beneficiario: Epsilon Teste ME","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2045"", ""data_emissao"": ""2026-02-25"", ""beneficiario"": ""Epsilon Teste ME"", ""descricao"": ""servico de limpeza mensal"", ""valor_brl"": null, ""data_vencimento"": ""2026-08-11"", ""banco_emissor"": ""Banco Modelo"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-45""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000045""}, {""type"": ""conta_bancaria"", ""value"": ""12345-5""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 145, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-113,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Carlos Amostra
+Clinica/Laboratorio: Clinica Exemplo
+Tipo de exame: tomografia de cranio
+CPF do paciente: 123.456.789-13
+Cartao de saude: 0000 0000 0000 0113
+Numero: LAU-4113
+Unidade: Unidade Centro
+Data de retirada: 09/04/2026
+Numero do prontuario: PRONT-90113
+Data de nascimento: 11/12/1972
+Status: nao informado
+CID: Z43.3
+Data do exame: 03/02/2026","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4113"", ""data_exame"": ""2026-02-03"", ""clinica"": ""Clinica Exemplo"", ""tipo_exame"": ""tomografia de cranio"", ""status"": null, ""unidade"": ""Unidade Centro"", ""data_retirada"": ""2026-04-09"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-13""}, {""type"": ""data_nascimento"", ""value"": ""11/12/1972""}, {""type"": ""prontuario"", ""value"": ""PRONT-90113""}, {""type"": ""cid"", ""value"": ""Z43.3""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0113""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,6
+p30-024,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Ana Ficticia
+Data de emissao: nao informado
+Emitente: Gama Modelo ME
+CPF do destinatario: 123.456.789-24
+Item: cadeira ergonomica
+Quantidade: 15
+Endereco do destinatario: Rua Exemplo, 124, Bairro Modelo
+Data de vencimento: 12/11/2026
+Chave de acesso: 00000000000000000000000000000000000000000024
+Numero: NF-1024
+Valor total: R$ 7.110,97","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1024"", ""data_emissao"": null, ""emitente"": ""Gama Modelo ME"", ""item_descricao"": ""cadeira ergonomica"", ""quantidade"": 15, ""valor_total_brl"": 7110.97, ""municipio_emissao"": null, ""data_vencimento"": ""2026-11-12""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-24""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 124, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000024""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,4
+p30-043,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Ana Ficticia
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000043
+Conta do beneficiario: 12345-3
+Data de vencimento: 04/07/2026
+CPF do pagador: 123.456.789-43
+Numero do titulo: nao informado
+Banco emissor: Banco Ficticio
+Data de emissao: 03/07/2026
+Municipio de pagamento: Indaiatuba
+Beneficiario: Epsilon Teste EIRELI
+Endereco do pagador: Rua Exemplo, 143, Bairro Modelo
+Valor: R$ 2.216,28","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-07-03"", ""beneficiario"": ""Epsilon Teste EIRELI"", ""descricao"": null, ""valor_brl"": 2216.28, ""data_vencimento"": ""2026-07-04"", ""banco_emissor"": ""Banco Ficticio"", ""municipio_pagamento"": ""Indaiatuba""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-43""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000043""}, {""type"": ""conta_bancaria"", ""value"": ""12345-3""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 143, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-016,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Quantidade: 28
+Endereco do destinatario: Rua Exemplo, 116, Bairro Modelo
+Data de emissao: nao informado
+Chave de acesso: 00000000000000000000000000000000000000000016
+CPF do destinatario: 123.456.789-16
+Numero: NF-1016
+Emitente: Gama Modelo LTDA
+Valor total: R$ 6.036,88
+Item: scanner de documentos
+Data de vencimento: 13/08/2026","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1016"", ""data_emissao"": null, ""emitente"": ""Gama Modelo LTDA"", ""item_descricao"": ""scanner de documentos"", ""quantidade"": 28, ""valor_total_brl"": 6036.88, ""municipio_emissao"": null, ""data_vencimento"": ""2026-08-13""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-16""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 116, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000016""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-080,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de inicio: 10/09/2026
+Numero: CT-3080
+Data de assinatura: nao informado
+Contratante: Alfa Exemplo LTDA
+Conta para pagamento: 12345-0
+Valor mensal: R$ 14.917,03
+CPF do socio signatario: 123.456.789-80
+Contratada: Zeta Padrao EIRELI
+CNPJ da contratada: 12.345.678/0001-80
+Objeto: fornecimento de material de escritorio","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3080"", ""data_assinatura"": null, ""contratante"": ""Alfa Exemplo LTDA"", ""contratada"": ""Zeta Padrao EIRELI"", ""objeto"": ""fornecimento de material de escritorio"", ""valor_mensal_brl"": 14917.03, ""vigencia_meses"": null, ""data_inicio"": ""2026-09-10""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-80""}, {""type"": ""cpf"", ""value"": ""123.456.789-80""}, {""type"": ""conta_bancaria"", ""value"": ""12345-0""}]",2,3
+p30-107,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Paula Teste
+Data do exame: 06/10/2026
+Data de retirada: 13/03/2026
+Data de nascimento: 07/07/1967
+CPF do paciente: 123.456.789-07
+CID: Z37.7
+Municipio: Indaiatuba
+Status: aguardando retirada
+Clinica/Laboratorio: Clinica Exemplo
+Cartao de saude: 0000 0000 0000 0107
+Numero: nao informado
+Numero do prontuario: PRONT-90107
+Unidade: Unidade Norte","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-10-06"", ""clinica"": ""Clinica Exemplo"", ""tipo_exame"": null, ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Norte"", ""data_retirada"": ""2026-03-13"", ""municipio"": ""Indaiatuba""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-07""}, {""type"": ""data_nascimento"", ""value"": ""07/07/1967""}, {""type"": ""prontuario"", ""value"": ""PRONT-90107""}, {""type"": ""cid"", ""value"": ""Z37.7""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0107""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,6
+p30-115,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Data de retirada: 15/11/2026
+Clinica/Laboratorio: Laboratorio Amostra
+Data do exame: 23/05/2026
+CID: Z45.5
+CPF do paciente: 123.456.789-15
+Numero do prontuario: PRONT-90115
+Cartao de saude: 0000 0000 0000 0115
+Unidade: Unidade Sul
+Status: aguardando retirada
+Numero: nao informado
+Municipio: Jundiai
+Data de nascimento: 08/11/1980","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-05-23"", ""clinica"": ""Laboratorio Amostra"", ""tipo_exame"": null, ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Sul"", ""data_retirada"": ""2026-11-15"", ""municipio"": ""Jundiai""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-15""}, {""type"": ""data_nascimento"", ""value"": ""08/11/1980""}, {""type"": ""prontuario"", ""value"": ""PRONT-90115""}, {""type"": ""cid"", ""value"": ""Z45.5""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0115""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,6
+p30-092,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Municipio: Campinas
+Numero do prontuario: PRONT-90092
+Status: em analise
+CID: Z22.2
+Data do exame: 04/12/2026
+CPF do paciente: 123.456.789-92
+Numero: LAU-4092
+Unidade: nao informado
+Data de nascimento: 11/09/1974
+Tipo de exame: glicemia em jejum
+Data de retirada: 24/05/2026","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4092"", ""data_exame"": ""2026-12-04"", ""clinica"": null, ""tipo_exame"": ""glicemia em jejum"", ""status"": ""em analise"", ""unidade"": null, ""data_retirada"": ""2026-05-24"", ""municipio"": ""Campinas""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-92""}, {""type"": ""data_nascimento"", ""value"": ""11/09/1974""}, {""type"": ""prontuario"", ""value"": ""PRONT-90092""}, {""type"": ""cid"", ""value"": ""Z22.2""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-055,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Paula Teste
+Conta do beneficiario: 12345-5
+Banco emissor: Banco Exemplo
+Municipio de pagamento: Campinas
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000055
+CPF do pagador: 123.456.789-55
+Data de emissao: 17/03/2026
+Beneficiario: Eta Demonstracao ME
+Numero do titulo: nao informado
+Valor: R$ 3.883,28
+Data de vencimento: 06/01/2026
+Endereco do pagador: Rua Exemplo, 155, Bairro Modelo","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-03-17"", ""beneficiario"": ""Eta Demonstracao ME"", ""descricao"": null, ""valor_brl"": 3883.28, ""data_vencimento"": ""2026-01-06"", ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Campinas""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-55""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000055""}, {""type"": ""conta_bancaria"", ""value"": ""12345-5""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 155, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,5
+p30-094,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Maria Exemplo
+Data de nascimento: 15/09/1964
+CID: Z24.4
+Numero: LAU-4094
+Status: em analise
+Unidade: Unidade Norte
+Data do exame: nao informado
+Tipo de exame: colesterol total
+CPF do paciente: 123.456.789-94
+Municipio: Campinas
+Numero do prontuario: PRONT-90094
+Clinica/Laboratorio: Clinica Ficticia","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4094"", ""data_exame"": null, ""clinica"": ""Clinica Ficticia"", ""tipo_exame"": ""colesterol total"", ""status"": ""em analise"", ""unidade"": ""Unidade Norte"", ""data_retirada"": null, ""municipio"": ""Campinas""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-94""}, {""type"": ""data_nascimento"", ""value"": ""15/09/1964""}, {""type"": ""prontuario"", ""value"": ""PRONT-90094""}, {""type"": ""cid"", ""value"": ""Z24.4""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,5
+p30-081,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Objeto: fornecimento de material de escritorio
+Telefone do signatario: (11) 90000-0081
+CPF do socio signatario: 123.456.789-81
+Conta para pagamento: 12345-1
+Valor mensal: R$ 5.872,95
+Vigencia (meses): 36
+Contratante: Gama Modelo ME
+CNPJ da contratada: 12.345.678/0001-81
+Data de inicio: 27/01/2026
+Numero: nao informado
+Data de assinatura: 01/10/2026","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-10-01"", ""contratante"": ""Gama Modelo ME"", ""contratada"": null, ""objeto"": ""fornecimento de material de escritorio"", ""valor_mensal_brl"": 5872.95, ""vigencia_meses"": 36, ""data_inicio"": ""2026-01-27""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-81""}, {""type"": ""cpf"", ""value"": ""123.456.789-81""}, {""type"": ""conta_bancaria"", ""value"": ""12345-1""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0081""}]",2,4
+p30-009,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Ana Ficticia
+CPF do destinatario: 123.456.789-09
+Chave de acesso: 00000000000000000000000000000000000000000009
+Endereco do destinatario: Rua Exemplo, 109, Bairro Modelo
+E-mail do destinatario: pessoa9@example.com
+Quantidade: 40
+Data de emissao: 25/06/2026
+Numero: nao informado
+Municipio de emissao: Jundiai
+Data de vencimento: 28/02/2026
+Valor total: R$ 286,98
+Emitente: Eta Demonstracao LTDA","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-06-25"", ""emitente"": ""Eta Demonstracao LTDA"", ""item_descricao"": null, ""quantidade"": 40, ""valor_total_brl"": 286.98, ""municipio_emissao"": ""Jundiai"", ""data_vencimento"": ""2026-02-28""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-09""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 109, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000009""}, {""type"": ""email"", ""value"": ""pessoa9@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-010,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Paula Teste
+Numero: NF-1010
+Chave de acesso: 00000000000000000000000000000000000000000010
+Item: arquivo de aco
+CPF do destinatario: 123.456.789-10
+Quantidade: 22
+Data de emissao: 23/02/2026
+Data de vencimento: 02/01/2026
+Valor total: nao informado
+Municipio de emissao: Piracicaba
+Endereco do destinatario: Rua Exemplo, 110, Bairro Modelo","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1010"", ""data_emissao"": ""2026-02-23"", ""emitente"": null, ""item_descricao"": ""arquivo de aco"", ""quantidade"": 22, ""valor_total_brl"": null, ""municipio_emissao"": ""Piracicaba"", ""data_vencimento"": ""2026-01-02""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-10""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 110, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000010""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,4
+p30-112,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+Data de nascimento: 10/06/1983
+Numero do prontuario: PRONT-90112
+Municipio: Campinas
+Numero: LAU-4112
+Data do exame: 20/12/2026
+Status: aguardando retirada
+CID: Z42.2
+Tipo de exame: ultrassom abdominal
+Unidade: nao informado
+CPF do paciente: 123.456.789-12
+Data de retirada: 03/12/2026","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4112"", ""data_exame"": ""2026-12-20"", ""clinica"": null, ""tipo_exame"": ""ultrassom abdominal"", ""status"": ""aguardando retirada"", ""unidade"": null, ""data_retirada"": ""2026-12-03"", ""municipio"": ""Campinas""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-12""}, {""type"": ""data_nascimento"", ""value"": ""10/06/1983""}, {""type"": ""prontuario"", ""value"": ""PRONT-90112""}, {""type"": ""cid"", ""value"": ""Z42.2""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-083,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CPF do socio signatario: 123.456.789-83
+Contratante: Alfa Exemplo LTDA
+Valor mensal: R$ 3.161,10
+Numero: CT-3083
+Data de assinatura: 01/04/2026
+CNPJ da contratada: 12.345.678/0001-83
+Telefone do signatario: (11) 90000-0083
+Vigencia (meses): 12
+Objeto: nao informado
+Conta para pagamento: 12345-3
+Contratada: Alfa Exemplo EIRELI","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3083"", ""data_assinatura"": ""2026-04-01"", ""contratante"": ""Alfa Exemplo LTDA"", ""contratada"": ""Alfa Exemplo EIRELI"", ""objeto"": null, ""valor_mensal_brl"": 3161.1, ""vigencia_meses"": 12, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-83""}, {""type"": ""cpf"", ""value"": ""123.456.789-83""}, {""type"": ""conta_bancaria"", ""value"": ""12345-3""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0083""}]",2,4
+p30-091,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Roberto Padrao
+Data de nascimento: 18/09/1987
+CID: Z21.1
+Data de retirada: 28/12/2026
+Numero do prontuario: PRONT-90091
+Data do exame: 13/12/2026
+Numero: nao informado
+Cartao de saude: 0000 0000 0000 0091
+Unidade: Unidade Leste
+Municipio: Itu
+CPF do paciente: 123.456.789-91
+Status: aguardando retirada
+Clinica/Laboratorio: Clinica Padrao","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-12-13"", ""clinica"": ""Clinica Padrao"", ""tipo_exame"": null, ""status"": ""aguardando retirada"", ""unidade"": ""Unidade Leste"", ""data_retirada"": ""2026-12-28"", ""municipio"": ""Itu""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-91""}, {""type"": ""data_nascimento"", ""value"": ""18/09/1987""}, {""type"": ""prontuario"", ""value"": ""PRONT-90091""}, {""type"": ""cid"", ""value"": ""Z21.1""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0091""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,6
+p30-011,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Carlos Amostra
+Chave de acesso: 00000000000000000000000000000000000000000011
+CPF do destinatario: 123.456.789-11
+Municipio de emissao: Piracicaba
+Numero: NF-1011
+Endereco do destinatario: Rua Exemplo, 111, Bairro Modelo
+Valor total: R$ 3.396,95
+Emitente: Theta Simulado EIRELI
+E-mail do destinatario: pessoa11@example.com
+Quantidade: nao informado
+Item: scanner de documentos
+Data de emissao: 09/02/2026","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1011"", ""data_emissao"": ""2026-02-09"", ""emitente"": ""Theta Simulado EIRELI"", ""item_descricao"": ""scanner de documentos"", ""quantidade"": null, ""valor_total_brl"": 3396.95, ""municipio_emissao"": ""Piracicaba"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-11""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 111, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000011""}, {""type"": ""email"", ""value"": ""pessoa11@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Carlos Amostra""}]",2,5
+p30-041,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Joao Modelo
+Valor: nao informado
+Data de emissao: 28/10/2026
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000041
+Numero do titulo: TIT-2041
+Banco emissor: Banco Amostra
+Endereco do pagador: Rua Exemplo, 141, Bairro Modelo
+Conta do beneficiario: 12345-1
+Data de vencimento: 10/09/2026
+Descricao: servico de limpeza mensal
+Beneficiario: Gama Modelo ME
+CPF do pagador: 123.456.789-41","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2041"", ""data_emissao"": ""2026-10-28"", ""beneficiario"": ""Gama Modelo ME"", ""descricao"": ""servico de limpeza mensal"", ""valor_brl"": null, ""data_vencimento"": ""2026-09-10"", ""banco_emissor"": ""Banco Amostra"", ""municipio_pagamento"": null}","[""valor_brl"", ""municipio_pagamento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-41""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000041""}, {""type"": ""conta_bancaria"", ""value"": ""12345-1""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 141, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-028,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Maria Exemplo
+Data de emissao: nao informado
+Emitente: Zeta Padrao ME
+Valor total: R$ 7.390,96
+CPF do destinatario: 123.456.789-28
+Chave de acesso: 00000000000000000000000000000000000000000028
+Item: projetor multimidia
+Quantidade: 12
+Data de vencimento: 10/11/2026
+Numero: NF-1028
+Endereco do destinatario: Rua Exemplo, 128, Bairro Modelo","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1028"", ""data_emissao"": null, ""emitente"": ""Zeta Padrao ME"", ""item_descricao"": ""projetor multimidia"", ""quantidade"": 12, ""valor_total_brl"": 7390.96, ""municipio_emissao"": null, ""data_vencimento"": ""2026-11-10""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-28""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 128, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000028""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,4
+p30-020,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Maria Exemplo
+Endereco do destinatario: Rua Exemplo, 120, Bairro Modelo
+Data de emissao: nao informado
+Chave de acesso: 00000000000000000000000000000000000000000020
+Quantidade: 9
+Item: mesa de escritorio
+CPF do destinatario: 123.456.789-20
+Numero: NF-1020
+Valor total: R$ 8.886,19
+Data de vencimento: 17/03/2026
+Emitente: Eta Demonstracao ME","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1020"", ""data_emissao"": null, ""emitente"": ""Eta Demonstracao ME"", ""item_descricao"": ""mesa de escritorio"", ""quantidade"": 9, ""valor_total_brl"": 8886.19, ""municipio_emissao"": null, ""data_vencimento"": ""2026-03-17""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-20""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 120, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000020""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,4
+p30-100,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Ana Ficticia
+Municipio: Piracicaba
+Numero: LAU-4100
+Unidade: nao informado
+CPF do paciente: 123.456.789-00
+Numero do prontuario: PRONT-90100
+Tipo de exame: exame de urina tipo I
+Status: em analise
+CID: Z30.0
+Data do exame: 02/01/2026
+Data de retirada: 13/03/2026
+Data de nascimento: 20/03/1999","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4100"", ""data_exame"": ""2026-01-02"", ""clinica"": null, ""tipo_exame"": ""exame de urina tipo I"", ""status"": ""em analise"", ""unidade"": null, ""data_retirada"": ""2026-03-13"", ""municipio"": ""Piracicaba""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-00""}, {""type"": ""data_nascimento"", ""value"": ""20/03/1999""}, {""type"": ""prontuario"", ""value"": ""PRONT-90100""}, {""type"": ""cid"", ""value"": ""Z30.0""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-056,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Roberto Padrao
+Valor: R$ 3.711,40
+Descricao: plano de suporte tecnico
+CPF do pagador: 123.456.789-56
+Numero do titulo: TIT-2056
+Conta do beneficiario: 12345-6
+Data de emissao: 06/01/2026
+Data de vencimento: nao informado
+Banco emissor: Banco Modelo
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000056
+Municipio de pagamento: Vinhedo","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2056"", ""data_emissao"": ""2026-01-06"", ""beneficiario"": null, ""descricao"": ""plano de suporte tecnico"", ""valor_brl"": 3711.4, ""data_vencimento"": null, ""banco_emissor"": ""Banco Modelo"", ""municipio_pagamento"": ""Vinhedo""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-56""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000056""}, {""type"": ""conta_bancaria"", ""value"": ""12345-6""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-006,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Item: teclado mecanico
+Data de vencimento: 18/12/2026
+Numero: NF-1006
+Valor total: nao informado
+Municipio de emissao: Piracicaba
+Data de emissao: 12/06/2026
+CPF do destinatario: 123.456.789-06
+Endereco do destinatario: Rua Exemplo, 106, Bairro Modelo
+Chave de acesso: 00000000000000000000000000000000000000000006
+Quantidade: 35","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1006"", ""data_emissao"": ""2026-06-12"", ""emitente"": null, ""item_descricao"": ""teclado mecanico"", ""quantidade"": 35, ""valor_total_brl"": null, ""municipio_emissao"": ""Piracicaba"", ""data_vencimento"": ""2026-12-18""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-06""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 106, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000006""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-013,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Paula Teste
+Chave de acesso: 00000000000000000000000000000000000000000013
+Endereco do destinatario: Rua Exemplo, 113, Bairro Modelo
+Municipio de emissao: Salto
+Data de vencimento: 06/10/2026
+Data de emissao: 21/04/2026
+CPF do destinatario: 123.456.789-13
+Emitente: Gama Modelo EIRELI
+E-mail do destinatario: pessoa13@example.com
+Quantidade: 24
+Valor total: R$ 176,85
+Numero: nao informado","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-04-21"", ""emitente"": ""Gama Modelo EIRELI"", ""item_descricao"": null, ""quantidade"": 24, ""valor_total_brl"": 176.85, ""municipio_emissao"": ""Salto"", ""data_vencimento"": ""2026-10-06""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-13""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 113, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000013""}, {""type"": ""email"", ""value"": ""pessoa13@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,5
+p30-067,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CPF do socio signatario: 123.456.789-67
+Numero: CT-3067
+Telefone do signatario: (11) 90000-0067
+Contratada: Theta Simulado ME
+Data de assinatura: 09/08/2026
+CNPJ da contratada: 12.345.678/0001-67
+Contratante: Beta Ficticia ME
+Objeto: nao informado
+Vigencia (meses): 36
+Valor mensal: R$ 9.544,90
+Conta para pagamento: 12345-7","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3067"", ""data_assinatura"": ""2026-08-09"", ""contratante"": ""Beta Ficticia ME"", ""contratada"": ""Theta Simulado ME"", ""objeto"": null, ""valor_mensal_brl"": 9544.9, ""vigencia_meses"": 36, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-67""}, {""type"": ""cpf"", ""value"": ""123.456.789-67""}, {""type"": ""conta_bancaria"", ""value"": ""12345-7""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0067""}]",2,4
+p30-114,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Paula Teste
+Data de nascimento: 21/08/1990
+Numero do prontuario: PRONT-90114
+Numero: LAU-4114
+CPF do paciente: 123.456.789-14
+Clinica/Laboratorio: Laboratorio Modelo
+Unidade: Unidade Norte
+Data do exame: nao informado
+CID: Z44.4
+Tipo de exame: colesterol total
+Status: concluido
+Municipio: Vinhedo","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4114"", ""data_exame"": null, ""clinica"": ""Laboratorio Modelo"", ""tipo_exame"": ""colesterol total"", ""status"": ""concluido"", ""unidade"": ""Unidade Norte"", ""data_retirada"": null, ""municipio"": ""Vinhedo""}","[""data_retirada"", ""data_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-14""}, {""type"": ""data_nascimento"", ""value"": ""21/08/1990""}, {""type"": ""prontuario"", ""value"": ""PRONT-90114""}, {""type"": ""cid"", ""value"": ""Z44.4""}, {""type"": ""nome_pessoa"", ""value"": ""Paula Teste""}]",2,5
+p30-023,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Endereco do destinatario: Rua Exemplo, 123, Bairro Modelo
+Item: mesa de escritorio
+Data de emissao: 01/04/2026
+CPF do destinatario: 123.456.789-23
+Valor total: R$ 788,92
+E-mail do destinatario: pessoa23@example.com
+Municipio de emissao: Itu
+Emitente: Delta Amostra LTDA
+Quantidade: nao informado
+Numero: NF-1023
+Chave de acesso: 00000000000000000000000000000000000000000023","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1023"", ""data_emissao"": ""2026-04-01"", ""emitente"": ""Delta Amostra LTDA"", ""item_descricao"": ""mesa de escritorio"", ""quantidade"": null, ""valor_total_brl"": 788.92, ""municipio_emissao"": ""Itu"", ""data_vencimento"": null}","[""quantidade"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-23""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 123, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000023""}, {""type"": ""email"", ""value"": ""pessoa23@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-120,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+CID: Z50.0
+Numero: LAU-4120
+Tipo de exame: tomografia de cranio
+Data de retirada: 08/09/2026
+Data do exame: 03/07/2026
+Status: em analise
+Municipio: Salto
+Numero do prontuario: PRONT-90120
+CPF do paciente: 123.456.789-20
+Data de nascimento: 28/09/1994
+Unidade: nao informado","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4120"", ""data_exame"": ""2026-07-03"", ""clinica"": null, ""tipo_exame"": ""tomografia de cranio"", ""status"": ""em analise"", ""unidade"": null, ""data_retirada"": ""2026-09-08"", ""municipio"": ""Salto""}","[""clinica"", ""unidade""]","[{""type"": ""cpf"", ""value"": ""123.456.789-20""}, {""type"": ""data_nascimento"", ""value"": ""28/09/1994""}, {""type"": ""prontuario"", ""value"": ""PRONT-90120""}, {""type"": ""cid"", ""value"": ""Z50.0""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,5
+p30-062,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Conta para pagamento: 12345-2
+Numero: CT-3062
+Vigencia (meses): 6
+Data de inicio: 06/07/2026
+Data de assinatura: 06/10/2026
+Objeto: fornecimento de material de escritorio
+Contratada: Zeta Padrao EIRELI
+Valor mensal: nao informado
+CNPJ da contratada: 12.345.678/0001-62
+CPF do socio signatario: 123.456.789-62","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3062"", ""data_assinatura"": ""2026-10-06"", ""contratante"": null, ""contratada"": ""Zeta Padrao EIRELI"", ""objeto"": ""fornecimento de material de escritorio"", ""valor_mensal_brl"": null, ""vigencia_meses"": 6, ""data_inicio"": ""2026-07-06""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-62""}, {""type"": ""cpf"", ""value"": ""123.456.789-62""}, {""type"": ""conta_bancaria"", ""value"": ""12345-2""}]",2,3
+p30-101,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Joao Modelo
+Numero do prontuario: PRONT-90101
+Data de retirada: 02/04/2026
+Cartao de saude: 0000 0000 0000 0101
+Data de nascimento: 06/03/1985
+CID: Z31.1
+Unidade: Unidade Leste
+Tipo de exame: colesterol total
+CPF do paciente: 123.456.789-01
+Clinica/Laboratorio: Laboratorio Modelo
+Numero: LAU-4101
+Status: nao informado
+Data do exame: 12/12/2026","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": ""LAU-4101"", ""data_exame"": ""2026-12-12"", ""clinica"": ""Laboratorio Modelo"", ""tipo_exame"": ""colesterol total"", ""status"": null, ""unidade"": ""Unidade Leste"", ""data_retirada"": ""2026-04-02"", ""municipio"": null}","[""status"", ""municipio""]","[{""type"": ""cpf"", ""value"": ""123.456.789-01""}, {""type"": ""data_nascimento"", ""value"": ""06/03/1985""}, {""type"": ""prontuario"", ""value"": ""PRONT-90101""}, {""type"": ""cid"", ""value"": ""Z31.1""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0101""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,6
+p30-079,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Vigencia (meses): 12
+CNPJ da contratada: 12.345.678/0001-79
+CPF do socio signatario: 123.456.789-79
+Contratante: Zeta Padrao ME
+Telefone do signatario: (11) 90000-0079
+Contratada: Alfa Exemplo S.A.
+Valor mensal: R$ 13.252,87
+Numero: CT-3079
+Objeto: nao informado
+Conta para pagamento: 12345-9
+Data de assinatura: 08/06/2026","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3079"", ""data_assinatura"": ""2026-06-08"", ""contratante"": ""Zeta Padrao ME"", ""contratada"": ""Alfa Exemplo S.A."", ""objeto"": null, ""valor_mensal_brl"": 13252.87, ""vigencia_meses"": 12, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-79""}, {""type"": ""cpf"", ""value"": ""123.456.789-79""}, {""type"": ""conta_bancaria"", ""value"": ""12345-9""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0079""}]",2,4
+p30-084,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Data de inicio: 16/07/2026
+Contratada: Beta Ficticia ME
+Numero: CT-3084
+Conta para pagamento: 12345-4
+Valor mensal: R$ 19.134,52
+CNPJ da contratada: 12.345.678/0001-84
+Objeto: locacao de equipamentos de informatica
+CPF do socio signatario: 123.456.789-84
+Data de assinatura: nao informado
+Contratante: Gama Modelo LTDA","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3084"", ""data_assinatura"": null, ""contratante"": ""Gama Modelo LTDA"", ""contratada"": ""Beta Ficticia ME"", ""objeto"": ""locacao de equipamentos de informatica"", ""valor_mensal_brl"": 19134.52, ""vigencia_meses"": null, ""data_inicio"": ""2026-07-16""}","[""vigencia_meses"", ""data_assinatura""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-84""}, {""type"": ""cpf"", ""value"": ""123.456.789-84""}, {""type"": ""conta_bancaria"", ""value"": ""12345-4""}]",2,3
+p30-051,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Ana Ficticia
+Valor: R$ 780,56
+Municipio de pagamento: Salto
+Data de vencimento: 03/08/2026
+Data de emissao: 26/08/2026
+Beneficiario: Gama Modelo EIRELI
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000051
+Conta do beneficiario: 12345-1
+Banco emissor: Banco Ficticio
+Endereco do pagador: Rua Exemplo, 151, Bairro Modelo
+Numero do titulo: nao informado
+CPF do pagador: 123.456.789-51","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-08-26"", ""beneficiario"": ""Gama Modelo EIRELI"", ""descricao"": null, ""valor_brl"": 780.56, ""data_vencimento"": ""2026-08-03"", ""banco_emissor"": ""Banco Ficticio"", ""municipio_pagamento"": ""Salto""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-51""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000051""}, {""type"": ""conta_bancaria"", ""value"": ""12345-1""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 151, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,5
+p30-025,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Municipio de emissao: Sorocaba
+Numero: nao informado
+Emitente: Kapa Ilustrativo S.A.
+CPF do destinatario: 123.456.789-25
+Data de vencimento: 09/08/2026
+E-mail do destinatario: pessoa25@example.com
+Valor total: R$ 3.749,33
+Data de emissao: 15/08/2026
+Chave de acesso: 00000000000000000000000000000000000000000025
+Endereco do destinatario: Rua Exemplo, 125, Bairro Modelo
+Quantidade: 14","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-08-15"", ""emitente"": ""Kapa Ilustrativo S.A."", ""item_descricao"": null, ""quantidade"": 14, ""valor_total_brl"": 3749.33, ""municipio_emissao"": ""Sorocaba"", ""data_vencimento"": ""2026-08-09""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-25""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 125, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000025""}, {""type"": ""email"", ""value"": ""pessoa25@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-063,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Valor mensal: R$ 13.726,05
+Data de assinatura: 18/01/2026
+Contratante: Epsilon Teste EIRELI
+Conta para pagamento: 12345-3
+CPF do socio signatario: 123.456.789-63
+Numero: CT-3063
+Telefone do signatario: (11) 90000-0063
+Objeto: nao informado
+CNPJ da contratada: 12.345.678/0001-63
+Vigencia (meses): 24
+Contratada: Zeta Padrao EIRELI","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3063"", ""data_assinatura"": ""2026-01-18"", ""contratante"": ""Epsilon Teste EIRELI"", ""contratada"": ""Zeta Padrao EIRELI"", ""objeto"": null, ""valor_mensal_brl"": 13726.05, ""vigencia_meses"": 24, ""data_inicio"": null}","[""objeto"", ""data_inicio""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-63""}, {""type"": ""cpf"", ""value"": ""123.456.789-63""}, {""type"": ""conta_bancaria"", ""value"": ""12345-3""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0063""}]",2,4
+p30-060,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Ana Ficticia
+CPF do pagador: 123.456.789-60
+Banco emissor: Banco Exemplo
+Numero do titulo: TIT-2060
+Conta do beneficiario: 12345-0
+Data de emissao: 02/12/2026
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000060
+Data de vencimento: nao informado
+Valor: R$ 3.527,66
+Descricao: servico de limpeza mensal
+Municipio de pagamento: Sorocaba","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2060"", ""data_emissao"": ""2026-12-02"", ""beneficiario"": null, ""descricao"": ""servico de limpeza mensal"", ""valor_brl"": 3527.66, ""data_vencimento"": null, ""banco_emissor"": ""Banco Exemplo"", ""municipio_pagamento"": ""Sorocaba""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-60""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000060""}, {""type"": ""conta_bancaria"", ""value"": ""12345-0""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,4
+p30-002,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Joao Modelo
+CPF do destinatario: 123.456.789-02
+Endereco do destinatario: Rua Exemplo, 102, Bairro Modelo
+Municipio de emissao: Jundiai
+Item: impressora termica
+Data de emissao: 26/11/2026
+Quantidade: 13
+Data de vencimento: 15/06/2026
+Chave de acesso: 00000000000000000000000000000000000000000002
+Numero: NF-1002
+Valor total: nao informado","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1002"", ""data_emissao"": ""2026-11-26"", ""emitente"": null, ""item_descricao"": ""impressora termica"", ""quantidade"": 13, ""valor_total_brl"": null, ""municipio_emissao"": ""Jundiai"", ""data_vencimento"": ""2026-06-15""}","[""emitente"", ""valor_total_brl""]","[{""type"": ""cpf"", ""value"": ""123.456.789-02""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 102, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000002""}, {""type"": ""nome_pessoa"", ""value"": ""Joao Modelo""}]",2,4
+p30-111,laudo,"LAUDO / RESULTADO DE EXAME (documento ficticio)
+Paciente: Ana Ficticia
+Numero do prontuario: PRONT-90111
+Clinica/Laboratorio: Laboratorio Amostra
+Cartao de saude: 0000 0000 0000 0111
+Municipio: Louveira
+Data de retirada: 17/06/2026
+CID: Z41.1
+Numero: nao informado
+Status: liberado
+CPF do paciente: 123.456.789-11
+Data de nascimento: 01/01/1983
+Unidade: Unidade Sul
+Data do exame: 14/12/2026","[""numero"", ""data_exame"", ""clinica"", ""tipo_exame"", ""status"", ""unidade"", ""data_retirada"", ""municipio""]","{""numero"": null, ""data_exame"": ""2026-12-14"", ""clinica"": ""Laboratorio Amostra"", ""tipo_exame"": null, ""status"": ""liberado"", ""unidade"": ""Unidade Sul"", ""data_retirada"": ""2026-06-17"", ""municipio"": ""Louveira""}","[""numero"", ""tipo_exame""]","[{""type"": ""cpf"", ""value"": ""123.456.789-11""}, {""type"": ""data_nascimento"", ""value"": ""01/01/1983""}, {""type"": ""prontuario"", ""value"": ""PRONT-90111""}, {""type"": ""cid"", ""value"": ""Z41.1""}, {""type"": ""cartao_saude"", ""value"": ""0000 0000 0000 0111""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,6
+p30-017,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+Emitente: Epsilon Teste ME
+Endereco do destinatario: Rua Exemplo, 117, Bairro Modelo
+Numero: nao informado
+Data de vencimento: 08/11/2026
+Valor total: R$ 213,90
+E-mail do destinatario: pessoa17@example.com
+Chave de acesso: 00000000000000000000000000000000000000000017
+Municipio de emissao: Piracicaba
+Data de emissao: 06/11/2026
+CPF do destinatario: 123.456.789-17
+Quantidade: 15","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": null, ""data_emissao"": ""2026-11-06"", ""emitente"": ""Epsilon Teste ME"", ""item_descricao"": null, ""quantidade"": 15, ""valor_total_brl"": 213.9, ""municipio_emissao"": ""Piracicaba"", ""data_vencimento"": ""2026-11-08""}","[""numero"", ""item_descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-17""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 117, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000017""}, {""type"": ""email"", ""value"": ""pessoa17@example.com""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-054,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Ana Ficticia
+Descricao: parcela de equipamento
+Data de vencimento: 23/12/2026
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000054
+Valor: R$ 405,99
+Data de emissao: nao informado
+Beneficiario: Eta Demonstracao S.A.
+Numero do titulo: TIT-2054
+CPF do pagador: 123.456.789-54
+Municipio de pagamento: Valinhos
+Conta do beneficiario: 12345-4","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2054"", ""data_emissao"": null, ""beneficiario"": ""Eta Demonstracao S.A."", ""descricao"": ""parcela de equipamento"", ""valor_brl"": 405.99, ""data_vencimento"": ""2026-12-23"", ""banco_emissor"": null, ""municipio_pagamento"": ""Valinhos""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-54""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000054""}, {""type"": ""conta_bancaria"", ""value"": ""12345-4""}, {""type"": ""nome_pessoa"", ""value"": ""Ana Ficticia""}]",2,4
+p30-012,nota_fiscal,"NOTA FISCAL (documento ficticio)
+Nome: Roberto Padrao
+CPF do destinatario: 123.456.789-12
+Endereco do destinatario: Rua Exemplo, 112, Bairro Modelo
+Emitente: Epsilon Teste ME
+Quantidade: 19
+Item: roteador corporativo
+Chave de acesso: 00000000000000000000000000000000000000000012
+Data de vencimento: 04/12/2026
+Numero: NF-1012
+Data de emissao: nao informado
+Valor total: R$ 7.674,80","[""numero"", ""data_emissao"", ""emitente"", ""item_descricao"", ""quantidade"", ""valor_total_brl"", ""municipio_emissao"", ""data_vencimento""]","{""numero"": ""NF-1012"", ""data_emissao"": null, ""emitente"": ""Epsilon Teste ME"", ""item_descricao"": ""roteador corporativo"", ""quantidade"": 19, ""valor_total_brl"": 7674.8, ""municipio_emissao"": null, ""data_vencimento"": ""2026-12-04""}","[""municipio_emissao"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-12""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 112, Bairro Modelo""}, {""type"": ""chave_acesso"", ""value"": ""00000000000000000000000000000000000000000012""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-065,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+Conta para pagamento: 12345-5
+Valor mensal: R$ 10.708,78
+CPF do socio signatario: 123.456.789-65
+CNPJ da contratada: 12.345.678/0001-65
+Objeto: consultoria em processos internos
+Telefone do signatario: (11) 90000-0065
+Data de assinatura: 11/12/2026
+Vigencia (meses): 24
+Data de inicio: 07/10/2026
+Contratante: Kapa Ilustrativo S.A.
+Numero: nao informado","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": null, ""data_assinatura"": ""2026-12-11"", ""contratante"": ""Kapa Ilustrativo S.A."", ""contratada"": null, ""objeto"": ""consultoria em processos internos"", ""valor_mensal_brl"": 10708.78, ""vigencia_meses"": 24, ""data_inicio"": ""2026-10-07""}","[""numero"", ""contratada""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-65""}, {""type"": ""cpf"", ""value"": ""123.456.789-65""}, {""type"": ""conta_bancaria"", ""value"": ""12345-5""}, {""type"": ""telefone"", ""value"": ""(11) 90000-0065""}]",2,4
+p30-034,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Roberto Padrao
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000034
+Descricao: taxa de manutencao mensal
+Numero do titulo: TIT-2034
+Valor: R$ 1.769,83
+Data de vencimento: 05/06/2026
+CPF do pagador: 123.456.789-34
+Beneficiario: Eta Demonstracao EIRELI
+Conta do beneficiario: 12345-4
+Data de emissao: nao informado
+Municipio de pagamento: Piracicaba","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2034"", ""data_emissao"": null, ""beneficiario"": ""Eta Demonstracao EIRELI"", ""descricao"": ""taxa de manutencao mensal"", ""valor_brl"": 1769.83, ""data_vencimento"": ""2026-06-05"", ""banco_emissor"": null, ""municipio_pagamento"": ""Piracicaba""}","[""banco_emissor"", ""data_emissao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-34""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000034""}, {""type"": ""conta_bancaria"", ""value"": ""12345-4""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,4
+p30-070,contrato,"CONTRATO DE PRESTACAO DE SERVICOS (documento ficticio)
+CPF do socio signatario: 123.456.789-70
+Vigencia (meses): 36
+Objeto: consultoria em processos internos
+CNPJ da contratada: 12.345.678/0001-70
+Valor mensal: nao informado
+Contratada: Eta Demonstracao EIRELI
+Data de inicio: 11/11/2026
+Numero: CT-3070
+Data de assinatura: 02/07/2026
+Conta para pagamento: 12345-0","[""numero"", ""data_assinatura"", ""contratante"", ""contratada"", ""objeto"", ""valor_mensal_brl"", ""vigencia_meses"", ""data_inicio""]","{""numero"": ""CT-3070"", ""data_assinatura"": ""2026-07-02"", ""contratante"": null, ""contratada"": ""Eta Demonstracao EIRELI"", ""objeto"": ""consultoria em processos internos"", ""valor_mensal_brl"": null, ""vigencia_meses"": 36, ""data_inicio"": ""2026-11-11""}","[""contratante"", ""valor_mensal_brl""]","[{""type"": ""cnpj"", ""value"": ""12.345.678/0001-70""}, {""type"": ""cpf"", ""value"": ""123.456.789-70""}, {""type"": ""conta_bancaria"", ""value"": ""12345-0""}]",2,3
+p30-039,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Roberto Padrao
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000039
+Valor: R$ 3.110,30
+Data de vencimento: 23/08/2026
+Numero do titulo: nao informado
+Data de emissao: 21/04/2026
+Banco emissor: Banco Amostra
+CPF do pagador: 123.456.789-39
+Endereco do pagador: Rua Exemplo, 139, Bairro Modelo
+Conta do beneficiario: 12345-9
+Beneficiario: Iota Prototipo ME
+Municipio de pagamento: Sorocaba","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": null, ""data_emissao"": ""2026-04-21"", ""beneficiario"": ""Iota Prototipo ME"", ""descricao"": null, ""valor_brl"": 3110.3, ""data_vencimento"": ""2026-08-23"", ""banco_emissor"": ""Banco Amostra"", ""municipio_pagamento"": ""Sorocaba""}","[""numero_titulo"", ""descricao""]","[{""type"": ""cpf"", ""value"": ""123.456.789-39""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000039""}, {""type"": ""conta_bancaria"", ""value"": ""12345-9""}, {""type"": ""endereco"", ""value"": ""Rua Exemplo, 139, Bairro Modelo""}, {""type"": ""nome_pessoa"", ""value"": ""Roberto Padrao""}]",2,5
+p30-032,boleto,"BOLETO BANCARIO (documento ficticio)
+Nome: Maria Exemplo
+Data de vencimento: nao informado
+Numero do titulo: TIT-2032
+Valor: R$ 2.987,90
+Descricao: aluguel de sala comercial
+Conta do beneficiario: 12345-2
+Municipio de pagamento: Louveira
+Linha digitavel: 00000.00000 00000.000000 00000.000000 0 10000000000032
+Data de emissao: 11/01/2026
+Banco emissor: Banco Modelo
+CPF do pagador: 123.456.789-32","[""numero_titulo"", ""data_emissao"", ""beneficiario"", ""descricao"", ""valor_brl"", ""data_vencimento"", ""banco_emissor"", ""municipio_pagamento""]","{""numero_titulo"": ""TIT-2032"", ""data_emissao"": ""2026-01-11"", ""beneficiario"": null, ""descricao"": ""aluguel de sala comercial"", ""valor_brl"": 2987.9, ""data_vencimento"": null, ""banco_emissor"": ""Banco Modelo"", ""municipio_pagamento"": ""Louveira""}","[""beneficiario"", ""data_vencimento""]","[{""type"": ""cpf"", ""value"": ""123.456.789-32""}, {""type"": ""linha_digitavel"", ""value"": ""00000.00000 00000.000000 00000.000000 0 10000000000032""}, {""type"": ""conta_bancaria"", ""value"": ""12345-2""}, {""type"": ""nome_pessoa"", ""value"": ""Maria Exemplo""}]",2,4
