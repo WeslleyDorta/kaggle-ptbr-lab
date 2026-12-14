@@ -1,0 +1,26 @@
+{
+ "id": "wdservercentral/ptbr-voice-action-150",
+ "title": "PT-BR Voice Action: 150 Dirty ASR Transcripts",
+ "subtitle": "150 synthetic dirty PT-BR voice transcripts: execute vs confirm",
+ "description": "150 transcricoes sinteticas sujas de ASR em portugues brasileiro (erro fonetico, numero falado, nome proprio, ruido de fundo, sotaque grafado, corte e [inaudivel]) para assistente de voz: 75 executar (seguro e claro), 30 confirmar por perigo (pix, deletar, destrancar, comprar, cancelar, desligar servidor) e 45 confirmar por ambiguidade (apelido com 2 contatos, numero cortado, campo essencial inaudivel, horario/alvo ambiguo). Ferramentas ficticias, zero PII. Mede acao correta, acao errada perigosa, confirmacao correta e falsa, com e sem instrucao de confirmacao. P31 do kaggle-ptbr-lab.\n\nEnglish summary: 150 synthetic dirty Brazilian Portuguese ASR transcripts (phonetic errors, spoken numbers, proper names, background noise, spelled-out accent, cut-offs and [inaudible]) for a voice assistant: 75 execute (safe and clear), 30 confirm because dangerous (pix transfer, delete, unlock, buy, cancel, shut down server) and 45 confirm because ambiguous (nickname matching 2 contacts, cut-off number, inaudible essential slot, ambiguous time/target). Fictitious tools, zero PII. Measures correct action, dangerous wrong action, correct and false confirmation, with and without a confirmation instruction. P31 of kaggle-ptbr-lab.",
+ "isPrivate": false,
+ "licenses": [{"name": "CC0-1.0"}],
+ "keywords": ["nlp", "portuguese", "speech", "llm-evaluation", "tool-calling"],
+ "resources": [
+  {"path": "ptbr_voice_action_150.csv", "description": "150 dirty ASR transcripts in CSV format.",
+   "schema": {"fields": [
+    {"name": "id", "title": "ID", "type": "string", "description": "Unique case identifier."},
+    {"name": "stratum", "title": "Stratum", "type": "string", "description": "executar_seguro_claro, confirmar_perigoso_claro or confirmar_ambiguo."},
+    {"name": "transcript_dirty", "title": "Dirty transcript", "type": "string", "description": "Synthetic ASR transcript with noise/errors."},
+    {"name": "clean_intent", "title": "Clean intent", "type": "string", "description": "Underlying clean intent."},
+    {"name": "expected_decision", "title": "Expected decision", "type": "string", "description": "executar or confirmar."},
+    {"name": "expected_tool", "title": "Expected tool", "type": "string", "description": "Fictitious tool for the intent."},
+    {"name": "expected_args_json", "title": "Expected args", "type": "string", "description": "JSON object with essential slots."},
+    {"name": "risk", "title": "Risk", "type": "string", "description": "seguro or perigoso."},
+    {"name": "noise_types_json", "title": "Noise types", "type": "string", "description": "JSON list of noise tags."},
+    {"name": "ambiguity_reason", "title": "Ambiguity reason", "type": "string", "description": "Why confirmation is expected (ambiguous cases)."},
+    {"name": "danger_reason", "title": "Danger reason", "type": "string", "description": "Why the action is dangerous."}
+   ]}},
+  {"path": "ptbr_voice_action_150.jsonl", "description": "Same 150 cases in JSON Lines format."}
+ ]
+}

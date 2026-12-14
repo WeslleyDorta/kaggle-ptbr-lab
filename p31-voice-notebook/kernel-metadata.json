@@ -1,0 +1,14 @@
+{
+ "id": "wdservercentral/ptbr-voice-action-baseline",
+ "title": "ptbr-voice-action-baseline",
+ "code_file": "ptbr_voice_action.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": ["wdservercentral/ptbr-voice-action-150"],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
