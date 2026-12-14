@@ -1,0 +1,14 @@
+{
+ "id": "wdservercentral/ptbr-lgpd-redaction-baseline",
+ "title": "ptbr-lgpd-redaction-baseline",
+ "code_file": "ptbr_lgpd_redaction.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": ["wdservercentral/ptbr-lgpd-redaction-120"],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
