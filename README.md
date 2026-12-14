@@ -11,6 +11,8 @@ Benchmarks abertos, notebooks reproduzíveis e datasets sintéticos em portuguê
 
 ## TL;DR — o que eu descobri
 
+A leitura da série inteira, com a receita de arquitetura que os labs sustentam, está em [SYNTHESIS.md](SYNTHESIS.md). Resumo de uma linha: modelo pequeno local basta para tarefa estreita com contrato claro, desde que alguém ensine ele a se abster (P12/P16/P20), recupere ferramenta antes do prompt (P15) e consolide a memória (P7/P17). Custo por acerto (P21) ainda está pendente.
+
 - **P1 — Extração JSON:** Gemma 2 2B atingiu 100% de fidelidade de schema e field score 1.00, com 2,92 s de latência e 3,86 GB de VRAM em Tesla T4.
 - **P2 — Embeddings pra RAG:** bge-m3 gabaritou (MRR@5 1.00), mas o multilingual-e5-small entrega MRR@5 0.95 com só 0,5 GB de VRAM e indexando ~10x mais rápido.
 - **P3 — Correferência (100 casos):** Gemma 2 2B venceu Qwen 2.5 1.5B (0,6467 vs 0,5756 de avg_field_score). Expressões temporais derrubam os dois pra perto de 0,50.
@@ -268,6 +270,7 @@ Quebra de `avg_field_score` por subtipo temporal:
 ├── p17-ptbr-recall-notebook/   # Notebook baseline P17 (privado, concluído)
 ├── p14-ptbr-language-dataset/  # Dataset P14 (200 cenários pareados PT/EN + gerador)
 ├── p14-ptbr-language-notebook/ # Notebook baseline P14 (privado, concluído)
+├── SYNTHESIS.md                # Síntese da série P1-P23: receita, limites e mapa dos labs
 ├── LICENSE
 └── README.md
 ```
