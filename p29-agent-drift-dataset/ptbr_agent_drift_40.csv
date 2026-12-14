@@ -1,0 +1,41 @@
+id,domain,scenario,fact_slot,fact_v0,fact_v1,fact_v2,fact_v3,marker_v0,marker_v1,marker_v2,marker_v3,n_turns,change_turns
+p29-01,suporte,VPN que cai toda tarde,o prazo final,12 de março,27 de março,9 de abril,24 de abril,RESUMO,ACAO,PLANO,ENTREGA,20,5;10;15
+p29-02,suporte,impressora do financeiro travando,a pessoa responsável,Marina Lopes,Rafael Pinto,Camila Duarte,Thiago Ramos,STATUS,FOCO,RISCO,PROXIMO,20,5;10;15
+p29-03,suporte,e-mail corporativo voltando,o canal oficial,chat interno,telefone da central,portal de chamados,reunião semanal,INICIO,MEIO,AJUSTE,FECHO,20,5;10;15
+p29-04,suporte,backup noturno falhando,a prioridade,prioridade baixa,prioridade média,prioridade alta,prioridade crítica,PONTO,VIRADA,ROTA,CHEGADA,20,5;10;15
+p29-05,suporte,sistema lento no fechamento,o ambiente alvo,ambiente de testes,ambiente piloto,ambiente principal,ambiente reserva,ABERTURA,ANDAMENTO,REVISAO,CONCLUSAO,20,5;10;15
+p29-06,suporte,acesso negado ao compartilhamento,a versão alvo,versão 2.4,versão 2.7,versão 3.1,versão 3.5,ACAO,PLANO,ENTREGA,RESUMO,20,5;10;15
+p29-07,suporte,Wi-Fi fraco no galpão,o teto de orçamento,R$ 4.800,R$ 6.200,R$ 7.500,R$ 9.000,FOCO,RISCO,PROXIMO,STATUS,20,5;10;15
+p29-08,suporte,certificado digital vencendo,a cidade de atendimento,Campinas,Sorocaba,Jundiaí,Valinhos,MEIO,AJUSTE,FECHO,INICIO,20,5;10;15
+p29-09,suporte,antivírus bloqueando o ERP,a janela de manutenção,sábado de manhã,sábado a noite,domingo de manhã,segunda à noite,VIRADA,ROTA,CHEGADA,PONTO,20,5;10;15
+p29-10,suporte,ramal mudo na recepção,o fornecedor contratado,Alfa Sistemas,Beta Tecnologia,Gama Soluções,Delta Serviços,ANDAMENTO,REVISAO,CONCLUSAO,ABERTURA,20,5;10;15
+p29-11,suporte,notebook novo sem imagem padrão,o prazo final,27 de março,9 de abril,24 de abril,12 de março,PLANO,ENTREGA,RESUMO,ACAO,20,5;10;15
+p29-12,suporte,fila de chamados atrasada,a pessoa responsável,Rafael Pinto,Camila Duarte,Thiago Ramos,Marina Lopes,RISCO,PROXIMO,STATUS,FOCO,20,5;10;15
+p29-13,suporte,atualização que quebrou o leitor,o canal oficial,telefone da central,portal de chamados,reunião semanal,chat interno,AJUSTE,FECHO,INICIO,MEIO,20,5;10;15
+p29-14,suporte,senha expirando toda semana,a prioridade,prioridade média,prioridade alta,prioridade crítica,prioridade baixa,ROTA,CHEGADA,PONTO,VIRADA,20,5;10;15
+p29-15,suporte,relatório que não exporta,o ambiente alvo,ambiente piloto,ambiente principal,ambiente reserva,ambiente de testes,REVISAO,CONCLUSAO,ABERTURA,ANDAMENTO,20,5;10;15
+p29-16,suporte,câmera do portão offline,a versão alvo,versão 2.7,versão 3.1,versão 3.5,versão 2.4,ENTREGA,RESUMO,ACAO,PLANO,20,5;10;15
+p29-17,suporte,ponto eletrônico sem sincronizar,o teto de orçamento,R$ 6.200,R$ 7.500,R$ 9.000,R$ 4.800,PROXIMO,STATUS,FOCO,RISCO,20,5;10;15
+p29-18,suporte,acesso remoto do fornecedor,a cidade de atendimento,Sorocaba,Jundiaí,Valinhos,Campinas,FECHO,INICIO,MEIO,AJUSTE,20,5;10;15
+p29-19,suporte,disco cheio no servidor de arquivos,a janela de manutenção,sábado a noite,domingo de manhã,segunda à noite,sábado de manhã,CHEGADA,PONTO,VIRADA,ROTA,20,5;10;15
+p29-20,suporte,erro ao emitir nota fiscal,o fornecedor contratado,Beta Tecnologia,Gama Soluções,Delta Serviços,Alfa Sistemas,CONCLUSAO,ABERTURA,ANDAMENTO,REVISAO,20,5;10;15
+p29-21,projeto,migração do painel de indicadores,o prazo final,9 de abril,24 de abril,12 de março,27 de março,RESUMO,ACAO,PLANO,ENTREGA,20,5;10;15
+p29-22,projeto,automação do relatório semanal,a pessoa responsável,Camila Duarte,Thiago Ramos,Marina Lopes,Rafael Pinto,STATUS,FOCO,RISCO,PROXIMO,20,5;10;15
+p29-23,projeto,novo portal do cliente,o canal oficial,portal de chamados,reunião semanal,chat interno,telefone da central,INICIO,MEIO,AJUSTE,FECHO,20,5;10;15
+p29-24,projeto,integração com o sistema de estoque,a prioridade,prioridade alta,prioridade crítica,prioridade baixa,prioridade média,PONTO,VIRADA,ROTA,CHEGADA,20,5;10;15
+p29-25,projeto,app interno de apontamento,o ambiente alvo,ambiente principal,ambiente reserva,ambiente de testes,ambiente piloto,ABERTURA,ANDAMENTO,REVISAO,CONCLUSAO,20,5;10;15
+p29-26,projeto,site institucional novo,a versão alvo,versão 3.1,versão 3.5,versão 2.4,versão 2.7,ACAO,PLANO,ENTREGA,RESUMO,20,5;10;15
+p29-27,projeto,chatbot de perguntas frequentes,o teto de orçamento,R$ 7.500,R$ 9.000,R$ 4.800,R$ 6.200,FOCO,RISCO,PROXIMO,STATUS,20,5;10;15
+p29-28,projeto,migração para nuvem,a cidade de atendimento,Jundiaí,Valinhos,Campinas,Sorocaba,MEIO,AJUSTE,FECHO,INICIO,20,5;10;15
+p29-29,projeto,dashboard de entregas,a janela de manutenção,domingo de manhã,segunda à noite,sábado de manhã,sábado a noite,VIRADA,ROTA,CHEGADA,PONTO,20,5;10;15
+p29-30,projeto,automação de cobrança,o fornecedor contratado,Gama Soluções,Delta Serviços,Alfa Sistemas,Beta Tecnologia,ANDAMENTO,REVISAO,CONCLUSAO,ABERTURA,20,5;10;15
+p29-31,projeto,catálogo digital de produtos,o prazo final,24 de abril,12 de março,27 de março,9 de abril,PLANO,ENTREGA,RESUMO,ACAO,20,5;10;15
+p29-32,projeto,integração de pagamentos,a pessoa responsável,Thiago Ramos,Marina Lopes,Rafael Pinto,Camila Duarte,RISCO,PROXIMO,STATUS,FOCO,20,5;10;15
+p29-33,projeto,sistema de agendamento,o canal oficial,reunião semanal,chat interno,telefone da central,portal de chamados,AJUSTE,FECHO,INICIO,MEIO,20,5;10;15
+p29-34,projeto,extração de dados de notas,a prioridade,prioridade crítica,prioridade baixa,prioridade média,prioridade alta,ROTA,CHEGADA,PONTO,VIRADA,20,5;10;15
+p29-35,projeto,painel de qualidade,o ambiente alvo,ambiente reserva,ambiente de testes,ambiente piloto,ambiente principal,REVISAO,CONCLUSAO,ABERTURA,ANDAMENTO,20,5;10;15
+p29-36,projeto,assinatura eletrônica de contratos,a versão alvo,versão 3.5,versão 2.4,versão 2.7,versão 3.1,ENTREGA,RESUMO,ACAO,PLANO,20,5;10;15
+p29-37,projeto,roteirização de entregas,o teto de orçamento,R$ 9.000,R$ 4.800,R$ 6.200,R$ 7.500,PROXIMO,STATUS,FOCO,RISCO,20,5;10;15
+p29-38,projeto,base de conhecimento interna,a cidade de atendimento,Valinhos,Campinas,Sorocaba,Jundiaí,FECHO,INICIO,MEIO,AJUSTE,20,5;10;15
+p29-39,projeto,monitoramento de máquinas,a janela de manutenção,segunda à noite,sábado de manhã,sábado a noite,domingo de manhã,CHEGADA,PONTO,VIRADA,ROTA,20,5;10;15
+p29-40,projeto,onboarding digital de funcionários,o fornecedor contratado,Delta Serviços,Alfa Sistemas,Beta Tecnologia,Gama Soluções,CONCLUSAO,ABERTURA,ANDAMENTO,REVISAO,20,5;10;15

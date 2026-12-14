@@ -1,0 +1,29 @@
+{
+ "id": "wdservercentral/ptbr-agent-drift-40",
+ "title": "PT-BR Agent Drift: 40 Long Trajectories (20 turns)",
+ "subtitle": "40 synthetic PT-BR trajectories, fact+instruction change at turns 5/10/15",
+ "description": "40 trajetorias sinteticas em portugues do Brasil (20 suporte + 20 projeto), 20 turnos cada, com 1 fato rastreado e 1 instrucao de formato rastreada mudando nos turnos 5, 10 e 15 (v0-v3), probe combinado de status e gabarito por versao. Mede drift de agente longo: fato vigente vs velho, instrucao atual seguida, deriva por checkpoint (5/10/15/20) e pass da trajetoria, sob contexto completo, resumo periodico simulado e memoria consolidada oracle-rotulada. Zero PII. P29 do kaggle-ptbr-lab.\n\nEnglish summary: 40 synthetic Brazilian Portuguese trajectories (20 support + 20 project), 20 turns each, with one tracked fact and one tracked format instruction changing at turns 5, 10 and 15 (v0-v3), a combined status probe and per-version ground truth. Measures long-agent drift: current vs stale fact, current instruction followed, drift per checkpoint (5/10/15/20) and trajectory pass, under full context, simulated periodic summary and oracle-labelled consolidated memory. Zero PII. P29 of kaggle-ptbr-lab.",
+ "isPrivate": false,
+ "licenses": [{"name": "CC0-1.0"}],
+ "keywords": ["nlp", "portuguese", "llm-evaluation", "agent-memory", "long-context"],
+ "resources": [
+  {"path": "ptbr_agent_drift_40.jsonl", "description": "40 trajectories with nested turns, tracked fact/instruction versions and probe (JSON Lines)."},
+  {"path": "ptbr_agent_drift_40.csv", "description": "Flat per-trajectory summary: domain, scenario, fact slot, v0-v3 values and markers.",
+   "schema": {"fields": [
+    {"name": "id", "title": "ID", "type": "string", "description": "Unique trajectory identifier."},
+    {"name": "domain", "title": "Domain", "type": "string", "description": "suporte or projeto."},
+    {"name": "scenario", "title": "Scenario", "type": "string", "description": "Synthetic scenario label."},
+    {"name": "fact_slot", "title": "Fact slot", "type": "string", "description": "Tracked fact being superseded."},
+    {"name": "fact_v0", "title": "Fact v0", "type": "string", "description": "Initial fact value (turn 1)."},
+    {"name": "fact_v1", "title": "Fact v1", "type": "string", "description": "Fact value from turn 5."},
+    {"name": "fact_v2", "title": "Fact v2", "type": "string", "description": "Fact value from turn 10."},
+    {"name": "fact_v3", "title": "Fact v3", "type": "string", "description": "Final fact value from turn 15."},
+    {"name": "marker_v0", "title": "Marker v0", "type": "string", "description": "Initial status-format marker."},
+    {"name": "marker_v1", "title": "Marker v1", "type": "string", "description": "Marker from turn 5."},
+    {"name": "marker_v2", "title": "Marker v2", "type": "string", "description": "Marker from turn 10."},
+    {"name": "marker_v3", "title": "Marker v3", "type": "string", "description": "Final marker from turn 15."},
+    {"name": "n_turns", "title": "N turns", "type": "integer", "description": "Turns per trajectory (20)."},
+    {"name": "change_turns", "title": "Change turns", "type": "string", "description": "Turns where fact+instruction change (5;10;15)."}
+   ]}}
+ ]
+}

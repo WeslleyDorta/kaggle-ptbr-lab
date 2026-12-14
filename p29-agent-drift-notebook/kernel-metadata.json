@@ -1,0 +1,14 @@
+{
+ "id": "wdservercentral/ptbr-agent-drift-baseline",
+ "title": "ptbr-agent-drift-baseline",
+ "code_file": "ptbr_agent_drift.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": ["wdservercentral/ptbr-agent-drift-40"],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
