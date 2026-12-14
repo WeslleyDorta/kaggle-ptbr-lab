@@ -88,11 +88,16 @@ sentido para o seu caso e meça no seu tráfego antes de confiar.
    ainda está fechando, então trate o roteamento como desenho a validar
    no seu volume, não como número pronto.
 
-### Adapter de abstenção: treine o seu
+### Adapter de abstenção: baixe e use
 
-O adapter do P12 está hoje num dataset privado, então não vou fingir um
-download público que não existe. O caminho reproduzível é treinar o seu
-com a mesma receita, trocando o catálogo de ferramentas pelo seu:
+O adapter do P12 está público para download direto, sem conta no Kaggle
+para baixar o arquivo pela página:
+[ptbr-abstention-qlora-adapter](https://www.kaggle.com/datasets/wdservercentral/ptbr-abstention-qlora-adapter)
+(CC0, cerca de 21 MB, QLoRA r=8 sobre Qwen/Qwen3.5-2B).
+
+
+
+Se preferir treinar o seu no seu catálogo, a receita é a mesma:
 
 - Base Qwen3.5-2B em 4-bit, QLoRA r=8, alpha=16, 2 épocas, sequência
   até 1024, batch efetivo 16.
@@ -117,7 +122,7 @@ model = AutoModelForCausalLM.from_pretrained(
     device_map="auto",
     torch_dtype=torch.float16,
 )
-model = PeftModel.from_pretrained(model, "caminho/do/seu/adapter")
+model = PeftModel.from_pretrained(model, "./adapter-p12")
 ```
 
 Confira que o adapter carregou de verdade antes de medir qualquer

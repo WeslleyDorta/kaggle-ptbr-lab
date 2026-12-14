@@ -31,6 +31,8 @@ A receita que os labs sustentam, peça por peça:
 
 ## Como usar na sua IA
 
+Adapter do P12 público para download direto: https://www.kaggle.com/datasets/wdservercentral/ptbr-abstention-qlora-adapter (CC0, QLoRA r=8 sobre Qwen/Qwen3.5-2B).
+
 Esta síntese é leitura de decisão, não manual de instalação. Para
 aplicar, o caminho curto está na seção "Como usar na sua IA" do
 [README](README.md): receita passo a passo, treino do adapter de
