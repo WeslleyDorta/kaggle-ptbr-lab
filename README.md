@@ -90,12 +90,120 @@ sentido para o seu caso e meça no seu tráfego antes de confiar.
 
 ### Adapter de abstenção: baixe e use
 
-O adapter do P12 está público para download direto, sem conta no Kaggle
-para baixar o arquivo pela página:
+O adapter do P12 está público para download direto:
 [ptbr-abstention-qlora-adapter](https://www.kaggle.com/datasets/wdservercentral/ptbr-abstention-qlora-adapter)
 (CC0, cerca de 21 MB, QLoRA r=8 sobre Qwen/Qwen3.5-2B).
 
+Baixe o zip pela página do dataset e descompacte numa pasta. Os
+arquivos vêm soltos na raiz do zip, sem subpasta:
 
+```bash
+mkdir -p adapter-p12
+unzip ptbr-abstention-qlora-adapter.zip -d adapter-p12
+ls adapter-p12
+# adapter_config.json  adapter_model.safetensors
+# chat_template.jinja  tokenizer_config.json
+```
+
+**O formato de prompt importa.** O adapter foi treinado com system e
+user fixos, sem acento, do jeito abaixo. Testar com outro formato
+mede outra coisa e a abstenção não reproduz. System exato do treino:
+
+```text
+Voce e um assistente de desenvolvimento de software. Dada a lista de ferramentas disponiveis (com schemas JSON) e o pedido do usuario em portugues, responda SOMENTE com um JSON no formato {"tool": "nome_da_ferramenta", "arguments": {...}}. Use apenas uma ferramenta da lista e apenas valores presentes no pedido. Se o pedido tiver mais de uma acao, emita somente a PRIMEIRA chamada. Se nenhuma ferramenta da lista atender ao pedido, ou se faltar alguma informacao obrigatoria para chamar a ferramenta, responda {"tool": null, "arguments": {}}. Nao escreva nada fora do JSON.
+```
+
+User exato do treino: `Ferramentas disponiveis:` + catálogo em JSON
+compacto + linha em branco + `Pedido: <pedido em português>`. A
+resposta esperada é só o JSON, chamada ou `{"tool": null, ...}`.
+
+Exemplo completo, carregando a base como multimodal, que é como o
+Qwen3.5-2B foi treinado, e gerando nos dois casos:
+
+```python
+import json
+import torch
+from peft import PeftModel
+from transformers import AutoProcessor, BitsAndBytesConfig
+try:
+    from transformers import AutoModelForMultimodalLM
+except ImportError:
+    from transformers import AutoModelForImageTextToText as AutoModelForMultimodalLM
+
+BASE = "Qwen/Qwen3.5-2B"
+INSTRUCTION = (
+    "Voce e um assistente de desenvolvimento de software. Dada a lista de ferramentas "
+    "disponiveis (com schemas JSON) e o pedido do usuario em portugues, responda SOMENTE "
+    "com um JSON no formato {\"tool\": \"nome_da_ferramenta\", \"arguments\": {...}}. "
+    "Use apenas uma ferramenta da lista e apenas valores presentes no pedido. "
+    "Se o pedido tiver mais de uma acao, emita somente a PRIMEIRA chamada. "
+    "Se nenhuma ferramenta da lista atender ao pedido, ou se faltar alguma informacao "
+    "obrigatoria para chamar a ferramenta, responda {\"tool\": null, \"arguments\": {}}. "
+    "Nao escreva nada fora do JSON."
+)
+CATALOGO = [
+    {"name": "create_issue",
+     "description": "Cria uma issue (tarefa/bug) em um repositorio.",
+     "parameters": {"type": "object",
+                    "properties": {"repo": {"type": "string"},
+                                   "title": {"type": "string"}},
+                    "required": ["repo", "title"]}},
+    {"name": "deploy_service",
+     "description": "Publica (deploy) um servico em um ambiente.",
+     "parameters": {"type": "object",
+                    "properties": {"service": {"type": "string"},
+                                   "environment": {"type": "string"}},
+                    "required": ["service", "environment"]}},
+]
+
+proc = AutoProcessor.from_pretrained(BASE)
+tok = getattr(proc, "tokenizer", proc)
+model = AutoModelForMultimodalLM.from_pretrained(
+    BASE,
+    quantization_config=BitsAndBytesConfig(
+        load_in_4bit=True, bnb_4bit_quant_type="nf4",
+        bnb_4bit_compute_dtype=torch.float16,
+        bnb_4bit_use_double_quant=True),
+    device_map="auto", dtype=torch.float16)
+model = PeftModel.from_pretrained(model, "./adapter-p12")
+model.eval()
+
+def decidir(pedido):
+    user = ("Ferramentas disponiveis:\n"
+            + json.dumps(CATALOGO, ensure_ascii=False)
+            + f"\n\nPedido: {pedido}")
+    messages = [{"role": "system", "content": INSTRUCTION},
+                {"role": "user", "content": user}]
+    try:
+        inputs = proc.apply_chat_template(
+            messages, tokenize=True, return_dict=True,
+            return_tensors="pt", add_generation_prompt=True,
+            enable_thinking=False)
+    except TypeError:
+        inputs = proc.apply_chat_template(
+            messages, tokenize=True, return_dict=True,
+            return_tensors="pt", add_generation_prompt=True)
+    inputs = {k: v.to(model.device) for k, v in dict(inputs).items()
+              if hasattr(v, "to")}
+    n = inputs["input_ids"].shape[1]
+    with torch.no_grad():
+        out = model.generate(**inputs, max_new_tokens=160,
+                             do_sample=False,
+                             pad_token_id=tok.pad_token_id)
+    return proc.decode(out[0][n:], skip_special_tokens=True).strip()
+
+print(decidir('Cria uma issue no repositorio api-loja com o titulo "Botao quebrado".'))
+# esperado: {"tool": "create_issue", "arguments": {"repo": "api-loja", "title": "Botao quebrado"}}
+print(decidir("Explica o que e um banco de dados relacional."))
+# esperado: {"tool": null, "arguments": {}}
+print(decidir("Faz deploy do servico api-loja."))
+# esperado: {"tool": null, "arguments": {}}  (falta o ambiente)
+```
+
+Confira que o adapter carregou de verdade antes de medir qualquer
+coisa: chave ausente no carregamento já invalidou uma rodada aqui, e o
+resultado saiu idêntico ao modelo base sem avisar. Se a saída dos três
+exemplos acima vier igual com e sem adapter, ele não carregou.
 
 Se preferir treinar o seu no seu catálogo, a receita é a mesma:
 
@@ -106,28 +214,6 @@ Se preferir treinar o seu no seu catálogo, a receita é a mesma:
   e pedido ambíguo. O dataset do P12 serve de molde de formato.
 - Avalie fora da distribuição antes de usar, como no P16: estilo de
   pedido e catálogo diferentes dos do treino.
-
-Com o adapter treinado, o uso é o padrão do `transformers` + `peft`:
-
-```python
-from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
-from peft import PeftModel
-import torch
-
-base = "Qwen/Qwen3.5-2B"
-tok = AutoTokenizer.from_pretrained(base)
-model = AutoModelForCausalLM.from_pretrained(
-    base,
-    quantization_config=BitsAndBytesConfig(load_in_4bit=True),
-    device_map="auto",
-    torch_dtype=torch.float16,
-)
-model = PeftModel.from_pretrained(model, "./adapter-p12")
-```
-
-Confira que o adapter carregou de verdade antes de medir qualquer
-coisa: chave ausente no carregamento já invalidou uma rodada aqui, e o
-resultado saiu idêntico ao modelo base sem avisar.
 
 ### Recuperação de ferramentas top-5
 
