@@ -11,3 +11,7 @@ Modelos: Qwen3.5-2B base vs base + adapter QLoRA do P12, sem retreino.
 Mesmo protocolo e métricas do P10/P12, dois estilos de prompt.
 
 Status: rodando (privado). Resultados quando concluir, sem números inventados.
+
+## Use na sua IA
+
+Avalie o seu adapter fora da distribuição, com estilo de pedido e catálogo diferentes do treino. Acerto dentro do template não prova que o agente aguenta o usuário real.

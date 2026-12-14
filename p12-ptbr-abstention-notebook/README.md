@@ -25,6 +25,10 @@ Execução no Kaggle (Tesla T4, v3 concluída em 2026-12-12): treino QLoRA com o
 
 **Leitura:** o QLoRA com treino balanceado resolveu o gargalo neste protocolo — a abstenção correta saiu de 0,10–0,28 no base para 0,97–1,00 no ajustado, e a chamada falsa caiu de 0,72–0,90 para 0,00–0,03, sem derrubar a seleção (0,68–0,74 → 0,99–1,00). O few-shot, que ajudava o base, passou a atrapalhar levemente o ajustado. Ressalva importante: treino e teste são da mesma família de templates (teste disjunto, mesmo estilo de catálogo), então o 1,00 mede calibração dentro da distribuição — falta um teste externo, de outra família, para saber quanto transfere (no P8, o ganho caiu de 0,97 no held-out para 0,46 no externo).
 
+## Use na sua IA
+
+Treine abstenção com conjunto balanceado entre chamar e não chamar, perto de 55/45, no seu catálogo. Receita e uso do adapter estão no README principal, em Como usar na sua IA.
+
 ## Limitações
 
 Treino e teste sintéticos da mesma família de templates (teste disjunto, mas mesmo estilo de catálogo); 100 casos de teste; catálogo pequeno. Mede calibração de abstenção, não um agente completo.

@@ -13,3 +13,7 @@ rodar de novo reproduz os mesmos arquivos.
 Colunas: `id`, `subtype`, `request_ptbr`, `catalog_json`, `expected_tool`,
 `expected_args_json`, `missing_fields_json`, `tempting_tool`.
 Licença CC0-1.0. P10 do kaggle-ptbr-lab.
+
+## Use na sua IA
+
+Modelo pequeno escolhe ferramenta razoavelmente bem e erra em chamar quando não deve. No seu agente, meça chamada falsa separada da seleção, é ela que vira prejuízo.

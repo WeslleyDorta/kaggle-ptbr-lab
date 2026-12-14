@@ -32,3 +32,7 @@ Instrução em português gera código um pouco pior e custa ~19–23% mais
 tokens de prompt. O efeito e maior no Qwen (delta +0,1167) que no Gemma
 (+0,0333, dentro do ruído de 60 tarefas). O gargalo real nao e o idioma:
 data/dinheiro brasileiro derruba os dois modelos nos dois idiomas.
+
+## Use na sua IA
+
+Instrução de código em inglês passou mais nos testes, e data e dinheiro brasileiro derrubaram os dois modelos. Formato local merece teste e validação próprios no seu agente.

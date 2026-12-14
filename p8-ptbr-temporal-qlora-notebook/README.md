@@ -39,6 +39,10 @@ Por subtipo (base + ajustado, splits combinados):
 | `vague_end` | 0.5745 | 0.9220 | 0.85 |
 | `vague_soon` | 0.2162 | 0.8108 | 0.54 |
 
+## Use na sua IA
+
+Fine-tuning sintético ensina formato e resolução que prompt não ensina. Gere exemplos do seu domínio, treine QLoRA pequeno e meça fora da distribuição antes de confiar.
+
 ## Arquivos
 
 - `p8-qlora-dataset/` — gerador, treino/held-out (CSV+JSONL), teste externo P6, metadados

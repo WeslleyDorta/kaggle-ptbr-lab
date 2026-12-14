@@ -62,6 +62,10 @@ Execucao de 2026-12-13 (Tesla T4, 720 geracoes, COMPLETE). A receita fecha: adap
 | base + adapter P12 | toolsearch_top5 | 0,9467 | 0,9200 | 0,9778 | 0,0222 | 0,0000 | 452 | 2,0140 |
 | base + adapter P12 | toolsearch_top10 | 0,9867 | 0,9600 | 1,0000 | 0,0000 | 0,0000 | 735 | 2,1320 |
 
+## Use na sua IA
+
+A receita junta é o ponto: recuperação top-5 ou top-10, adapter de abstenção e modelo pequeno local. Passo a passo no README principal, em Como usar na sua IA.
+
 ## Arquivos
 
 - `p20-architecture-notebook/` — notebook baseline (privado no Kaggle),

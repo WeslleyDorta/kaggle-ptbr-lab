@@ -99,3 +99,7 @@ Referencia externa (MIRAGE-PT): sistemas de RAG em portugues respondendo quase s
 ## Licenca
 
 Dataset: CC0-1.0. Codigo do notebook: MIT (mesma licenca do repositorio).
+
+## Use na sua IA
+
+Recuperação boa não salva gerador mal calibrado. Meça abstenção falsa e resposta falsa separadas no seu RAG, porque o conserto de cada uma é diferente.

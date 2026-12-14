@@ -81,6 +81,10 @@ ficam em ~0,10–0,13 s e 240–277 KB. Resumo prático: denso como base,
 BM25 para identificador exato, reranker quando documento irmão parecido
 é o risco — nenhum método ganha em tudo.
 
+## Use na sua IA
+
+Em documentação de API, denso ganhou no geral, BM25 continuou forte em identificador exato e fraco em paráfrase. Combine pelo tipo de pergunta que o seu usuário faz.
+
 ## Limitações honestas
 
 Corpus e perguntas sintéticos de template, chunks curtos (33–59 palavras) e

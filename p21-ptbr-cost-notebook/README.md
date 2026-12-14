@@ -52,6 +52,10 @@ _Preencher após a execução, com os números medidos. Nenhum número inventado
 | Qwen3.5-2B + adapter P12 | — | — | — | — |
 | Gemma 4 E2B | — | — | — | — |
 
+## Use na sua IA
+
+Some custo por acerto, não custo por chamada, e roteie tarefa simples para o local. Este lab ainda está fechando, então valide a conta no seu volume antes de decidir.
+
 ## Arquivos
 
 - `p21-cost-dataset/` — 150 tarefas CSV/JSONL sintéticas, zero PII.

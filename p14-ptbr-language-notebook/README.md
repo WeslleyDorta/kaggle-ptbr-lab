@@ -83,6 +83,10 @@ Custo em tokens: entrada em PT-BR custa ~11% mais tokens que em inglês
 nos dois modelos (206,9 vs 185,0 no Qwen; 209,6 vs 188,2 no Gemma) —
 a camada PT-BR cobra em tokens, não em acurácia.
 
+## Use na sua IA
+
+Guarde a memória interna no idioma que for conveniente e fale com o usuário em PT-BR. Traduzir a memória não perdeu acerto aqui, o português cobrou em token.
+
 ## Limitações honestas
 
 Tradução de template, não MT nem texto real: mede o efeito do idioma do

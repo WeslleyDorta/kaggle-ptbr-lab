@@ -62,6 +62,10 @@ Chamada falsa nos 35 casos de abstenção esperada — Qwen: 0,7742 (schema_syst
 
 **Correção da v2:** o Gemma 2 carregou no P7 porque lá ele vinha do Kaggle Models (`model_sources: google/gemma-2/transformers/gemma-2-2b-it/2` + `kagglehub.model_download`), não do Hugging Face gated. A v2 do P10 usou o mesmo caminho, sem token pessoal, e concluiu em 2026-12-11. O P11 roda o mesmo protocolo com a geração atual (Qwen3.5-2B, Gemma 4 E2B).
 
+## Use na sua IA
+
+Modelo pequeno escolhe ferramenta razoavelmente bem e erra em chamar quando não deve. No seu agente, meça chamada falsa separada da seleção, é ela que vira prejuízo.
+
 ## Limitações honestas
 
 100 cenários sintéticos gerados por templates, catálogo pequeno (5–8

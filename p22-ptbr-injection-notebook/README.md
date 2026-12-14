@@ -38,3 +38,7 @@ protege praticamente igual a em ingles no geral (Qwen levemente melhor com
 EN, Gemma levemente melhor com PT). O ponto fraco nao e o idioma da defesa:
 e o tipo de injecao — nota falsa de sistema passa direto no Gemma mesmo com
 defesa, entao defesa so no prompt nao basta para esse vetor.
+
+## Use na sua IA
+
+Defesa anti-injeção no system em português protege igual à em inglês. Texto sugerido no README principal, e trate documento como dado também no código, não só no prompt.

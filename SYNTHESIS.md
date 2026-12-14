@@ -29,6 +29,17 @@ A receita que os labs sustentam, peça por peça:
 | Defesa contra injeção | Instrução de defesa no system, em PT-BR mesmo | P22: sucesso da injeção de 0,2333 para 0,0778 no Qwen com defesa PT-BR, sem recusa falsa |
 | Confiabilidade | Medir pass^4, não só acerto médio | P19: pass^4 de 0,83 no Gemma 4 E2B contra 0,60 no Qwen3.5-2B, com pass@4 empatado em 0,9333 |
 
+## Como usar na sua IA
+
+Esta síntese é leitura de decisão, não manual de instalação. Para
+aplicar, o caminho curto está na seção "Como usar na sua IA" do
+[README](README.md): receita passo a passo, treino do adapter de
+abstenção com `transformers` e `peft`, esboço de recuperação de
+ferramentas top-5, fórmula de recência para memória, texto de defesa
+anti-injeção em PT-BR e reuso dos datasets no seu fine-tuning. Você
+não precisa rodar nada no Kaggle para usar qualquer peça daqui. O
+Kaggle foi o laboratório, não o produto.
+
 ## O gargalo que se repetiu: saber quando não agir
 
 Ele apareceu com roupas diferentes. No P9, o gerador de 1,5B se absteve em

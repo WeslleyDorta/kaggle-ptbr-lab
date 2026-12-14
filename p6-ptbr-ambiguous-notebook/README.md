@@ -80,3 +80,7 @@ A data de referência **não ajudou no geral**: o delta pareado foi negativo nos
 ## Licença
 
 Dataset: CC0-1.0. Código do notebook: MIT (mesma licença do repositório).
+
+## Use na sua IA
+
+Dar a data de referência no prompt não ensinou o modelo a resolver data. No seu agente, resolva data em código ou treine o comportamento, como o P8 fez.

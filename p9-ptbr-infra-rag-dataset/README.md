@@ -9,3 +9,7 @@ Arquivos:
 - `build_and_validate.py` — gera e valida tudo (balanceamento, gold existente, resposta esperada presente no documento de ouro, sem gold nas nao respondiveis, varredura de PII)
 
 Licenca: CC0-1.0.
+
+## Use na sua IA
+
+Recuperação boa não salva gerador mal calibrado. Meça abstenção falsa e resposta falsa separadas no seu RAG, porque o conserto de cada uma é diferente.

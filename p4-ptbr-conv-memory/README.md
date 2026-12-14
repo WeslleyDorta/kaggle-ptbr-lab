@@ -53,3 +53,7 @@ python3 p4-ptbr-conv-memory/baseline_eval.py
 ```
 
 Os resultados locais ficam em `p4-ptbr-conv-memory/outputs/local_baseline_summary.json` e `local_baseline_results.csv`.
+
+## Use na sua IA
+
+Filtro temporal na recuperação de memória conversa melhor que similaridade pura. Se o fato tem data, use a data no ranking, não só no texto.

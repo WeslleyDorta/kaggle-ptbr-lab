@@ -76,6 +76,10 @@ tool calling é o gargalo dos dois (pass^4 0,60), cada um pelo seu motivo:
 o Qwen chama quando devia se abster, o Gemma quebra o JSON. Para agente,
 pass@1 sozinho superestima os dois; é o pass^4 que separa.
 
+## Use na sua IA
+
+Meça consistência rodando a mesma tarefa várias vezes, não só a média de uma rodada. Agente que acerta 75% pode falhar em alguma tentativa em 40% das tarefas.
+
 ## Limitações honestas
 
 30 famílias é amostra pequena para pass^4 (cada tarefa vale 3,3 pontos

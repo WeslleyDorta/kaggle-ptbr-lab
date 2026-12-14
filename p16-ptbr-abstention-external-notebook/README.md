@@ -28,3 +28,6 @@ dentro da distribuição) e seleção de 0,91–0,92, enquanto o base se
 abstém em só 0,09–0,41 e chama ferramenta errada em até 0,91 dos casos.
 O fine-tuning balanceado não decorou template: aprendeu a se abster.
 
+## Use na sua IA
+
+Avalie o seu adapter fora da distribuição, com estilo de pedido e catálogo diferentes do treino. Acerto dentro do template não prova que o agente aguenta o usuário real.

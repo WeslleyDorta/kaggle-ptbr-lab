@@ -60,6 +60,10 @@ Execução no Kaggle (Tesla T4, 2026-12-11): **concluída**, 3 modelos × 120 ce
 
 **Leitura:** JSON válido saturou (~1,00 em todos) e a geração atual extrai mais completo (field score 0,936–0,940 e exact match 0,77–0,80, contra 0,900–0,913 e 0,52–0,58 do Qwen 2.5 legado) — mas inventa mais o que não está no texto: campo alucinado de 0,042–0,069 no Qwen3.5 e 0,111–0,125 no Gemma 4, contra só 0,0139 do legado nos dois estilos. O legado é conservador (respeita o null, e lidera em schema válido: 0,817–0,825) e incompleto; os atuais são completos e preenchem o vazio com valor plausível. É o mesmo gargalo de abstenção do P9–P11, agora em campo null. Few-shot ajudou o Qwen3.5 (alucinação 0,069 → 0,042; schema 0,725 → 0,800) e piorou levemente a alucinação do Gemma 4 (0,111 → 0,125).
 
+## Use na sua IA
+
+Campo que devia ser null preenchido com valor inventado é o erro perigoso da extração. Valide ausência no seu código e meça campo alucinado separado do acerto geral.
+
 ## Limitações honestas
 
 Texto sintético e limpo, valores literais no texto, schemas pequenos. Mede o

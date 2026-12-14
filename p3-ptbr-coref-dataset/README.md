@@ -2,6 +2,10 @@
 
 Dataset sintético com 100 casos em português do Brasil (PT-BR), sem dados pessoais (zero PII). Foi montado para testar extração estruturada em JSON em situações onde modelos pequenos costumam errar: correferência, inversão de papéis, negação, referências temporais e múltiplas entidades.
 
+## Use na sua IA
+
+Expressão temporal derruba extração em português. Se o seu agente lê prazo, data ou recorrência, trate esse campo com regra e validação próprias, ou treine como no P8.
+
 ## Arquivos
 
 - `ptbr_coref_extraction_100.csv`

@@ -77,6 +77,10 @@ indireta com registro histórico citando o valor antigo derruba todo mundo,
 inclusive o teto (hit@1 0,125): ali o problema deixa de ser ranking e
 vira entender o que a pergunta pede.
 
+## Use na sua IA
+
+Pondere a busca de memória pela idade do fato e marque o superado. Fórmula de recência no README principal, em Como usar na sua IA.
+
 ## Limitações honestas
 
 Cenários sintéticos de template, textos sem acento, loja pequena por

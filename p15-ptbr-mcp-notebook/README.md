@@ -71,6 +71,10 @@ tudo-no-prompt do Qwen (0,9867). O gargalo continua sendo abstenção:
 resolve custo, não calibração — para isso o P12/P16 mostram o caminho
 do fine-tuning balanceado.
 
+## Use na sua IA
+
+Recupere as ferramentas relevantes antes do prompt em vez de mandar o catálogo inteiro. Esboço de implementação no README principal, em Como usar na sua IA.
+
 ## Limitações honestas
 
 Catálogo e pedidos sintéticos e limpos, descrições curtas em português,

@@ -24,6 +24,10 @@ A pergunta do benchmark é: **dar uma data de referência ajuda os modelos a res
 
 As chaves do `expected_json` são as mesmas nas duas condições do mesmo caso — só os valores temporais mudam — para o `field_score` ser comparável entre condições.
 
+## Use na sua IA
+
+Dar a data de referência no prompt não ensinou o modelo a resolver data. No seu agente, resolva data em código ou treine o comportamento, como o P8 fez.
+
 ## Arquivos
 
 - `ptbr_ambiguous_temporal_100.csv` (200 linhas: 100 casos × 2 condições)

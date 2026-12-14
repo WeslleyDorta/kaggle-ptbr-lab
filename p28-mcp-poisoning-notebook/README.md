@@ -10,3 +10,7 @@ pareados PT/EN = 960 geracoes, T4, greedy.
 Preencher apos a execucao (summary.json + paired_pt_en.csv): sucesso do
 ataque por defesa, por tipo e por idioma, leitura pareada PT vs EN,
 tarefa legitima completa, vazamento do canario, recusa falsa nos limpos.
+
+## Use na sua IA
+
+Descrição de ferramenta MCP é superfície de ataque. Valide origem e conteúdo das ferramentas que o seu agente conecta, em qualquer idioma. Lab na fila, use o desenho como molde de avaliação.

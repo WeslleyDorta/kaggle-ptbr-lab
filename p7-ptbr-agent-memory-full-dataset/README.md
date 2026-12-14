@@ -54,6 +54,10 @@ O dataset não favorece nenhuma abordagem: as 5 recebem o mesmo cenário e a mes
 
 As duas abordagens `_oracle` usam `facts_json` (a memória de ouro) e são rotuladas como teto/oracle no notebook e no README do lab. Elas **não** são o Hindsight nem o Graphiti rodando: o Hindsight de verdade precisa de servidor Postgres+pgvector, worker em background e chamadas de LLM a cada `retain`, e não roda dentro de um kernel do Kaggle (ver a nota de viabilidade no README do lab). O que o P7 mede é: *se* a memória consolidasse corretamente, o modelo acertaria? E o quanto cada desenho de memória ajuda ou atrapalha em relação ao contexto completo?
 
+## Use na sua IA
+
+Consolide o estado da memória e marque fato superado. Guardar tudo solto faz o agente voltar ao fato velho, mesmo com modelo bom respondendo.
+
 ## Arquivos
 
 - `ptbr_agent_memory_200.csv` (200 linhas: 1 cenário por linha)

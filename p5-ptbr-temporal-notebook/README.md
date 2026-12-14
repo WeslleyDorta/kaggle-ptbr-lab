@@ -73,3 +73,7 @@ Referência para comparação (P3, subtipo `temporal`): Qwen 0.38, Gemma 0.4867.
 ## Licença
 
 Dataset: CC0-1.0. Código do notebook: MIT (mesma licença do repositório).
+
+## Use na sua IA
+
+Data ambígua em português é onde modelo pequeno mais erra. Não deixe o agente chutar: peça confirmação ou resolva com regra determinística a partir da data de referência.

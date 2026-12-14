@@ -81,6 +81,10 @@ Chamada falsa nos 35 casos de abstenção esperada: Qwen 2.5 e Qwen3.5 empatam e
 
 **Leitura:** com a tabela completa, o Gemma 2 legado (seleção 0,77–0,78, abstenção 0,34–0,41) fica em segundo, à frente dos dois Qwen — a ordem de abstenção é Gemma 4 > Gemma 2 > Qwens. O achado do P10 transfere para a geração atual. O Gemma 4 E2B é o melhor em todas as métricas e o único com JSON sempre válido e zero ferramenta alucinada, mas ainda chama ferramenta em mais da metade dos casos em que devia se abster. O Qwen3.5-2B não move seleção nem abstenção em relação ao Qwen 2.5 1.5B — melhora só nos argumentos (+0,05/+0,06 de args exatos) e zera a alucinação de ferramenta. Modelo novo melhora a qualidade da chamada; o "saber não chamar" continua sendo o gargalo, e few-shot segue ajudando todo mundo. Custo: o Gemma 4 usa ~10,4 GB de VRAM e ~2,3 s/caso, contra ~3,2 GB e ~1,4 s do Qwen legado.
 
+## Use na sua IA
+
+Trocar para a geração atual do modelo não calibrou abstenção. Antes de trocar de modelo esperando conserto, meça seleção e abstenção no seu catálogo.
+
 ## Limitações honestas
 
 100 cenários sintéticos, catálogo pequeno, pedidos sem acento e com valores

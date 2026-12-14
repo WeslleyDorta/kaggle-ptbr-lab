@@ -12,3 +12,7 @@ por turno). Zero PII.
 - `dataset-metadata.json` — metadata do Kaggle (CC0-1.0).
 
 Publicado no Kaggle (CC0-1.0) em 2026-12-14.
+
+## Use na sua IA
+
+Agente longo deriva: fato muda, instrução muda e o modelo perde o fio. Meça por checkpoint ao longo da conversa, não só no fim. Lab na fila, use o desenho como molde de avaliação.

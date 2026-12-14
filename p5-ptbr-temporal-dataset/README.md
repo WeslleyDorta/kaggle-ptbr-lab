@@ -8,6 +8,10 @@ Não há data de referência fixa nos casos, então o `expected_json` registra a
 
 Casos `ambiguous` trazem `"ambiguous": true` no JSON esperado: a expressão não permite resolver uma data única, e o acerto é reconhecer isso em vez de inventar uma data.
 
+## Use na sua IA
+
+Data ambígua em português é onde modelo pequeno mais erra. Não deixe o agente chutar: peça confirmação ou resolva com regra determinística a partir da data de referência.
+
 ## Arquivos
 
 - `ptbr_temporal_expressions_100.csv`

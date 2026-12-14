@@ -8,3 +8,7 @@ sobre 120 documentos sintéticos, 360 gerações greedy na T4.
 Resultados: aguardando execução (push pendente em 2026-12-14: limite de 2 sessões GPU (P21 na fila + kernel anterior rodando)). Tabela entra aqui e
 no README principal após baixar `summary.json`/`results.csv`, sem números
 inventados.
+
+## Use na sua IA
+
+Redija dado sensível localmente antes de qualquer chamada externa e meça vazamento residual e sobre-redação juntos. Lab na fila, use o desenho como molde de avaliação.

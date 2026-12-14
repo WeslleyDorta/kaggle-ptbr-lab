@@ -116,3 +116,7 @@ O Mem0 entra como `mem0_style` (lista add-only) e como referência de mercado, n
 ## Licença
 
 Dataset: CC0-1.0. Código do notebook: MIT (mesma licença do repositório).
+
+## Use na sua IA
+
+Consolide o estado da memória e marque fato superado. Guardar tudo solto faz o agente voltar ao fato velho, mesmo com modelo bom respondendo.

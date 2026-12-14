@@ -8,3 +8,7 @@ Gold = entrada do fato vigente; superseded = entrada do valor antigo.
 
 Gerador determinístico: `build_and_validate.py` (seed fixa, valida
 balanceamento e coerência gold/superado).
+
+## Use na sua IA
+
+Pondere a busca de memória pela idade do fato e marque o superado. Fórmula de recência no README principal, em Como usar na sua IA.

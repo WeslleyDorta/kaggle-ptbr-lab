@@ -17,3 +17,7 @@
   (boa concisa × defeituosa verbosa). O notebook apresenta cada par nas
   duas ordens para medir viés de posição.
 - Zero PII, nenhuma empresa real. Licença CC0-1.0 no metadata.
+
+## Use na sua IA
+
+Judge pequeno em português precisa validação própria, com viés de posição e verbosidade medidos, antes de virar régua do seu eval. Lab na fila, use o desenho como molde de avaliação.
