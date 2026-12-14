@@ -1,0 +1,17 @@
+{
+  "id": "wdservercentral/ptbr-ticket-routing-baseline",
+  "title": "ptbr-ticket-routing-baseline",
+  "code_file": "ptbr_ticket_routing.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "wdservercentral/ptbr-ticket-routing-180",
+    "wdservercentral/ptbr-abstention-qlora-adapter"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

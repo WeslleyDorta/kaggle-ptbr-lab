@@ -1,0 +1,17 @@
+{
+  "title": "PT-BR Ticket Routing 180",
+  "subtitle": "180 tickets PT-BR sinteticos para roteamento local/fronteira/humano",
+  "id": "wdservercentral/ptbr-ticket-routing-180",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "keywords": [
+    "pt-br",
+    "llm-evaluation",
+    "support",
+    "routing",
+    "calibration"
+  ]
+}
