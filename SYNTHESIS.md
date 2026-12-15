@@ -1,6 +1,6 @@
-# Síntese da série P1–P25: quando o modelo pequeno basta em PT-BR
+# Síntese da série P1–P27: quando o modelo pequeno basta em PT-BR
 
-Atualizado em 2026-12-14 (noite), com P21, P24 e P25 fechados. Todo número abaixo vem de um lab da
+Atualizado em 2026-12-15 (madrugada), com P26 e P27 fechados. Todo número abaixo vem de um lab da
 série e está citado com a métrica. Se não está citado, é leitura minha,
 não medição.
 
@@ -284,5 +284,7 @@ ferramentas de um produto de verdade. Se a abstenção segurar acima de
 | P21 | Custo por acerto | Local US$ 0,009–0,010/1000 acertos (energia); roteamento mid ~0,88–0,92 a US$ 0,19/1000 |
 | P24 | Calibração RAG | answer_first zera abstenção falsa e resposta falsa (0,9917) |
 | P25 | WhatsApp escalar/abster | Ninguém autônomo: escala tudo, promete demais (0,30) ou não escala (0,45) |
+| P26 | Redação LGPD local | Gemma vaza 0,0359 das entidades; regex vaza 100% dos nomes; redigir não anonimiza |
+| P27 | Custo por ticket roteado | Confiança mal calibrada (ECE 0,23–0,28); ótimo manda 0% ao local, R$ 1,09–2,77/resolvido |
 | P22 | Prompt injection em PT-BR | Defesa PT igual a EN; nota falsa de sistema passa no Gemma (0,8667) |
 | P23 | Código com instrução PT-BR | EN passa mais (delta +0,1167 no Qwen); data/dinheiro é o pior |

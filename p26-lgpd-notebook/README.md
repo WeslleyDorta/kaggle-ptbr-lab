@@ -11,4 +11,4 @@ inventados.
 
 ## Use na sua IA
 
-Redija dado sensível localmente antes de qualquer chamada externa e meça vazamento residual e sobre-redação juntos. Lab na fila, use o desenho como molde de avaliação.
+Redija dado sensível localmente antes de qualquer chamada externa e meça vazamento residual e sobre-redação juntos. Use o desenho como molde de avaliação.
