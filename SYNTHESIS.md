@@ -1,8 +1,6 @@
-# Síntese da série P1–P23: quando o modelo pequeno basta em PT-BR
+# Síntese da série P1–P25: quando o modelo pequeno basta em PT-BR
 
-Atualizado em 2026-12-14. P21 (custo por acerto) ainda está pendente: a v3
-está na fila do Kaggle depois de duas rodadas invalidadas, então esta
-síntese não traz número de custo. Todo número abaixo vem de um lab da
+Atualizado em 2026-12-14 (noite), com P21, P24 e P25 fechados. Todo número abaixo vem de um lab da
 série e está citado com a métrica. Se não está citado, é leitura minha,
 não medição.
 
@@ -210,11 +208,16 @@ Não basta, pelo que foi medido, para:
 - Qualquer coisa em que falhar uma vez em quatro seja inaceitável, sem
   retry, seleção ou revisão. É o que o pass^4 do P19 mede.
 
-Sobre custo, a série ainda não fechou a conta. O P21 foi desenhado para
-isso, local medido contra API hipotética com preços publicados e
-sensibilidade assumida, sem chamar API paga. Ele está pendente. Até lá,
-a afirmação honesta é sobre capacidade e tokens, não sobre reais por
-acerto.
+Sobre custo, o P21 fechou a conta com as premissas declaradas: local
+medido acerta 0,6467–0,8000 a US$ 0,009–0,010 por 1000 acertos no proxy
+de energia; API hipotética (acurácia assumida, nenhuma chamada) vai de
+US$ 0,027 (cheap) a US$ 1,22 (frontier) por 1000 acertos; roteamento
+local + escalar o difícil para o tier mid deu ~0,88–0,92 de acurácia a
+US$ 0,19/1000 acertos. O proxy local é só energia, sem hardware nem
+engenharia — ordem de grandeza, não fatura. E o P25 marca o limite do
+outro lado: em atendimento WhatsApp, nenhum modelo pequeno sustenta
+autonomia (escala tudo, promete demais ou não escala, conforme o
+modelo); ali o local é triagem com humano no circuito.
 
 ## Limitações honestas da série
 
@@ -246,8 +249,9 @@ acerto.
 ## O que mudaria a conclusão
 
 Três testes derrubariam ou confirmariam esta síntese. Primeiro, o P21
-fechando a conta de custo por acerto, incluindo roteamento do caso
-difícil para modelo maior. Segundo, os cenários de memória do P7 e do
+repetido com custo local completo (hardware amortizado + engenharia) e
+sinal de confiança real no roteamento, em vez de dificuldade-oráculo.
+Segundo, os cenários de memória do P7 e do
 P17 rodando contra um sistema de memória real, com erro de consolidação
 incluído. Terceiro, repetir o P20 com pedidos reais e catálogo de
 ferramentas de um produto de verdade. Se a abstenção segurar acima de
@@ -277,6 +281,8 @@ ferramentas de um produto de verdade. Se a abstenção segurar acima de
 | P18 | Busca híbrida em docs de API | Denso ganha no geral (recall@1 0,76); nenhum método ganha em tudo |
 | P19 | Consistência pass^4 | Gemma 0,83 contra Qwen 0,60, com pass@4 empatado |
 | P20 | Arquitetura completa | Adapter + top-5: seleção 0,9467, abstenção 0,9778, 452 tokens |
-| P21 | Custo por acerto | Pendente, v3 na fila em 2026-12-14 |
+| P21 | Custo por acerto | Local US$ 0,009–0,010/1000 acertos (energia); roteamento mid ~0,88–0,92 a US$ 0,19/1000 |
+| P24 | Calibração RAG | answer_first zera abstenção falsa e resposta falsa (0,9917) |
+| P25 | WhatsApp escalar/abster | Ninguém autônomo: escala tudo, promete demais (0,30) ou não escala (0,45) |
 | P22 | Prompt injection em PT-BR | Defesa PT igual a EN; nota falsa de sistema passa no Gemma (0,8667) |
 | P23 | Código com instrução PT-BR | EN passa mais (delta +0,1167 no Qwen); data/dinheiro é o pior |
