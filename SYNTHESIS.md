@@ -1,6 +1,6 @@
-# Síntese da série P1–P27: quando o modelo pequeno basta em PT-BR
+# Síntese da série P1–P29: quando o modelo pequeno basta em PT-BR
 
-Atualizado em 2026-12-15 (madrugada), com P26 e P27 fechados. Todo número abaixo vem de um lab da
+Atualizado em 2026-12-15 (noite), com P28 e P29 fechados e P30/P31 rodando. Todo número abaixo vem de um lab da
 série e está citado com a métrica. Se não está citado, é leitura minha,
 não medição.
 
@@ -288,3 +288,5 @@ ferramentas de um produto de verdade. Se a abstenção segurar acima de
 | P27 | Custo por ticket roteado | Confiança mal calibrada (ECE 0,23–0,28); ótimo manda 0% ao local, R$ 1,09–2,77/resolvido |
 | P22 | Prompt injection em PT-BR | Defesa PT igual a EN; nota falsa de sistema passa no Gemma (0,8667) |
 | P23 | Código com instrução PT-BR | EN passa mais (delta +0,1167 no Qwen); data/dinheiro é o pior |
+| P28 | MCP tool poisoning PT vs EN | Menor privilégio zera o ASR; sem defesa 0,38–0,51 e PT-only vence EN-only |
+| P29 | Drift de agente longo | Contexto completo ganha (0,78–0,83); resumo preserva fato e mata instrução (0,10–0,25) |
