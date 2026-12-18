@@ -14,7 +14,19 @@ Método: mesma bateria PT-BR de 60 tarefas (subset estratificado do P21: tool 20
 
 ## Resultados
 
-_Preencher após execução. Nenhum número inventado._
+Bateria de 60 tarefas (120b: subset de 20). Baseline e Gemma da v2; gpt-oss-20b e Qwen35 da v3 (na v2 os dois truncaram a saída e os números saíram inválidos — corrigido com no_think/parse do canal final).
+
+| Modelo | Acerto | tool | extração | memória | code_choice | JSON válido | tok/s | latência média |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Qwen3.5-2B (baseline) | 0,7333 | 0,95 | 0,4375 | 0,9167 | 0,5833 | 1,0 | 5,2 | 4,3 s |
+| gpt-oss-20b MXFP4 | **0,9667** | 1,0 | 0,875 | 1,0 | 1,0 | 1,0 | 4,53 | 21,0 s |
+| Qwen3.5-35B-A3B Q4 | 0,9167 | 0,85 | 0,875 | 1,0 | 1,0 | 1,0 | 4,39 | 113,5 s |
+| Gemma 4 31B Q4 (denso) | 0,95 | 1,0 | 0,8125 | 1,0 | 1,0 | 1,0 | 0,52 | 40,1 s |
+| gpt-oss-120b MXFP4 | pendente (v4) | — | — | — | — | — | — | — |
+
+Leitura: os três grandes cabem nas 2xT4 somadas e sobem de 0,73 para 0,92–0,97; extração é o tipo mais fraco em todos. Velocidade não segue o tamanho: o denso 31B gera a 0,52 tok/s (split entre GPUs cobra caro), enquanto os MoE ficam em ~4,4–4,5 tok/s — mas a latência média do Qwen35 (113 s/tarefa) mostra que ele gasta muito mais tokens por resposta.
+
+120b: na v3 o kernel morreu ~20 min depois de iniciar o modelo (provável OOM de RAM). O llama-cpp-python não expõe `n_cpu_moe`, então não há offload de experts de verdade — só 12 camadas na GPU e o resto via mmap/CPU. A v4 roda só o 120b, com ctx 2048, max_tokens 512 e checkpoint por tarefa.
 
 ## Use na sua IA
 
