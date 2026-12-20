@@ -1,48 +1,42 @@
-# Gate de segurança P36/P37
+# Gate final independente: P36 e P37
 
-Data: 2026-12-20, snapshots às 06:10:08 e 06:10:32 -03:00.
+Data: 2026-12-20. Este parecer substitui o gate anterior, referente a hashes e versões anteriores. Perfil: security (Haka). Harness: Hermes Agent nativo, revisão manual assistida por ferramentas locais; não foi executado Claude CLI/Google_High. Modelo/provedor informado pelo runtime: gpt-6.1-terra / openai-codex, sem atestação independente.
 
-Veredito: NÃO APROVADO para execução/publicação. P36 e P37 têm lacunas de resolução e de segurança da cadeia de dependências; P37 não tem dry-run completo nem inferência GPU comprovada. A insuficiência de evidência não é evidência de comprometimento. Este parecer substitui o gate anterior, que registrava ausência dos diretórios.
+## Veredito
 
-## Evidências e limites dos testes
+NÃO APROVADO para execução automática de madrugada ou publicação. Há lacunas na aprovação da cadeia de dependências. P36 tem ressalva de privacidade na tentativa Graphiti. Isso não comprova comprometimento. A indisponibilidade de GPU e Graphiti real não é bloqueio exigido neste escopo; são limites de validação. [EV-01 a EV-07]
 
-- EV-01: `p36-graphiti-temporal/notebook.ipynb`, células de código 2, 4, 6 e 8, e `p37-mcp-tool-memory/notebook.ipynb`, células 2, 4, 6, 7 e 9: JSON carregado e `ast.parse` aplicado ao source concatenado de cada célula; todos passaram. Todas as células de código têm outputs vazios e execution_count null. Não é teste de runtime. Os números são posições no array do notebook, começando em 1.
-- EV-02: ambos `kernel-metadata.json`, linhas 4–13: `code_file` aponta para notebook existente na própria pasta; notebook, private=true, GPU=true e internet=true; sem fontes de dataset/modelo. Privacidade é declaração local, não prova de configuração remota. Não houve acesso ao Kaggle.
-- EV-03: P36, código na primeira célula: `scikit-learn==1.5.2`, `graphiti-core==0.22.0`, `kuzu==0.11.3`, `httpx==0.28.1`, `nbformat==5.10.4`. P37, segunda célula: `transformers==5.3.0`, `accelerate==1.12.0`; Torch depende da imagem. Transitivas sem lock ou hashes de artefatos em ambos. P37 baixa `Qwen/Qwen3.5-2B` sem revisão fixada e não fixa imagem/CUDA.
-- EV-04: `/home/ubuntu/logs/p36-smoke/dry-run-combined.log:1–136` termina em `Would install` com os cinco pins e transitivas para CPython 3.11/aarch64. Isso não prova resolução, instalação ou compatibilidade no runtime Kaggle x86/GPU. `/home/ubuntu/logs/p36-smoke/install.log:127–147` registra instalação anterior em duas etapas, não valida instalação simultânea no destino.
-- EV-05: `/home/ubuntu/logs/p36-smoke/smoke.log:1–28` relata 60 eventos, 80 consultas e asserts concluídos; Kuzu inicializou, mas Graphiti falhou na criação por ausência de credenciais OpenAI. Não houve ingestão/consulta Graphiti ou execução Hindsight. O código remove prefixos específicos do ambiente do subprocesso, mas copia o restante do ambiente; isso não é sandbox nem prova ausência de todas as credenciais ou de rede. `DO_NOT_TRACK` é intenção, não comprovação independente de telemetria bloqueada.
-- EV-06: `/home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-dry-run.log:1–154` inclui resolução parcial e downloads pesados de Torch/CUDA; termina durante download e não tem `Would install`, sucesso ou código de saída. O usuário informa que o dry-run completo expirou; o trecho final do log, sozinho, não comprova motivo nem duração. Portanto resolução transitiva completa NÃO validada. `/home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-dry-run-direct.log:1–7` lista só os dois pacotes diretos, sem transitivas: não substitui o dry-run completo.
-- EV-07: `/home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-install.log:1–134` instala ferramentas de teste notebook (nbformat, nbclient, ipykernel), não prova instalação de Transformers, Accelerate, Torch ou modelo. `/home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-smoke.log:1–7` relata 144 avaliações com MOCK. Os resultados exercitam parser/contagem e não demonstram inferência nem qualidade de Qwen. A frase do log sobre kernel isolado não demonstra isolamento de segurança do SO. Os logs não trazem hash vinculando formalmente cada execução à versão atual do notebook.
-- EV-08: P36 gera entidades, cores e datas sintéticas no código; gold separado das consultas. TF-IDF em memória não é pgvector; `latest` ignora tempo e pode devolver fatos futuros, que a métrica de vencidos não contabiliza. O log de smoke não equivale a benchmark de Graphiti. P37 gera 48 tarefas sintéticas e ferramentas fictícias não são executadas. Na memória específica, rótulo de domínio no pedido identifica a dica que contém a ferramenta correta; mede efeito de dica curada, não memória aprendida ou recuperação MCP real. Tokens são estimados por caracteres/4. Detalhes nos notebooks e READMEs respectivos.
-- EV-09: inspeção estática dos notebooks e metadados não encontrou segredo explícito no conteúdo examinado. Isso não prova ausência de segredos em dependências, ambiente, logs não solicitados ou rede. A instalação executa código de terceiros; os downloads e bibliotecas não foram auditados ou verificados por hash. Consultas OSV/PyPI para todos os diretos e transitivos, avisos de segurança e procedência independente não foram realizadas. A verificação de cadeias está incompleta e falha fechada.
-- EV-10: `/home/ubuntu/kaggle-lab-work/smoke_test_p36_p37.py:14–15,61–62` aponta para projetos antigos com outros nomes. Não usar sua saída como evidência dos notebooks deste gate.
+## Achados e condições de liberação
 
-## Pendências para reavaliação
+1. P37, correção do parecer: o bloqueio funcional anterior foi retirado. O requisito é a ordem de execução, não a ordem lógica do campo `order`. O loop percorre `tasks` embaralhadas sequencialmente, `results.append` registra essa sequência e `summarize` preserva a ordem ao agrupar cada par; `p[0]` e `p[1]` representam, portanto, a primeira e a segunda execução do par. O assert com `order` 1 sem erro seguido de `order` 0 com erro e zero falhas iniciais é coerente com esse requisito. A reconstrução de 10 pares [1, 0] não demonstra defeito. Esta conclusão é estática, não valida inferência real. [EV-02, EV-05]
 
-Resolver e registrar versões diretas e transitivas com hashes para o runtime efetivo, auditar procedência e advisories, e obter dry-run completo de P37 no ambiente-alvo sem troca inadvertida do Torch/CUDA da imagem. Verificar modelo por revisão imutável e compatibilidade com Transformers/CUDA; executar testes apropriados somente após autorização e em ambiente com isolamento verificado. Para Graphiti real seriam necessários clientes LLM/embeddings adequados, com política explícita para dados, credenciais e destinos de rede; não substituir por resultados simulados. Não há aprovação para push, Kaggle ou SSH neste gate.
+2. Dependências, bloqueio de aprovação de supply chain: P36 instala cinco pins diretos, sem lock de transitivas nem verificação de hashes dos artefatos. P37 instala transformers 5.3.0 e accelerate 1.12.0 com `--no-deps`, verifica requisitos diretos declarados e depende da imagem para o restante, incluindo Torch >= 2.4. Não há prova neste gate de análise das versões resolvidas completas, advisories e procedência dos artefatos para o ambiente-alvo. Dry-run não é auditoria de pacotes. Antes de liberar execução que instale código externo, realizar gate de supply chain para versões e artefatos efetivos, com transitivas e compatibilidade da imagem; fixar e verificar hashes quando aplicável. Não se afirma vulnerabilidade específica sem prova. [EV-01, EV-02, EV-06]
 
-## SHA-256 dos artefatos examinados
+3. P36, privacidade: o subprocesso copia o ambiente inteiro e remove somente prefixos selecionados; preserva outras variáveis, HOME, arquivos, configuração e acesso de rede. `DO_NOT_TRACK=1` é intenção, não prova de ausência de telemetria. O timeout não é sandbox. Portanto as declarações de isolamento e ausência total de credenciais/endpoints são mais amplas que a garantia do código. Usar ambiente mínimo explicitamente permitido, sem credenciais nem diretórios sensíveis, e controle de rede no ambiente de execução; revisar telemetria antes de uso. Não houve comprovação de vazamento neste escopo. [EV-01]
 
-Os valores abaixo foram iguais nos dois snapshots informados; isso não prova estabilidade entre eles ou depois. Revalidar após qualquer mudança.
+## Evidências e limites
+
+[EV-01] P36 `notebook.ipynb`, células 1 a 4, linhas físicas JSON 20-22 e 141-157: pins, instalação automática e tentativa de Graphiti. Dados gerados de 20 entidades `contaNNN`, três cores e quatro datas; 60 eventos e 80 consultas. Não há entrada de dados de usuário no código inspecionado. Fatos e valores são construídos por literais e seed; isso não prova que um identificador sintético jamais coincida com dado real. TF-IDF em memória não é pgvector; Hindsight não é executado.
+
+[EV-02] P37 `notebook.ipynb`, linhas físicas JSON 99, 123, 185, 195-196 e 203: 48 tarefas a partir de oito ferramentas e valores literais, sem execução das ferramentas, 144 avaliações em três condições. Dica específica usa a ferramenta do gabarito como oráculo, não recuperação autônoma. O modelo e tokenizer indicam a mesma revisão fixa `15852e8c16360a2fea060d615a32b45270f8a8fc`; a existência e integridade remotas dessa revisão não foram verificadas. PyTorch, CUDA e transitivas não são fixados. Nenhum dado real foi identificado no gerador inspecionado, sem extrapolar para conteúdo externo.
+
+[EV-03] Os dois `kernel-metadata.json` declaram `is_private: true`, internet e GPU habilitadas e apontam para `notebook.ipynb` existente nas respectivas pastas. Declaração local não prova visibilidade real em Kaggle. Ambos os notebooks têm zero outputs salvos e `execution_count` nulo; JSON foi lido e cada célula Python passou em `ast.parse` sem execução. Isso não demonstra execução no ambiente-alvo nem ausência universal de segredos.
+
+[EV-04] `/home/ubuntu/logs/p36-smoke/reparo3-smoke.log`: saída 0; 60 eventos, 80 consultas, testes locais TF-IDF/latest; Kuzu inicializou e Graphiti falhou por ausência de credencial. Sem ingestão, busca ou métrica Graphiti. O SHA do notebook no log coincide com EV-07. `/home/ubuntu/logs/p36-smoke/smoke.py` mostra execução de células no mesmo processo Python; não comprova sandbox de segurança. A configuração efetiva P36_SKIP_INSTALL do processo original não está comprovada pelo log analisado.
+
+[EV-05] `/home/ubuntu/logs/p37-smoke/reparo4-smoke.log`: saída 0; 144 avaliações MOCK, sem resultado de modelo. O hash registrado coincide com EV-07. O log chama o kernel de isolado, mas não demonstra isolamento de sistema ou rede. A análise estática da agregação é coerente com a ordem de execução; o smoke não valida inferência real.
+
+[EV-06] P36 `dry-run-combined.log` resolve os cinco pins em ambiente local CPython 3.11 aarch64 e lista transitivas, incluindo openai e posthog; `dry-run.log` anterior reutiliza pacotes da venv. P37 `reparo3-direct-dry-run.log` lista somente dois pacotes diretos; `reparo3-nontorch-transitive-dry-run.log` lista resolução local CPython 3.12 aarch64 excluindo Torch, não a imagem Kaggle. O `p37-dry-run.log` anterior termina em downloads CUDA sem resultado final observado; não tratá-lo como sucesso. Dry-runs não comprovam lock, execução ou compatibilidade no destino e resoluções locais não são necessariamente as futuras.
+
+[EV-07] SHA-256 dos seis arquivos, relativo a `/home/ubuntu/kaggle-lab-work`:
 
 ```text
-d1b56fa7c9ff1abc4c0abed5af64e57d9b8fdc5e0a8f3b908903c1ed059828f4  p36-graphiti-temporal/README.md
+9d1ba927f8e0d37c5615bb475d832b15c346ebf242d093a353712ced0d3604e5  p36-graphiti-temporal/README.md
 fa71f1683dc0bf909dacf10b6a8c1068c646a63cd30651296178255e5fdce8db  p36-graphiti-temporal/kernel-metadata.json
-e1e40e026fd25b1b2b69b2ff7ee9b49542ea415403b8988d504a478f614a2eb4  p36-graphiti-temporal/notebook.ipynb
-855349517b111fc3a083a0b122cf1ec937f8dc7bac530f39c6fb1c603aba4709  p37-mcp-tool-memory/README.md
+87adc5706bdef1577eaaad61d46475dbdd1245177b01b6b60eeef2c6b0463621  p36-graphiti-temporal/notebook.ipynb
+827fa44d5eeb0a2235c8d435fcecd920223472d8fb39022563a9932e20657fc7  p37-mcp-tool-memory/README.md
 af0d2189c1a074b01766c9744f6b2644a4dbf56469fc0de010ac0e2893758810  p37-mcp-tool-memory/kernel-metadata.json
-2803935818fb7d39c83b1baf5f1b4cd5c5ab5bbbe93c1d0adb31b30129470faa  p37-mcp-tool-memory/notebook.ipynb
-e6b5c64ce516c17e847cf545701a491b5be9f3e85a051ad9987168852db75202  /home/ubuntu/logs/p36-smoke/smoke.log
-da19752d5eedfbf281dd0c6c2f27a9d2bc8117cc3e5a72867319e6801ef67bd1  /home/ubuntu/logs/p36-smoke/dry-run-combined.log
-81673913ba14cd2ea89fdfdd891ba55392b79fdcb5d74983402539d313117a20  /home/ubuntu/logs/p36-smoke/install.log
-fd7745deaaeb203c66343977db7094e65658b4dd241723ce44c48ed7b71e7b89  /home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-smoke.log
-c70118094df02d5473b82c02fa6f7e7fa997f6be7f1dbc06cf75d7da926b1e9a  /home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-dry-run.log
-47efcb08a3ae9611ad80dbaa33a698ba3e697aaae88a98b09684e03785fd921e  /home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-dry-run-direct.log
-b922d4b7b4ac3221763afdc4c02c9ad1f9d209f63b60a829d7b8fcd45a53ed42  /home/ubuntu/.hermes/profiles/techlead/cache/scratch/p37-install.log
+d386f53865762c651cc68267bd11fee5266c7d55f6671a2ce15e427e949021fe  p37-mcp-tool-memory/notebook.ipynb
 ```
 
-## Operação e harness
-
-Neste gate não executei células ou código dos projetos, não instalei pacotes, não alterei notebooks e não fiz push, acesso Kaggle ou SSH. Os testes mencionados são evidências de logs preexistentes; AST/JSON e hashes foram verificados diretamente agora. O único arquivo de projeto alterado foi este parecer.
-
-Perfil security (Haka), harness Hermes Agent nativo. O runtime desta sessão informa modelo `gpt-6.1-terra`, provedor `openai-codex`; não houve execução `claude -p`/Google_High neste gate. Identidade do modelo é a informada pelo runtime, não uma atestação criptográfica independente.
+Hashes iguais nos dois snapshots de 09:28:57 e 09:29:05 UTC não provam estabilidade entre eles ou depois. Revalidar hashes e achados após qualquer mudança antes de liberar. A inspeção foi estática e limitada aos seis arquivos e logs indicados; não foi executado Kaggle, push, instalação ou célula dos notebooks nesta revisão. Não foram auditados pacotes binários, telemetria efetiva, imagem Kaggle, credenciais do ambiente ou estado remoto. Este relatório é o único arquivo deliberadamente alterado pela revisão.
