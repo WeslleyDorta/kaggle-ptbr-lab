@@ -1,0 +1,14 @@
+{
+  "id": "wdservercentral/p35-agent-sandbox-validation",
+  "title": "P35 Agent Sandbox Validation",
+  "code_file": "ptbr_agent_sandbox_validation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

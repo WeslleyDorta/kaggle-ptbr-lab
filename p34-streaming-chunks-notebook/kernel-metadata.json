@@ -1,0 +1,14 @@
+{
+  "id": "wdservercentral/p34-streaming-chunks-real",
+  "title": "p34-streaming-chunks-real",
+  "code_file": "p34_streaming.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
