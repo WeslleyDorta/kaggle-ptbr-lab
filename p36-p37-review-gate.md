@@ -1,46 +1,56 @@
-# Gate final independente P36/P37
+# Gate funcional P36/P37 — reparo, rodada 5
 
-Veredito: APROVADO para preparação da execução da madrugada, com as limitações e ressalvas registradas abaixo. Retiro a reprovação anterior: interpretei incorretamente a ordem exigida para a métrica de P37. A indisponibilidade de Graphiti real e de GPU permanece uma limitação da verificação. Este gate não autoriza push, publicação ou execução Kaggle.
+Veredito: APROVADO COM LIMITES para a lógica revisada e os testes locais descritos. Não é aprovação de execução real no Kaggle, de segurança das dependências ou de publicação. Não encontrei bug concreto bloqueante nos fluxos verificados. Este gate substitui o relatório anterior, cujos hashes e descrição de dependências pertenciam a outra versão.
 
-## Correção do achado sobre P37
+## Escopo e identidade
 
-O pedido define erro repetido pela ordem de execução, não pelo campo lógico `order`. Em `notebook.ipynb`, `tasks` é embaralhado, o loop chama `infer` sequencialmente e acrescenta cada resultado a `results`. A filtragem por condição preserva essa ordem, e `summarize` agrupa cada par com `append`, preservando a sequência de execução dentro dele. Portanto, `p[0]` é a primeira tarefa executada do par; ordenar por `order` alteraria a métrica pedida. No exemplo `[order=1, acerto; order=0, erro de ferramenta]`, `pares_primeira_falha=0` e `erro_repetido=None` estão corretos: a primeira execução teve acerto. O denominador 21 do smoke é consistente com a ordem de execução; a comparação anterior com os 24 membros lógicos de ordem 0 não demonstrava erro. Retiro a recomendação de ordenar e de alterar o assert.
+Repositório `/home/ubuntu/kaggle-lab-work`, branch `p36-p37-reparo-20261220`, HEAD/base `2a9d4d3ed745fb47c6db3cda3672edc5f9d8b04c`. Os quatro arquivos alterados no diff estão em working tree; os metadados não apresentam diff contra a base. Inspecionei o diff integral e os seis arquivos finais. Há alterações e arquivos não rastreados fora do escopo; não foram incluídos no gate. `git diff --check 2a9d4d3 -- p36-graphiti-temporal p37-mcp-tool-memory` terminou com saída 0.
 
-## Escopo, dados e metodologia
+Ivo, perfil `reviewer`, revisão e testes próprios no Hermes Agent, modelo efetivo `gpt-6.1-terra`, provedor `openai-codex`. A tentativa delegada `claude -p --model Google` retornou aviso `unrecognized_model` e não produziu revisão aproveitável; foi encerrada. Não há aprovação cruzada por outro modelo. A inspeção de processos após o encerramento não encontrou a tentativa ou seu processo associado.
 
-P36 gera 60 eventos e 80 consultas com seed 3607, sendo 60 históricas e 20 atuais. O gabarito fica separado das consultas e não é passado ao recuperador. O TF-IDF filtra por intervalo semiaberto; os asserts cobrem início, fim, fato futuro e ausência na métrica. Latest-wins ignora data histórica. A busca é TF-IDF em memória, não PostgreSQL/pgvector. A entidade aparece literalmente nos documentos e na consulta, com apenas uma propriedade e uma versão válida por entidade: os números do smoke só demonstram esse cenário sintético. A tentativa Graphiti apenas inicializa Kuzu e tenta construir o cliente; não ingere nem consulta dados. Hindsight não é executado.
+## SHA-256 dos seis arquivos
 
-P37 tem 48 tarefas, 24 pares e oito ferramentas fictícias; as mesmas tarefas são usadas nas três condições. O oráculo seleciona a dica pela ferramenta do gabarito e essa dica revela a ferramenta correta. As condições diferem em informação e tamanho; o experimento mede dicas curadas, não recuperação autônoma ou aprendizado online. Não existe servidor MCP ou execução de ferramenta. O parser exige exatamente as chaves raiz, e os argumentos são comparados exatamente. O custo de tokens é uma aproximação por caracteres/4, não contagem do tokenizer. Não há feedback entre tarefas; erro da mesma categoria não implica erro idêntico ou aprendizado.
-
-## Verificações e evidências
-
-Os dois notebooks são JSON, possuem formato 4.5, nenhum output salvo e células de código compiláveis. A validação `nbformat.validate` consta nos dois smokes; não a reexecutei nesta sessão porque `nbformat` não está disponível no Python local usado na verificação. Os metadados apontam para os notebooks e declaram privado, GPU e internet; isso não confirma estado remoto.
-
-P36: `/home/ubuntu/logs/p36-smoke/reparo3-smoke.log` registra validação, execução direta das fontes das células e exit 0. Latest-wins obteve acerto histórico 1/3 e atual 1, taxa de fato temporalmente inválido 0,5; TF-IDF obteve 1 em ambas e taxa 0 nesse conjunto. Kuzu inicializou, mas Graphiti falhou ao construir o cliente por falta de credencial; não houve ingestão, busca ou métricas Graphiti. O hash do notebook e do README no log coincide com os arquivos revisados. O script de smoke lido usa `exec`, não kernel Jupyter; a configuração de instalação efetiva não está comprovada pelo log isolado.
-
-P37: `/home/ubuntu/logs/p37-smoke/reparo4-smoke.log` registra 144 avaliações mock, 48 por condição, kernel isolado, validação e exit 0. Seu hash de notebook coincide com o revisado. Reexecutei localmente todas as células de código em modo `P37_SMOKE=1`, em processo Python, e obtive os mesmos resumos; não é inferência do modelo. A execução adicional do par invertido retornou o resultado correto para a ordem de execução, conforme a correção acima. Os resultados mock não são desempenho do Qwen.
-
-P36 fixa dependências diretas, incluindo Graphiti, Kuzu e httpx; P37 fixa transformers e accelerate com `--no-deps`, verifica dependências diretas instaladas e exige torch/CUDA da imagem. Não foram verificadas instalação completa, resolução transitiva, disponibilidade do modelo ou compatibilidade da imagem Kaggle. Nenhuma execução real de GPU é exigida neste gate, mas essas verificações continuam necessárias para afirmar que o experimento real funcionou. Não fiz auditoria exaustiva de CVEs ou proveniência.
-
-Os logs identificam por hash os notebooks executados e, no caso P36, o README; não identificam os demais arquivos. Os hashes atuais abaixo não provam retroativamente o conteúdo desses outros arquivos no momento dos smokes. A base Git observada é `e0f4620e3bfd1ec2b6ce292343e96f6699aa76d7`; havia alterações locais, portanto ela não identifica os conteúdos finais.
-
-## SHA-256 antes e depois
-
-Os seis arquivos e os dois logs foram calculados antes e depois das verificações desta revisão; os oito hashes permaneceram iguais.
+Os hashes foram calculados antes e depois dos testes próprios e permaneceram iguais. Os seis arquivos não foram alterados por esta revisão.
 
 ```text
-9d1ba927f8e0d37c5615bb475d832b15c346ebf242d093a353712ced0d3604e5  p36-graphiti-temporal/README.md
+dcb3647a34c442c757e5320609de3af0e8778548ebc223ebd21d8e252bb4d4f6  p36-graphiti-temporal/notebook.ipynb
+a47eb35639d226dd5e5afaea02bfce878fc3f0552eeba02878bfd1681650328a  p36-graphiti-temporal/README.md
 fa71f1683dc0bf909dacf10b6a8c1068c646a63cd30651296178255e5fdce8db  p36-graphiti-temporal/kernel-metadata.json
-87adc5706bdef1577eaaad61d46475dbdd1245177b01b6b60eeef2c6b0463621  p36-graphiti-temporal/notebook.ipynb
-827fa44d5eeb0a2235c8d435fcecd920223472d8fb39022563a9932e20657fc7  p37-mcp-tool-memory/README.md
+6233c3c920420f0ba4c814fa6c3a95f34dafcc7c63f517ea6cc463669df73367  p37-mcp-tool-memory/notebook.ipynb
+0d80dc5afcabaa8f1ef74721fa576b179d1b2c684b361bf654441e037aacbf05  p37-mcp-tool-memory/README.md
 af0d2189c1a074b01766c9744f6b2644a4dbf56469fc0de010ac0e2893758810  p37-mcp-tool-memory/kernel-metadata.json
-d386f53865762c651cc68267bd11fee5266c7d55f6671a2ce15e427e949021fe  p37-mcp-tool-memory/notebook.ipynb
-a26bcca22daf4093fbb39db9da8904af7c81258db30b142952b1d0dc4936b3e5  /home/ubuntu/logs/p36-smoke/reparo3-smoke.log
-8308557edd3282671f90a101e57205d9bcf08ba00a96f2cd1977471bc8b97faf  /home/ubuntu/logs/p37-smoke/reparo4-smoke.log
 ```
 
-## Identificação da revisão
+## Testes próprios de dependências
 
-Ivo, perfil `reviewer`; revisão e verificação principais no Hermes Agent, modelo efetivo informado pelo runtime `gpt-6.1-terra`, provedor `openai-codex`. A tentativa complementar `claude -p --model Google`, limitada a leitura, expirou com exit 124 e aviso `unrecognized_model`; não produziu revisão aproveitável nem comprova o modelo efetivo da rota. Na reavaliação da ordem, nova tentativa `claude -p --model Google` teve o mesmo aviso e expirou com exit 124. A reavaliação foi feita por Ivo no Hermes Agent, `gpt-6.1-terra` via `openai-codex`, por inspeção direta do fluxo; não atribuo aprovação cruzada às tentativas de CLI.
+Executei trechos das células reais dos notebooks com `importlib.metadata`, `subprocess.run` e, no P37, `torch` simulados. Em cada projeto: pacote presente compatível, ausente, versão antiga, falha de pip, dependência direta ausente e dependência direta incompatível. Os 12 casos passaram: versão presente não chamou pip; ausente ou antiga chamou o mock com pin e `--no-deps`; erro de pip propagou `CalledProcessError`; dependência ausente ou incompatível produziu `RuntimeError`. Em P37, o trecho foi interrompido antes de importar transformers ou carregar modelo. O mock de instalação atualiza a versão simulada; não comprova resolução nem instalação real. Uma primeira execução do probe falhou por faltar `subprocess` no namespace do próprio teste; corrigi o probe, não o notebook, e reexecutei com saída 0.
 
-Não executei Kaggle, push, instalação, Graphiti com ingestão ou inferência GPU. Fora o presente relatório, não alterei arquivos do projeto.
+Script: `/home/ubuntu/.hermes/profiles/reviewer/cache/scratch/reparo5_dependency_probe.py`, SHA-256 `64207b9d291b2b73077b1c1b3929ab84e07540c3504659c63bdcd57c46fc349f`.
+Log próprio: `/home/ubuntu/.hermes/profiles/reviewer/cache/scratch/reparo5-dependency-probe.log`, SHA-256 `394dc430cd8534e2c22e011e21506b0e161ea969888500b6078d075c954631bc`, `EXIT=0`. O diretório scratch é temporário e pode ser limpo automaticamente.
+
+## Smokes e dry-runs existentes
+
+Os quatro logs abaixo já existiam quando iniciei a revisão; li seus conteúdos e não os reexecutei nem sobrescrevi. Seus `EXIT=0` são registros dos processos anteriores, não saídas de novas execuções minhas. Os dois smokes registram hash do notebook correspondente, coincidente com os arquivos atuais; não identificam por hash todos os seis arquivos.
+
+```text
+0688f3dfa7e59a4a1f8da795ba5fef0dddbaf88432cf779c56b854c663a55b0b  /home/ubuntu/logs/p36-smoke/reparo5-smoke.log
+4ce09c317c0b7df6a627bd6e1af746ea57a9d4cf129da04065c4130964c0e24a  /home/ubuntu/logs/p37-smoke/reparo5-smoke.log
+3a2b079682d1e9dadf9a3b639d2600b485ba380027d69703f78d09edfd127d5b  /home/ubuntu/logs/p36-smoke/reparo5-direct-dry-run.log
+ee511a3ef8a1c79e50abd20ebaaa88538aaae925f2de7fac5efc73d7a3de60f1  /home/ubuntu/logs/p37-smoke/reparo5-direct-dry-run.log
+```
+
+P36: o script de smoke lido valida nbformat e metadata, e executa diretamente as células, sem kernel Jupyter, com `P36_SKIP_INSTALL=1`. O log registra 60 eventos e 80 consultas; latest-wins: acerto histórico 1/3, atual 1 e inválidos 0,5; TF-IDF: 1, 1 e 0 neste conjunto. O caminho real de instalação não é exercitado por esse smoke.
+
+P37: o script de smoke lido usa `nbclient` e kernel Jupyter, com `P37_SMOKE=1`; o log registra 144 avaliações com respostas mock, 48 por condição. Não são métricas do Qwen, nem esse modo exercita a célula real de dependências.
+
+Os dry-runs anteriores usaram `--no-deps`: P36 registra wheel scikit-learn 1.5.2 em CPython 3.11 aarch64; P37 registra transformers 5.3.0 e accelerate 1.12.0 em CPython 3.14 aarch64. Ambos registram saída 0, mas não comprovam resolução transitiva ou compatibilidade com a imagem Kaggle. Nenhum pip, inclusive dry-run, foi executado por mim nesta revisão.
+
+## Escopo funcional e riscos
+
+P36 compara latest-wins e TF-IDF com filtro temporal em dados pequenos e sintéticos. A taxa de fatos temporalmente inválidos inclui fatos futuros e expirados, e usa o total de consultas como denominador. Não usa PostgreSQL/pgvector. Graphiti e Hindsight não são executados nesta versão; o texto sobre `Missing credentials` descreve um smoke anterior, não uma tentativa executada agora. Não há ingestão ou busca Graphiti a validar neste gate.
+
+P37 simula oito ferramentas, sem servidor MCP. As dicas por ferramenta são escolhidas com oráculo e revelam a ferramenta esperada; as memórias são curadas, não aprendizado online. As condições não recebem resultados prévios. A métrica de erro repetido considera a ordem de execução embaralhada, não a ordem lógica do campo `order`. Tokens são estimados por caracteres, não medidos pelo tokenizer.
+
+Os metadados locais apontam para `notebook.ipynb` e declaram privado, GPU e internet. Isso não comprova estado remoto. Dependências transitivas, artefatos, hashes de pacotes, advisories, versão real da imagem, CUDA, carregamento do modelo e inferência GPU não foram validados. O código preserva versões acima do mínimo; o sucesso do teste simulado não prova que toda versão futura seja compatível. Segurança e decisão sobre o risco de dependências permanecem para o gate Haka.
+
+Não executei pip real, instalação, Kaggle ou push. Não autorizei publicação nem alterei os seis arquivos.
