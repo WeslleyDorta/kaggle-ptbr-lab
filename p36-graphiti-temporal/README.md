@@ -1,6 +1,6 @@
 # P36 — Graphiti e recuperação temporal
 
-Este experimento substitui `p36-hindsight-vector-search`; o histórico anterior foi preservado sem alteração. Os dados são sintéticos e gerados no notebook com seed fixa. Execute `notebook.ipynb` em ambiente com internet; o metadata prepara kernel Kaggle privado, GPU e internet, embora o experimento use CPU.
+Este experimento substitui `p36-hindsight-vector-search`; o histórico anterior foi preservado sem alteração. Os dados são sintéticos e gerados no notebook com seed fixa. Execute `notebook.ipynb` sem internet (`enable_internet: false`); o metadata prepara kernel Kaggle privado, GPU e sem internet, embora o experimento use CPU.
 
 Compara append-only latest-wins e TF-IDF scikit-learn com validade temporal, apenas estilo pgvector: não usa PostgreSQL/pgvector. Graphiti está indisponível neste experimento: no smoke anterior, graphiti-core 0.22.0 inicializou Kuzu e falhou com “Missing credentials” ao construir o cliente. Não houve ingestão, busca ou métricas Graphiti. Isso não demonstra indisponibilidade universal. Hindsight não é executado.
 
