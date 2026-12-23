@@ -6,7 +6,7 @@ Compara append-only latest-wins e TF-IDF scikit-learn com validade temporal, ape
 
 As 80 consultas (60 históricas, 20 atuais) não contêm a resposta; o gabarito separado só é usado na avaliação. Métricas: acerto histórico/atual, taxa de fatos vencidos e ausência de resposta. A taxa de fato vencido divide pelo total de consultas e conta tanto respostas futuras (início posterior à pergunta) quanto expiradas (fim anterior ou igual à pergunta); ausências não contam como vencidas. Os dados são pequenos e sintéticos, logo não demonstram desempenho de produção.
 
-Dependência direta: mínimo e pin de contingência `scikit-learn==1.5.2`. A versão instalada compatível é preservada; ausente ou antiga recebe apenas o pin com `--no-deps`. O notebook verifica os requisitos declarados diretamente pelo scikit-learn; `P36_SKIP_INSTALL=1` é somente para smoke em ambiente já preparado.
+Dependência direta (sem instalação em runtime): exige exatamente `scikit-learn==1.6.1`, conforme inventário coletado no Kaggle (`wdservercentral/inv-invent-rio-do-ambiente-p36-e-p37`: Python 3.13.16, `scikit-learn==1.6.1`, `numpy==2.1.3`). Qualquer ausência ou divergência interrompe a execução com `RuntimeError` antes do experimento. Não há `pip install` no notebook.
 
 Dry-run local (CPython 3.11, Linux aarch64): `/home/ubuntu/logs/p36-smoke/venv/bin/python -m pip install --dry-run --ignore-installed --only-binary=:all: --no-deps --index-url https://pypi.org/simple scikit-learn==1.5.2`. Resultado: `Would install scikit-learn-1.5.2`, saída 0. Não representa a imagem Kaggle.
 
