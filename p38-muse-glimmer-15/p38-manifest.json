@@ -1,0 +1,45 @@
+{
+  "model": {
+    "repo_id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+    "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+    "filename": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+    "size": 15686273440,
+    "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91"
+  },
+  "llama_cpp_release": {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b13681",
+    "bin_asset": {
+      "name": "llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 244420247,
+      "sha256": "1ba2852245ae961174b8ba04551446062ed22659da6a158b509431746ff86c0c"
+    },
+    "cudart_asset": {
+      "name": "cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 594379398,
+      "sha256": "2a06ccf7f64d8fd337fe950ca08296bf93de1cea2d5a4e15f3026a88dc94544a"
+    }
+  },
+  "dataset": {
+    "kaggle_ref": "wdservercentral/ptbr-big-models-60",
+    "filename": "ptbr_big_models_60.jsonl",
+    "size": 29983,
+    "sha256": "b1a02fb73c0605d154e0686a47b22b50039c4dee5f542e609a23b1d8be5d6fff"
+  },
+  "reference_baselines": {
+    "gpt-oss-20b-mxfp4": {
+      "accuracy": 0.9667,
+      "tok_s": 4.53,
+      "mean_latency_s": 20.98,
+      "source": "p33-output/summary-v3-partial.json"
+    },
+    "gemma-4-31b-q4": {
+      "accuracy": 0.95,
+      "tok_s": 0.52,
+      "mean_latency_s": 40.14,
+      "source": "p33-output/summary-v2-partial.json"
+    }
+  }
+}

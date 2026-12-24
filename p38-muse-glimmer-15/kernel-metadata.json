@@ -1,0 +1,14 @@
+{
+  "id": "wdservercentral/p38-muse-glimmer-15",
+  "title": "P38: Muse Glimmer 1.5",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["wdservercentral/ptbr-big-models-60"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
