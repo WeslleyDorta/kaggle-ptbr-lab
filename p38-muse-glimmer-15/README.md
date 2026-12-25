@@ -5,9 +5,18 @@ Experimento privado no Kaggle para avaliar `meta-models/Muse-Glimmer-1.5-30B-GGU
 - `gemma-4-31b-q4`: accuracy `0.9500`, `0.52 tok/s` (`p33-output/summary-v2-partial.json`)
 
 ## Metricas
-1. Bateria P33 completa (`ptbr_big_models_60.jsonl`, 60 tarefas: `tool`, `extraction`, `memory`, `code_choice`) ou subset estratificado de 10 tarefas (`SUBSET_MODE=True` / `P38_SUBSET=1`: `p21-001`, `p21-014`, `p21-032`, `p21-051`, `p21-054`, `p21-075`, `p21-091`, `p21-114`, `p21-121`, `p21-144`).
-2. Probe PT-BR de codigo e agente (10 tarefas sinteticas com validacao JSON estrita; em v2 exige tambem `acao` em `ag-02` e `mitigacao` em `ag-06`).
+1. Bateria P33 completa (`ptbr_big_models_60.jsonl`, 60 tarefas: `tool`, `extraction`, `memory`, `code_choice`, padrao `SUBSET_MODE=False` em v4) ou subset estratificado de 10 tarefas (`P38_SUBSET=1`: `p21-001`, `p21-014`, `p21-032`, `p21-051`, `p21-054`, `p21-075`, `p21-091`, `p21-114`, `p21-121`, `p21-144`).
+2. Probe PT-BR de codigo e agente (10 tarefas sinteticas com validacao JSON estrita; em v2 exige tambem `acao` em `ag-02` e `mitigacao` em `ag-06`; em v4 usa `max_tokens=512`).
 3. Diagnostico GPU/CUDA (`--list-devices`, `ldd libggml-cuda*.so`, `llama-server -v`, `nvidia-smi` antes/apos load/apos 1a tarefa), VRAM por GPU, `prompt_per_second` e `predicted_per_second`, latencia media e ponto de quebra de contexto (`8192`, `16384`, `32768`, no modo completo).
+
+## Resultados v4 (bateria completa privada, 2026-12-25)
+- Commit: `3f10fe9` (branch `p36-p37-reparo-20261220`, sem merge). Outputs: `~/kaggle-lab/p38-output-full/`.
+- P33 completo (60 tarefas): accuracy `1.0000` (60/60), `json_valid=1.0`, `finish_reason=stop` em todas (`easy=15/15`, `medium=26/26`, `hard=19/19`).
+  - `gpt-oss-20b-mxfp4`: `0.9667`, `4.53 tok/s` -> delta `+0.0333`, `~2.86x` mais rapido (`12.97 tok/s` em P33) / `~3.30x` (`14.94 tok/s` mediana gen).
+  - `gemma-4-31b-q4`: `0.9500`, `0.52 tok/s` -> delta `+0.0500`, `~24.94x` mais rapido (`12.97 tok/s` em P33) / `~28.73x` (`14.94 tok/s` mediana gen).
+- Velocidade: `tok_s` global `13.17` (8967 tokens em 680.78s), `p33_tok_s` `12.97` (`14.26` excluindo cold-start `p21-001`), `prompt_per_second_median` `140.04 tok/s`, `predicted_per_second_median` `14.94 tok/s`, latencia media P33 `9.244s` (`8.393s` ex-warmup).
+- Code/Agent PT-BR (10 tarefas, `max_tokens=512`): accuracy `0.9` (9/10), `json_valid=0.9`. Unica falha: `ag-03` (`finish_reason=length` em 512 tokens, JSON truncado no meio de `"bug"`).
+- `context_probe` (2x T4, `max_tokens=512`): `8192` ok (`VRAM [7453, 7655]`, `12.51s`, `pp 423.64 tok/s`), `16384` ok (`VRAM [7533, 7743]`, `17.73s`, `pp 471.70 tok/s`), `32768` ok (`VRAM [7693, 7919]`, `27.45s`, `pp 520.90 tok/s`). Sem OOM.
 
 ## Alteracoes v2 (pos-timeout v1)
 - `llama-server`: `-np 1`, `--no-reasoning-preserve`, `--reasoning-effort low`, `-v`, `timeout_s=300` (mantendo `-ngl 999 --split-mode layer --tensor-split 1,1 -fa on --jinja`).
