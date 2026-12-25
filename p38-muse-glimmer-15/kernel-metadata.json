@@ -1,6 +1,6 @@
 {
-  "id": "wdservercentral/p38-muse-glimmer-15",
-  "title": "P38: Muse Glimmer 1.5",
+  "id": "wdservercentral/p38-muse-glimmer-1-5",
+  "title": "P38 Muse Glimmer 1 5",
   "code_file": "notebook.ipynb",
   "language": "python",
   "kernel_type": "notebook",
