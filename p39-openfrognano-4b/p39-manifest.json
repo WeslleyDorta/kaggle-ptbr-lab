@@ -1,0 +1,52 @@
+{
+  "model": {
+    "repo_id": "bartowski/Tiiny_OpenFrogNano-4B-GGUF",
+    "source_model": "Tiiny/OpenFrogNano-4B",
+    "source_sha": "6d2660ad59487fbbef8dcf4d04ddcfb427e0f2af",
+    "revision": "fda227e0ccd4001a834356b3fa1503e922532ed0",
+    "filename": "Tiiny_OpenFrogNano-4B-Q4_K_M.gguf",
+    "size": 2736583328,
+    "sha256": "f7768dcff3b1ae2db82f111a6d3495a63f0b06811c902ddd1e3f2d3f52717745"
+  },
+  "llama_cpp_release": {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b13681",
+    "bin_asset": {
+      "name": "llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 244420247,
+      "sha256": "1ba2852245ae961174b8ba04551446062ed22659da6a158b509431746ff86c0c"
+    },
+    "cudart_asset": {
+      "name": "cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 594379398,
+      "sha256": "2a06ccf7f64d8fd337fe950ca08296bf93de1cea2d5a4e15f3026a88dc94544a"
+    }
+  },
+  "datasets": [
+    {
+      "kaggle_ref": "wdservercentral/ptbr-code-generation-60",
+      "filename": "ptbr_code_generation_60.jsonl",
+      "size": 31693,
+      "sha256": "8db0f30db3d5d257530c8f46e463e74e0ba6baa6aa007741d2f3149911e985dd"
+    },
+    {
+      "kaggle_ref": "wdservercentral/ptbr-dev-consistency-pass4",
+      "filename": "ptbr_dev_consistency_pass4_30.jsonl",
+      "size": 22135,
+      "sha256": "35f093796922a705f174ce73a5f3fb5074d6c37cf330536fa8ade182e2af2286"
+    }
+  ],
+  "reference_baselines": {
+    "p23_qwen35_2b_pt": 0.5333,
+    "p23_qwen35_2b_en": 0.6500,
+    "p23_gemma4_e2b_pt": 0.7167,
+    "p23_gemma4_e2b_en": 0.7500,
+    "p19_qwen35_2b": 0.7333,
+    "p19_qwen35_2b_json_valid": 1.0000,
+    "p19_gemma4_e2b": 0.9000,
+    "p19_gemma4_e2b_json_valid": 0.9467
+  },
+  "audited_image": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf"
+}
