@@ -13,8 +13,8 @@ Avalia `Tiiny/OpenFrogNano-4B` (via GGUF `bartowski/Tiiny_OpenFrogNano-4B-GGUF`,
 Fonte do modelo: https://poixeai.github.io/blog/posts/en/openfrognano-4b-loop-rl/ (`arXiv:2612.14924`, base `Qwen/Qwen3.5-4B`, licença Apache-2.0).
 
 ## Modos
-- `P39_MODE=smoke5` (default): 5 tarefas reais (`str03`, `dat09`, `alg14` do P23 PT-BR + `tc_01` call e `tc_07` abstain do P19).
-- `P39_MODE=full`: bateria completa greedy (120 gerações P23 PT+EN + 30 gerações P19 + 10 gerações `AGENT_CODE_TASKS` = 160 gerações).
+- `P39_MODE=smoke5`: 5 tarefas reais (`str03`, `dat09`, `alg14` do P23 PT-BR + `tc_01` call e `tc_07` abstain do P19).
+- `P39_MODE=full` (default): bateria completa greedy (120 gerações P23 PT+EN + 30 gerações P19 + 10 gerações `AGENT_CODE_TASKS` = 160 gerações).
 - `P39_SMOKE=1`: simulação offline em CPU com respostas **MOCK** (não representa desempenho do modelo).
 
 ## Segurança e travas
