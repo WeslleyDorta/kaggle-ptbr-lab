@@ -1,0 +1,14 @@
+{
+  "id": "wdservercentral/p43-muse-glimmer-1-5-config-pt-br",
+  "title": "P43 Muse Glimmer 1 5 Config PT BR",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
