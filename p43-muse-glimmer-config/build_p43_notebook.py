@@ -37,7 +37,7 @@ Avalia configurações de inferência do `Muse Glimmer 1.5 30B` (GGUF oficial `m
   - 6 tarefas `code_exec`: função Python pura stdlib executada com testes `assert` reais em subprocesso isolado (`python -I`, `env={}`, AST allowlist, `resource.setrlimit`, timeout 5s, sem rede/disco).
   - 2 tarefas `app_ptbr`: aplicação prática PT-BR com JSON determinístico (`tarfile`/offline e diagnóstico Hindsight).
   - 2 tarefas `tool_call`: seleção de ferramenta e abstenção quando falta parâmetro obrigatório (`json_prompt` vs `openai_tools`).
-- **Configurações (`P43_MODE=subset`, padrão):**
+- **Configurações (`P43_MODE=full`, padrão nesta v2; aceita `subset`):**
   1. `baseline_p38`: `q4_k`, `ctx=4096`, `reasoning_effort=low`, `max_tokens=512`, `temp=0.0`, `tool_format=json_prompt`.
   2. `low_budget1024`: idem com `max_tokens=1024` (isola se orçamento resolve truncamentos como `ag-03`).
   3. `meta_temp10_low`: `max_tokens=1024`, `temp=1.0`, `top_p=0.95`, `top_k=64` (parâmetros recomendados pela Meta).
@@ -52,7 +52,7 @@ Avalia configurações de inferência do `Muse Glimmer 1.5 30B` (GGUF oficial `m
 from decimal import Decimal
 
 SMOKE = os.environ.get('P43_SMOKE') == '1'
-MODE = os.environ.get('P43_MODE', 'subset').strip().lower()
+MODE = os.environ.get('P43_MODE', 'full').strip().lower()
 if MODE not in ('subset', 'full'):
     raise ValueError(f'P43_MODE invalido: {{MODE!r}} (esperado subset ou full)')
 
