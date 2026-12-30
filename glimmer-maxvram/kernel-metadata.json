@@ -1,0 +1,14 @@
+{
+  "id": "wdservercentral/glimmer-1-5-maxvram-2xt4",
+  "title": "Glimmer 1 5 MaxVRAM 2xT4",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

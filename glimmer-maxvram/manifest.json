@@ -1,0 +1,47 @@
+{
+  "experiment": "glimmer-maxvram",
+  "title": "Muse Glimmer 1.5 30B — Max VRAM 2xT4 (~32 GB total): Q6_K_XL vs Q4_K (P43 recipe) and long context",
+  "audited_image": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "models": {
+    "q4_k": {
+      "repo_id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+      "filename": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "size": 15686273440,
+      "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+      "note": "P43 winning recipe baseline (official Meta INT4 Q4_K, ~15.69 GB)"
+    },
+    "q6_k_xl": {
+      "repo_id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "revision": "3fd47b689ebdc2e160b537717cae869a85e1811a",
+      "filename": "Muse-Glimmer-1.5-30B-UD-Q6_K_XL.gguf",
+      "size": 26245435936,
+      "sha256": "0ebdc4f468f57a18a26afb9bb1d62cef9afb8d98d88c2dc669a6632412606bfc",
+      "note": "Highest-quality quantization with headroom for long KV cache on 2xT4 (~24.44 GiB / 26.25 GB)"
+    },
+    "dflash_q4_k": {
+      "repo_id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+      "filename": "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "size": 1883980192,
+      "sha256": "f60ab6dee1087d830cea161e8b9aa0190fe4e1dd857a78caa892aa2664f461d2",
+      "note": "Official DFlash-2 drafter (1.88 GB) for speculative probe on Q6_K_XL if VRAM permits"
+    }
+  },
+  "llama_cpp_release": {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b13681",
+    "bin_asset": {
+      "name": "llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 244420247,
+      "sha256": "1ba2852245ae961174b8ba04551446062ed22659da6a158b509431746ff86c0c"
+    },
+    "cudart_asset": {
+      "name": "cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 594379398,
+      "sha256": "2a06ccf7f64d8fd337fe950ca08296bf93de1cea2d5a4e15f3026a88dc94544a"
+    }
+  }
+}
