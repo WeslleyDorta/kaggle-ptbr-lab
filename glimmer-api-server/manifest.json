@@ -1,0 +1,49 @@
+{
+  "experiment": "glimmer-api-server",
+  "title": "Muse Glimmer 1.5 30B Q4_K — Private OpenAI-compatible API on 2xT4",
+  "audited_image": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "model": {
+    "alias": "muse-glimmer-1.5-30b-q4_k",
+    "repo_id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+    "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+    "filename": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+    "size": 15686273440,
+    "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91"
+  },
+  "recipe": {
+    "ctx_size": 16384,
+    "reasoning_effort": "low",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64,
+    "parallel": 1,
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "llama_cpp_release": {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b13681",
+    "bin_asset": {
+      "name": "llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 244420247,
+      "sha256": "1ba2852245ae961174b8ba04551446062ed22659da6a158b509431746ff86c0c"
+    },
+    "cudart_asset": {
+      "name": "cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/cudart-llama-b13681-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "size": 594379398,
+      "sha256": "2a06ccf7f64d8fd337fe950ca08296bf93de1cea2d5a4e15f3026a88dc94544a"
+    }
+  },
+  "cloudflared_release": {
+    "repo": "cloudflare/cloudflared",
+    "tag": "2026.12.2",
+    "bin_asset": {
+      "name": "cloudflared-linux-amd64",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64",
+      "size": 40733367,
+      "sha256": "758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2"
+    }
+  }
+}
